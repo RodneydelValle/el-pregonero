@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-11-28T07:45-03:00",
+ "actualizado": "2026-11-28T16:11-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-11-28T07:45-03:00",
+  "fecha": "2026-11-28T16:11-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 55,
-  "nuevos_esta_vez": 20,
+  "eventos_nuevos": 57,
+  "nuevos_esta_vez": 2,
   "nuevos_ids": [
    "5ddfbce959",
    "02ed33ed97",
@@ -62,7 +62,9 @@
    "1e5468f661",
    "6c5f1b0ad5",
    "aafb5ba820",
-   "3374d7d8f1"
+   "3374d7d8f1",
+   "0ff97ffb8f",
+   "b09e274922"
   ],
   "nuevos_desde": {
    "5ddfbce959": "2026-11-27T16:19-03:00",
@@ -119,24 +121,26 @@
    "1e5468f661": "2026-11-28T07:45-03:00",
    "6c5f1b0ad5": "2026-11-28T07:45-03:00",
    "aafb5ba820": "2026-11-28T07:45-03:00",
-   "3374d7d8f1": "2026-11-28T07:45-03:00"
+   "3374d7d8f1": "2026-11-28T07:45-03:00",
+   "0ff97ffb8f": "2026-11-28T16:11-03:00",
+   "b09e274922": "2026-11-28T16:11-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 44,
+  "llamadas_ia": 18,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-11-28T07:25-03:00",
+  "ultima_completa": "2026-11-28T15:56-03:00",
   "modo": "completa",
-  "paginas_revisadas": 26,
+  "paginas_revisadas": 16,
   "busquedas": 107,
-  "fuentes_fijas": 26,
+  "fuentes_fijas": 9,
   "errores": 11,
-  "noticias_desde": "2026-11-27",
-  "noticias_viejas_descartadas": 424,
-  "redes_vistas": 0,
-  "generos_ia": 2,
-  "imagenes_encontradas": 10
+  "noticias_desde": "2026-11-28",
+  "noticias_viejas_descartadas": 420,
+  "redes_vistas": 1,
+  "generos_ia": 0,
+  "imagenes_encontradas": 6
  },
- "total": 892,
+ "total": 894,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -6875,6 +6879,10 @@
     {
      "nombre": "La Tercera",
      "url": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-28-y-29-de-noviembre/"
+    },
+    {
+     "nombre": "Yu-Gi-Oh! TRADING CARD GAME | Official Website",
+     "url": "https://www.yugioh-card.com/en/events-item/2026-ycs-santiago/"
     }
    ],
    "desde_imagen": false,
@@ -6882,7 +6890,7 @@
    "origen": "ia",
    "id": "352569ade9",
    "agregado": "2026-11-11",
-   "actualizado": "2026-11-27"
+   "actualizado": "2026-11-28"
   },
   {
    "titulo": "Pokémon TCG League Cup Noviembre 2026",
@@ -12843,6 +12851,36 @@
    "actualizado": "2026-11-19"
   },
   {
+   "titulo": "Open Mic de Stand Up - La Premisa",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-04",
+   "fecha_fin": null,
+   "hora": "22:00",
+   "horario": "Viernes a las 22:00 horas",
+   "lugar": "Pukem Restobar",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Open mic de stand up comedy todos los viernes en Pukem Restobar. ¡Ven a probar tus chistes o a disfrutar de la comedia!",
+   "imagen": "https://static.wixstatic.com/media/2723c0_74219594e465450cbc673a4248d8e5a5~mv2.jpg/v1/fill/w_1920,h_1080,al_c/2723c0_74219594e465450cbc673a4248d8e5a5~mv2.jpg",
+   "fotos": null,
+   "url": "https://www.lapremisa.cl/openmic",
+   "fuentes": [
+    {
+     "nombre": "La Premisa",
+     "url": "https://www.lapremisa.cl/openmic"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "b09e274922",
+   "agregado": "2026-11-28",
+   "actualizado": "2026-11-28"
+  },
+  {
    "titulo": "Ciclo de teatro: La Dramática",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-04",
@@ -14199,7 +14237,7 @@
    "region": "Región Metropolitana",
    "precio": "desde $14.250",
    "descripcion": "Concierto del cantautor chileno Cristóbal Briceño en el Teatro Coliseo.",
-   "imagen": null,
+   "imagen": "https://static.ptocdn.net/images/eventos/tmm004_rs.jpg",
    "fotos": null,
    "url": "https://concerts50.com/chile/santiago/g/alternative",
    "fuentes": [
@@ -14234,7 +14272,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Presentación estelar de jazz fusion con Dennis Chambers y Christian Gálvez Quartet.",
-   "imagen": null,
+   "imagen": "https://pmc5mmx4n3rfjmwd.public.blob.vercel-storage.com/events/ig-full/DenLpijBVFe.jpg",
    "fotos": null,
    "url": "https://eventospaloma.cl/panoramas/jazz",
    "fuentes": [
@@ -14607,7 +14645,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Espectáculo de flamenco en Las Condes por Flamenco La Triada.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/flamenco_la_triada/DflJC0SPfMj_0.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/top/teatro/las-condes",
    "fuentes": [
@@ -14761,7 +14799,7 @@
    "region": null,
    "precio": "Desde $5.600",
    "descripcion": "Obra de teatro navideña presentada en el Teatro Azares de Santiago.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/6c4e43f36c8358ed47f4322fda05fbaf66588c76.jpg?1795118612",
    "fotos": null,
    "url": "https://ticketplus.cl/events/el-taller-de-santa-2026-12-05-20-00-00-0300",
    "fuentes": [
@@ -16447,7 +16485,7 @@
    "region": "Región de Los Ríos",
    "precio": null,
    "descripcion": "Concierto de Como Asesinar a Felipes en el festival Fluvial 10.",
-   "imagen": null,
+   "imagen": "https://pmc5mmx4n3rfjmwd.public.blob.vercel-storage.com/events/ig-full/DezIQ6rs7Sn.jpg",
    "fotos": null,
    "url": "https://eventospaloma.cl/panoramas/jazz",
    "fuentes": [
@@ -18990,6 +19028,36 @@
    "genero": "indie"
   },
   {
+   "titulo": "Beto Espinoza Stand Up Comedy",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-12",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Casa Comedia - Providencia",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show de stand up comedy del humorista Beto Espinoza en Casa Comedia, Providencia.",
+   "imagen": "https://static.ptocdn.net/event-resources/images/CCM016_calugalistado.webp?v=1795816604",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/beto-espinoza-stand-up-comedy",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/beto-espinoza-stand-up-comedy"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "0ff97ffb8f",
+   "agregado": "2026-11-28",
+   "actualizado": "2026-11-28"
+  },
+  {
    "titulo": "Ciclo de teatro: UNPLUG",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-12",
@@ -19873,7 +19941,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Presentación de El Cascanueces: El Corazón de Navidad en Las Condes.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/merlin_comunicaciones/DeJvAChhBp7_0.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/top/teatro/las-condes",
    "fuentes": [
@@ -23148,7 +23216,7 @@
    "origen": "ia",
    "id": "812cec76d6",
    "agregado": "2026-11-12",
-   "actualizado": "2026-11-21"
+   "actualizado": "2026-11-28"
   },
   {
    "titulo": "Festival Teatro a Mil 2027 · Santiago",
