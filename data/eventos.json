@@ -1,32 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-11-29T06:13-03:00",
+ "actualizado": "2026-11-29T21:32-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-11-29T06:13-03:00",
+  "fecha": "2026-11-29T21:32-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 47,
-  "nuevos_esta_vez": 21,
+  "eventos_nuevos": 36,
+  "nuevos_esta_vez": 8,
   "nuevos_ids": [
-   "1dab2be28a",
-   "1bb003b9c0",
-   "a1a8ec0117",
-   "201c7c18b3",
-   "69f75d8a0e",
-   "22a85d8bf4",
-   "104546ff80",
-   "16ea2e2edf",
-   "80702e6cb9",
-   "8efa15cd5b",
-   "46b3f043f6",
-   "caf67bfcd5",
-   "523a7effb2",
-   "1e5468f661",
-   "6c5f1b0ad5",
-   "aafb5ba820",
-   "3374d7d8f1",
-   "0ff97ffb8f",
-   "b09e274922",
    "60d081dd1a",
    "f5f7126955",
    "6fe9080ceb",
@@ -54,28 +35,17 @@
    "e59d3613f4",
    "dc3ae67ad0",
    "49f44ed7d3",
-   "24705b25ff"
+   "24705b25ff",
+   "09a75647fe",
+   "943ea52a0e",
+   "43d67f62ec",
+   "f94815f40f",
+   "51f7182271",
+   "14df8469dc",
+   "a631511a5c",
+   "a4a75db38f"
   ],
   "nuevos_desde": {
-   "1dab2be28a": "2026-11-28T07:45-03:00",
-   "1bb003b9c0": "2026-11-28T07:45-03:00",
-   "a1a8ec0117": "2026-11-28T07:45-03:00",
-   "201c7c18b3": "2026-11-28T07:45-03:00",
-   "69f75d8a0e": "2026-11-28T07:45-03:00",
-   "22a85d8bf4": "2026-11-28T07:45-03:00",
-   "104546ff80": "2026-11-28T07:45-03:00",
-   "16ea2e2edf": "2026-11-28T07:45-03:00",
-   "80702e6cb9": "2026-11-28T07:45-03:00",
-   "8efa15cd5b": "2026-11-28T07:45-03:00",
-   "46b3f043f6": "2026-11-28T07:45-03:00",
-   "caf67bfcd5": "2026-11-28T07:45-03:00",
-   "523a7effb2": "2026-11-28T07:45-03:00",
-   "1e5468f661": "2026-11-28T07:45-03:00",
-   "6c5f1b0ad5": "2026-11-28T07:45-03:00",
-   "aafb5ba820": "2026-11-28T07:45-03:00",
-   "3374d7d8f1": "2026-11-28T07:45-03:00",
-   "0ff97ffb8f": "2026-11-28T16:11-03:00",
-   "b09e274922": "2026-11-28T16:11-03:00",
    "60d081dd1a": "2026-11-28T21:54-03:00",
    "f5f7126955": "2026-11-28T21:54-03:00",
    "6fe9080ceb": "2026-11-28T21:54-03:00",
@@ -103,24 +73,32 @@
    "e59d3613f4": "2026-11-29T06:13-03:00",
    "dc3ae67ad0": "2026-11-29T06:13-03:00",
    "49f44ed7d3": "2026-11-29T06:13-03:00",
-   "24705b25ff": "2026-11-29T06:13-03:00"
+   "24705b25ff": "2026-11-29T06:13-03:00",
+   "09a75647fe": "2026-11-29T21:32-03:00",
+   "943ea52a0e": "2026-11-29T21:32-03:00",
+   "43d67f62ec": "2026-11-29T21:32-03:00",
+   "f94815f40f": "2026-11-29T21:32-03:00",
+   "51f7182271": "2026-11-29T21:32-03:00",
+   "14df8469dc": "2026-11-29T21:32-03:00",
+   "a631511a5c": "2026-11-29T21:32-03:00",
+   "a4a75db38f": "2026-11-29T21:32-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 26,
+  "llamadas_ia": 20,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-11-29T05:45-03:00",
+  "ultima_completa": "2026-11-29T21:13-03:00",
   "modo": "completa",
-  "paginas_revisadas": 26,
+  "paginas_revisadas": 18,
   "busquedas": 107,
-  "fuentes_fijas": 10,
+  "fuentes_fijas": 9,
   "errores": 12,
-  "noticias_desde": "2026-11-28",
-  "noticias_viejas_descartadas": 398,
-  "redes_vistas": 0,
-  "generos_ia": 0,
-  "imagenes_encontradas": 8
+  "noticias_desde": "2026-11-29",
+  "noticias_viejas_descartadas": 423,
+  "redes_vistas": 2,
+  "generos_ia": 6,
+  "imagenes_encontradas": 5
  },
- "total": 832,
+ "total": 840,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -3403,7 +3381,7 @@
    "origen": "ia",
    "id": "e59fa909d4",
    "agregado": "2026-11-10",
-   "actualizado": "2026-11-26"
+   "actualizado": "2026-11-29"
   },
   {
    "titulo": "El universo de Matta: Être Cible (Ser el blanco)",
@@ -3866,6 +3844,10 @@
     {
      "nombre": "Ticketplus",
      "url": "https://ticketplus.cl/events/show-impro-fiebre-de-impro-domingo-6-diciembre-19hrs-2026-12-06-19-00-00-0300"
+    },
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/impro/hoy?lang=pt"
     }
    ],
    "desde_imagen": false,
@@ -3873,7 +3855,7 @@
    "origen": "ia",
    "id": "dbb05270e5",
    "agregado": "2026-11-10",
-   "actualizado": "2026-11-28"
+   "actualizado": "2026-11-29"
   },
   {
    "titulo": "Felipe Izquierdo en «Soy el único que no me conozco»",
@@ -6521,7 +6503,8 @@
    "origen": "ia",
    "id": "d2c7979380",
    "agregado": "2026-11-29",
-   "actualizado": "2026-11-29"
+   "actualizado": "2026-11-29",
+   "genero": "pop"
   },
   {
    "titulo": "Ludidazo: Feria de juegos de mesa",
@@ -6691,6 +6674,36 @@
    "agregado": "2026-11-14",
    "actualizado": "2026-11-16",
    "genero": "indie"
+  },
+  {
+   "titulo": "Nuestro Lugar Imposible",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-11-29",
+   "fecha_fin": null,
+   "hora": "17:00",
+   "horario": null,
+   "lugar": "El Cachafaz",
+   "direccion": null,
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Función de teatro e improvisación en El Cachafaz.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/impro/hoy?lang=pt",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/impro/hoy?lang=pt"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "a4a75db38f",
+   "agregado": "2026-11-29",
+   "actualizado": "2026-11-29"
   },
   {
    "titulo": "Pripiat: Lanzamiento Ep Cripta en Warehousechile",
@@ -6892,7 +6905,7 @@
    "hora": "19:00",
    "horario": null,
    "lugar": "Teatro Azares",
-   "direccion": null,
+   "direccion": "Huérfanos 2146",
    "comuna": "Santiago",
    "ciudad": null,
    "region": null,
@@ -6905,6 +6918,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/frieren-concierto-sinfonico-en-teatro-azares-zsv20/"
+    },
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/evento/frieren-concierto-sinfonico-teatro-azares-29-noviembre-2026/"
     }
    ],
    "desde_imagen": false,
@@ -6912,7 +6929,7 @@
    "origen": "datos-estructurados",
    "id": "da098a5fd2",
    "agregado": "2026-11-18",
-   "actualizado": "2026-11-18",
+   "actualizado": "2026-11-29",
    "genero": "clasica"
   },
   {
@@ -7060,6 +7077,48 @@
    "actualizado": "2026-11-29"
   },
   {
+   "titulo": "Show impro-Fiebre de impro-Domingo 29 Noviembre 19hrs",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-11-29",
+   "fecha_fin": "2026-12-20",
+   "hora": "21:00",
+   "horario": "Funciones: 29 de noviembre; 13 y 20 de diciembre, 19:00 h",
+   "lugar": "Avenida Italia, Ñuñoa",
+   "direccion": "Avenida Italia, Ñuñoa",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show en la Sala Principal.La parodia más icónica de la televisión chilena ¡vuelve al teatro! En su segunda edición.¡Nuevos participantes, nuevos desafíos, nueva",
+   "imagen": "https://cdn.keai.cl/events/21379-dc866db1cdf0d01fbf1c64f49b745f38.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/show-impro-fiebre-de-impro-domingo-29-noviembre-19hrs-21379",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-impro-fiebre-de-impro-domingo-29-noviembre-19hrs-21379"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-impro-fiebre-de-impro-domingo-13-diciembre-19hrs-21420"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-impro-fiebre-de-impro-domingo-20-diciembre-19hrs-21439"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-impro-fiebre-de-impro-domingo-6-diciembre-19hrs-22083"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "92944cbbff",
+   "agregado": "2026-11-20",
+   "actualizado": "2026-11-29"
+  },
+  {
    "titulo": "Nico Ruiz en Concepción",
    "categoria": "conciertos",
    "fecha_inicio": "2026-11-29",
@@ -7118,7 +7177,8 @@
    "origen": "ia",
    "id": "78d4350ceb",
    "agregado": "2026-11-29",
-   "actualizado": "2026-11-29"
+   "actualizado": "2026-11-29",
+   "genero": "rock"
   },
   {
    "titulo": "A Perfect Circle",
@@ -7429,42 +7489,34 @@
    "actualizado": "2026-11-29"
   },
   {
-   "titulo": "Show impro-Fiebre de impro-Domingo 29 Noviembre 19hrs",
+   "titulo": "Tres Películas P0rn0",
    "categoria": "teatro",
    "fecha_inicio": "2026-11-29",
-   "fecha_fin": "2026-12-20",
+   "fecha_fin": "2026-12-06",
    "hora": null,
-   "horario": "Funciones: 29 de noviembre; 13 y 20 de diciembre, 19:00 h",
-   "lugar": "Avenida Italia, Ñuñoa",
-   "direccion": "Avenida Italia, Ñuñoa",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
+   "horario": null,
+   "lugar": "Teatro del Lucía",
+   "direccion": null,
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": null,
-   "descripcion": "Show en la Sala Principal.La parodia más icónica de la televisión chilena ¡vuelve al teatro! En su segunda edición.¡Nuevos participantes, nuevos desafíos, nueva",
-   "imagen": "https://cdn.keai.cl/events/21379-dc866db1cdf0d01fbf1c64f49b745f38.png",
+   "descripcion": "Obra de teatro en temporada en el Teatro del Lucía.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/soycarolhernandez/DfckLp-JBH1_0.jpg",
    "fotos": null,
-   "url": "https://keai.cl/evento/show-impro-fiebre-de-impro-domingo-29-noviembre-19hrs-21379",
+   "url": "https://salirsantiago.com/panoramas/impro/hoy?lang=pt",
    "fuentes": [
     {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/show-impro-fiebre-de-impro-domingo-29-noviembre-19hrs-21379"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/show-impro-fiebre-de-impro-domingo-13-diciembre-19hrs-21420"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/show-impro-fiebre-de-impro-domingo-20-diciembre-19hrs-21439"
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/impro/hoy?lang=pt"
     }
    ],
    "desde_imagen": false,
    "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "92944cbbff",
-   "agregado": "2026-11-20",
-   "actualizado": "2026-11-20"
+   "origen": "ia",
+   "id": "a631511a5c",
+   "agregado": "2026-11-29",
+   "actualizado": "2026-11-29"
   },
   {
    "titulo": "«Detrás de cada nota», concierto de mediación",
@@ -7494,7 +7546,8 @@
    "origen": "ia",
    "id": "c82d5cfa04",
    "agregado": "2026-11-29",
-   "actualizado": "2026-11-29"
+   "actualizado": "2026-11-29",
+   "genero": "clasica"
   },
   {
    "titulo": "Exposición las ilustraciones del ogro llegan a casa de la cultura",
@@ -7999,7 +8052,8 @@
    "origen": "ia",
    "id": "78226730f5",
    "agregado": "2026-11-29",
-   "actualizado": "2026-11-29"
+   "actualizado": "2026-11-29",
+   "genero": "jazz"
   },
   {
    "titulo": "Conjugar: 1º Congreso Internacional de Diseño y Edición de Juegos de Mesa",
@@ -8103,7 +8157,7 @@
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "Desde $25.000",
    "descripcion": "Concierto de Dying Fetus en Club Blondie.",
    "imagen": "https://cuarteldelmetal.com/wp-content/uploads/2026/05/Dying_Fetus_Rockharz_2024_09-scaled.jpg",
    "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/",
@@ -8882,7 +8936,8 @@
    "origen": "ia",
    "id": "6c896e5158",
    "agregado": "2026-11-29",
-   "actualizado": "2026-11-29"
+   "actualizado": "2026-11-29",
+   "genero": "rock"
   },
   {
    "titulo": "Atarashii Gakko en Caupolicán",
@@ -10816,6 +10871,37 @@
    "genero": "indie"
   },
   {
+   "titulo": "Gondwana y Quique Neira",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-04",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Casa del Deportista",
+   "direccion": null,
+   "comuna": "Iquique",
+   "ciudad": "Iquique",
+   "region": "Tarapacá",
+   "precio": "Desde: CLP 40.250 CLP",
+   "descripcion": "Concierto de Gondwana y Quique Neira en la Casa del Deportista de Iquique.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/b1fe3dd595506f6393eb3ef7a4ff80f3d78df198.jpeg?1791213015",
+   "fotos": null,
+   "url": "https://ticketplus.com/cl/?locale=en",
+   "fuentes": [
+    {
+     "nombre": "ticketplus.com",
+     "url": "https://ticketplus.com/cl/?locale=en"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "43d67f62ec",
+   "agregado": "2026-11-29",
+   "actualizado": "2026-11-29",
+   "genero": "otros"
+  },
+  {
    "titulo": "Hellground Vol. 2 en Santiago",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-04",
@@ -12596,7 +12682,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Gorillaz se presenta en Santiago con su gira The Mountain Tour en el Estadio Bicentenario La Florida.",
-   "imagen": null,
+   "imagen": "https://s1.ticketm.net/dam/a/88b/ce224ebd-7acf-4b04-8f04-0038dddc988b_SOURCE",
    "fotos": null,
    "url": "https://goallconcerts.com/es/cl",
    "fuentes": [
@@ -13661,6 +13747,36 @@
    "genero": "trap"
   },
   {
+   "titulo": "OTAKU DANCE: SAILOR MOON 35 ANIVERSARIO, 7 Dic, Spot Freedom.",
+   "categoria": "anime",
+   "fecha_inicio": "2026-12-07",
+   "fecha_fin": "2026-12-08",
+   "hora": "23:30",
+   "horario": null,
+   "lugar": "Spot Freedom",
+   "direccion": "Av. Recoleta 345, 8420378 Recoleta, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre OTAKU DANCE: SAILOR MOON 35 ANIVERSARIO, 7 Dic, Spot Freedom. en Keai. Evento en Recoleta el 07/12/2026.",
+   "imagen": "https://cdn.keai.cl/events/22067-3730c2aa51823bb1dfe0cfaef334250d.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/otaku-dance-sailor-moon-35-aniversario-7-dic-spot-freedom-22067",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/otaku-dance-sailor-moon-35-aniversario-7-dic-spot-freedom-22067"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "943ea52a0e",
+   "agregado": "2026-11-29",
+   "actualizado": "2026-11-29"
+  },
+  {
    "titulo": "Argy",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-07",
@@ -14580,6 +14696,10 @@
     {
      "nombre": "tvn.cl",
      "url": "https://www.tvn.cl/actualidad-y-tendencias/tendencias/slayer-en-chile-como-comprar-entradas-para-los-40-anos-del-reign-in-blood"
+    },
+    {
+     "nombre": "PowerOfMetal.cl",
+     "url": "https://powerofmetal.cl/live-review-chile-terrorfest-2026/"
     }
    ],
    "desde_imagen": true,
@@ -14587,7 +14707,7 @@
    "origen": "datos-estructurados",
    "id": "c5b1d7de21",
    "agregado": "2026-11-07",
-   "actualizado": "2026-11-28",
+   "actualizado": "2026-11-29",
    "genero": "metal"
   },
   {
@@ -15446,6 +15566,36 @@
    "genero": "rock"
   },
   {
+   "titulo": "Show de stand up-Pa´gustos, colores-Viernes 11 Diciembre 20:30hrs",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-11",
+   "fecha_fin": "2026-12-12",
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Avenida Italia, Ñuñoa",
+   "direccion": "Avenida Italia, Ñuñoa",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show de Stand up Sala Buenos Aires📅 viernes 11 de Diciembre🕣 20:30 hrs📍 Teatro Cachafaz¡Atención! Para tener en cuenta:- Esta función cuenta con efectos sono",
+   "imagen": "https://cdn.keai.cl/events/22084-e1af05f427aacb8b91fc5bc60ea03fc9.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/show-de-stand-up-pagustos-colores-viernes-11-diciembre-2030hrs-22084",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-pagustos-colores-viernes-11-diciembre-2030hrs-22084"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "14df8469dc",
+   "agregado": "2026-11-29",
+   "actualizado": "2026-11-29"
+  },
+  {
    "titulo": "Felipe Izquierdo - Soy el único que me conozco",
    "categoria": "standup",
    "fecha_inicio": "2026-12-11",
@@ -15844,7 +15994,7 @@
    "origen": "ticketera",
    "id": "429f8ea87c",
    "agregado": "2026-11-07",
-   "actualizado": "2026-11-22",
+   "actualizado": "2026-11-29",
    "genero": "rock"
   },
   {
@@ -16543,6 +16693,40 @@
    "actualizado": "2026-11-15"
   },
   {
+   "titulo": "Beto Espinoza Stand Up Comedy",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-12",
+   "fecha_fin": "2026-12-13",
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Casa Comedia - Providencia",
+   "direccion": "Constitución 97, Providencia, Santiago Metropolitan Region 7500000, Chile",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show de stand up comedy del humorista Beto Espinoza en Casa Comedia, Providencia.",
+   "imagen": "https://static.ptocdn.net/event-resources/images/CCM016_calugalistado.webp?v=1795816604",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/beto-espinoza-stand-up-comedy",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/beto-espinoza-stand-up-comedy"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/beto-espinoza-beto-espinoza-stand-up-comedy-22082"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "0ff97ffb8f",
+   "agregado": "2026-11-28",
+   "actualizado": "2026-11-29"
+  },
+  {
    "titulo": "Chamullentos en Terraza Liguria Lastarria",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-12",
@@ -16826,36 +17010,6 @@
    "agregado": "2026-11-13",
    "actualizado": "2026-11-25",
    "genero": "indie"
-  },
-  {
-   "titulo": "Beto Espinoza Stand Up Comedy",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-12",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Casa Comedia - Providencia",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Show de stand up comedy del humorista Beto Espinoza en Casa Comedia, Providencia.",
-   "imagen": "https://static.ptocdn.net/event-resources/images/CCM016_calugalistado.webp?v=1795816604",
-   "fotos": null,
-   "url": "https://www.puntoticket.com/evento/beto-espinoza-stand-up-comedy",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/beto-espinoza-stand-up-comedy"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "0ff97ffb8f",
-   "agregado": "2026-11-28",
-   "actualizado": "2026-11-28"
   },
   {
    "titulo": "Ciclo de teatro: UNPLUG",
@@ -17734,12 +17888,12 @@
    "fecha_fin": null,
    "hora": "20:00",
    "horario": null,
-   "lugar": null,
-   "direccion": null,
+   "lugar": "Centro Cultural CA660 de la Fundación CorpArtes",
+   "direccion": "Rosario Norte 660",
    "comuna": "Las Condes",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "Desde: CLP 35.200 CLP",
    "descripcion": "Presentación de El Cascanueces: El Corazón de Navidad en Las Condes.",
    "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/merlin_comunicaciones/DeJvAChhBp7_0.jpg",
    "fotos": null,
@@ -17748,6 +17902,10 @@
     {
      "nombre": "Salir Santiago",
      "url": "https://salirsantiago.com/top/teatro/las-condes"
+    },
+    {
+     "nombre": "ticketplus.com",
+     "url": "https://ticketplus.com/cl/?locale=en"
     }
    ],
    "desde_imagen": false,
@@ -17755,7 +17913,7 @@
    "origen": "ia",
    "id": "523a7effb2",
    "agregado": "2026-11-28",
-   "actualizado": "2026-11-28"
+   "actualizado": "2026-11-29"
   },
   {
    "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 16 DICIEMBRE ★ Club Subterráneo",
@@ -19065,6 +19223,37 @@
    "actualizado": "2026-11-10"
   },
   {
+   "titulo": "Concierto de Jazz: Sequía en el Elqui",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-18",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Colegio Alemán de La Serena",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde CLP 4.400",
+   "descripcion": "Concierto de jazz en vivo titulado 'Sequía en el Elqui' en La Serena.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/a5604ec32048eccd6e7b78740ca90618fdc9d62d.png?1795986791",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/concierto-de-jazz-sequia-en-el-elqui",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/concierto-de-jazz-sequia-en-el-elqui"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "09a75647fe",
+   "agregado": "2026-11-29",
+   "actualizado": "2026-11-29",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Kuervos del Sur en Trotamundos",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-18",
@@ -19838,7 +20027,7 @@
    "origen": "datos-estructurados",
    "id": "b2f4ac4e18",
    "agregado": "2026-11-14",
-   "actualizado": "2026-11-24",
+   "actualizado": "2026-11-29",
    "genero": "cumbia"
   },
   {
@@ -22365,6 +22554,44 @@
    "actualizado": "2026-11-24"
   },
   {
+   "titulo": "Show de stand up-Batalla de Comediantes-Viernes 15 Enero 22:15 hrs",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": "2027-01-30",
+   "hora": null,
+   "horario": "Funciones: 15, 22 y 29 de enero, 22:15 h",
+   "lugar": "Avenida Italia, Ñuñoa",
+   "direccion": "Avenida Italia, Ñuñoa",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show de stand up en la Sala PrincipalEste Viernes 15 de Enero, Barrio Italia se llena de risas en una noche de Batalla de comediantes en Teatro El Cachafaz. 😂A",
+   "imagen": "https://cdn.keai.cl/events/22085-51364f85ef745736da51afb5db11c358.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/show-de-stand-up-batalla-de-comediantes-viernes-15-enero-2215-hrs-22085",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-batalla-de-comediantes-viernes-15-enero-2215-hrs-22085"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-batalla-de-comediantes-viernes-22-enero-2215-hrs-22086"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-batalla-de-comediantes-viernes-29-enero-2215-hrs-22087"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "51f7182271",
+   "agregado": "2026-11-29",
+   "actualizado": "2026-11-29"
+  },
+  {
    "titulo": "The Jazz Room: Tributo a Frank Sinatra y Louis Armstrong",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-16",
@@ -24319,6 +24546,37 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Biohazard",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-11",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Cariola",
+   "direccion": "San Diego 246",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Concierto de la emblemática banda estadounidense de hardcore punk y metal Biohazard.",
+   "imagen": "https://images.sk-static.com/images/media/img/col6/20230603-150410-622199.jpg",
+   "fotos": null,
+   "url": "https://www.songkick.com",
+   "fuentes": [
+    {
+     "nombre": "songkick.com",
+     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/2026/genre/indie-alternative"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f94815f40f",
+   "agregado": "2026-11-29",
+   "actualizado": "2026-11-29",
+   "genero": "metal"
+  },
+  {
    "titulo": "Pitbull en Santiago",
    "categoria": "conciertos",
    "fecha_inicio": "2027-02-11",
@@ -24435,6 +24693,10 @@
     {
      "nombre": "songkick.com",
      "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/tonight"
+    },
+    {
+     "nombre": "songkick.com",
+     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/2026/genre/indie-alternative"
     }
    ],
    "desde_imagen": false,
@@ -24442,7 +24704,7 @@
    "origen": "ia",
    "id": "b75a7b6045",
    "agregado": "2026-11-22",
-   "actualizado": "2026-11-23",
+   "actualizado": "2026-11-29",
    "genero": "metal"
   },
   {
@@ -24615,6 +24877,10 @@
     {
      "nombre": "songkick.com",
      "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/tonight"
+    },
+    {
+     "nombre": "songkick.com",
+     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/2026/genre/indie-alternative"
     }
    ],
    "desde_imagen": false,
@@ -24622,7 +24888,7 @@
    "origen": "ia",
    "id": "66e917def1",
    "agregado": "2026-11-14",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-11-29",
    "genero": "pop"
   },
   {
@@ -25134,6 +25400,10 @@
     {
      "nombre": "songkick.com",
      "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/tonight"
+    },
+    {
+     "nombre": "songkick.com",
+     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/2026/genre/indie-alternative"
     }
    ],
    "desde_imagen": false,
@@ -25141,7 +25411,7 @@
    "origen": "ticketera",
    "id": "c5363ba3a6",
    "agregado": "2026-11-12",
-   "actualizado": "2026-11-28",
+   "actualizado": "2026-11-29",
    "genero": "metal"
   },
   {
@@ -25597,6 +25867,10 @@
     {
      "nombre": "songkick.com",
      "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/tonight"
+    },
+    {
+     "nombre": "songkick.com",
+     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/2026/genre/indie-alternative"
     }
    ],
    "desde_imagen": false,
@@ -25604,7 +25878,7 @@
    "origen": "ia",
    "id": "649c18ee8d",
    "agregado": "2026-11-14",
-   "actualizado": "2026-11-23",
+   "actualizado": "2026-11-29",
    "genero": "indie"
   },
   {
@@ -25805,6 +26079,10 @@
     {
      "nombre": "klandestine.cl",
      "url": "https://klandestine.cl/v2/categoria/conciertos/"
+    },
+    {
+     "nombre": "songkick.com",
+     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/2026/genre/indie-alternative"
     }
    ],
    "desde_imagen": false,
@@ -25812,7 +26090,7 @@
    "origen": "ia",
    "id": "5b59db8db2",
    "agregado": "2026-11-26",
-   "actualizado": "2026-11-26",
+   "actualizado": "2026-11-29",
    "genero": "metal"
   },
   {
@@ -26918,6 +27196,10 @@
     {
      "nombre": "DUPLOS",
      "url": "https://duplos.cl/musica/till-lindemann-segundo-concierto-chile-2027-entradas/286033/2026/11/23/"
+    },
+    {
+     "nombre": "songkick.com",
+     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/2026/genre/indie-alternative"
     }
    ],
    "desde_imagen": true,
@@ -26925,7 +27207,7 @@
    "origen": "ticketera",
    "id": "4dcda2f9ab",
    "agregado": "2026-11-10",
-   "actualizado": "2026-11-26",
+   "actualizado": "2026-11-29",
    "genero": "metal"
   },
   {
@@ -28101,6 +28383,10 @@
     {
      "nombre": "songkick.com",
      "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/tonight"
+    },
+    {
+     "nombre": "songkick.com",
+     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/2026/genre/indie-alternative"
     }
    ],
    "desde_imagen": true,
@@ -28108,7 +28394,7 @@
    "origen": "ticketera",
    "id": "65eea38a42",
    "agregado": "2026-11-17",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-11-29",
    "genero": "indie"
   }
  ]
