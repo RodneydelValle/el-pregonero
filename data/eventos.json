@@ -1,42 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-01T09:15-03:00",
+ "actualizado": "2026-12-02T08:15-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-01T09:15-03:00",
+  "fecha": "2026-12-02T08:15-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 61,
-  "nuevos_esta_vez": 32,
+  "eventos_nuevos": 94,
+  "nuevos_esta_vez": 64,
   "nuevos_ids": [
-   "6e6af29667",
-   "938d3b42c6",
-   "e39e437b1b",
-   "d35b6188ed",
-   "0e9c0b0082",
-   "de0a2662c7",
-   "f51ec982d1",
-   "263090e434",
-   "1e5aef9832",
-   "47d65002d7",
-   "8517f2fab8",
-   "73e47f4e1c",
-   "cb5ae0874f",
-   "f16789d2a2",
-   "d8cbf7f142",
-   "593be9b0e0",
-   "4565ee31f3",
-   "b7b22d8ab2",
-   "d28416a2e0",
-   "e60251872b",
-   "efe7f30b38",
-   "d26847d9a1",
-   "652f1588e2",
-   "0a269084db",
-   "b8e6b5f82d",
-   "bb77781b58",
-   "4a4a91bae6",
-   "47419ffe45",
-   "b096554103",
    "a648774a45",
    "9f332025de",
    "9133a6f10a",
@@ -52,7 +23,6 @@
    "e8293b6164",
    "88c06e7889",
    "09613e0dfc",
-   "f0fe6133e1",
    "860de479f8",
    "29de2af831",
    "7c5b8a70da",
@@ -68,38 +38,72 @@
    "92b095f0a4",
    "7efcd04bf6",
    "5c4adbf2bc",
-   "511b85f2c0"
+   "511b85f2c0",
+   "631d5c2921",
+   "0ab10c1c28",
+   "e1d1004174",
+   "12d5b00986",
+   "65e38f48a1",
+   "5831ec8a09",
+   "c1dd838841",
+   "14be685812",
+   "bee1990f81",
+   "c62c3087bd",
+   "29132286e0",
+   "958e447eda",
+   "606beb07b7",
+   "fc2361f9cc",
+   "eec8958a7b",
+   "f68b1dadde",
+   "2a3bcac614",
+   "983930924c",
+   "4b58364ed4",
+   "4d9e9a0a11",
+   "38c5934416",
+   "d9fef526af",
+   "c34735e3f3",
+   "ac46db539e",
+   "563bf0a6b5",
+   "55c138d4fe",
+   "0fd0cf6323",
+   "7ca3414182",
+   "db8f5880f3",
+   "48a6713772",
+   "2d883da514",
+   "d8415ccfb5",
+   "b8da81d545",
+   "e51555d061",
+   "67043bdb6a",
+   "4982601091",
+   "2980aa8f4a",
+   "c6f70e1580",
+   "c0d27d430e",
+   "28f1bcdd1b",
+   "f71149bbe0",
+   "9187bfea5c",
+   "350541dd72",
+   "dec9e6b7dd",
+   "ea573bbe08",
+   "c6e2438819",
+   "e6b6cee1c1",
+   "957b61df64",
+   "34b198c921",
+   "0327b7ee8c",
+   "67fd8fbc35",
+   "f824138e6d",
+   "f98a1b5349",
+   "6b4d85af2c",
+   "4f0d2709e6",
+   "190af5290e",
+   "5716229dd6",
+   "4161099462",
+   "bdd0796900",
+   "1205b3217f",
+   "9698c293f0",
+   "f6ec121eef",
+   "fc4bed34b2"
   ],
   "nuevos_desde": {
-   "6e6af29667": "2026-11-30T19:53-03:00",
-   "938d3b42c6": "2026-11-30T19:53-03:00",
-   "e39e437b1b": "2026-11-30T19:53-03:00",
-   "d35b6188ed": "2026-11-30T19:53-03:00",
-   "0e9c0b0082": "2026-11-30T19:53-03:00",
-   "de0a2662c7": "2026-11-30T19:53-03:00",
-   "f51ec982d1": "2026-11-30T19:53-03:00",
-   "263090e434": "2026-11-30T19:53-03:00",
-   "1e5aef9832": "2026-11-30T19:53-03:00",
-   "47d65002d7": "2026-11-30T19:53-03:00",
-   "8517f2fab8": "2026-11-30T19:53-03:00",
-   "73e47f4e1c": "2026-11-30T19:53-03:00",
-   "cb5ae0874f": "2026-11-30T19:53-03:00",
-   "f16789d2a2": "2026-11-30T19:53-03:00",
-   "d8cbf7f142": "2026-11-30T19:53-03:00",
-   "593be9b0e0": "2026-11-30T19:53-03:00",
-   "4565ee31f3": "2026-11-30T19:53-03:00",
-   "b7b22d8ab2": "2026-11-30T19:53-03:00",
-   "d28416a2e0": "2026-11-30T19:53-03:00",
-   "e60251872b": "2026-11-30T19:53-03:00",
-   "efe7f30b38": "2026-11-30T19:53-03:00",
-   "d26847d9a1": "2026-11-30T19:53-03:00",
-   "652f1588e2": "2026-11-30T19:53-03:00",
-   "0a269084db": "2026-11-30T19:53-03:00",
-   "b8e6b5f82d": "2026-11-30T19:53-03:00",
-   "bb77781b58": "2026-11-30T19:53-03:00",
-   "4a4a91bae6": "2026-11-30T19:53-03:00",
-   "47419ffe45": "2026-11-30T19:53-03:00",
-   "b096554103": "2026-11-30T19:53-03:00",
    "a648774a45": "2026-12-01T09:15-03:00",
    "9f332025de": "2026-12-01T09:15-03:00",
    "9133a6f10a": "2026-12-01T09:15-03:00",
@@ -115,7 +119,6 @@
    "e8293b6164": "2026-12-01T09:15-03:00",
    "88c06e7889": "2026-12-01T09:15-03:00",
    "09613e0dfc": "2026-12-01T09:15-03:00",
-   "f0fe6133e1": "2026-12-01T09:15-03:00",
    "860de479f8": "2026-12-01T09:15-03:00",
    "29de2af831": "2026-12-01T09:15-03:00",
    "7c5b8a70da": "2026-12-01T09:15-03:00",
@@ -131,24 +134,87 @@
    "92b095f0a4": "2026-12-01T09:15-03:00",
    "7efcd04bf6": "2026-12-01T09:15-03:00",
    "5c4adbf2bc": "2026-12-01T09:15-03:00",
-   "511b85f2c0": "2026-12-01T09:15-03:00"
+   "511b85f2c0": "2026-12-01T09:15-03:00",
+   "631d5c2921": "2026-12-02T08:15-03:00",
+   "0ab10c1c28": "2026-12-02T08:15-03:00",
+   "e1d1004174": "2026-12-02T08:15-03:00",
+   "12d5b00986": "2026-12-02T08:15-03:00",
+   "65e38f48a1": "2026-12-02T08:15-03:00",
+   "5831ec8a09": "2026-12-02T08:15-03:00",
+   "c1dd838841": "2026-12-02T08:15-03:00",
+   "14be685812": "2026-12-02T08:15-03:00",
+   "bee1990f81": "2026-12-02T08:15-03:00",
+   "c62c3087bd": "2026-12-02T08:15-03:00",
+   "29132286e0": "2026-12-02T08:15-03:00",
+   "958e447eda": "2026-12-02T08:15-03:00",
+   "606beb07b7": "2026-12-02T08:15-03:00",
+   "fc2361f9cc": "2026-12-02T08:15-03:00",
+   "eec8958a7b": "2026-12-02T08:15-03:00",
+   "f68b1dadde": "2026-12-02T08:15-03:00",
+   "2a3bcac614": "2026-12-02T08:15-03:00",
+   "983930924c": "2026-12-02T08:15-03:00",
+   "4b58364ed4": "2026-12-02T08:15-03:00",
+   "4d9e9a0a11": "2026-12-02T08:15-03:00",
+   "38c5934416": "2026-12-02T08:15-03:00",
+   "d9fef526af": "2026-12-02T08:15-03:00",
+   "c34735e3f3": "2026-12-02T08:15-03:00",
+   "ac46db539e": "2026-12-02T08:15-03:00",
+   "563bf0a6b5": "2026-12-02T08:15-03:00",
+   "55c138d4fe": "2026-12-02T08:15-03:00",
+   "0fd0cf6323": "2026-12-02T08:15-03:00",
+   "7ca3414182": "2026-12-02T08:15-03:00",
+   "db8f5880f3": "2026-12-02T08:15-03:00",
+   "48a6713772": "2026-12-02T08:15-03:00",
+   "2d883da514": "2026-12-02T08:15-03:00",
+   "d8415ccfb5": "2026-12-02T08:15-03:00",
+   "b8da81d545": "2026-12-02T08:15-03:00",
+   "e51555d061": "2026-12-02T08:15-03:00",
+   "67043bdb6a": "2026-12-02T08:15-03:00",
+   "4982601091": "2026-12-02T08:15-03:00",
+   "2980aa8f4a": "2026-12-02T08:15-03:00",
+   "c6f70e1580": "2026-12-02T08:15-03:00",
+   "c0d27d430e": "2026-12-02T08:15-03:00",
+   "28f1bcdd1b": "2026-12-02T08:15-03:00",
+   "f71149bbe0": "2026-12-02T08:15-03:00",
+   "9187bfea5c": "2026-12-02T08:15-03:00",
+   "350541dd72": "2026-12-02T08:15-03:00",
+   "dec9e6b7dd": "2026-12-02T08:15-03:00",
+   "ea573bbe08": "2026-12-02T08:15-03:00",
+   "c6e2438819": "2026-12-02T08:15-03:00",
+   "e6b6cee1c1": "2026-12-02T08:15-03:00",
+   "957b61df64": "2026-12-02T08:15-03:00",
+   "34b198c921": "2026-12-02T08:15-03:00",
+   "0327b7ee8c": "2026-12-02T08:15-03:00",
+   "67fd8fbc35": "2026-12-02T08:15-03:00",
+   "f824138e6d": "2026-12-02T08:15-03:00",
+   "f98a1b5349": "2026-12-02T08:15-03:00",
+   "6b4d85af2c": "2026-12-02T08:15-03:00",
+   "4f0d2709e6": "2026-12-02T08:15-03:00",
+   "190af5290e": "2026-12-02T08:15-03:00",
+   "5716229dd6": "2026-12-02T08:15-03:00",
+   "4161099462": "2026-12-02T08:15-03:00",
+   "bdd0796900": "2026-12-02T08:15-03:00",
+   "1205b3217f": "2026-12-02T08:15-03:00",
+   "9698c293f0": "2026-12-02T08:15-03:00",
+   "f6ec121eef": "2026-12-02T08:15-03:00",
+   "fc4bed34b2": "2026-12-02T08:15-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 90,
+  "llamadas_ia": 65,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-01T08:48-03:00",
+  "ultima_completa": "2026-12-02T07:50-03:00",
   "modo": "completa",
-  "paginas_revisadas": 78,
+  "paginas_revisadas": 63,
   "busquedas": 107,
-  "fuentes_fijas": 23,
-  "errores": 29,
-  "noticias_desde": "2026-11-30",
-  "noticias_viejas_descartadas": 318,
-  "redes_vistas": 4,
-  "generos_ia": 7,
-  "imagenes_encontradas": 9
+  "fuentes_fijas": 12,
+  "errores": 23,
+  "noticias_desde": "2026-12-01",
+  "noticias_viejas_descartadas": 440,
+  "redes_vistas": 2,
+  "generos_ia": 14,
+  "imagenes_encontradas": 20
  },
- "total": 826,
+ "total": 878,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -198,7 +264,7 @@
    "origen": "ia",
    "id": "b240f6e84d",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Roberto Matta. Abrir la mirada",
@@ -248,7 +314,7 @@
    "origen": "ia",
    "id": "b91cbc5d41",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "145 años: Historias de una Colección",
@@ -318,7 +384,7 @@
    "origen": "ia",
    "id": "a2b9db3fc8",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Vitrina Colecciones arqueológicas y su estudio en el MNHN",
@@ -372,7 +438,7 @@
    "origen": "ia",
    "id": "50b4603a83",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Vertebrados: anatomía, evolución, extinción",
@@ -430,7 +496,7 @@
    "origen": "claude",
    "id": "6dfafa8970",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Kume Mongen",
@@ -521,6 +587,36 @@
    "id": "aaf0dfd377",
    "agregado": "2026-11-24",
    "actualizado": "2026-11-24"
+  },
+  {
+   "titulo": "Programa Educativo 2026",
+   "categoria": "museos",
+   "fecha_inicio": "2026-03-02",
+   "fecha_fin": "2026-12-15",
+   "hora": null,
+   "horario": "10:00 - 17:00",
+   "lugar": "Museo Regional de Rancagua",
+   "direccion": "Estado 685",
+   "comuna": "Rancagua",
+   "ciudad": "Rancagua",
+   "region": "O'Higgins",
+   "precio": "Gratis",
+   "descripcion": "Actividades y programa educativo anual del Museo Regional de Rancagua.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.museoschile.gob.cl/cartelera/red-nacional",
+   "fuentes": [
+    {
+     "nombre": "museoschile.gob.cl",
+     "url": "https://www.museoschile.gob.cl/cartelera/red-nacional"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "dec9e6b7dd",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Pueblos originarios y artesanos",
@@ -708,7 +804,7 @@
    "origen": "datos-estructurados",
    "id": "9a16b7b569",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Exposición inmersiva: La ronda del Sol y la Luna",
@@ -792,40 +888,6 @@
    "id": "4e82abe6b7",
    "agregado": "2026-11-07",
    "actualizado": "2026-12-01"
-  },
-  {
-   "titulo": "Exposición sobre cerámica, territorio y cuerpo \"La veta\" en el MAPA",
-   "categoria": "museos",
-   "fecha_inicio": "2026-06-26",
-   "fecha_fin": "2026-12-01",
-   "hora": null,
-   "horario": "Todos los días (excepto el lunes)",
-   "lugar": "Museo de Arte Popular Americano \"Tomás Lago\"",
-   "direccion": "Av. Libertador Bernardo O'Higgins 227, Edificio B, Nivel -1",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Exposición sobre cerámica, territorio y cuerpo en el MAPA.",
-   "imagen": "https://artes.uchile.cl/dam/jcr:e5f523d3-40f2-4ae7-bc01-fca82c782bcb/_DSC0659_600.jpg",
-   "fotos": null,
-   "url": "https://artes.uchile.cl/agenda/exposiciones/2",
-   "fuentes": [
-    {
-     "nombre": "artes.uchile.cl",
-     "url": "https://artes.uchile.cl/agenda/exposiciones/2"
-    },
-    {
-     "nombre": "QuéHacer Chile",
-     "url": "https://quehacerchile.cl/exposiciones/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "85b75460f3",
-   "agregado": "2026-11-21",
-   "actualizado": "2026-11-26"
   },
   {
    "titulo": "Colección MAC: Modulaciones de la imagen fotográfica",
@@ -957,7 +1019,7 @@
    "origen": "claude",
    "id": "44a03de0a7",
    "agregado": "2026-11-07",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Criaturas de Tierra: Animales Cerámicos en el Museo de Artes Decorativas",
@@ -1041,7 +1103,37 @@
    "origen": "ia",
    "id": "0da2b36bb0",
    "agregado": "2026-11-08",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "XIII Bienal Internacional de Artes de Valparaiso - BIAV 2026",
+   "categoria": "museos",
+   "fecha_inicio": "2026-09-04",
+   "fecha_fin": "2027-02-23",
+   "hora": null,
+   "horario": null,
+   "lugar": "Varios espacios",
+   "direccion": null,
+   "comuna": "Valparaíso",
+   "ciudad": "Valparaíso",
+   "region": "Región de Valparaíso",
+   "precio": null,
+   "descripcion": "XIII Bienal Internacional de Artes de Valparaíso en múltiples espacios de la región.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.arteinformado.com/agenda/exposiciones/exposiciones-de-arte-en-chile-cl_1",
+   "fuentes": [
+    {
+     "nombre": "ARTEINFORMADO",
+     "url": "https://www.arteinformado.com/agenda/exposiciones/exposiciones-de-arte-en-chile-cl_1"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "9187bfea5c",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "El MNBA revisa la gestión de Luis Vargas Rosas",
@@ -1733,7 +1825,7 @@
    "origen": "claude",
    "id": "347d5f69b6",
    "agregado": "2026-11-07",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Alien: El Origen, by H.R. Giger",
@@ -1811,7 +1903,7 @@
    "origen": "claude",
    "id": "2683b909e8",
    "agregado": "2026-11-07",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Enrique Ramírez. Te creo paisaje",
@@ -1881,7 +1973,7 @@
    "origen": "claude",
    "id": "526eb4a6d4",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Festival Teatro a Mil Sub-25",
@@ -2489,6 +2581,40 @@
    "actualizado": "2026-11-07"
   },
   {
+   "titulo": "De esa Nube",
+   "categoria": "museos",
+   "fecha_inicio": "2026-11-05",
+   "fecha_fin": "2026-12-05",
+   "hora": null,
+   "horario": null,
+   "lugar": "Galeria NAC",
+   "direccion": "Américo Vespucio Norte 2878",
+   "comuna": "Vitacura",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Exposición de arte contemporáneo en Galería NAC.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.arteinformado.com/agenda/exposiciones/exposiciones-de-arte-en-santiago-region-metropolitana-chile-409031_1",
+   "fuentes": [
+    {
+     "nombre": "ARTEINFORMADO",
+     "url": "https://www.arteinformado.com/agenda/exposiciones/exposiciones-de-arte-en-santiago-region-metropolitana-chile-409031_1"
+    },
+    {
+     "nombre": "ARTEINFORMADO",
+     "url": "https://www.arteinformado.com/agenda/exposiciones/exposiciones-santiago-409031_4_22"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "c0d27d430e",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "El país en escena: Sergio Vodanovic, 100 años",
    "categoria": "museos",
    "fecha_inicio": "2026-11-05",
@@ -2610,7 +2736,7 @@
    "origen": "ia",
    "id": "c1421516a4",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "De Cesante a Mirón. Enrique Flores",
@@ -2868,7 +2994,7 @@
    "origen": "ia",
    "id": "feee41666f",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "El prestamista",
@@ -3216,7 +3342,7 @@
    "origen": "datos-estructurados",
    "id": "ad97bc03a0",
    "agregado": "2026-11-24",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Carrera de Improvisadores",
@@ -3503,6 +3629,10 @@
     {
      "nombre": "Salir Santiago",
      "url": "https://salirsantiago.com/top/stand-up"
+    },
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/stand-up"
     }
    ],
    "desde_imagen": false,
@@ -3510,7 +3640,7 @@
    "origen": "datos-estructurados",
    "id": "4659744542",
    "agregado": "2026-11-10",
-   "actualizado": "2026-11-27"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "An Idiot's Guide to Wine: Comedia entre copas",
@@ -3703,7 +3833,7 @@
    "origen": "ia",
    "id": "bc6524a618",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Estampida humana",
@@ -3733,7 +3863,7 @@
    "origen": "ia",
    "id": "44078a5fa4",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-30"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Exposición El universo de Matta",
@@ -3989,7 +4119,7 @@
    "origen": "ia",
    "id": "cdafc49bc7",
    "agregado": "2026-11-24",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "De 1908 al presente: La odisea del paisaje cultural chileno",
@@ -4125,7 +4255,7 @@
    "origen": "ia",
    "id": "58bd029f33",
    "agregado": "2026-11-08",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "¿Y si la fruta nunca fue el verdadero pecado?",
@@ -4429,7 +4559,7 @@
    "origen": "ia",
    "id": "7794ac7d3a",
    "agregado": "2026-11-22",
-   "actualizado": "2026-11-30"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Uniko",
@@ -4459,7 +4589,7 @@
    "origen": "ia",
    "id": "c980242a44",
    "agregado": "2026-11-22",
-   "actualizado": "2026-11-30"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Exposiciones \"Sinapsis Musical\" y \"Cerámica: un espacio de creación en estado de encierro\"",
@@ -4651,7 +4781,7 @@
    "origen": "datos-estructurados",
    "id": "02b7a6056d",
    "agregado": "2026-11-10",
-   "actualizado": "2026-11-30"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Shakespeare Se Arrienda",
@@ -4745,7 +4875,7 @@
    "origen": "datos-estructurados",
    "id": "36076878d2",
    "agregado": "2026-11-24",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Lo que la noche le cuenta al día: más de medio siglo de arte argentino",
@@ -4881,6 +5011,40 @@
    "actualizado": "2026-11-29"
   },
   {
+   "titulo": "Robándome la Beibi",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-11-29",
+   "fecha_fin": "2026-12-03",
+   "hora": "20:00",
+   "horario": "Jue a dom 20:00 hrs",
+   "lugar": "La Nona Teatro",
+   "direccion": "Cura Umcor 451",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $5.000",
+   "descripcion": "Temporada de la obra Robándome la Beibi en La Nona Teatro.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/lanonateatro/Df7XLrYRkq6_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/teatro/hoy",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/teatro/hoy"
+    },
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "3f6d7d621e",
+   "agregado": "2026-11-29",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "Show impro-Fiebre de impro-Domingo 29 Noviembre 19hrs",
    "categoria": "teatro",
    "fecha_inicio": "2026-11-29",
@@ -4920,36 +5084,6 @@
    "origen": "datos-estructurados",
    "id": "92944cbbff",
    "agregado": "2026-11-20",
-   "actualizado": "2026-11-29"
-  },
-  {
-   "titulo": "Robándome la Beibi",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-11-29",
-   "fecha_fin": "2026-12-03",
-   "hora": null,
-   "horario": null,
-   "lugar": "La Nona Teatro",
-   "direccion": null,
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $5.000",
-   "descripcion": "Temporada de la obra Robándome la Beibi en La Nona Teatro.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/lanonateatro/Df7XLrYRkq6_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/teatro/hoy",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/teatro/hoy"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "3f6d7d621e",
-   "agregado": "2026-11-29",
    "actualizado": "2026-11-29"
   },
   {
@@ -5013,115 +5147,6 @@
    "actualizado": "2026-11-14"
   },
   {
-   "titulo": "Concierto Derecho UdeC Big Band",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Teatro Universidad de Concepción",
-   "direccion": null,
-   "comuna": "Concepción",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $4.025",
-   "descripcion": "Concierto Derecho UdeC Big Band Derecho UdeC Big Band celebra 18 años de trayectoria con un concierto especial que promete una noche llena de ritmo, energía y buena música. Una presentación para disfrutar de su talento y celebrar este anive",
-   "imagen": "https://img.vamoh.cl/events/3aa9e731-7cd2-4b58-8abf-e65519786b6c.webp?v=cdebb29e",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/concierto-derecho-udec-big-band-uzbpn/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/concierto-derecho-udec-big-band-uzbpn/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "97486db51a",
-   "agregado": "2026-11-14",
-   "actualizado": "2026-11-14",
-   "genero": "jazz"
-  },
-  {
-   "titulo": "ECHO STGO 2026",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Club Subterráneo",
-   "direccion": null,
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Evento musical ECHO STGO 2026 en Club Subterráneo.",
-   "imagen": "https://mooza.cl/brand/og-image.jpg",
-   "fotos": null,
-   "url": "https://mooza.cl/carteleras/gratuitos",
-   "fuentes": [
-    {
-     "nombre": "Mooza",
-     "url": "https://mooza.cl/carteleras/gratuitos"
-    }
-   ],
-   "desde_imagen": true,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "f0fe6133e1",
-   "agregado": "2026-12-01",
-   "actualizado": "2026-12-01",
-   "genero": "electronica"
-  },
-  {
-   "titulo": "Machine Girl en Santiago",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Sala Metrónomo",
-   "direccion": "Ernesto Pinto Lagarrigue 179",
-   "comuna": "Recursos",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Concierto del proyecto de música electrónica y digital hardcore Machine Girl en Sala Metrónomo.",
-   "imagen": "https://images.sk-static.com/images/media/img/col6/20151227-063157-415926.jpg",
-   "fotos": null,
-   "url": "https://goallconcerts.com/es/conciertos/cl/santiago",
-   "fuentes": [
-    {
-     "nombre": "GoAllConcerts",
-     "url": "https://goallconcerts.com/es/conciertos/cl/santiago"
-    },
-    {
-     "nombre": "songkick.com",
-     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/genre/electronic"
-    },
-    {
-     "nombre": "SonorocK",
-     "url": "https://sonorock.com/cartelera-metal-chile/"
-    },
-    {
-     "nombre": "GoAllConcerts",
-     "url": "https://goallconcerts.com/es/cl"
-    },
-    {
-     "nombre": "songkick.com",
-     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/genre/rock"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "c3afad25ec",
-   "agregado": "2026-11-23",
-   "actualizado": "2026-12-01",
-   "genero": "rock"
-  },
-  {
    "titulo": "Malandra",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-01",
@@ -5153,37 +5178,7 @@
    "origen": "ia",
    "id": "3e8b85a7d1",
    "agregado": "2026-11-28",
-   "actualizado": "2026-11-30"
-  },
-  {
-   "titulo": "Luis Slimming / Happy People / Providencia / 1 de Diciembre / 19:30 hrs",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": null,
-   "hora": "19:30",
-   "horario": null,
-   "lugar": "Happy People",
-   "direccion": "Rancagua 395, 7501121 Providencia, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Armando Chistes es el show laboratorio de Luis Slimming, una oportunidad única para ver a Don Comedia en su estado más real.Luis se sube al escenario para proba",
-   "imagen": "https://cdn.keai.cl/events/21381-438a2a8e392fbc8d2b011e2a946767be.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/luis-slimming-happy-people-providencia-1-de-diciembre-1930-hrs-21381",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/luis-slimming-happy-people-providencia-1-de-diciembre-1930-hrs-21381"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "406ae00ffe",
-   "agregado": "2026-11-20",
-   "actualizado": "2026-11-20"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Alexandros Jusakos, piano - Obras de Wolfgang Amadeus Mozart, Robert Schumann - Franz Liszt, Enr ...",
@@ -5282,67 +5277,6 @@
    "actualizado": "2026-11-28"
   },
   {
-   "titulo": "Bombo Fica: 40 años y no me di ni cuenta",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": null,
-   "hora": "21:00",
-   "horario": null,
-   "lugar": null,
-   "direccion": null,
-   "comuna": "Quilicura",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Show de stand-up del comediante Bombo Fica celebrando sus 40 años de trayectoria.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/bombofica/Df-MmAEy2_5_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/top/stand-up",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/top/stand-up"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "055c99f3fa",
-   "agregado": "2026-11-27",
-   "actualizado": "2026-11-27"
-  },
-  {
-   "titulo": "Concierto Big Band Bronces DoReMi",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro Municipal de Temuco",
-   "direccion": null,
-   "comuna": "Temuco",
-   "ciudad": "Temuco",
-   "region": "La Araucanía",
-   "precio": "Gratis",
-   "descripcion": "Concierto gratuito en vivo de la agrupación Big Band Bronces DoReMi en el Teatro Municipal de Temuco.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://quehacerchile.cl/gratis/",
-   "fuentes": [
-    {
-     "nombre": "QuéHacer Chile",
-     "url": "https://quehacerchile.cl/gratis/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "78226730f5",
-   "agregado": "2026-11-29",
-   "actualizado": "2026-11-29",
-   "genero": "jazz"
-  },
-  {
    "titulo": "Conjugar: 1º Congreso Internacional de Diseño y Edición de Juegos de Mesa",
    "categoria": "juegos",
    "fecha_inicio": "2026-12-01",
@@ -5371,67 +5305,6 @@
    "id": "8ece3a9a0c",
    "agregado": "2026-11-12",
    "actualizado": "2026-11-12"
-  },
-  {
-   "titulo": "Cuarteto Austral & Amig@s",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro CA660",
-   "direccion": null,
-   "comuna": "Las Condes",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Presentación musical de Cuarteto Austral junto a invitados.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html",
-   "fuentes": [
-    {
-     "nombre": "Cooperativa.cl",
-     "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "b3185ddd9e",
-   "agregado": "2026-11-23",
-   "actualizado": "2026-12-01",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Danza: Las Voces del Mar - Academia Attitude Danza & Bienestar",
-   "categoria": "medieval",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Centro Cultural Carabineros de Chile",
-   "direccion": "1605 Vasconia",
-   "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Sumérgete en un viaje de movimiento y energía con la Academia Attitude Danza & Bienestar, a través de la fantasía del océano",
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198312031%2F1170662714273%2F1%2Foriginal.20261119-113233?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6011c301020cc86706002efb5aa37a8a",
-   "fotos": null,
-   "url": "https://www.eventbrite.cl/e/danza-las-voces-del-mar-academia-attitude-danza-bienestar-tickets-2005041766899",
-   "fuentes": [
-    {
-     "nombre": "Eventbrite",
-     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "f96c4467b8",
-   "agregado": "2026-11-23",
-   "actualizado": "2026-11-27"
   },
   {
    "titulo": "Dopamine Land",
@@ -5464,63 +5337,6 @@
    "actualizado": "2026-12-01"
   },
   {
-   "titulo": "Dying Fetus",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": null,
-   "hora": null,
-   "lugar": "Club Blondie",
-   "direccion": "Av. Libertador Bernardo O'Higgins 2879",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $25.000",
-   "descripcion": "Concierto de Dying Fetus en Club Blondie.",
-   "imagen": "https://cuarteldelmetal.com/wp-content/uploads/2026/05/Dying_Fetus_Rockharz_2024_09-scaled.jpg",
-   "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/",
-   "fuentes": [
-    {
-     "nombre": "Cuartel del Metal",
-     "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/"
-    },
-    {
-     "nombre": "SonorocK",
-     "url": "https://sonorock.com/cartelera-metal-chile/"
-    },
-    {
-     "nombre": "Cooperativa.cl",
-     "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/conciertos-diciembre-2026/2026-11-01/135438.html"
-    },
-    {
-     "nombre": "Rockaxis",
-     "url": "https://www.rockaxis.com/rock/noticia/45300/entrada-en-mano-los-conciertos-que-se-vienen/"
-    },
-    {
-     "nombre": "Cooperativa.cl",
-     "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html"
-    },
-    {
-     "nombre": "QuéHacer Chile",
-     "url": "https://quehacerchile.cl/conciertos/metal/"
-    },
-    {
-     "nombre": "songkick.com",
-     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/genre/metal"
-    },
-    {
-     "nombre": "songkick.com",
-     "url": "https://www.songkick.com/metro-areas/27525-chile-santiago/genre/metal"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "5197cbd0b7",
-   "agregado": "2026-11-06",
-   "actualizado": "2026-12-01",
-   "genero": "metal"
-  },
-  {
    "titulo": "Exposición Monos 70' 80' 90'",
    "categoria": "ilustracion",
    "fecha_inicio": "2026-12-01",
@@ -5549,72 +5365,6 @@
    "id": "33bf313ff0",
    "agregado": "2026-11-10",
    "actualizado": "2026-11-10"
-  },
-  {
-   "titulo": "María Becerra",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Santander Arena",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Concierto de la artista urbana María Becerra.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html",
-   "fuentes": [
-    {
-     "nombre": "Cooperativa.cl",
-     "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "abf159976e",
-   "agregado": "2026-11-23",
-   "actualizado": "2026-12-01",
-   "genero": "reggaeton"
-  },
-  {
-   "titulo": "This Is Lorelei",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Club Chocolate",
-   "direccion": "Ernesto Pinto Lagarrigue 192",
-   "comuna": "Recoleta",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Concierto del proyecto indie This Is Lorelei.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html",
-   "fuentes": [
-    {
-     "nombre": "Cooperativa.cl",
-     "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html"
-    },
-    {
-     "nombre": "Chile Festivales",
-     "url": "https://chilefestivales.cl/calendario/"
-    }
-   ],
-   "desde_imagen": true,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "6c143a0159",
-   "agregado": "2026-11-23",
-   "actualizado": "2026-12-01",
-   "genero": "indie"
   },
   {
    "titulo": "VII Encuentro de Teatro Interfacultades",
@@ -5647,17 +5397,47 @@
    "actualizado": "2026-11-20"
   },
   {
+   "titulo": "Torneo de Carioca",
+   "categoria": "juegos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "15:30",
+   "horario": null,
+   "lugar": "Población Nogales",
+   "direccion": null,
+   "comuna": "Estación Central",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Torneo de Carioca para disfrutar de los juegos de mesa en Estación Central.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/muniecentral/DgN7EWsHxPd_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/hoy",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/hoy"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "c62c3087bd",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 02 DICIEMBRE ★ Club Subterráneo",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-02",
    "fecha_fin": null,
    "hora": "18:00",
-   "horario": null,
+   "horario": "Mié 02 dic – 18:00 hrs.",
    "lugar": "Club Gordos Provi",
    "direccion": "Orrego Luco 40, 7500944 Providencia, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Este MIÉRCOLES 02 DE DICIEMBRE ♫ WAIKIFLOW★ Jazz Club 🎷 WAIKIFLOWWAIKIFLOW nace como el espacio creativo de Matías Ignacio Huaiquiñir Ríos Stange, compositor,",
    "imagen": "https://cdn.keai.cl/events/21384-bf90fb4a6cbedd71dabc21cd89b2f60d.png",
@@ -5667,6 +5447,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/jazz-club-miercoles-02-diciembre-club-subterraneo-21384"
+    },
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
     }
    ],
    "desde_imagen": false,
@@ -5674,7 +5458,7 @@
    "origen": "datos-estructurados",
    "id": "e38896575b",
    "agregado": "2026-11-20",
-   "actualizado": "2026-11-20",
+   "actualizado": "2026-12-02",
    "genero": "jazz"
   },
   {
@@ -5713,6 +5497,157 @@
    "genero": "clasica"
   },
   {
+   "titulo": "League Challenge - Pokémon TCG",
+   "categoria": "juegos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Onplay",
+   "direccion": "Torre de Batalla",
+   "comuna": "Santiago Centro",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Torneo oficial League Challenge de Pokémon TCG en Onplay.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.torneostcg.cl/region-metropolitana/torneos/pokemon-tcg",
+   "fuentes": [
+    {
+     "nombre": "TorneosTCG",
+     "url": "https://www.torneostcg.cl/region-metropolitana/torneos/pokemon-tcg"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "e51555d061",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Magic Premodern + Unmatched + Yu-Gi-Oh!",
+   "categoria": "juegos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Piedra Bruja",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Encuentro de juegos de cartas coleccionables y de mesa en Piedra Bruja.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/piedrabruja_chile/DeMywI-JEHo_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/hoy",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/hoy"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "fc2361f9cc",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Miércoles de Mierda: Corredor de Prioridades + Cacería",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": "Mié 02 dic – 19:00 hrs.",
+   "lugar": "Teatro Fábrica",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Show de comedia y stand-up en Teatro Fábrica.",
+   "imagen": "https://colorfans.cl/wp-content/uploads/2026/11/rf-59538-miercoles-de-mierda-corredor-de-priorida-566c0b.webp",
+   "fotos": null,
+   "url": "https://colorfans.cl/eventos/santiago/",
+   "fuentes": [
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "1205b3217f",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Partida Daggerheart con Óscarowo",
+   "categoria": "medieval",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Area52",
+   "direccion": null,
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $5.000",
+   "descripcion": "Partida de rol Daggerheart junto a Óscarowo en Area52.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/area52.cl/DgXw09gv3mJ_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/hoy",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/hoy"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "29132286e0",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Surround Sessions | Babymetal: la Previa",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": "Mié 02 dic – 19:00 hrs.",
+   "lugar": "Casa Estudio Rockaxis",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Concierto y previa temática de metal en Casa Estudio Rockaxis.",
+   "imagen": "https://colorfans.cl/wp-content/uploads/2026/11/rf-66609-surround-sessionsbabymetal-la-previa-cas-ef917d.webp",
+   "fotos": null,
+   "url": "https://colorfans.cl/eventos/santiago/",
+   "fuentes": [
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "ac46db539e",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "metal"
+  },
+  {
    "titulo": "TALTAL",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-02",
@@ -5748,7 +5683,68 @@
    "origen": "ia",
    "id": "a6d50e7d7b",
    "agregado": "2026-11-19",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Zapla en Vivo – Tiny Desk con Banda Completa",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": "Mié 02 dic – 19:00 hrs.",
+   "lugar": "Metropolitan Santiago",
+   "direccion": "Av. San Josemaría Escrivá de Balaguer 5600",
+   "comuna": "Vitacura",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Entre $119.000 y $214.200",
+   "descripcion": "Concierto formato Tiny Desk con banda completa en Metropolitan Santiago.",
+   "imagen": "https://colorfans.cl/wp-content/uploads/2026/10/rf-16318-zapla-en-vivo-tiny-desk-con-banda-comple-1db9c8.webp",
+   "fotos": null,
+   "url": "https://colorfans.cl/eventos/santiago/",
+   "fuentes": [
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "c34735e3f3",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "pop"
+  },
+  {
+   "titulo": "Ópera Prima: I FEEL POOR – Develada Compañía",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": "2026-12-05",
+   "hora": "19:00",
+   "horario": "Mié 02, Jue 03, Vie 04 y Sáb 05 dic a las 19:00 hrs.",
+   "lugar": "Sala de Teatro de la Universidad Mayor",
+   "direccion": "Santo Domingo 711",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Entrada liberada (descargable en Ticketplus)",
+   "descripcion": "Obra de teatro de Develada Compañía en el ciclo Ópera Prima de la Universidad Mayor.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.ticketplus.cl",
+   "fuentes": [
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "190af5290e",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Chisteando stand up comedy",
@@ -5779,6 +5775,10 @@
     {
      "nombre": "REVIBRAS",
      "url": "https://revibras.com/collections/eventos"
+    },
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/gratis/hoy"
     }
    ],
    "desde_imagen": false,
@@ -5786,7 +5786,37 @@
    "origen": "datos-estructurados",
    "id": "234fa8c6ca",
    "agregado": "2026-11-14",
-   "actualizado": "2026-11-30"
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Circuito Arcanista Premiere Circuit 2",
+   "categoria": "juegos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "El Arcanista Specialty Coffee & Games",
+   "direccion": null,
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $3.500",
+   "descripcion": "Torneo de juegos de cartas y mesa en El Arcanista.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/elarcanista.coffee/Dfkrf19AveP_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/hoy",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/hoy"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "eec8958a7b",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Concierto Navidad Camerata Universidad Andrés Bello",
@@ -5855,6 +5885,36 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Pastor Rocha",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": "Mié 02 dic – 19:30 hrs.",
+   "lugar": "Comedy",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Show de stand-up comedy en Comedy Restobar.",
+   "imagen": "https://colorfans.cl/wp-content/uploads/2026/11/rf-71172-pastor-rocha-comedy-02-diciembre-2026-99137a.webp",
+   "fotos": null,
+   "url": "https://colorfans.cl/eventos/santiago/",
+   "fuentes": [
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "4161099462",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "Laró presenta concierto en Teatro Fiebre",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-02",
@@ -5890,6 +5950,37 @@
    "genero": "pop"
   },
   {
+   "titulo": "Los Sospechosos de Siempre + Australes",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": "Mié 02 dic – 20:00 hrs.",
+   "lugar": "House Rock & Blues",
+   "direccion": "Blanco Encalada 2859",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Concierto de rock, electrónica y jazz en House Rock & Blues.",
+   "imagen": "https://colorfans.cl/wp-content/uploads/2026/11/rf-55734-los-sospechosos-de-siempre-australes-hou-5b103a.webp",
+   "fotos": null,
+   "url": "https://colorfans.cl/eventos/santiago/",
+   "fuentes": [
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "d9fef526af",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "rock"
+  },
+  {
    "titulo": "Sergio Freire en Happy People",
    "categoria": "standup",
    "fecha_inicio": "2026-12-02",
@@ -5901,7 +5992,7 @@
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "Desde $10.000",
    "descripcion": "Show de stand-up comedy de Sergio Freire en Happy People.",
    "imagen": "https://d1j41obag63mfa.cloudfront.net/foto/afiches/9d8af5b7-df30-47c0-b1d6-2e32b7171a21-ae5af4f4d517.webp",
    "fotos": null,
@@ -5910,6 +6001,10 @@
     {
      "nombre": "Resonar",
      "url": "https://resonarapp.cl/humor/santiago"
+    },
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
     }
    ],
    "desde_imagen": false,
@@ -5917,7 +6012,311 @@
    "origen": "ia",
    "id": "7efcd04bf6",
    "agregado": "2026-12-01",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Sesiones Clandestinas: Aspell + Solaria + Pato Parick",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": "Mié 02 dic – 20:00 hrs.",
+   "lugar": "Cocina Clandestina",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Concierto en vivo con Aspell, Solaria y Pato Parick en Cocina Clandestina.",
+   "imagen": "https://colorfans.cl/wp-content/uploads/2026/11/rf-59915-sesiones-clandestinas-presenta-aspell-so-452988.webp",
+   "fotos": null,
+   "url": "https://colorfans.cl/eventos/santiago/",
+   "fuentes": [
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "563bf0a6b5",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "indie"
+  },
+  {
+   "titulo": "Stand Up Comedy Night",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Cueva de Miel",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Noche de stand-up comedy en el centro de Santiago.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/lagriferiabarsantiago/DgFht8DROGm_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/gratis/hoy",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/gratis/hoy"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f6ec121eef",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Mameloko & Maria Delitos",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": "Mié 02 dic – 21:00 hrs.",
+   "lugar": "Bar de René",
+   "direccion": "Santa Isabel 0369",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Concierto de rock y pop en vivo en Bar de René.",
+   "imagen": "https://colorfans.cl/wp-content/uploads/2026/11/rf-69427-mameloko-maria-delitos-bar-de-rene-02-di-41398d.webp",
+   "fotos": null,
+   "url": "https://colorfans.cl/eventos/santiago/",
+   "fuentes": [
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "55c138d4fe",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "rock"
+  },
+  {
+   "titulo": "Profesor Rossa - Iván Arenas",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "La Comadre Lola",
+   "direccion": null,
+   "comuna": "Quilicura",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Show de humor de Iván Arenas como el Profesor Rossa en La Comadre Lola.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/lacomadrelola__/De-fs1Gx1Yo_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/show-de-humor/esta-noche",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/show-de-humor/esta-noche"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "4f0d2709e6",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Tambo Esencial: Banda Conmoción + Lakitas Esenciales",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": "Mié 02 dic – 21:00 hrs.",
+   "lugar": "MiBar",
+   "direccion": "Santa Isabel 0350",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Concierto en vivo de Banda Conmoción y Lakitas Esenciales en MiBar.",
+   "imagen": "https://colorfans.cl/wp-content/uploads/2026/11/rf-60265-tambo-esencial-banda-conmocion-lakitas-e-57e596.webp",
+   "fotos": null,
+   "url": "https://colorfans.cl/eventos/santiago/",
+   "fuentes": [
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "4d9e9a0a11",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "cumbia"
+  },
+  {
+   "titulo": "Gon Trujillo",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "22:00",
+   "horario": "Mié 02 dic – 22:00 hrs.",
+   "lugar": "Comedy",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Show de stand-up comedy en vivo.",
+   "imagen": "https://colorfans.cl/wp-content/uploads/2026/11/rf-71175-gon-trujillo-comedy-02-diciembre-2026-ed9d1b.webp",
+   "fotos": null,
+   "url": "https://colorfans.cl/eventos/santiago/",
+   "fuentes": [
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "bdd0796900",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Stalkear es Sapear",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "22:00",
+   "horario": "Mié 02 dic – 22:00 hrs.",
+   "lugar": "Happy People",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $10.000",
+   "descripcion": "Show de stand-up comedy en vivo en Happy People.",
+   "imagen": "https://colorfans.cl/wp-content/uploads/2026/11/rf-60686-stalkear-es-sapear-happy-people-02-dicie-f81b2f.webp",
+   "fotos": null,
+   "url": "https://colorfans.cl/eventos/santiago/",
+   "fuentes": [
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "5716229dd6",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Asskha Sumatra y Don Carter",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "22:30",
+   "horario": null,
+   "lugar": "Palermo Teatro Bar",
+   "direccion": null,
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Show de stand-up y comedia con Asskha Sumatra y Don Carter en Palermo Teatro Bar.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/web/web_2d25eb34761c0129.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/stand-up",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/stand-up"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "34b198c921",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Miércoles Se Baila",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": "23:00",
+   "horario": "Mié 02 dic – 23:00 hrs.",
+   "lugar": "Club Subterraneo",
+   "direccion": "Paseo Orrego Luco 46",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Entre $8.960 y $13.440",
+   "descripcion": "Fiesta y música en vivo con enfoque pop en Club Subterráneo.",
+   "imagen": "https://colorfans.cl/wp-content/uploads/2026/11/rf-64322-miercoles-se-baila-club-subterraneo-02-d-d4a8bc.webp",
+   "fotos": null,
+   "url": "https://colorfans.cl/eventos/santiago/",
+   "fuentes": [
+    {
+     "nombre": "ColorFans",
+     "url": "https://colorfans.cl/eventos/santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "38c5934416",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "pop"
+  },
+  {
+   "titulo": "Clase de Unmatched",
+   "categoria": "juegos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "PiedraBruja",
+   "direccion": null,
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Clase y aprendizaje del juego de mesa Unmatched en PiedraBruja.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/piedrabruja_chile/DfHzCVCEazU_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/hoy",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/hoy"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "606beb07b7",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Concierto de Navidad en Lo Barnechea 2026",
@@ -5951,6 +6350,36 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Fichas a la Calle",
+   "categoria": "juegos",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": "2026-12-04",
+   "hora": null,
+   "horario": null,
+   "lugar": "Eje Av. Lo Barnechea",
+   "direccion": "Av. Lo Barnechea",
+   "comuna": "Lo Barnechea",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Evento de juegos de mesa al aire libre en Lo Barnechea.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/mlobarnechea/DgNl3PBkcy5_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/hoy",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/hoy"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "958e447eda",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "La Sole",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-02",
@@ -5980,6 +6409,40 @@
    "agregado": "2026-12-01",
    "actualizado": "2026-12-01",
    "genero": "folclor"
+  },
+  {
+   "titulo": "Openmic La Libreta - Stand Up Comedy",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-02",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": "Funciones: 2 de diciembre, 19:30 h",
+   "lugar": "Jardín de Gente Café & Espacio Cultural",
+   "direccion": null,
+   "comuna": "Recoleta",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Open mic de comedia y stand-up para disfrutar esta noche en Recoleta.",
+   "imagen": "https://salirsantiago.com/og.png",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/open-mic-de-comedia/esta-noche",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/open-mic-de-comedia/esta-noche"
+    },
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/gratis/hoy"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "9698c293f0",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Pepo: antes y después de Condorito",
@@ -6308,6 +6771,36 @@
    "actualizado": "2026-11-30"
   },
   {
+   "titulo": "V.E.R.A",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-03",
+   "fecha_fin": "2026-12-20",
+   "hora": "19:30",
+   "horario": "Jue a dom 19:30 / 18:30 hrs",
+   "lugar": "Matucana 100",
+   "direccion": "Matucana 100",
+   "comuna": "Estación Central",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Obra de teatro en Matucana 100.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "9133a6f10a",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "123x Mi Cueca Chilena | «de Regreso a la Capital» en Sala Scd Bellavista",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-03",
@@ -6366,7 +6859,7 @@
    "origen": "ia",
    "id": "62b82c6715",
    "agregado": "2026-11-30",
-   "actualizado": "2026-11-30"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Felipe Avello",
@@ -6430,7 +6923,7 @@
    "origen": "ia",
    "id": "793d3f555b",
    "agregado": "2026-11-30",
-   "actualizado": "2026-11-30"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Un carnaval de derrotas, la celebración del fracaso",
@@ -6464,7 +6957,7 @@
    "origen": "ia",
    "id": "1b1b44bb47",
    "agregado": "2026-11-19",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Versailles - 2026 en Santiago Chile",
@@ -6913,7 +7406,7 @@
    "origen": "ticketera",
    "id": "9abe6a1224",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-27"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Matías Tamayo en Vivo",
@@ -7038,7 +7531,7 @@
    "origen": "ticketera",
    "id": "6fb2281dea",
    "agregado": "2026-11-24",
-   "actualizado": "2026-11-24",
+   "actualizado": "2026-12-02",
    "genero": "jazz"
   },
   {
@@ -7562,6 +8055,36 @@
    "actualizado": "2026-11-24"
   },
   {
+   "titulo": "League Challenge - Pokémon TCG",
+   "categoria": "juegos",
+   "fecha_inicio": "2026-12-04",
+   "fecha_fin": null,
+   "hora": "18:45",
+   "horario": null,
+   "lugar": "Zoides",
+   "direccion": "Manquehue",
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Torneo League Challenge de Pokémon TCG en Zoides.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.torneostcg.cl/region-metropolitana/torneos/pokemon-tcg",
+   "fuentes": [
+    {
+     "nombre": "TorneosTCG",
+     "url": "https://www.torneostcg.cl/region-metropolitana/torneos/pokemon-tcg"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "67043bdb6a",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "Concierto Banda DIFER",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-04",
@@ -8038,7 +8561,37 @@
    "origen": "ia",
    "id": "9a3a5f5b09",
    "agregado": "2026-11-30",
-   "actualizado": "2026-11-30"
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Toc Toc",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-04",
+   "fecha_fin": "2026-12-25",
+   "hora": "20:00",
+   "horario": "Vie 20:00 hrs",
+   "lugar": "Teatro Las Tablas",
+   "direccion": "Crucero Exeter 0250",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Exitosa comedia teatral en Teatro Las Tablas.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "c6e2438819",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Nadie nos invitó",
@@ -8253,6 +8806,10 @@
     {
      "nombre": "GoAllConcerts",
      "url": "https://goallconcerts.com/es/cl"
+    },
+    {
+     "nombre": "Rock&Pop",
+     "url": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
     }
    ],
    "desde_imagen": false,
@@ -8260,7 +8817,7 @@
    "origen": "ia",
    "id": "607b690004",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-02",
    "genero": "indie"
   },
   {
@@ -8295,7 +8852,7 @@
    "origen": "ia",
    "id": "2b19890881",
    "agregado": "2026-11-21",
-   "actualizado": "2026-11-30"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Luis Slimming",
@@ -8326,6 +8883,18 @@
     {
      "nombre": "ticketplus.cl",
      "url": "https://ticketplus.cl/taxons/stand-up-y-shows"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/luis-slimming-san-vicente-bar-coyote-5-de-diciembre-20-00-hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/luis-slimming-distrito-san-ignacio-10-de-diciembre-20-30-hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/luis-slimming-distrito-san-ignacio-30-de-diciembre-20-30-hrs"
     }
    ],
    "desde_imagen": false,
@@ -8333,7 +8902,7 @@
    "origen": "datos-estructurados",
    "id": "b36f8a15e7",
    "agregado": "2026-11-20",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Nicky Jam en Santiago",
@@ -8391,7 +8960,7 @@
    "origen": "ia",
    "id": "f21b5cd6a0",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-02",
    "genero": "reggaeton"
   },
   {
@@ -8484,6 +9053,41 @@
    "id": "b2667aef4a",
    "agregado": "2026-11-22",
    "actualizado": "2026-12-01"
+  },
+  {
+   "titulo": "Hartard & Carreño Organ Trío en Hidden Cocktail Room",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-04",
+   "fecha_fin": "2026-12-05",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Hidden Cocktail Room",
+   "direccion": "Barón Pierre de Coubertin 62, 8330018 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "HARTARD & CARREÑO ORGAN TRÍO Jazz en vivo en Hiddenbar Una exploración sonora donde el órgano, la improvisación y el di&aacu",
+   "imagen": "https://cdn.keai.cl/events/22205-60270fd766086b95fa57558c26858d8f.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/hartard-carreno-organ-trio-en-hidden-cocktail-room-22205",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/hartard-carreno-organ-trio-en-hidden-cocktail-room-22205"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/diego-farias-duo-en-hidden-cocktail-room-22206"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "14be685812",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "jazz"
   },
   {
    "titulo": "Juventudes Comediantes",
@@ -8912,6 +9516,10 @@
     {
      "nombre": "Suitip",
      "url": "https://www.suitip.cl/panoramas/guia/este-fin-de-semana"
+    },
+    {
+     "nombre": "Rock&Pop",
+     "url": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
     }
    ],
    "desde_imagen": false,
@@ -8919,7 +9527,7 @@
    "origen": "ia",
    "id": "09613e0dfc",
    "agregado": "2026-12-01",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-02",
    "genero": "folclor"
   },
   {
@@ -9045,6 +9653,37 @@
    "actualizado": "2026-11-30"
   },
   {
+   "titulo": "Lauri Porra y Orquesta Sinfónica Nacional de Chile",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-04",
+   "fecha_fin": "2026-12-05",
+   "hora": null,
+   "horario": null,
+   "lugar": "Gran Sala Sinfónica Nacional",
+   "direccion": "Avenida Vicuña Mackenna 20",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Lauri Porra, bajista de Stratovarius, se presenta junto a la Orquesta Sinfónica Nacional de Chile interpretando su obra Entropía.",
+   "imagen": "https://www.concierto.cl/wp-content/uploads/2026/12/Lauri-Porra-Francois-Lopez-Ferrer.webp",
+   "fotos": null,
+   "url": "https://www.ticketplus.cl",
+   "fuentes": [
+    {
+     "nombre": "Radio Concierto Chile",
+     "url": "https://www.concierto.cl/2026/12/de-los-escenarios-del-metal-a-una-orquesta-chilena-el-musico-que-compartira-concierto-con-la-obra-de-su-bisabuelo/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "0fd0cf6323",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Leo Rey",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-04",
@@ -9107,6 +9746,36 @@
    "genero": "pop"
   },
   {
+   "titulo": "League Challenge - Pokémon TCG",
+   "categoria": "juegos",
+   "fecha_inicio": "2026-12-05",
+   "fecha_fin": null,
+   "hora": "09:30",
+   "horario": null,
+   "lugar": "DeMente Games",
+   "direccion": "Barrio Italia",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Torneo League Challenge de Pokémon TCG en DeMente Games.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.torneostcg.cl/region-metropolitana/torneos/pokemon-tcg",
+   "fuentes": [
+    {
+     "nombre": "TorneosTCG",
+     "url": "https://www.torneostcg.cl/region-metropolitana/torneos/pokemon-tcg"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "4982601091",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "Vivo Yoga 2026",
    "categoria": "museos",
    "fecha_inicio": "2026-12-05",
@@ -9137,6 +9806,36 @@
    "actualizado": "2026-12-01"
   },
   {
+   "titulo": "League Cup - Pokémon TCG",
+   "categoria": "juegos",
+   "fecha_inicio": "2026-12-05",
+   "fecha_fin": null,
+   "hora": "11:00",
+   "horario": null,
+   "lugar": "Zoides",
+   "direccion": "Manquehue",
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Torneo oficial League Cup de Pokémon TCG en Zoides.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.torneostcg.cl/region-metropolitana/torneos/pokemon-tcg",
+   "fuentes": [
+    {
+     "nombre": "TorneosTCG",
+     "url": "https://www.torneostcg.cl/region-metropolitana/torneos/pokemon-tcg"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "2980aa8f4a",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "Mercado Ñuñoa Juega",
    "categoria": "juegos",
    "fecha_inicio": "2026-12-05",
@@ -9165,6 +9864,36 @@
    "id": "25d116c432",
    "agregado": "2026-11-25",
    "actualizado": "2026-11-25"
+  },
+  {
+   "titulo": "Final Liga Commander",
+   "categoria": "juegos",
+   "fecha_inicio": "2026-12-05",
+   "fecha_fin": null,
+   "hora": "11:30",
+   "horario": null,
+   "lugar": "Oops",
+   "direccion": "Torre de Batalla",
+   "comuna": "Santiago Centro",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Final de la Liga Commander de Magic: The Gathering en Oops, Santiago Centro.",
+   "imagen": "https://www.torneostcg.cl/opengraph-image",
+   "fotos": null,
+   "url": "https://www.torneostcg.cl/region-metropolitana/torneos/magic-the-gathering",
+   "fuentes": [
+    {
+     "nombre": "TorneosTCG",
+     "url": "https://www.torneostcg.cl/region-metropolitana/torneos/magic-the-gathering"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "7ca3414182",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "3era Feria de las Artes Gráficas",
@@ -9264,6 +9993,10 @@
     {
      "nombre": "Suitip",
      "url": "https://www.suitip.cl/panoramas/guia/este-fin-de-semana"
+    },
+    {
+     "nombre": "Rock&Pop",
+     "url": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
     }
    ],
    "desde_imagen": false,
@@ -9271,7 +10004,7 @@
    "origen": "ia",
    "id": "6f1e6221f6",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-02",
    "genero": "hiphop"
   },
   {
@@ -9630,6 +10363,36 @@
    "genero": "jazz"
   },
   {
+   "titulo": "La fantástica vida de los Martinolio",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-05",
+   "fecha_fin": "2026-12-26",
+   "hora": "18:00",
+   "horario": "Sáb 18:00 hrs",
+   "lugar": "Teatro Las Tablas",
+   "direccion": "Crucero Exeter 0250",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Obra de teatro en Teatro Las Tablas.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "e6b6cee1c1",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "C7: Réquiem de guerra",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-05",
@@ -9947,8 +10710,8 @@
    "lugar": "Comedy Restobar",
    "direccion": null,
    "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": "Desde $20.000",
    "descripcion": "Natalia Valdebenito llega al Comedy Restobar en Providencia para una noche de stand up comedy cargada de risas, ironía y su particular mirada sobre las situaciones de la vida cotidiana. Reconocida por su estilo directo, agudo y lleno de hum",
    "imagen": "https://img.vamoh.cl/events/0dfa9672-a662-4911-9a78-08464434d147.webp?v=f828ff94",
@@ -9958,6 +10721,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/natalia-valdebenito-comedy-restobar-7-de-noviembre-20-00-hrs-flkz9/"
+    },
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/stand-up"
     }
    ],
    "desde_imagen": false,
@@ -9965,7 +10732,7 @@
    "origen": "datos-estructurados",
    "id": "14a0593db3",
    "agregado": "2026-11-10",
-   "actualizado": "2026-11-10"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Variete Cultural Clandestina en Santiago",
@@ -10208,6 +10975,37 @@
    "agregado": "2026-11-07",
    "actualizado": "2026-11-28",
    "genero": "metal"
+  },
+  {
+   "titulo": "CAPITÁN en KROSSBAR: Noche de Hard Rock",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-05",
+   "fecha_fin": "2026-12-06",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": null,
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre CAPITÁN en KROSSBAR: Noche de Hard Rock en Keai. Evento en Las Condes el 05/12/2026.",
+   "imagen": "https://cdn.keai.cl/events/22221-015648a0c55313d8b56f2a38d3e176eb.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/capitan-en-krossbar-noche-de-hard-rock-22221",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/capitan-en-krossbar-noche-de-hard-rock-22221"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "65e38f48a1",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "rock"
   },
   {
    "titulo": "Cristóbal Briceño",
@@ -10548,6 +11346,36 @@
    "agregado": "2026-11-18",
    "actualizado": "2026-11-18",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Mati Tamayo",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-05",
+   "fecha_fin": null,
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Palermo Teatro Bar",
+   "direccion": null,
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $10.000",
+   "descripcion": "Show de stand-up con Mati Tamayo en Palermo Teatro Bar.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/stand-up",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/stand-up"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "0327b7ee8c",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Reggaeton Old School🗣️❤️",
@@ -11097,7 +11925,7 @@
    "hora": null,
    "horario": null,
    "lugar": "Estadio Monumental",
-   "direccion": null,
+   "direccion": "Av. Marathon 5300",
    "comuna": "Macul",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -11110,6 +11938,10 @@
     {
      "nombre": "En Cancha",
      "url": "https://www.encancha.cl/enlahora/panoramas/2026/11/19/panoramas-para-diciembre-2026-los-10-conciertos-que-se-tomaran-santiago-antes-de-fin-de-ano-326387.html"
+    },
+    {
+     "nombre": "Rock&Pop",
+     "url": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
     }
    ],
    "desde_imagen": false,
@@ -11117,7 +11949,7 @@
    "origen": "ia",
    "id": "3b085bebcc",
    "agregado": "2026-11-24",
-   "actualizado": "2026-11-24",
+   "actualizado": "2026-12-02",
    "genero": "rock"
   },
   {
@@ -11217,7 +12049,7 @@
    "origen": "datos-estructurados",
    "id": "e693788f4a",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-02",
    "genero": "pop"
   },
   {
@@ -11345,6 +12177,44 @@
    "id": "2adb21f757",
    "agregado": "2026-11-20",
    "actualizado": "2026-11-28"
+  },
+  {
+   "titulo": "Vibrar, escuchar, transmitir. Una aproximación a las prácticas sonoras en Chile",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-05",
+   "fecha_fin": "2027-03-01",
+   "hora": null,
+   "horario": null,
+   "lugar": "Centro Nacional de Arte Contemporáneo Cerrillos",
+   "direccion": "Av. Pedro Aguirre Cerdá, s/n",
+   "comuna": "Cerrillos",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Muestra sobre prácticas sonoras en Chile en el Centro Nacional de Arte Contemporáneo.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.arteinformado.com/agenda/exposiciones/exposiciones-de-arte-en-santiago-region-metropolitana-chile-409031_1",
+   "fuentes": [
+    {
+     "nombre": "ARTEINFORMADO",
+     "url": "https://www.arteinformado.com/agenda/exposiciones/exposiciones-de-arte-en-santiago-region-metropolitana-chile-409031_1"
+    },
+    {
+     "nombre": "ARTEINFORMADO",
+     "url": "https://www.arteinformado.com/agenda/exposiciones/exposiciones-de-arte-en-chile-cl_1"
+    },
+    {
+     "nombre": "ARTEINFORMADO",
+     "url": "https://www.arteinformado.com/agenda/exposiciones/exposiciones-santiago-409031_4_22"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "c6f70e1580",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Magical Fest - Edición Navidad",
@@ -11661,6 +12531,36 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Docente Indecente",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-06",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Palermo Teatro Bar",
+   "direccion": null,
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $12.000",
+   "descripcion": "Show de comedia y stand-up Docente Indecente en Palermo Teatro Bar.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/stand-up",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/stand-up"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "67fd8fbc35",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "Trinidad",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-06",
@@ -11795,7 +12695,7 @@
    "origen": "datos-estructurados",
    "id": "38f326ba51",
    "agregado": "2026-11-20",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-02",
    "genero": "reggaeton"
   },
   {
@@ -12102,7 +13002,7 @@
    "origen": "ia",
    "id": "ec7fdf3538",
    "agregado": "2026-11-14",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-02",
    "genero": "trap"
   },
   {
@@ -12471,7 +13371,7 @@
    "fecha_fin": null,
    "hora": null,
    "horario": null,
-   "lugar": null,
+   "lugar": "Cerrillos",
    "direccion": null,
    "comuna": "Cerrillos",
    "ciudad": "Santiago",
@@ -12492,7 +13392,7 @@
    "origen": "ia",
    "id": "e44a757a27",
    "agregado": "2026-11-24",
-   "actualizado": "2026-11-24",
+   "actualizado": "2026-12-02",
    "genero": "otros"
   },
   {
@@ -12906,6 +13806,37 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Javiera Mena - 20 años de Esquemas Juveniles",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-09",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Santander Arena",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Javiera Mena celebra 20 años de Esquemas Juveniles con invitados como Gepe.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/",
+   "fuentes": [
+    {
+     "nombre": "Rock&Pop",
+     "url": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "b8da81d545",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "indie"
+  },
+  {
    "titulo": "Myrath",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-09",
@@ -13145,6 +14076,10 @@
     {
      "nombre": "PowerOfMetal.cl",
      "url": "https://powerofmetal.cl/live-review-chile-terrorfest-2026-parte-2/"
+    },
+    {
+     "nombre": "iRock.CL | Noticias, Reviews, Entrevistas y más.",
+     "url": "https://www.irock.cl/vuelve-el-power-of-metal-fest-su-tercera-edicion-sera-en-el-cariola/"
     }
    ],
    "desde_imagen": true,
@@ -13152,7 +14087,7 @@
    "origen": "datos-estructurados",
    "id": "c5b1d7de21",
    "agregado": "2026-11-07",
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-02",
    "genero": "metal"
   },
   {
@@ -13246,6 +14181,37 @@
    "agregado": "2026-11-13",
    "actualizado": "2026-11-13",
    "genero": "folclor"
+  },
+  {
+   "titulo": "Villancicos de la Orquesta del Teatro Municipal",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-10",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Basílica de Los Sacramentinos",
+   "direccion": "Avenida Santa Isabel 1278",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Concierto navideño gratuito de la Orquesta del Teatro Municipal en la Basílica de Los Sacramentinos.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/",
+   "fuentes": [
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f68b1dadde",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "clasica"
   },
   {
    "titulo": "Alison Mandel en Santiago",
@@ -13785,6 +14751,36 @@
    "agregado": "2026-11-14",
    "actualizado": "2026-11-26",
    "genero": "clasica"
+  },
+  {
+   "titulo": "El ritual del Nahual – Santiago Horror Film Fest",
+   "categoria": "medieval",
+   "fecha_inicio": "2026-12-11",
+   "fecha_fin": null,
+   "hora": "15:00",
+   "horario": null,
+   "lugar": "Cineteca Nacional de Chile",
+   "direccion": "Plaza de la Ciudadanía 26",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Proyección de 'El ritual del Nahual' en el Santiago Horror Film Fest, cine fantástico y de terror.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://cinetecanacional.gob.cl/muestra/santiago-horror-film-fest/",
+   "fuentes": [
+    {
+     "nombre": "cinetecanacional.gob.cl",
+     "url": "https://cinetecanacional.gob.cl/muestra/santiago-horror-film-fest/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "db8f5880f3",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Jazztick en Concierto: Determination en Sala Scd Egaña",
@@ -14664,7 +15660,7 @@
    "origen": "datos-estructurados",
    "id": "c92e1edc4d",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-24",
+   "actualizado": "2026-12-02",
    "genero": "clasica"
   },
   {
@@ -14695,7 +15691,7 @@
    "origen": "datos-estructurados",
    "id": "c1b47aaf66",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Rol a la Orden · La plaga del oeste (Zombicide Chronicles)",
@@ -14725,7 +15721,7 @@
    "origen": "datos-estructurados",
    "id": "c65520ba49",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Rol a la Orden · Negociaciones agresivas (Dungeons & Dragons)",
@@ -14755,7 +15751,7 @@
    "origen": "datos-estructurados",
    "id": "db99bc6ec9",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Medieval Party & Veladaa",
@@ -14790,6 +15786,36 @@
    "id": "4cb90e3577",
    "agregado": "2026-11-19",
    "actualizado": "2026-11-28"
+  },
+  {
+   "titulo": "Sombras del sur – Santiago Horror Film Fest",
+   "categoria": "medieval",
+   "fecha_inicio": "2026-12-12",
+   "fecha_fin": null,
+   "hora": "15:00",
+   "horario": null,
+   "lugar": "Cineteca Nacional de Chile",
+   "direccion": "Plaza de la Ciudadanía 26",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Proyección de la antología mitológica chilena 'Sombras del sur' en el Santiago Horror Film Fest.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://cinetecanacional.gob.cl/muestra/santiago-horror-film-fest/",
+   "fuentes": [
+    {
+     "nombre": "cinetecanacional.gob.cl",
+     "url": "https://cinetecanacional.gob.cl/muestra/santiago-horror-film-fest/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "48a6713772",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Noelia y la Navidad Viral en Espacio Diana - 12 de Diciembre",
@@ -15151,6 +16177,37 @@
    "id": "d08ed80828",
    "agregado": "2026-11-10",
    "actualizado": "2026-12-01",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Coro del Teatro Municipal",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-12",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Iglesia de Santo Domingo",
+   "direccion": "Santo Domingo 961",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Presentación coral navideña gratuita del Teatro Municipal en la Iglesia de Santo Domingo.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/",
+   "fuentes": [
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "2a3bcac614",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
    "genero": "clasica"
   },
   {
@@ -15547,7 +16604,7 @@
    "origen": "ticketera",
    "id": "5e23a1b3c4",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-27"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Nico Carreño | Concierto de Lanzamiento Nuevo Ep «Te Quedaste a Pesar de Las Dudas» Terraza Estado, Rancagua",
@@ -16090,6 +17147,10 @@
     {
      "nombre": "SonorocK",
      "url": "https://sonorock.com/cartelera-metal-chile/"
+    },
+    {
+     "nombre": "Rock&Pop",
+     "url": "https://www.rockandpop.cl/2026/12/que-conciertos-hay-en-chile-en-diciembre-de-2026-gorillaz-javiera-mena-santiago-rocks-y-mas/"
     }
    ],
    "desde_imagen": false,
@@ -16097,8 +17158,38 @@
    "origen": "ia",
    "id": "464635ae28",
    "agregado": "2026-11-13",
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-02",
    "genero": "rock"
+  },
+  {
+   "titulo": "Competencia Cortos Internacionales II – Santiago Horror Film Fest",
+   "categoria": "medieval",
+   "fecha_inicio": "2026-12-13",
+   "fecha_fin": null,
+   "hora": "15:00",
+   "horario": null,
+   "lugar": "Cineteca Nacional de Chile",
+   "direccion": "Plaza de la Ciudadanía 26",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Selección internacional de cortometrajes de terror y fantasía en el Santiago Horror Film Fest.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://cinetecanacional.gob.cl/muestra/santiago-horror-film-fest/",
+   "fuentes": [
+    {
+     "nombre": "cinetecanacional.gob.cl",
+     "url": "https://cinetecanacional.gob.cl/muestra/santiago-horror-film-fest/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "2d883da514",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Noelia y la Navidad Viral en Espacio Diana - 13 de Diciembre",
@@ -16129,6 +17220,36 @@
    "id": "11c4e7eab3",
    "agregado": "2026-11-09",
    "actualizado": "2026-11-09"
+  },
+  {
+   "titulo": "Devil’s disciple: The night stalker – Santiago Horror Film Fest",
+   "categoria": "medieval",
+   "fecha_inicio": "2026-12-13",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Cineteca Nacional de Chile",
+   "direccion": "Plaza de la Ciudadanía 26",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Proyección de 'Devil’s disciple: The night stalker' en el Santiago Horror Film Fest.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://cinetecanacional.gob.cl/muestra/santiago-horror-film-fest/",
+   "fuentes": [
+    {
+     "nombre": "cinetecanacional.gob.cl",
+     "url": "https://cinetecanacional.gob.cl/muestra/santiago-horror-film-fest/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "d8415ccfb5",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Genshin Impact en Insert Coin",
@@ -16477,8 +17598,38 @@
    "origen": "ia",
    "id": "10bd2c18d9",
    "agregado": "2026-11-24",
-   "actualizado": "2026-11-24",
+   "actualizado": "2026-12-02",
    "genero": "trap"
+  },
+  {
+   "titulo": "Coco, el musical",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-14",
+   "fecha_fin": null,
+   "hora": "18:30",
+   "horario": null,
+   "lugar": "Teatro La Cúpula",
+   "direccion": "Parque O'Higgins",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Función gratuita de «Coco, el musical» en el Teatro La Cúpula como parte de los panoramas navideños.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/",
+   "fuentes": [
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "957b61df64",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "El cascanueces op. 71 de Tchaikovsky",
@@ -16550,7 +17701,7 @@
    "origen": "ticketera",
    "id": "9dcf14ec75",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-27"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Anuel AA en Santander Arena",
@@ -16681,6 +17832,36 @@
    "id": "77ca6c0998",
    "agregado": "2026-11-18",
    "actualizado": "2026-11-26"
+  },
+  {
+   "titulo": "Coco Un Poco Loco el Musical - 15 de Diciembre en Teatro Municipal de la Florida",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-15",
+   "fecha_fin": "2026-12-16",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Municipal de La Florida",
+   "direccion": "Real Pontevedra 6665, La Florida, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Las Escuelas de Formación Artística de Calama llegan al Teatro Municipal de La Florida con “Coco, un poco loco”, una adaptación",
+   "imagen": "https://cdn.keai.cl/events/22202-6e8f95e3bfdb1f8779269a8684d5226d.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/coco-un-poco-loco-el-musical-15-de-diciembre-en-teatro-municipal-de-la-florida-22202",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/coco-un-poco-loco-el-musical-15-de-diciembre-en-teatro-municipal-de-la-florida-22202"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "ea573bbe08",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "El Cascanueces: El Corazón de Navidad",
@@ -16936,7 +18117,7 @@
    "origen": "ticketera",
    "id": "8fb6b62b81",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-27"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "DAVID PEREZ EN PALERMO TEATRO BAR - Grabación de Especial de Comedia",
@@ -17507,6 +18688,37 @@
    "genero": "reggaeton"
   },
   {
+   "titulo": "Ensamble Vocal Selah",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-18",
+   "fecha_fin": null,
+   "hora": "18:30",
+   "horario": null,
+   "lugar": "Museo Casa Colorada",
+   "direccion": "Merced 860",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Concierto navideño gratuito del Ensamble Vocal Selah en el Museo Casa Colorada.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/",
+   "fuentes": [
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "983930924c",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "clasica"
+  },
+  {
    "titulo": "BABY JEY EN COPIAPÓ | VIERNES 18 DE DICIEMBRE (Concierto para todas las edades)",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-18",
@@ -17581,7 +18793,7 @@
    "origen": "datos-estructurados",
    "id": "5442a68a62",
    "agregado": "2026-11-08",
-   "actualizado": "2026-11-24",
+   "actualizado": "2026-12-02",
    "genero": "metal"
   },
   {
@@ -18012,7 +19224,7 @@
    "origen": "ticketera",
    "id": "09818f650f",
    "agregado": "2026-11-24",
-   "actualizado": "2026-11-25"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Ángel Piana Jazz Night, Temuco",
@@ -18111,7 +19323,7 @@
    "origen": "datos-estructurados",
    "id": "efe7f30b38",
    "agregado": "2026-11-30",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Concierto de Jazz: Sequía en el Elqui",
@@ -18362,6 +19574,68 @@
    "id": "5b324f41f4",
    "agregado": "2026-11-20",
    "actualizado": "2026-11-28"
+  },
+  {
+   "titulo": "Concierto MALSUM ART + ROCK en Teatro del Puente",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": "2026-12-20",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Centro Cultural Teatro del Puente",
+   "direccion": "Río Mapocho, entre puentes Pío Nono y Purísima, 8420488 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "El sábado 19 de diciembre, llega al Teatro del Puente “Humedal: Un canto a la Madre Tierra”, presentado por el colectivo musical Malsum Art Rock. El concierto p",
+   "imagen": "https://cdn.keai.cl/events/22231-e86d8a12700256b3420572752ded2d95.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/concierto-malsum-art-rock-en-teatro-del-puente-22231",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/concierto-malsum-art-rock-en-teatro-del-puente-22231"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "12d5b00986",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "rock"
+  },
+  {
+   "titulo": "Concierto de Navidad Programa de Orquestas y Coros - Sábado 19 de Diciembre en Teatro Municipal de la Florida",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": "2026-12-20",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Municipal de La Florida",
+   "direccion": "Real Pontevedra 6665, La Florida, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "El Teatro Municipal de La Florida celebra la llegada de la Navidad con un concierto que reúne a los elencos del Programa de Orquestas y Coros, en una presentaci",
+   "imagen": "https://cdn.keai.cl/events/22204-73c9433bbca7f0705fa217a21ee82f0a.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/concierto-de-navidad-programa-de-orquestas-y-coros-sabado-19-de-diciembre-en-teatro-municipal-de-la-florida-22204",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/concierto-de-navidad-programa-de-orquestas-y-coros-sabado-19-de-diciembre-en-teatro-municipal-de-la-florida-22204"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "bee1990f81",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "clasica"
   },
   {
    "titulo": "Festival de Cumbia - El Biza - La Gran America Junior - La Sonora del VitoLko - La Quinta Kumbia",
@@ -18853,6 +20127,68 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Sacred Emmuzikal Vocale",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-21",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Palacio Cousiño",
+   "direccion": "Calle Diez de Julio 179",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Presentación musical gratuita de Sacred Emmuzikal Vocale en el Palacio Cousiño.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/",
+   "fuentes": [
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "4b58364ed4",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Concierto: Un Puerto para Navidad en Iglesia San Lázaro",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-21",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Avda. Ejército Libertador 415",
+   "direccion": "Avda. Ejército Libertador 415",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Un puerto para Navidad | Concierto de Navidad Accentus 2026 Esta Navidad, Accentus te invita a compartir una velada donde la música y el teatro se encuentran e",
+   "imagen": "https://cdn.keai.cl/events/22209-03a768ff775051d907c55849417d3d87.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/concierto-un-puerto-para-navidad-en-iglesia-san-lazaro-22209",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/concierto-un-puerto-para-navidad-en-iglesia-san-lazaro-22209"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c1dd838841",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Open Mike: Luis Slimming en El Honesto Mike Vitacura",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-21",
@@ -19054,7 +20390,38 @@
    "origen": "ticketera",
    "id": "d971166969",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-27"
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Morfina & Suerte de Ludópata",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-22",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Ramblas - Providencia",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto en vivo de las bandas Morfina y Suerte de Ludópata en Sala Ramblas.",
+   "imagen": "https://static.ptocdn.net/event-resources/images/MIN007_calugalistado.webp?v=1796145231",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/en-sala-ramblas-morfina-suerte-de-ludopata",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/en-sala-ramblas-morfina-suerte-de-ludopata"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "631d5c2921",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "rock"
   },
   {
    "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 23 DICIEMBRE ★ Club Subterráneo",
@@ -19410,6 +20777,37 @@
    "agregado": "2026-11-07",
    "actualizado": "2026-11-07",
    "genero": "metal"
+  },
+  {
+   "titulo": "Los Asociados Concierto de Fin de Año en la Chimba",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-26",
+   "fecha_fin": "2026-12-27",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "La Chimba - Cantina Nacional",
+   "direccion": "Constitución 241, Local J, 7520291 Providencia, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "A¡Prepárate para cerrar el año con una experiencia sonora inolvidable! 🎶✨ Este 26 de diciembre, Los Asociados llegan a La Ch",
+   "imagen": "https://cdn.keai.cl/events/22194-2f0200960ad23607792e09c6f3749a56.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/los-asociados-concierto-de-fin-de-ano-en-la-chimba-22194",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/los-asociados-concierto-de-fin-de-ano-en-la-chimba-22194"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "5831ec8a09",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "cumbia"
   },
   {
    "titulo": "Julius Popper - Concierto Fin de Año",
@@ -19807,6 +21205,37 @@
    "genero": "folclor"
   },
   {
+   "titulo": "Concierto BERE",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-28",
+   "fecha_fin": "2026-12-29",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Centro Cultural Teatro del Puente",
+   "direccion": "Río Mapocho, entre puentes Pío Nono y Purísima, 8420488 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "BEREEste 28 de diciembre, BERE llega al Teatro del Puente con un concierto especial para cerrar el año junto a su público. Será una noche para reencontrarse, ce",
+   "imagen": "https://cdn.keai.cl/events/22233-6364632777c0e5bb1d78a08befad81ea.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/concierto-bere-22233",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/concierto-bere-22233"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "e1d1004174",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "indie"
+  },
+  {
    "titulo": "Eva Ayllón, Inti-Illimani Histórico y Cuarteto Austral",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-28",
@@ -19877,7 +21306,7 @@
    "origen": "ticketera",
    "id": "1b466ad00e",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-27"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 30 DICIEMBRE ★ Club Subterráneo",
@@ -20796,6 +22225,37 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Festival de La Serena 2027 - Jornada 1",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-08",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Faro Monumental de La Serena",
+   "direccion": "Av. del Mar s/n",
+   "comuna": "La Serena",
+   "ciudad": "La Serena",
+   "region": "Coquimbo",
+   "precio": "Gratis",
+   "descripcion": "Primera jornada del Festival de La Serena con Luis Jara, Zúmbale Primo y el comediante Erwin Padilla.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.tvn.cl/hora-25/musica/mas-de-20-anos-de-cumbia-casera-santaferia-se-suma-al-festival-de-la",
+   "fuentes": [
+    {
+     "nombre": "tvn.cl",
+     "url": "https://www.tvn.cl/hora-25/musica/mas-de-20-anos-de-cumbia-casera-santaferia-se-suma-al-festival-de-la"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f71149bbe0",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "pop"
+  },
+  {
    "titulo": "Hijo, madre y padre se sientan en la mesa en silencio",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-08",
@@ -21047,6 +22507,37 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Festival de La Serena 2027 - Jornada 2",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Faro Monumental de La Serena",
+   "direccion": "Av. del Mar s/n",
+   "comuna": "La Serena",
+   "ciudad": "La Serena",
+   "region": "Coquimbo",
+   "precio": "Gratis",
+   "descripcion": "Santaferia se presenta en la segunda jornada del Festival de La Serena junto a Paula Rivas y El Rulo.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.tvn.cl/hora-25/musica/mas-de-20-anos-de-cumbia-casera-santaferia-se-suma-al-festival-de-la",
+   "fuentes": [
+    {
+     "nombre": "tvn.cl",
+     "url": "https://www.tvn.cl/hora-25/musica/mas-de-20-anos-de-cumbia-casera-santaferia-se-suma-al-festival-de-la"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "28f1bcdd1b",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "cumbia"
+  },
+  {
    "titulo": "Kidd Voodoo",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-09",
@@ -21144,7 +22635,7 @@
    "origen": "ia",
    "id": "7fe57c0973",
    "agregado": "2026-11-22",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-02",
    "genero": "electronica"
   },
   {
@@ -21468,6 +22959,36 @@
    "actualizado": "2026-11-14"
   },
   {
+   "titulo": "Mi madre nada – Conce a Mil 2027",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Biobío",
+   "direccion": "Av. Cardenal José María Caro 205",
+   "comuna": "Concepción",
+   "ciudad": "Concepción",
+   "region": "Región del Biobío",
+   "precio": null,
+   "descripcion": "Obra inaugural de la extensión Conce a Mil 2027, cocreación de Daniela Castillo Toro y Nicolás Lange.",
+   "imagen": "https://assets.diarioconcepcion.cl/2026/11/Foto-principal-cedida-Teatro-Biob%C3%ADo-1.jpg",
+   "fotos": null,
+   "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/version-2027-conce-a-mil-traera-destacados-montajes-nacionales-e-internacionales.html",
+   "fuentes": [
+    {
+     "nombre": "Diario Concepción",
+     "url": "https://www.diarioconcepcion.cl/cultura/2026/12/01/version-2027-conce-a-mil-traera-destacados-montajes-nacionales-e-internacionales.html"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "fc4bed34b2",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "Mi Primer Reggaeton - Fortunatos Bar",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-15",
@@ -21737,6 +23258,10 @@
     {
      "nombre": "La Tercera",
      "url": "https://www.latercera.com/culto/noticia/museo-31-vuelve-a-chile-y-se-instalara-en-el-mut-en-enero/"
+    },
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/museo-31-regresa-a-chile-cuando-abre-y-como-comprar-entradas-con-hasta-30-de-descuento_20261201/"
     }
    ],
    "desde_imagen": false,
@@ -21744,7 +23269,7 @@
    "origen": "ia",
    "id": "aa2b754e1d",
    "agregado": "2026-11-21",
-   "actualizado": "2026-11-30"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Show de stand up-Batalla de Comediantes-Viernes 15 Enero 22:15 hrs",
@@ -22001,7 +23526,7 @@
    "origen": "ia",
    "id": "adc9dd6b83",
    "agregado": "2026-11-12",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-02",
    "genero": "rock"
   },
   {
@@ -22190,7 +23715,7 @@
    "origen": "ia",
    "id": "ea745549f9",
    "agregado": "2026-11-17",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-02",
    "genero": "rock"
   },
   {
@@ -22473,7 +23998,7 @@
    "origen": "ia",
    "id": "14e24b15f3",
    "agregado": "2026-11-12",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-02",
    "genero": "metal"
   },
   {
@@ -22867,7 +24392,7 @@
    "origen": "ia",
    "id": "c6403605aa",
    "agregado": "2026-11-21",
-   "actualizado": "2026-11-21",
+   "actualizado": "2026-12-02",
    "genero": "rock"
   },
   {
@@ -23320,7 +24845,7 @@
    "origen": "ticketera",
    "id": "50a1437f96",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-27"
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Respira Presenta Kuko y Johannes Schuster",
@@ -23521,7 +25046,7 @@
    "origen": "ticketera",
    "id": "6f7aac78ef",
    "agregado": "2026-11-24",
-   "actualizado": "2026-11-24",
+   "actualizado": "2026-12-02",
    "genero": "hiphop"
   },
   {
@@ -23648,6 +25173,66 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Las desatinadas – 1er Festival Teatro en Stgo",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-02-02",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Parque Almagro",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Obra “Las desatinadas” con Magdalena Max-Neef, Josefina Velasco, Gabriel Prieto y Elena Muñoz en el festival.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.munistgo.cl/festival-de-teatro-en-santiago/",
+   "fuentes": [
+    {
+     "nombre": "Ilustre Municipalidad de Santiago",
+     "url": "https://www.munistgo.cl/festival-de-teatro-en-santiago/"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f824138e6d",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "La sexualidad secreta de los hombres – 1er Festival Teatro en Stgo",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-02-03",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Parque Almagro",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Obra “La sexualidad secreta de los hombres” con Renato Münster y Rodrigo Muñoz en el festival.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.munistgo.cl/festival-de-teatro-en-santiago/",
+   "fuentes": [
+    {
+     "nombre": "Ilustre Municipalidad de Santiago",
+     "url": "https://www.munistgo.cl/festival-de-teatro-en-santiago/"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f98a1b5349",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
+  },
+  {
    "titulo": "D'espairsRay",
    "categoria": "anime",
    "fecha_inicio": "2027-02-04",
@@ -23688,6 +25273,36 @@
    "id": "4fb5aa7103",
    "agregado": "2026-11-07",
    "actualizado": "2026-11-23"
+  },
+  {
+   "titulo": "Departamento de solteras – 1er Festival Teatro en Stgo",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-02-04",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Parque Almagro",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Comedia “Departamento de solteras” dirigida y protagonizada por Patricio Torres en el festival.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.munistgo.cl/festival-de-teatro-en-santiago/",
+   "fuentes": [
+    {
+     "nombre": "Ilustre Municipalidad de Santiago",
+     "url": "https://www.munistgo.cl/festival-de-teatro-en-santiago/"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "6b4d85af2c",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02"
   },
   {
    "titulo": "Despairs Ray",
@@ -24408,6 +26023,10 @@
     {
      "nombre": "Radio Imagina",
      "url": "https://www.radioimagina.cl/2026/11/laura-pausini-regresa-a-santiago-concierto-en-claro-arena-tendra-importantes-descuentos/"
+    },
+    {
+     "nombre": "Radio Imagina",
+     "url": "https://www.radioimagina.cl/2026/12/concierto-laura-pausini-chile-2027-como-acceder-a-los-descuentos-del-20/"
     }
    ],
    "desde_imagen": false,
@@ -24415,7 +26034,7 @@
    "origen": "ticketera",
    "id": "1a931aaf5e",
    "agregado": "2026-11-25",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-02",
    "genero": "pop"
   },
   {
@@ -24573,7 +26192,7 @@
    "origen": "ticketera",
    "id": "b291488b46",
    "agregado": "2026-11-24",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-02",
    "genero": "indie"
   },
   {
@@ -24616,7 +26235,7 @@
    "origen": "ia",
    "id": "b6a1419b07",
    "agregado": "2026-11-13",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-02",
    "genero": "rock"
   },
   {
@@ -25534,6 +27153,10 @@
     {
      "nombre": "songkick.com",
      "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/genre/reggae"
+    },
+    {
+     "nombre": "Rock Cultura",
+     "url": "https://rockcultura.com/eventos/chile"
     }
    ],
    "desde_imagen": false,
@@ -25541,7 +27164,7 @@
    "origen": "ia",
    "id": "5b59db8db2",
    "agregado": "2026-11-26",
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-02",
    "genero": "metal"
   },
   {
@@ -25978,7 +27601,7 @@
    "origen": "ticketera",
    "id": "57d089bde2",
    "agregado": "2026-11-06",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-02",
    "genero": "rock",
    "horario": "21:00 hrs"
   },
@@ -26819,7 +28442,7 @@
    "origen": "ticketera",
    "id": "d0f526c511",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-02",
    "genero": "metal"
   },
   {
@@ -26854,7 +28477,7 @@
    "origen": "ia",
    "id": "c2b24c0fbf",
    "agregado": "2026-11-17",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-02",
    "genero": "metal"
   },
   {
@@ -27019,7 +28642,7 @@
    "origen": "ticketera",
    "id": "e4deb4ca02",
    "agregado": "2026-11-24",
-   "actualizado": "2026-11-24",
+   "actualizado": "2026-12-02",
    "genero": "indie"
   },
   {
@@ -27493,7 +29116,7 @@
    "origen": "ticketera",
    "id": "24eb75f560",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-16",
+   "actualizado": "2026-12-02",
    "genero": "cumbia"
   },
   {
@@ -27930,7 +29553,7 @@
    "origen": "ia",
    "id": "d88d699752",
    "agregado": "2026-11-13",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-02",
    "genero": "metal"
   },
   {
@@ -27962,6 +29585,68 @@
    "id": "ab7d4985ae",
    "agregado": "2026-11-22",
    "actualizado": "2026-11-22"
+  },
+  {
+   "titulo": "Power of Metal Fest 3",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-10-09",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Cariola",
+   "direccion": "San Diego 246",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Tercera edición del festival que reúne a la comunidad del power y el heavy metal en Chile.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.irock.cl/vuelve-el-power-of-metal-fest-su-tercera-edicion-sera-en-el-cariola/",
+   "fuentes": [
+    {
+     "nombre": "iRock.CL | Noticias, Reviews, Entrevistas y más.",
+     "url": "https://www.irock.cl/vuelve-el-power-of-metal-fest-su-tercera-edicion-sera-en-el-cariola/"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "350541dd72",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "metal"
+  },
+  {
+   "titulo": "Salvatore Adamo - Una Vez Mas",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-10-21",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Caupolicán - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto del clásico baladista Salvatore Adamo en el Teatro Caupolicán.",
+   "imagen": "https://static.ptocdn.net/images/eventos/div320_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/salvatore-adamo-teatro-caupolican-oct-2026",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/salvatore-adamo-teatro-caupolican-oct-2026"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "0ab10c1c28",
+   "agregado": "2026-12-02",
+   "actualizado": "2026-12-02",
+   "genero": "otros"
   },
   {
    "titulo": "Don Omar en Chile 2027 - The Last King World Tour",
