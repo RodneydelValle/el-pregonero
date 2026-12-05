@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-05T06:36-03:00",
+ "actualizado": "2026-12-05T15:19-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-05T06:36-03:00",
+  "fecha": "2026-12-05T15:19-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 48,
-  "nuevos_esta_vez": 10,
+  "eventos_nuevos": 54,
+  "nuevos_esta_vez": 6,
   "nuevos_ids": [
    "eedbfacec7",
    "3d1530970d",
@@ -55,7 +55,13 @@
    "95701cec9e",
    "b227338004",
    "eb3895d21a",
-   "4cbf357b93"
+   "4cbf357b93",
+   "a6ee469641",
+   "9b16814e5e",
+   "8dec136aa1",
+   "ce2effd9ba",
+   "f09cab80c0",
+   "92907eba17"
   ],
   "nuevos_desde": {
    "eedbfacec7": "2026-12-04T15:31-03:00",
@@ -105,24 +111,30 @@
    "95701cec9e": "2026-12-05T06:36-03:00",
    "b227338004": "2026-12-05T06:36-03:00",
    "eb3895d21a": "2026-12-05T06:36-03:00",
-   "4cbf357b93": "2026-12-05T06:36-03:00"
+   "4cbf357b93": "2026-12-05T06:36-03:00",
+   "a6ee469641": "2026-12-05T15:19-03:00",
+   "9b16814e5e": "2026-12-05T15:19-03:00",
+   "8dec136aa1": "2026-12-05T15:19-03:00",
+   "ce2effd9ba": "2026-12-05T15:19-03:00",
+   "f09cab80c0": "2026-12-05T15:19-03:00",
+   "92907eba17": "2026-12-05T15:19-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 55,
+  "llamadas_ia": 42,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-05T06:01-03:00",
+  "ultima_completa": "2026-12-05T14:57-03:00",
   "modo": "completa",
-  "paginas_revisadas": 50,
+  "paginas_revisadas": 40,
   "busquedas": 107,
   "fuentes_fijas": 9,
-  "errores": 22,
-  "noticias_desde": "2026-12-04",
-  "noticias_viejas_descartadas": 430,
-  "redes_vistas": 0,
+  "errores": 15,
+  "noticias_desde": "2026-12-05",
+  "noticias_viejas_descartadas": 425,
+  "redes_vistas": 2,
   "generos_ia": 0,
-  "imagenes_encontradas": 6
+  "imagenes_encontradas": 2
  },
- "total": 873,
+ "total": 879,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -1886,6 +1898,10 @@
     {
      "nombre": "QuéHacer Chile",
      "url": "https://quehacerchile.cl/gratis/"
+    },
+    {
+     "nombre": "QuéHacer Chile",
+     "url": "https://quehacerchile.cl/exposiciones/"
     }
    ],
    "desde_imagen": false,
@@ -1893,7 +1909,7 @@
    "origen": "claude",
    "id": "526eb4a6d4",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-03"
+   "actualizado": "2026-12-05"
   },
   {
    "titulo": "Festival Teatro a Mil Sub-25",
@@ -3771,7 +3787,7 @@
    "origen": "ia",
    "id": "8b84fa44af",
    "agregado": "2026-11-26",
-   "actualizado": "2026-11-26"
+   "actualizado": "2026-12-05"
   },
   {
    "titulo": "Vivienne Barry. Maestra de la animación en Chile",
@@ -5948,6 +5964,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/show-de-stand-up-nadie-nos-invito-viernes-4-diciembre-2030hrs-21551"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-los-disociados-sabado-5-diciembre-2030hrs-22416"
     }
    ],
    "desde_imagen": false,
@@ -5955,7 +5975,7 @@
    "origen": "datos-estructurados",
    "id": "829ff1a0ef",
    "agregado": "2026-11-21",
-   "actualizado": "2026-11-21"
+   "actualizado": "2026-12-05"
   },
   {
    "titulo": "Golosa La Orquesta + Kinmakirú: Ciclo Fluvial 10 Años",
@@ -6797,6 +6817,36 @@
    "agregado": "2026-11-11",
    "actualizado": "2026-12-04",
    "genero": "otros"
+  },
+  {
+   "titulo": "Goraku no Sekai",
+   "categoria": "anime",
+   "fecha_inicio": "2026-12-05",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": "12:00 a 20:00 hrs",
+   "lugar": "Estadio Mayor Peñalolén",
+   "direccion": "Mariano Sánchez Fontecilla 13010",
+   "comuna": "Peñalolén",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Evento de anime, cosplay y cultura geek con música en vivo (Sinners, Solaria Bloom) e invitados especiales.",
+   "imagen": "https://img.vamoh.cl/events/f16c2102-9a58-477d-a1e1-dfdda838a3f2.webp",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/medieval-party-halloween-fest-2026-3y0yw/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/medieval-party-halloween-fest-2026-3y0yw/"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "9b16814e5e",
+   "agregado": "2026-12-05",
+   "actualizado": "2026-12-05"
   },
   {
    "titulo": "Movimiento Original - 20 Años",
@@ -7652,6 +7702,10 @@
     {
      "nombre": "Paloma",
      "url": "https://eventospaloma.cl/panoramas/cumbia"
+    },
+    {
+     "nombre": "songkick.com",
+     "url": "https://www.songkick.com/metro-areas/27525-chile-santiago/genre/rock"
     }
    ],
    "desde_imagen": false,
@@ -7659,7 +7713,7 @@
    "origen": "ia",
    "id": "53996b5b64",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-04",
+   "actualizado": "2026-12-05",
    "genero": "indie"
   },
   {
@@ -9246,6 +9300,36 @@
    "actualizado": "2026-11-28"
   },
   {
+   "titulo": "Sala de profes",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-05",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Cachafaz",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde CLP 8.800",
+   "descripcion": "Show de stand up comedy en Teatro Cachafaz.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/show-de-stand-up-sala-de-profes-sabado-5-diciembre-22-15-hrs",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-sala-de-profes-sabado-5-diciembre-22-15-hrs"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "92907eba17",
+   "agregado": "2026-12-05",
+   "actualizado": "2026-12-05"
+  },
+  {
    "titulo": "Sergio Sacoto: Reencuentro en Teatro San Ginés",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-05",
@@ -9837,8 +9921,8 @@
    "lugar": "Muelle de Coquimbo, sector Waterpolo",
    "direccion": null,
    "comuna": "Coquimbo",
-   "ciudad": null,
-   "region": null,
+   "ciudad": "Coquimbo",
+   "region": "Región de Coquimbo",
    "precio": "Gratis",
    "descripcion": "Coquimbo Jazz · 3ª edición en Muelle de Coquimbo, sector Waterpolo, Coquimbo. Dennis Chambers & Christian Gálvez Quartet · entrada liberada",
    "imagen": "https://chilejazz.cl/assets/images/logo-redes-487-x-487-px-2.png",
@@ -9848,14 +9932,18 @@
     {
      "nombre": "Portal Chile Jazz Fest",
      "url": "https://chilejazz.cl/conciertos.html"
+    },
+    {
+     "nombre": "Diario y Radio Universidad Chile",
+     "url": "https://radio.uchile.cl/2026/12/05/tercera-version-del-festival-coquimbo-jazz-christian-galvez-en-el-escenario-con-el-destacado-baterista-dennis-chambers/"
     }
    ],
-   "desde_imagen": false,
+   "desde_imagen": true,
    "confianza": "alta",
    "origen": "datos-estructurados",
    "id": "890d86db3b",
    "agregado": "2026-11-22",
-   "actualizado": "2026-12-04",
+   "actualizado": "2026-12-05",
    "genero": "jazz"
   },
   {
@@ -10206,6 +10294,36 @@
    "id": "fc0fdb10cd",
    "agregado": "2026-11-22",
    "actualizado": "2026-12-03"
+  },
+  {
+   "titulo": "Cardfest Chile Christmas Edition",
+   "categoria": "juegos",
+   "fecha_inicio": "2026-12-06",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Alto San Francisco",
+   "direccion": "San Francisco 75",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $5.000",
+   "descripcion": "Edición navideña del festival de juegos de cartas coleccionables y TCG en Alto San Francisco.",
+   "imagen": "https://img.vamoh.cl/events/29b59459-511a-4ec8-bb40-06b8418c4e32.webp?v=e19dce8a",
+   "fotos": null,
+   "url": "https://www.passline.com",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/filsa-2026-feria-del-libro-de-santiago-obofo/"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "8dec136aa1",
+   "agregado": "2026-12-05",
+   "actualizado": "2026-12-05"
   },
   {
    "titulo": "Doyle - Rockout-2026",
@@ -11963,6 +12081,40 @@
    "actualizado": "2026-12-01"
   },
   {
+   "titulo": "TEATRO CACHAFAZ Ciclo de teatro-Podcast en vivo-La terapia QL del panda-Jueves 10 de Diciembre 19:30 hrs 10 DIC Desde: CLP 16.500 CLP",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-10",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Avenida Italia, Ñuñoa",
+   "direccion": "Avenida Italia, Ñuñoa",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show en la Sala Buenos Aires🗓 Jueves 10 de Diciembre📍Teatro El Cachafaz, Sala Buenos Aires🕔19:30 hrsAquí podrás encontrar el podcast \"La Terapia QL del Panda",
+   "imagen": "https://cdn.keai.cl/events/22418-68e458fdba05738a993431f6cd0a8a5c.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-10-de-diciembre-1930-hrs-22418",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-10-de-diciembre-19-30-hrs"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-10-de-diciembre-1930-hrs-22418"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "cb437c6b25",
+   "agregado": "2026-12-04",
+   "actualizado": "2026-12-05"
+  },
+  {
    "titulo": "Temporada Lírica Internacional: Il Trovatore",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-10",
@@ -12140,6 +12292,10 @@
     {
      "nombre": "risaycomedia.com",
      "url": "https://www.risaycomedia.com/shows/"
+    },
+    {
+     "nombre": "risaycomedia.com",
+     "url": "https://risaycomedia.com/la-consulta/"
     }
    ],
    "desde_imagen": false,
@@ -12147,7 +12303,7 @@
    "origen": "datos-estructurados",
    "id": "28c7385027",
    "agregado": "2026-12-04",
-   "actualizado": "2026-12-04"
+   "actualizado": "2026-12-05"
   },
   {
    "titulo": "Resonando en el Mesón Nerudiano",
@@ -12524,34 +12680,34 @@
    "actualizado": "2026-11-24"
   },
   {
-   "titulo": "TEATRO CACHAFAZ Ciclo de teatro-Podcast en vivo-La terapia QL del panda-Jueves 10 de Diciembre 19:30 hrs 10 DIC Desde: CLP 16.500 CLP",
-   "categoria": "teatro",
+   "titulo": "Visitas guiadas CEAC / Gran Sala Sinfónica Nacional",
+   "categoria": "museos",
    "fecha_inicio": "2026-12-10",
    "fecha_fin": null,
    "hora": null,
    "horario": null,
-   "lugar": null,
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
+   "lugar": "Gran Sala Sinfónica Nacional",
+   "direccion": "Vicuña Mackenna 20",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": null,
-   "descripcion": null,
-   "imagen": null,
+   "descripcion": "Visita guiada por el Centro de Extensión Artística y Cultural Universidad de Chile y su nueva sala.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/42bcc625aea20e5065d967faa36f8602729a5c14.png?1796409093",
    "fotos": null,
-   "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-10-de-diciembre-19-30-hrs",
+   "url": "https://ticketplus.cl/companies/gran-sala-sinfonica-nacional",
    "fuentes": [
     {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-10-de-diciembre-19-30-hrs"
+     "nombre": "ticketplus.cl",
+     "url": "https://ticketplus.cl/companies/gran-sala-sinfonica-nacional"
     }
    ],
    "desde_imagen": false,
-   "confianza": "media",
-   "origen": "ticketera",
-   "id": "cb437c6b25",
-   "agregado": "2026-12-04",
-   "actualizado": "2026-12-04"
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "ce2effd9ba",
+   "agregado": "2026-12-05",
+   "actualizado": "2026-12-05"
   },
   {
    "titulo": "Woman In Rock - En La Diabla Bar",
@@ -12623,7 +12779,7 @@
    "origen": "datos-estructurados",
    "id": "696a132e8f",
    "agregado": "2026-11-14",
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-05",
    "genero": "clasica"
   },
   {
@@ -13000,6 +13156,37 @@
    "agregado": "2026-11-15",
    "actualizado": "2026-12-01",
    "genero": "trap"
+  },
+  {
+   "titulo": "La Primera B de la Cumbia",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-11",
+   "fecha_fin": "2026-12-12",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Casa Huemul",
+   "direccion": "Ernesto Pinto Lagarrigue 80, 8420000 Recoleta, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre La Primera B de la Cumbia en Keai. Evento en Recoleta el 11/12/2026.",
+   "imagen": "https://cdn.keai.cl/events/22371-baf72402911b15ee3f7ec903a35da061.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/la-primera-b-de-la-cumbia-22371",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/la-primera-b-de-la-cumbia-22371"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "a6ee469641",
+   "agregado": "2026-12-05",
+   "actualizado": "2026-12-05",
+   "genero": "cumbia"
   },
   {
    "titulo": "Quipaman en Cafetería Popular",
@@ -13870,6 +14057,10 @@
     {
      "nombre": "passline.com",
      "url": "https://www.passline.com/eventos/diciembre-medieval-party-veladaa-chimkowe"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/diciembre-medieval-party-veladaa-chimkowe-22390"
     }
    ],
    "desde_imagen": false,
@@ -13877,7 +14068,7 @@
    "origen": "ia",
    "id": "4cb90e3577",
    "agregado": "2026-11-19",
-   "actualizado": "2026-11-28"
+   "actualizado": "2026-12-05"
   },
   {
    "titulo": "Sombras del sur – Santiago Horror Film Fest",
@@ -14080,7 +14271,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Evento y concierto Bushido en SALA RBX.",
-   "imagen": null,
+   "imagen": "https://goallconcerts.com/media/prensa/apoyo-difusion-evento-bushido-santiago-2026-12-12/BUSHIDO-1080X1080.webp",
    "fotos": null,
    "url": "https://goallconcerts.com/es/conciertos/cl/santiago",
    "fuentes": [
@@ -17263,6 +17454,36 @@
    "actualizado": "2026-11-30"
   },
   {
+   "titulo": "Visitas guiadas CEAC / Gran Sala Sinfónica Nacional",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-17",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Gran Sala Sinfónica Nacional",
+   "direccion": "Vicuña Mackenna 20",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Nueva fecha de visitas guiadas por el Centro de Extensión Artística y Cultural Universidad de Chile.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://ticketplus.cl/companies/gran-sala-sinfonica-nacional",
+   "fuentes": [
+    {
+     "nombre": "ticketplus.cl",
+     "url": "https://ticketplus.cl/companies/gran-sala-sinfonica-nacional"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f09cab80c0",
+   "agregado": "2026-12-05",
+   "actualizado": "2026-12-05"
+  },
+  {
    "titulo": "ZAJA Y MAZHIEL ★ VIERNES 18 DICIEMBRE ★ Club Subterráneo",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-18",
@@ -18326,6 +18547,10 @@
     {
      "nombre": "https://www.facebook.com/teletrece",
      "url": "https://www.t13.cl/noticia/tendencias/concierto-sinfonico-nacional-llega-al-estadio-nacional-entradas-gratuitas-3-12-2026"
+    },
+    {
+     "nombre": "En Cancha",
+     "url": "https://www.encancha.cl/enlahora/panoramas/2026/12/5/reunira-a-150-artistas-con-entrada-gratis-en-el-estadio-nacional-327741.html"
     }
    ],
    "desde_imagen": false,
@@ -18333,7 +18558,7 @@
    "origen": "ia",
    "id": "2da768049a",
    "agregado": "2026-12-03",
-   "actualizado": "2026-12-04",
+   "actualizado": "2026-12-05",
    "genero": "clasica"
   },
   {
@@ -24917,7 +25142,7 @@
    "hora": "10:00",
    "horario": null,
    "lugar": "Sala RBX",
-   "direccion": null,
+   "direccion": "Av. Vicuña Mackenna 1220, Ñuñoa, Región Metropolitana, Chile",
    "comuna": "Santiago",
    "ciudad": null,
    "region": null,
@@ -24930,6 +25155,10 @@
     {
      "nombre": "Panoramas",
      "url": "https://www.panoramas.app/evento/ovniotaku"
+    },
+    {
+     "nombre": "passline.com",
+     "url": "https://www.passline.com/eventos/ovniotaku"
     }
    ],
    "desde_imagen": false,
@@ -24937,7 +25166,7 @@
    "origen": "datos-estructurados",
    "id": "c1e0ab922f",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-05"
   },
   {
    "titulo": "NeoFest - San Valentín Geek",
