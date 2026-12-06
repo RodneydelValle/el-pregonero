@@ -1,21 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-06T04:47-03:00",
+ "actualizado": "2026-12-06T14:26-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-06T04:47-03:00",
+  "fecha": "2026-12-06T14:26-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 41,
-  "nuevos_esta_vez": 27,
+  "eventos_nuevos": 55,
+  "nuevos_esta_vez": 23,
   "nuevos_ids": [
-   "4e5dda4a22",
-   "a758e52806",
-   "5a641af3e1",
-   "61eeb7c15f",
-   "ecb8d28e16",
-   "95701cec9e",
-   "b227338004",
-   "eb3895d21a",
    "a6ee469641",
    "8dec136aa1",
    "ce2effd9ba",
@@ -30,7 +22,6 @@
    "fc3385b7b5",
    "227eae4242",
    "3612104fe6",
-   "71fd381eec",
    "2ff031008d",
    "4217015038",
    "602680aeec",
@@ -48,17 +39,32 @@
    "b326eb3bb3",
    "7ae9d012dc",
    "5b4992535d",
-   "6fce3258fb"
+   "6fce3258fb",
+   "7ff42f8316",
+   "da82d80bbd",
+   "8bbc81ff3a",
+   "b699652a4e",
+   "c7273830be",
+   "994142c4e1",
+   "227f633e12",
+   "d26f34fd95",
+   "24a6ed98c6",
+   "b5dc1da729",
+   "979c210cfc",
+   "fbc9733cb9",
+   "1dc59b07bb",
+   "1a5669db8d",
+   "3158c76f30",
+   "d168fcdafa",
+   "e50d6491af",
+   "5ed7920d04",
+   "0a6d7791bc",
+   "962d2a105e",
+   "2d748a9f93",
+   "36bf86d724",
+   "8dbf6c3ad6"
   ],
   "nuevos_desde": {
-   "4e5dda4a22": "2026-12-05T06:36-03:00",
-   "a758e52806": "2026-12-05T06:36-03:00",
-   "5a641af3e1": "2026-12-05T06:36-03:00",
-   "61eeb7c15f": "2026-12-05T06:36-03:00",
-   "ecb8d28e16": "2026-12-05T06:36-03:00",
-   "95701cec9e": "2026-12-05T06:36-03:00",
-   "b227338004": "2026-12-05T06:36-03:00",
-   "eb3895d21a": "2026-12-05T06:36-03:00",
    "a6ee469641": "2026-12-05T15:19-03:00",
    "8dec136aa1": "2026-12-05T15:19-03:00",
    "ce2effd9ba": "2026-12-05T15:19-03:00",
@@ -73,7 +79,6 @@
    "fc3385b7b5": "2026-12-06T04:47-03:00",
    "227eae4242": "2026-12-06T04:47-03:00",
    "3612104fe6": "2026-12-06T04:47-03:00",
-   "71fd381eec": "2026-12-06T04:47-03:00",
    "2ff031008d": "2026-12-06T04:47-03:00",
    "4217015038": "2026-12-06T04:47-03:00",
    "602680aeec": "2026-12-06T04:47-03:00",
@@ -91,24 +96,47 @@
    "b326eb3bb3": "2026-12-06T04:47-03:00",
    "7ae9d012dc": "2026-12-06T04:47-03:00",
    "5b4992535d": "2026-12-06T04:47-03:00",
-   "6fce3258fb": "2026-12-06T04:47-03:00"
+   "6fce3258fb": "2026-12-06T04:47-03:00",
+   "7ff42f8316": "2026-12-06T14:26-03:00",
+   "da82d80bbd": "2026-12-06T14:26-03:00",
+   "8bbc81ff3a": "2026-12-06T14:26-03:00",
+   "b699652a4e": "2026-12-06T14:26-03:00",
+   "c7273830be": "2026-12-06T14:26-03:00",
+   "994142c4e1": "2026-12-06T14:26-03:00",
+   "227f633e12": "2026-12-06T14:26-03:00",
+   "d26f34fd95": "2026-12-06T14:26-03:00",
+   "24a6ed98c6": "2026-12-06T14:26-03:00",
+   "b5dc1da729": "2026-12-06T14:26-03:00",
+   "979c210cfc": "2026-12-06T14:26-03:00",
+   "fbc9733cb9": "2026-12-06T14:26-03:00",
+   "1dc59b07bb": "2026-12-06T14:26-03:00",
+   "1a5669db8d": "2026-12-06T14:26-03:00",
+   "3158c76f30": "2026-12-06T14:26-03:00",
+   "d168fcdafa": "2026-12-06T14:26-03:00",
+   "e50d6491af": "2026-12-06T14:26-03:00",
+   "5ed7920d04": "2026-12-06T14:26-03:00",
+   "0a6d7791bc": "2026-12-06T14:26-03:00",
+   "962d2a105e": "2026-12-06T14:26-03:00",
+   "2d748a9f93": "2026-12-06T14:26-03:00",
+   "36bf86d724": "2026-12-06T14:26-03:00",
+   "8dbf6c3ad6": "2026-12-06T14:26-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 35,
+  "llamadas_ia": 24,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-06T04:29-03:00",
+  "ultima_completa": "2026-12-06T14:07-03:00",
   "modo": "completa",
-  "paginas_revisadas": 31,
+  "paginas_revisadas": 22,
   "busquedas": 107,
-  "fuentes_fijas": 12,
-  "errores": 18,
-  "noticias_desde": "2026-12-05",
-  "noticias_viejas_descartadas": 422,
-  "redes_vistas": 1,
-  "generos_ia": 4,
-  "imagenes_encontradas": 13
+  "fuentes_fijas": 9,
+  "errores": 13,
+  "noticias_desde": "2026-12-06",
+  "noticias_viejas_descartadas": 411,
+  "redes_vistas": 3,
+  "generos_ia": 1,
+  "imagenes_encontradas": 12
  },
- "total": 816,
+ "total": 838,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -3520,9 +3548,13 @@
     {
      "nombre": "Salir Santiago",
      "url": "https://salirsantiago.com/panoramas/impro/hoy?lang=pt"
+    },
+    {
+     "nombre": "panoramas.app",
+     "url": "https://www.panoramas.app/comedia"
     }
    ],
-   "desde_imagen": false,
+   "desde_imagen": true,
    "confianza": "alta",
    "origen": "ia",
    "id": "dbb05270e5",
@@ -6577,6 +6609,10 @@
     {
      "nombre": "ADN Radio",
      "url": "https://www.adnradio.cl/2026/11/23/mega-feria-friki-llega-a-cerrillos-con-300-stands-lucha-libre-videojuegos-y-espectaculos-de-anime-cuando-y-donde-sera/"
+    },
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/fiestas/hoy"
     }
    ],
    "desde_imagen": false,
@@ -6584,7 +6620,7 @@
    "origen": "ia",
    "id": "82023bb6a6",
    "agregado": "2026-11-23",
-   "actualizado": "2026-11-23"
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "En el Ojo «Podcast en Vivo»",
@@ -6838,6 +6874,36 @@
    "agregado": "2026-11-30",
    "actualizado": "2026-11-30",
    "genero": "metal"
+  },
+  {
+   "titulo": "17:45 - Ukiyo-e Edo-Life",
+   "categoria": "yokai",
+   "fecha_inicio": "2026-12-06",
+   "fecha_fin": null,
+   "hora": "17:45",
+   "horario": null,
+   "lugar": "NHK World Premium",
+   "direccion": "NHK World Premium",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": null,
+   "imagen": null,
+   "fotos": null,
+   "url": "https://mi.tv/cl/programas/ukiyo-e-edo-life",
+   "fuentes": [
+    {
+     "nombre": "mi.tv",
+     "url": "https://mi.tv/cl/programas/ukiyo-e-edo-life"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "994142c4e1",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Beatlemania en Concierto",
@@ -7220,6 +7286,37 @@
    "genero": "trap"
   },
   {
+   "titulo": "Santiago - Antonio Cartagena en concierto 06 de diciembre Santiago",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-06",
+   "fecha_fin": "2026-12-07",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Club M Santiago",
+   "direccion": "Av. Manuel Antonio Matta 533, Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "DEL DESPECHO JONATAN DURÁN El reconocido salsero peruano recorrerá cuatro ciudades del país con una gira que promete noches de romanticismo, sabor y grandes éxi",
+   "imagen": "https://cdn.keai.cl/events/22427-18088ce0b1749036ab70a7689a35dcaf.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/santiago-antonio-cartagena-en-concierto-06-de-diciembre-santiago-22427",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/santiago-antonio-cartagena-en-concierto-06-de-diciembre-santiago-22427"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c7273830be",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "genero": "cumbia"
+  },
+  {
    "titulo": "Malas Madres",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-06",
@@ -7448,6 +7545,37 @@
    "genero": "rock"
   },
   {
+   "titulo": "Luum",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-07",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Bosque Luz",
+   "direccion": null,
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Evento de música electrónica en Bosque Luz.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/fiestaslike/DgVBWriFqDR_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "1dc59b07bb",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "genero": "electronica"
+  },
+  {
    "titulo": "Nacho Navarrete – NOTWORKING",
    "categoria": "standup",
    "fecha_inicio": "2026-12-07",
@@ -7476,6 +7604,67 @@
    "id": "253b9f1c3d",
    "agregado": "2026-12-04",
    "actualizado": "2026-12-04"
+  },
+  {
+   "titulo": "Fiesta Mi Primer Reggaeton Edición Flúor",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-07",
+   "fecha_fin": "2026-12-08",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Buenos Aires 693, 2470416 Villa Alemana, Valparaíso, Chile",
+   "direccion": "Buenos Aires 693, 2470416 Villa Alemana, Valparaíso, Chile",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Estamos de vuelta Villa Alemana Este lunes 7 (martes feriado) de Diciembre vivimos la última fiesta Reggaeton OLD SCHOOL del año con una edición \"FLUOR\" Prepára",
+   "imagen": "https://cdn.keai.cl/events/22429-c2621d80093e9841a65f50106472e3dd.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/fiesta-mi-primer-reggaeton-edicion-fluor-22429",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/fiesta-mi-primer-reggaeton-edicion-fluor-22429"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b699652a4e",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "genero": "reggaeton"
+  },
+  {
+   "titulo": "Gustavo becerra",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-07",
+   "fecha_fin": "2026-12-08",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Av. Adolfo Eastman Cox 852, 2240000 Los Maitenes, Limache, Valparaíso, Chile",
+   "direccion": "Av. Adolfo Eastman Cox 852, 2240000 Los Maitenes, Limache, Valparaíso, Chile",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Nuestra apertura 20hrs stand up comedy + microfono abierto eastman 852 limache! gran invitado, El Guatón de la fruta.",
+   "imagen": "https://cdn.keai.cl/events/22430-819eaf4b3772e4d44e81620a806f045c.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/gustavo-becerra-22430",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/gustavo-becerra-22430"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "962d2a105e",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Homenaje a Cerati - 30 años del ultimo concierto de soda stereo",
@@ -7984,6 +8173,36 @@
    "genero": "metal"
   },
   {
+   "titulo": "Open Mike Stand Up con Lucas Espinoza",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-08",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "El Honesto Mike",
+   "direccion": "Av. Vitacura 4607",
+   "comuna": "Vitacura",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Show de stand-up comedy con Lucas Espinoza en El Honesto Mike.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://honestomike.evently.cl/",
+   "fuentes": [
+    {
+     "nombre": "panoramas.app",
+     "url": "https://www.panoramas.app/comedia"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "8dbf6c3ad6",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06"
+  },
+  {
    "titulo": "Slaughter to Prevail",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-08",
@@ -8049,6 +8268,37 @@
    "id": "0b14ceb434",
    "agregado": "2026-12-06",
    "actualizado": "2026-12-06"
+  },
+  {
+   "titulo": "Privilege Rio Electronic Music After Party",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-08",
+   "fecha_fin": null,
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Club Sie7e, Hotel W Santiago",
+   "direccion": null,
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "After party de música electrónica en Club Sie7e, Hotel W Santiago.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/djcrisocana/DgXcpbahcz9_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "d168fcdafa",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "genero": "electronica"
   },
   {
    "titulo": "Paloma Elgueta - Ponte Tu",
@@ -8845,8 +9095,38 @@
    "origen": "ia",
    "id": "40f8528656",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-04",
+   "actualizado": "2026-12-06",
    "horario": "11:00 a 20:00 hrs"
+  },
+  {
+   "titulo": "13:10 - Ukiyo-e Edo-Life",
+   "categoria": "yokai",
+   "fecha_inicio": "2026-12-10",
+   "fecha_fin": null,
+   "hora": "13:10",
+   "horario": null,
+   "lugar": "NHK World Premium",
+   "direccion": "NHK World Premium",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": null,
+   "imagen": null,
+   "fotos": null,
+   "url": "https://mi.tv/cl/programas/ukiyo-e-edo-life",
+   "fuentes": [
+    {
+     "nombre": "mi.tv",
+     "url": "https://mi.tv/cl/programas/ukiyo-e-edo-life"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "227f633e12",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Slayer — Santiago [Chile]",
@@ -8969,6 +9249,10 @@
     {
      "nombre": "PowerOfMetal.cl",
      "url": "https://powerofmetal.cl/live-review-babymetal-en-chile-2026/"
+    },
+    {
+     "nombre": "PowerOfMetal.cl",
+     "url": "https://powerofmetal.cl/austral-gana-wacken-metal-battle-sudamerica-oeste-y-se-va-a-wacken-open-air-2027/"
     }
    ],
    "desde_imagen": true,
@@ -9735,6 +10019,37 @@
    "actualizado": "2026-12-04"
   },
   {
+   "titulo": "Chili Taste: Fleur Shore & Friends",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-10",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Sala Omnium",
+   "direccion": null,
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Sesión de música electrónica con Fleur Shore & Friends en Sala Omnium.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/itsaboutmusiccl/DfYEhVJs58J_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "e50d6491af",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "genero": "electronica"
+  },
+  {
    "titulo": "FestiGame 26",
    "categoria": "anime",
    "fecha_inicio": "2026-12-10",
@@ -9881,6 +10196,37 @@
    "id": "700861991b",
    "agregado": "2026-11-16",
    "actualizado": "2026-11-24"
+  },
+  {
+   "titulo": "Orquesta Sinfónica Estudiantil Metropolitana en Teatro Municipal de Viña del Mar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-10",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Municipal de Viña del Mar",
+   "direccion": "Frente a Plaza Vergara",
+   "comuna": "Viña del Mar",
+   "ciudad": "Viña del Mar",
+   "region": "Valparaíso",
+   "precio": null,
+   "descripcion": "La OSEM cierra la Décima Temporada de Conciertos de Orquestas Juveniles UV con obras de Soro, Leng, Canales y Musorgsky.",
+   "imagen": "https://laregionhoy.cl/wp-content/uploads/2026/12/IMG_2567.jpeg",
+   "fotos": null,
+   "url": "https://orquestas.uv.cl/",
+   "fuentes": [
+    {
+     "nombre": "La Región Hoy",
+     "url": "https://laregionhoy.cl/2026/12/06/orquesta-sinfonica-estudiantil-metropolitana-cierra-decima-temporada-de-conciertos-de-orquestas-juveniles-uv/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "b5dc1da729",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "genero": "clasica"
   },
   {
    "titulo": "Visitas guiadas CEAC / Gran Sala Sinfónica Nacional",
@@ -10044,6 +10390,36 @@
    "id": "db8f5880f3",
    "agregado": "2026-12-02",
    "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "15:55 - Ukiyo-e Edo-Life",
+   "categoria": "yokai",
+   "fecha_inicio": "2026-12-11",
+   "fecha_fin": null,
+   "hora": "15:55",
+   "horario": null,
+   "lugar": "NHK World",
+   "direccion": "NHK World",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": null,
+   "imagen": null,
+   "fotos": null,
+   "url": "https://mi.tv/cl/programas/ukiyo-e-edo-life",
+   "fuentes": [
+    {
+     "nombre": "mi.tv",
+     "url": "https://mi.tv/cl/programas/ukiyo-e-edo-life"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "d26f34fd95",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Retroceso: La revolución de los cobardes",
@@ -12430,6 +12806,37 @@
    "actualizado": "2026-12-05"
   },
   {
+   "titulo": "200 - Reggaetón Classics - Hotel W - Sábado 12",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-12",
+   "fecha_fin": "2026-12-13",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Club Siete",
+   "direccion": "Isidora Goyenechea 3000, piso 4, 7550653 Las Condes, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre 200 - REGGAETÓN CLASSICS - HOTEL W - SÁBADO 12 en Keai. Evento en Las Condes el 12/12/2026.",
+   "imagen": "https://cdn.keai.cl/events/22448-b0c8aa9eac6085fd2caba96442a5d54d.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/200-reggaeton-classics-hotel-w-sabado-12-22448",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/200-reggaeton-classics-hotel-w-sabado-12-22448"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "da82d80bbd",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "genero": "reggaeton"
+  },
+  {
    "titulo": "La Brígida Orquesta en Puerto Montt",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-12",
@@ -12521,6 +12928,36 @@
    "agregado": "2026-11-19",
    "actualizado": "2026-11-19",
    "genero": "metal"
+  },
+  {
+   "titulo": "23:50 - Ukiyo-e Edo-Life",
+   "categoria": "yokai",
+   "fecha_inicio": "2026-12-12",
+   "fecha_fin": null,
+   "hora": "23:50",
+   "horario": null,
+   "lugar": "NHK World Premium",
+   "direccion": "NHK World Premium",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": null,
+   "imagen": null,
+   "fotos": null,
+   "url": "https://mi.tv/cl/programas/ukiyo-e-edo-life",
+   "fuentes": [
+    {
+     "nombre": "mi.tv",
+     "url": "https://mi.tv/cl/programas/ukiyo-e-edo-life"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "24a6ed98c6",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Adrian Soul + Souls Session - Dulzura",
@@ -13724,6 +14161,14 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/concierto-1-cuentos-y-carnaval-poemas-sinfonicos-dg2c1/"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/concierto-2-cuentos-y-carnaval-poemas-sinfonicos-22471"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/concierto-1-cuentos-y-carnaval-poemas-sinfonicos-22465"
     }
    ],
    "desde_imagen": false,
@@ -13731,7 +14176,7 @@
    "origen": "datos-estructurados",
    "id": "ab1f0c95c3",
    "agregado": "2026-11-16",
-   "actualizado": "2026-11-16",
+   "actualizado": "2026-12-06",
    "genero": "clasica"
   },
   {
@@ -13827,6 +14272,36 @@
    "id": "523a7effb2",
    "agregado": "2026-11-28",
    "actualizado": "2026-11-29"
+  },
+  {
+   "titulo": "Show StandUp",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-15",
+   "fecha_fin": "2026-12-16",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Casa Irarrázaval",
+   "direccion": "Irarrázaval 3344 Ñuñoa, 7750000 Santiago, Región Metropolitana, Chile",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre Show StandUp en Keai. Evento en Ñuñoa el 15/12/2026.",
+   "imagen": "https://cdn.keai.cl/events/22470-a006efce0541ea2668c596635cd9331e.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/show-standup-22470",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-standup-22470"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "0a6d7791bc",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Alpharadio",
@@ -14107,6 +14582,36 @@
    "id": "a4991dcce1",
    "agregado": "2026-11-19",
    "actualizado": "2026-11-27"
+  },
+  {
+   "titulo": "Stand Up Comedy en La Grifería 16/12",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-16",
+   "fecha_fin": "2026-12-17",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Bar La Grifería",
+   "direccion": "Loreley 87, 7850539 La Reina, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre Stand Up Comedy en La Grifería 16/12 en Keai. Evento en Santiago el 16/12/2026.",
+   "imagen": "https://cdn.keai.cl/events/22473-4d497eeb88ddc83641442dea1366ac3c.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/stand-up-comedy-en-la-griferia-1612-22473",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/stand-up-comedy-en-la-griferia-1612-22473"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "5ed7920d04",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Última del Año: Sangre y Polillas en Radio Escena",
@@ -15366,7 +15871,7 @@
    "region": "Región Metropolitana",
    "precio": "Desde $12.000",
    "descripcion": "Show de humor con Álvaro Salas en Puente Alto.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/comediafest.cl/Df2UNS8x4e4_0.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/show-de-humor",
    "fuentes": [
@@ -15753,7 +16258,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Show de comedia y actualidad con Camila Mesante y más.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/laruffinelli/DgTMU1jJfMH_0.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/show-de-humor",
    "fuentes": [
@@ -15768,6 +16273,37 @@
    "id": "7ae9d012dc",
    "agregado": "2026-12-06",
    "actualizado": "2026-12-06"
+  },
+  {
+   "titulo": "Festival ALRAZ",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "16:00",
+   "horario": null,
+   "lugar": "Bosque Luz",
+   "direccion": null,
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Festival de música electrónica en Bosque Luz, Las Condes.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/alrazcl/Dfr5ynQFW_l_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "979c210cfc",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "genero": "electronica"
   },
   {
    "titulo": "Studio Ghibli V2 en Bar 44",
@@ -16186,6 +16722,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/show-de-stand-up-la-noche-mas-buena-sabado-19-diciembre-2215-hrs-22291"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-comedy-viernes-18-diciembre-2030hrs-22489"
     }
    ],
    "desde_imagen": false,
@@ -16193,7 +16733,38 @@
    "origen": "datos-estructurados",
    "id": "1e7eb3a032",
    "agregado": "2026-11-20",
-   "actualizado": "2026-12-03"
+   "actualizado": "2026-12-06"
+  },
+  {
+   "titulo": "🔥 Reggaeton Old School Party & Language Exchange 🔥",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": "2026-12-20",
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Jacaranda Restaurant",
+   "direccion": "Almte. Montt 465, 8320105 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "🔥 REGGAETON OLD SCHOOL PARTY & LANGUAGE EXCHANGE 🔥Prepárate para bailar como en los 2000s... ¡pero practicando idiomas! 🎶Daddy Yankee, Don Omar, Ivy Quee",
+   "imagen": "https://cdn.keai.cl/events/22497-e0ae2504436b3d2233b8d243bb6adfe0.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/reggaeton-old-school-party-language-exchange-22497",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/reggaeton-old-school-party-language-exchange-22497"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "7ff42f8316",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "genero": "reggaeton"
   },
   {
    "titulo": "Astro",
@@ -17302,6 +17873,37 @@
    "actualizado": "2026-11-28"
   },
   {
+   "titulo": "Luum",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-23",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Bosque Luz",
+   "direccion": null,
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Evento de música electrónica en Bosque Luz.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/fiestaslike/DgVBWriFqDR_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "3158c76f30",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "genero": "electronica"
+  },
+  {
    "titulo": "Diciembre - Medieval Party - Factoría Franklin",
    "categoria": "medieval",
    "fecha_inicio": "2026-12-25",
@@ -17663,7 +18265,7 @@
    "region": "Región Metropolitana",
    "precio": "Gratis",
    "descripcion": "Encuentro y show de comedia en Ñuñoa.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/gatitonegro.cl/Df_XH8YM0UF_0.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/show-de-humor",
    "fuentes": [
@@ -17693,7 +18295,7 @@
    "region": null,
    "precio": null,
    "descripcion": "Sesión de música en vivo estilo jam session en Club Subterráneo.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/fcc95671bb3184603e537875fb8dd46fc2564476.png?1796303514",
    "fotos": null,
    "url": "https://ticketplus.cl/events/jam-sessions-sabado-26-diciembre-club-subterraneo",
    "fuentes": [
@@ -18080,36 +18682,6 @@
    "genero": "folclor"
   },
   {
-   "titulo": "TEATRO CACHAFAZ Ciclo de teatro-Podcast en vivo-La terapia QL del panda-Lunes 28 de Diciembre 19:30 hrs 28 DIC Desde: CLP 3.300 CLP",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-28",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": null,
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": null,
-   "imagen": null,
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-19-30-hrs",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-19-30-hrs"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "media",
-   "origen": "ticketera",
-   "id": "71fd381eec",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06"
-  },
-  {
    "titulo": "Luis Slimming en Comadre Lola",
    "categoria": "standup",
    "fecha_inicio": "2026-12-29",
@@ -18223,7 +18795,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Podcast de comedia en vivo en Comedy Restobar.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/comedy_restobar/DfnoFhzS6CH_0.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/show-de-humor",
    "fuentes": [
@@ -18269,6 +18841,37 @@
    "agregado": "2026-12-03",
    "actualizado": "2026-12-03",
    "genero": "rock"
+  },
+  {
+   "titulo": "Luum",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-30",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Bosque Luz",
+   "direccion": null,
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Evento de música electrónica en Bosque Luz.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/fiestaslike/DgVBWriFqDR_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "1a5669db8d",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "genero": "electronica"
   },
   {
    "titulo": "Manuel Garcia: CONCIERTO FIN DE ANO - la Gran Sala Sinfonica Nacional",
@@ -18417,6 +19020,37 @@
    "agregado": "2026-11-27",
    "actualizado": "2026-12-05",
    "genero": "trap"
+  },
+  {
+   "titulo": "The Project Año Nuevo 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-31",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Centro Parque",
+   "direccion": null,
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Fiesta de música electrónica para recibir el Año Nuevo 2027 en Centro Parque.",
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/theprojectcl/DfTCNX2xxik_0.jpg",
+   "fotos": null,
+   "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes",
+   "fuentes": [
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "fbc9733cb9",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06",
+   "genero": "electronica"
   },
   {
    "titulo": "Classic Open Air Park",
@@ -18596,6 +19230,10 @@
     {
      "nombre": "Chile es TUYO",
      "url": "https://chileestuyo.cl/eventos/teatro-a-mil-2027/"
+    },
+    {
+     "nombre": "Magia Digital - Noticias de autos, mundo, viajes, tecnología y más ",
+     "url": "https://magiadigital.cl/teatro-a-mil-2027-programacion-fechas-obras-y-entradas/"
     }
    ],
    "desde_imagen": false,
@@ -18603,7 +19241,7 @@
    "origen": "ia",
    "id": "812cec76d6",
    "agregado": "2026-11-12",
-   "actualizado": "2026-11-28"
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "La Floripondio + Hesse Kassel",
@@ -18969,6 +19607,36 @@
    "id": "dbe5a8c3a1",
    "agregado": "2026-11-19",
    "actualizado": "2026-12-01"
+  },
+  {
+   "titulo": "Casting Lear - Teatro a Mil",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-07",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Municipal de Viña del Mar",
+   "direccion": null,
+   "comuna": "Viña del Mar",
+   "ciudad": "Viña del Mar",
+   "region": "Región de Valparaíso",
+   "precio": null,
+   "descripcion": "Obra internacional parte de la programación del Festival Teatro a Mil 2027.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://ticketplus.cl",
+   "fuentes": [
+    {
+     "nombre": "Magia Digital - Noticias de autos, mundo, viajes, tecnología y más ",
+     "url": "https://magiadigital.cl/teatro-a-mil-2027-programacion-fechas-obras-y-entradas/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "2d748a9f93",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Chungo",
@@ -19959,14 +20627,14 @@
    "fecha_fin": "2027-01-21",
    "hora": null,
    "horario": "Funciones: 14 y 21 de enero",
-   "lugar": null,
-   "direccion": null,
+   "lugar": "Avenida Italia, Ñuñoa",
+   "direccion": "Avenida Italia, Ñuñoa",
    "comuna": null,
    "ciudad": null,
    "region": null,
    "precio": null,
-   "descripcion": null,
-   "imagen": null,
+   "descripcion": "Show en la Sala Buenos Aires🗓 Lunes 28 de Enero📍Teatro El Cachafaz, Sala Buenos Aires🕔19:30 hrsAquí podrás encontrar el podcast \"La Terapia QL del Panda\", un",
+   "imagen": "https://cdn.keai.cl/events/22490-3034913de74c42ea748651f4aa0adbbc.png",
    "fotos": null,
    "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-14-de-enero-19-30-hrs-2027-01-07-19-30-00-0300",
    "fuentes": [
@@ -19977,6 +20645,22 @@
     {
      "nombre": "Ticketplus",
      "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-21-de-enero-19-30-hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-19-30-hrs"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-1930-hrs-22490"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-14-de-enero-1930-hrs-22491"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-21-de-enero-1930-hrs-22492"
     }
    ],
    "desde_imagen": false,
@@ -20978,6 +21662,36 @@
    "genero": "rock"
   },
   {
+   "titulo": "The Juliet Letters - Teatro a Mil",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-20",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Municipal de Viña del Mar",
+   "direccion": null,
+   "comuna": "Viña del Mar",
+   "ciudad": "Viña del Mar",
+   "region": "Región de Valparaíso",
+   "precio": null,
+   "descripcion": "Presentación en el marco del Festival Internacional Teatro a Mil 2027.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://ticketplus.cl",
+   "fuentes": [
+    {
+     "nombre": "Magia Digital - Noticias de autos, mundo, viajes, tecnología y más ",
+     "url": "https://magiadigital.cl/teatro-a-mil-2027-programacion-fechas-obras-y-entradas/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "36bf86d724",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06"
+  },
+  {
    "titulo": "Cabeza de elefante",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-20",
@@ -21067,6 +21781,36 @@
    "id": "a0d8eb6e20",
    "agregado": "2026-11-22",
    "actualizado": "2026-12-01"
+  },
+  {
+   "titulo": "Colección Ca.Sa Compañía",
+   "categoria": "museos",
+   "fecha_inicio": "2027-01-21",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Compañía de Jesus 2830, 8350470 Santiago, Región Metropolitana, Chile",
+   "direccion": "Compañía de Jesus 2830, 8350470 Santiago, Región Metropolitana, Chile",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Ca.Sa es una de las colecciones de arte contemporáneo más importantes de Chile, con 1.590 obras en su colección. Con foco en arte chileno y latinoamericano, en",
+   "imagen": "https://cdn.keai.cl/events/22431-0bdf6cf5cdfdae7769943e5153aa3d32.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/coleccion-casa-compania-22431",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/coleccion-casa-compania-22431"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "8bbc81ff3a",
+   "agregado": "2026-12-06",
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Parque Nacional - Festival Teatro a Mil 2027",
@@ -21696,6 +22440,40 @@
    "actualizado": "2026-11-06"
   },
   {
+   "titulo": "El Invencible Verano de Liliana",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Municipal de Viña del Mar",
+   "direccion": null,
+   "comuna": "Viña del Mar",
+   "ciudad": "Viña del Mar",
+   "region": "Región de Valparaíso",
+   "precio": "Desde $10.383",
+   "descripcion": "Adaptación teatral basada en la obra literaria de Cristina Rivera Garza.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/a27814301f82af4d9cd3ed7d342b424762a3f11a.png?1793990442",
+   "fotos": null,
+   "url": "https://teatro-a-mil.ticketplus.cl/events/el-invencible-verano-de-liliana-tm-vina-del-mar-2027",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://teatro-a-mil.ticketplus.cl/events/el-invencible-verano-de-liliana-tm-vina-del-mar-2027"
+    },
+    {
+     "nombre": "Magia Digital - Noticias de autos, mundo, viajes, tecnología y más ",
+     "url": "https://magiadigital.cl/teatro-a-mil-2027-programacion-fechas-obras-y-entradas/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "ce177fad01",
+   "agregado": "2026-11-15",
+   "actualizado": "2026-12-06"
+  },
+  {
    "titulo": "The Legend - el Concierto-temuco",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-23",
@@ -21787,36 +22565,6 @@
    "agregado": "2026-11-15",
    "actualizado": "2026-11-15",
    "genero": "clasica"
-  },
-  {
-   "titulo": "El Invencible Verano de Liliana",
-   "categoria": "teatro",
-   "fecha_inicio": "2027-01-23",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro Municipal de Viña del Mar",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $10.383",
-   "descripcion": "Adaptación teatral basada en la obra literaria de Cristina Rivera Garza.",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/a27814301f82af4d9cd3ed7d342b424762a3f11a.png?1793990442",
-   "fotos": null,
-   "url": "https://teatro-a-mil.ticketplus.cl/events/el-invencible-verano-de-liliana-tm-vina-del-mar-2027",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://teatro-a-mil.ticketplus.cl/events/el-invencible-verano-de-liliana-tm-vina-del-mar-2027"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "ce177fad01",
-   "agregado": "2026-11-15",
-   "actualizado": "2026-11-15"
   },
   {
    "titulo": "Exhumar",
