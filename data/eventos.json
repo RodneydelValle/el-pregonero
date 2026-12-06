@@ -1,17 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-06T14:26-03:00",
+ "actualizado": "2026-12-06T20:34-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-06T14:26-03:00",
+  "fecha": "2026-12-06T20:34-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 55,
-  "nuevos_esta_vez": 23,
+  "eventos_nuevos": 51,
+  "nuevos_esta_vez": 0,
   "nuevos_ids": [
-   "a6ee469641",
-   "8dec136aa1",
-   "ce2effd9ba",
-   "f09cab80c0",
    "7a9614a623",
    "e063c8815d",
    "aeff4eaca4",
@@ -65,10 +61,6 @@
    "8dbf6c3ad6"
   ],
   "nuevos_desde": {
-   "a6ee469641": "2026-12-05T15:19-03:00",
-   "8dec136aa1": "2026-12-05T15:19-03:00",
-   "ce2effd9ba": "2026-12-05T15:19-03:00",
-   "f09cab80c0": "2026-12-05T15:19-03:00",
    "7a9614a623": "2026-12-05T21:19-03:00",
    "e063c8815d": "2026-12-05T21:19-03:00",
    "aeff4eaca4": "2026-12-06T04:47-03:00",
@@ -122,19 +114,19 @@
    "8dbf6c3ad6": "2026-12-06T14:26-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 24,
+  "llamadas_ia": 17,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-06T14:07-03:00",
+  "ultima_completa": "2026-12-06T20:21-03:00",
   "modo": "completa",
-  "paginas_revisadas": 22,
+  "paginas_revisadas": 16,
   "busquedas": 107,
   "fuentes_fijas": 9,
-  "errores": 13,
+  "errores": 11,
   "noticias_desde": "2026-12-06",
-  "noticias_viejas_descartadas": 411,
-  "redes_vistas": 3,
-  "generos_ia": 1,
-  "imagenes_encontradas": 12
+  "noticias_viejas_descartadas": 424,
+  "redes_vistas": 2,
+  "generos_ia": 0,
+  "imagenes_encontradas": 6
  },
  "total": 838,
  "eventos": [
@@ -5588,6 +5580,10 @@
     {
      "nombre": "Home - Radio Agricultura",
      "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/parque-ines-de-suarez-tendra-feria-gratuita-de-ilustracion-comics-y-arte-independiente-este-fin-de-semana_20261203/"
+    },
+    {
+     "nombre": "Salir Santiago",
+     "url": "https://salirsantiago.com/panoramas/feria-de-diseno/gratis"
     }
    ],
    "desde_imagen": true,
@@ -5595,7 +5591,7 @@
    "origen": "ia",
    "id": "8149205e6b",
    "agregado": "2026-11-24",
-   "actualizado": "2026-12-04"
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Feria Pulsar 2026",
@@ -7738,6 +7734,10 @@
     {
      "nombre": "En Cancha",
      "url": "https://www.encancha.cl/enlahora/panoramas/2026/11/19/panoramas-para-diciembre-2026-los-10-conciertos-que-se-tomaran-santiago-antes-de-fin-de-ano-326387.html"
+    },
+    {
+     "nombre": "En Cancha",
+     "url": "https://www.encancha.cl/enlahora/movilidad/2026/12/6/hasta-que-hora-funcionara-el-metro-para-el-concierto-de-kidd-voodoo-328023.html"
     }
    ],
    "desde_imagen": false,
@@ -7745,7 +7745,7 @@
    "origen": "ia",
    "id": "ec7fdf3538",
    "agregado": "2026-11-14",
-   "actualizado": "2026-12-02",
+   "actualizado": "2026-12-06",
    "genero": "trap"
   },
   {
@@ -17931,7 +17931,7 @@
    "origen": "datos-estructurados",
    "id": "5c379b5803",
    "agregado": "2026-11-20",
-   "actualizado": "2026-11-28"
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Medieval Party - Versión Navidad",
@@ -19486,7 +19486,7 @@
    "region": "Región Metropolitana",
    "precio": "Desde $15.000",
    "descripcion": "Obra del director alemán Thomas Ostermeier en Teatro a Mil 2027, adaptación sobre la violencia, el racismo y la homofobia.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/14f85c9ddd72b262e741739b3e3d3a83746ea3ca.jpg?1788541611",
    "fotos": null,
    "url": "https://teatroamil.cl",
    "fuentes": [
@@ -19520,7 +19520,7 @@
    "region": null,
    "precio": "Desde: CLP 8.476 CLP",
    "descripcion": "Obra de teatro en el GAM.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/7456973633ac5c6b541c216f7fee988167e2ef3d.png?1796317577",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/wunelfe-FITAM2027",
    "fuentes": [
@@ -19550,7 +19550,7 @@
    "region": null,
    "precio": "Desde: CLP 12.714 CLP",
    "descripcion": "Obra de teatro en Teatro ICTUS.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/dab6ca6a6f890f2671e6c7bbed7f1abefc7b49ff.png?1796419608",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/una-lucha-contra-FITAM2027",
    "fuentes": [
@@ -19580,7 +19580,7 @@
    "region": "Región Metropolitana",
    "precio": "Desde $15.000",
    "descripcion": "Obra 'Azul' de Apolo Vidal en el Festival Teatro a Mil 2027, una experiencia íntima que transforma el duelo en un ritual escénico.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/775f4970bcddec4083a2bd725bb42fee463b2657.png?1793024147",
    "fotos": null,
    "url": "https://www.m100.cl/programacion/teatro/festival-teatro-a-mil-2027/",
    "fuentes": [
@@ -19747,7 +19747,7 @@
    "region": null,
    "precio": "Desde: CLP 10.171 CLP",
    "descripcion": "Obra de teatro en Teatro UC.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/f779c4ad72ab29a97ccf4a4398f04ccbe679116a.png?1796416377",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/el-cala-FITAM2027",
    "fuentes": [
@@ -20090,7 +20090,7 @@
    "region": null,
    "precio": "Desde: CLP 12.714 CLP",
    "descripcion": "Obra de teatro en Teatro Finis Terrae.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/0c8f16b7004a36916e4a12636709adac0bdde5b0.png?1796420048",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/veredicto-FITAM2027",
    "fuentes": [
@@ -21104,14 +21104,18 @@
     {
      "nombre": "MUT",
      "url": "https://mut.cl/es/evento/museo-31/"
+    },
+    {
+     "nombre": "ticketplus.com",
+     "url": "https://ticketplus.com/cl/?locale=en"
     }
    ],
-   "desde_imagen": false,
+   "desde_imagen": true,
    "confianza": "alta",
    "origen": "ia",
    "id": "aa2b754e1d",
    "agregado": "2026-11-21",
-   "actualizado": "2026-12-03"
+   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Show de stand up-Batalla de Comediantes-Viernes 15 Enero 22:15 hrs",
