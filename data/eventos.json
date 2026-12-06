@@ -1,29 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-05T15:19-03:00",
+ "actualizado": "2026-12-05T21:19-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-05T15:19-03:00",
+  "fecha": "2026-12-05T21:19-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 54,
-  "nuevos_esta_vez": 6,
+  "eventos_nuevos": 40,
+  "nuevos_esta_vez": 2,
   "nuevos_ids": [
-   "eedbfacec7",
-   "3d1530970d",
-   "c8b6b156c3",
-   "b888f93942",
-   "8e6b86b9b7",
-   "0e951a87d5",
-   "20b3b524f5",
-   "bdecc23e8e",
-   "dc1add2455",
-   "59da00298b",
-   "9e0213ab7d",
-   "59be89fb8a",
-   "bbcafec142",
-   "f1bedd37fc",
-   "3d1241e5f6",
-   "da680867c1",
    "4225fdcbe3",
    "7165d146a4",
    "5237352348",
@@ -61,25 +45,11 @@
    "8dec136aa1",
    "ce2effd9ba",
    "f09cab80c0",
-   "92907eba17"
+   "92907eba17",
+   "7a9614a623",
+   "e063c8815d"
   ],
   "nuevos_desde": {
-   "eedbfacec7": "2026-12-04T15:31-03:00",
-   "3d1530970d": "2026-12-04T15:31-03:00",
-   "c8b6b156c3": "2026-12-04T15:31-03:00",
-   "b888f93942": "2026-12-04T15:31-03:00",
-   "8e6b86b9b7": "2026-12-04T15:31-03:00",
-   "0e951a87d5": "2026-12-04T15:31-03:00",
-   "20b3b524f5": "2026-12-04T15:31-03:00",
-   "bdecc23e8e": "2026-12-04T15:31-03:00",
-   "dc1add2455": "2026-12-04T15:31-03:00",
-   "59da00298b": "2026-12-04T15:31-03:00",
-   "9e0213ab7d": "2026-12-04T15:31-03:00",
-   "59be89fb8a": "2026-12-04T15:31-03:00",
-   "bbcafec142": "2026-12-04T15:31-03:00",
-   "f1bedd37fc": "2026-12-04T15:31-03:00",
-   "3d1241e5f6": "2026-12-04T15:31-03:00",
-   "da680867c1": "2026-12-04T15:31-03:00",
    "4225fdcbe3": "2026-12-04T22:24-03:00",
    "7165d146a4": "2026-12-04T22:24-03:00",
    "5237352348": "2026-12-04T22:24-03:00",
@@ -117,24 +87,26 @@
    "8dec136aa1": "2026-12-05T15:19-03:00",
    "ce2effd9ba": "2026-12-05T15:19-03:00",
    "f09cab80c0": "2026-12-05T15:19-03:00",
-   "92907eba17": "2026-12-05T15:19-03:00"
+   "92907eba17": "2026-12-05T15:19-03:00",
+   "7a9614a623": "2026-12-05T21:19-03:00",
+   "e063c8815d": "2026-12-05T21:19-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 42,
+  "llamadas_ia": 19,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-05T14:57-03:00",
+  "ultima_completa": "2026-12-05T21:01-03:00",
   "modo": "completa",
-  "paginas_revisadas": 40,
+  "paginas_revisadas": 18,
   "busquedas": 107,
   "fuentes_fijas": 9,
-  "errores": 15,
+  "errores": 19,
   "noticias_desde": "2026-12-05",
-  "noticias_viejas_descartadas": 425,
-  "redes_vistas": 2,
+  "noticias_viejas_descartadas": 404,
+  "redes_vistas": 0,
   "generos_ia": 0,
-  "imagenes_encontradas": 2
+  "imagenes_encontradas": 8
  },
- "total": 879,
+ "total": 881,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -7084,6 +7056,10 @@
     {
      "nombre": "raveme.cl",
      "url": "https://raveme.cl/eventos"
+    },
+    {
+     "nombre": "raveme.cl",
+     "url": "https://raveme.cl/eventos/ciudad/santiago"
     }
    ],
    "desde_imagen": true,
@@ -7091,7 +7067,7 @@
    "origen": "ia",
    "id": "59be89fb8a",
    "agregado": "2026-12-04",
-   "actualizado": "2026-12-04",
+   "actualizado": "2026-12-05",
    "genero": "electronica"
   },
   {
@@ -11856,6 +11832,10 @@
     {
      "nombre": "Diario La Hora",
      "url": "https://lahora.cl/entretencion/2026/12/03/slayer-quiere-inmortalizar-su-paso-por-chile-concierto-en-el-estadio-santa-laura-sera-grabado/"
+    },
+    {
+     "nombre": "PowerOfMetal.cl",
+     "url": "https://powerofmetal.cl/live-review-babymetal-en-chile-2026/"
     }
    ],
    "desde_imagen": true,
@@ -11863,7 +11843,7 @@
    "origen": "datos-estructurados",
    "id": "c5b1d7de21",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-04",
+   "actualizado": "2026-12-05",
    "genero": "metal"
   },
   {
@@ -14422,6 +14402,10 @@
     {
      "nombre": "Vamos",
      "url": "https://www.vamoseventos.com/santiago/conciertos"
+    },
+    {
+     "nombre": "concerts50.com",
+     "url": "https://concerts50.com/es/chile/santiago"
     }
    ],
    "desde_imagen": false,
@@ -14429,7 +14413,7 @@
    "origen": "ia",
    "id": "b937fe271e",
    "agregado": "2026-11-14",
-   "actualizado": "2026-12-04",
+   "actualizado": "2026-12-05",
    "genero": "jazz"
   },
   {
@@ -15637,7 +15621,7 @@
    "origen": "ia",
    "id": "464635ae28",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-02",
+   "actualizado": "2026-12-05",
    "genero": "rock"
   },
   {
@@ -16485,7 +16469,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Concierto de canto y música clásica con Pilar Garrido y la Universidad Mayor.",
-   "imagen": null,
+   "imagen": "https://tmlascondes.cl/wp-content/uploads/2026/12/WEB_UMAYOR_DIC_MEDIANO.jpg",
    "fotos": null,
    "url": "https://tmlascondes.cl/",
    "fuentes": [
@@ -16516,7 +16500,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Espectáculo de concierto y magia navideña en el Teatro Municipal de Las Condes.",
-   "imagen": null,
+   "imagen": "https://tmlascondes.cl/wp-content/uploads/2026/12/WEB_DOBLE_navidad.jpg",
    "fotos": null,
    "url": "https://tmlascondes.cl/",
    "fuentes": [
@@ -17022,7 +17006,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Lanzamiento del libro Los Desqueridos de Paula Gaensly.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/ethan_sword/DgNZLFQhFH4_0.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/cultura/santiago-centro",
    "fuentes": [
@@ -17467,7 +17451,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Nueva fecha de visitas guiadas por el Centro de Extensión Artística y Cultural Universidad de Chile.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/0269b9c8205fde9bfae2bd2be748b07963c7b616.png?1796409586",
    "fotos": null,
    "url": "https://ticketplus.cl/companies/gran-sala-sinfonica-nacional",
    "fuentes": [
@@ -18336,7 +18320,7 @@
    "region": "Región Metropolitana",
    "precio": "Gratis",
    "descripcion": "Visita guiada patrimonial en Casa Mecenas.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/fundacionmecenas/DgQ26d2GCLU_0.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/cultura/santiago-centro",
    "fuentes": [
@@ -18813,7 +18797,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Concierto de Santaferia en Centro de Eventos Blondie.",
-   "imagen": null,
+   "imagen": "https://photos.bandsintown.com/large/24242154.jpeg",
    "fotos": null,
    "url": "https://goallconcerts.com/es/conciertos/cl/santiago",
    "fuentes": [
@@ -19063,7 +19047,7 @@
    "region": null,
    "precio": "Desde $8.800",
    "descripcion": "Función de improvisación teatral con historias creadas en el momento.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/7874a8404501d1a6263d6f3f5dca9191f569f8f4.jpeg?1796335930",
    "fotos": null,
    "url": "https://ticketplus.cl/events/show-impro-una-serie-de-historias-improvisadas-sabado-19-diciembre-20-hrs",
    "fuentes": [
@@ -19510,7 +19494,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Encuentro social para jugar juegos de mesa en Santiago Centro.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/fotos_web/extranjeros/9eec3b7e26fbe5ec.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/santiago-centro?lang=en",
    "fuentes": [
@@ -22320,6 +22304,40 @@
    "genero": "rock"
   },
   {
+   "titulo": "TEATRO CACHAFAZ Ciclo de teatro-Podcast en vivo-La terapia QL del panda-Jueves 14 de Enero 19:30 hrs 14 ENE Desde: CLP 22.000 CLP",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": "2027-01-21",
+   "hora": null,
+   "horario": "Funciones: 14 y 21 de enero",
+   "lugar": null,
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": null,
+   "imagen": null,
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-14-de-enero-19-30-hrs-2027-01-07-19-30-00-0300",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-14-de-enero-19-30-hrs-2027-01-07-19-30-00-0300"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-jueves-21-de-enero-19-30-hrs"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "media",
+   "origen": "ticketera",
+   "id": "e063c8815d",
+   "agregado": "2026-12-05",
+   "actualizado": "2026-12-05"
+  },
+  {
    "titulo": "Un carnaval de fracasos",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-14",
@@ -22802,6 +22820,10 @@
     {
      "nombre": "FestScanner",
      "url": "https://festscanner.com/es/santiago-chile"
+    },
+    {
+     "nombre": "concerts50.com",
+     "url": "https://concerts50.com/es/chile/santiago"
     }
    ],
    "desde_imagen": false,
@@ -22809,7 +22831,7 @@
    "origen": "ia",
    "id": "2e89ea4c31",
    "agregado": "2026-11-14",
-   "actualizado": "2026-12-04",
+   "actualizado": "2026-12-05",
    "genero": "jazz"
   },
   {
@@ -23831,6 +23853,49 @@
    "genero": "bandas_sonoras"
   },
   {
+   "titulo": "The Jazz Room: Un viaje al corazón de Cuba",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": "2027-04-24",
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Club Subterráneo",
+   "direccion": "Orrego Luco 46",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $24.000",
+   "descripcion": "Concierto de jazz en vivo con un viaje al corazón de música cubana en Club Subterráneo.",
+   "imagen": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/751dea8c-73d5-11f1-9eaa-2e1265ac1a59.jpg",
+   "fotos": null,
+   "url": "https://feverup.com/es/santiago/the-jazz-room",
+   "fuentes": [
+    {
+     "nombre": "Fever",
+     "url": "https://feverup.com/es/santiago/the-jazz-room"
+    },
+    {
+     "nombre": "Fever",
+     "url": "https://feverup.com/es/santiago/teatro"
+    },
+    {
+     "nombre": "Fever",
+     "url": "https://feverup.com/es/santiago?seasonal=p94e42p"
+    },
+    {
+     "nombre": "concerts50.com",
+     "url": "https://concerts50.com/es/chile/santiago"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "4fae3c3cc4",
+   "agregado": "2026-11-14",
+   "actualizado": "2026-12-05",
+   "genero": "jazz"
+  },
+  {
    "titulo": "31 Minutos: Don Quijote",
    "categoria": "medieval",
    "fecha_inicio": "2027-01-23",
@@ -24137,45 +24202,6 @@
    "id": "47273c166e",
    "agregado": "2026-11-15",
    "actualizado": "2026-12-01"
-  },
-  {
-   "titulo": "The Jazz Room: Un viaje al corazón de Cuba",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-23",
-   "fecha_fin": "2027-04-24",
-   "hora": null,
-   "horario": null,
-   "lugar": "Club Subterráneo",
-   "direccion": "Orrego Luco 46",
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $24.000",
-   "descripcion": "Concierto de jazz en vivo con un viaje al corazón de música cubana en Club Subterráneo.",
-   "imagen": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/751dea8c-73d5-11f1-9eaa-2e1265ac1a59.jpg",
-   "fotos": null,
-   "url": "https://feverup.com/es/santiago/the-jazz-room",
-   "fuentes": [
-    {
-     "nombre": "Fever",
-     "url": "https://feverup.com/es/santiago/the-jazz-room"
-    },
-    {
-     "nombre": "Fever",
-     "url": "https://feverup.com/es/santiago/teatro"
-    },
-    {
-     "nombre": "Fever",
-     "url": "https://feverup.com/es/santiago?seasonal=p94e42p"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "4fae3c3cc4",
-   "agregado": "2026-11-14",
-   "actualizado": "2026-12-04",
-   "genero": "jazz"
   },
   {
    "titulo": "Aban Ensemble",
@@ -29770,6 +29796,36 @@
    "agregado": "2026-11-17",
    "actualizado": "2026-12-04",
    "genero": "indie"
+  },
+  {
+   "titulo": "Chile Game Conference",
+   "categoria": "anime",
+   "fecha_inicio": "2027-11-17",
+   "fecha_fin": null,
+   "hora": "10:00",
+   "horario": null,
+   "lugar": "Plataforma Cultural de la Universidad de Chile",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Encuentro que conecta videojuegos, investigación y tecnologías emergentes.",
+   "imagen": "https://uchile.cl/dam/jcr:449b2b36-c668-4ebc-8c3e-6c4b5b948ccf/ChileGameConference.jpeg",
+   "fotos": null,
+   "url": "https://uchile.cl/agenda/247014/chile-game-conference",
+   "fuentes": [
+    {
+     "nombre": "uchile.cl",
+     "url": "https://uchile.cl/agenda/247014/chile-game-conference"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "7a9614a623",
+   "agregado": "2026-12-05",
+   "actualizado": "2026-12-05"
   },
   {
    "titulo": "Earth, Wind and Fire Experience",
