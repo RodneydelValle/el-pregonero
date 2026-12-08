@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-08T05:35-03:00",
+ "actualizado": "2026-12-08T18:18-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-08T05:35-03:00",
+  "fecha": "2026-12-08T18:18-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 21,
-  "nuevos_esta_vez": 21,
+  "eventos_nuevos": 24,
+  "nuevos_esta_vez": 3,
   "nuevos_ids": [
    "db1201a0e5",
    "657bee15f1",
@@ -28,7 +28,10 @@
    "482b8ef90c",
    "13c2ff5da4",
    "e819801516",
-   "eed265f6a4"
+   "eed265f6a4",
+   "e0802ec916",
+   "9b59ff0920",
+   "a8ed48147f"
   ],
   "nuevos_desde": {
    "db1201a0e5": "2026-12-08T05:35-03:00",
@@ -51,24 +54,27 @@
    "482b8ef90c": "2026-12-08T05:35-03:00",
    "13c2ff5da4": "2026-12-08T05:35-03:00",
    "e819801516": "2026-12-08T05:35-03:00",
-   "eed265f6a4": "2026-12-08T05:35-03:00"
+   "eed265f6a4": "2026-12-08T05:35-03:00",
+   "e0802ec916": "2026-12-08T18:18-03:00",
+   "9b59ff0920": "2026-12-08T18:18-03:00",
+   "a8ed48147f": "2026-12-08T18:18-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 21,
+  "llamadas_ia": 4,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-08T04:41-03:00",
+  "ultima_completa": "2026-12-08T17:25-03:00",
   "modo": "completa",
-  "paginas_revisadas": 15,
+  "paginas_revisadas": 3,
   "busquedas": 107,
-  "fuentes_fijas": 12,
+  "fuentes_fijas": 9,
   "errores": 7,
-  "noticias_desde": "2026-12-07",
-  "noticias_viejas_descartadas": 377,
+  "noticias_desde": "2026-12-08",
+  "noticias_viejas_descartadas": 361,
   "redes_vistas": 0,
-  "generos_ia": 5,
-  "imagenes_encontradas": 3
+  "generos_ia": 0,
+  "imagenes_encontradas": 8
  },
- "total": 825,
+ "total": 828,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -7107,6 +7113,36 @@
    "horario": "11:00 a 20:00 hrs"
   },
   {
+   "titulo": "Realmente amor",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-10",
+   "fecha_fin": null,
+   "hora": "11:05",
+   "horario": null,
+   "lugar": "Sala Nemesio",
+   "direccion": "Av. Alcalde Fernando Castillo Velasco 8580 La Región Metropolitana CL, 7860506 Reina",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "REALMENTE AMOREsta Navidad los espíritus románticos tienen una cita ineludible con REALMENTE AMOR (Love Actually), la entrañable comedia escrita y dirigida por",
+   "imagen": "https://cdn.keai.cl/events/22610-66b0abd8c24fc7d837fed3f98505fb39.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/realmente-amor-22610",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/realmente-amor-22610"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "a8ed48147f",
+   "agregado": "2026-12-08",
+   "actualizado": "2026-12-08"
+  },
+  {
    "titulo": "13:10 - Ukiyo-e Edo-Life",
    "categoria": "yokai",
    "fecha_inicio": "2026-12-10",
@@ -7432,6 +7468,36 @@
    "agregado": "2026-12-07",
    "actualizado": "2026-12-07",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Exposición Colectiva: Los + destacados",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-10",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Factor F, Factoría Franklin",
+   "direccion": "Franklin 741",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Inauguración de la exposición colectiva 'Los + destacados' que reúne obras de artistas seleccionados para cerrar el año.",
+   "imagen": "https://portalmetropolitano.cl/wp-content/uploads/2026/12/FACTOR-F-1.jpg",
+   "fotos": null,
+   "url": "https://portalmetropolitano.cl/factor-f-cierra-el-ano-con-exposicion-colectiva-de-artistas-destacados/",
+   "fuentes": [
+    {
+     "nombre": "Portal Metropolitano",
+     "url": "https://portalmetropolitano.cl/factor-f-cierra-el-ano-con-exposicion-colectiva-de-artistas-destacados/"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "9b59ff0920",
+   "agregado": "2026-12-08",
+   "actualizado": "2026-12-08"
   },
   {
    "titulo": "La ciudad se parte en dos",
@@ -13135,7 +13201,7 @@
    "region": "Región Metropolitana",
    "precio": "Gratis",
    "descripcion": "Noveno concierto de Navidad en el Teatro Municipal de La Pintana.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/web/web_d97b39f282950e5a_o.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/musica/navidad",
    "fuentes": [
@@ -15304,7 +15370,7 @@
    "region": "Región Metropolitana",
    "precio": "Precio por confirmar",
    "descripcion": "Concierto al aire libre con Rafael Cerato y Temple Gate en el Parque Los Gasómetros.",
-   "imagen": null,
+   "imagen": "https://pmc5mmx4n3rfjmwd.public.blob.vercel-storage.com/events/ig-full/DehQng3lc2i.jpg",
    "fotos": null,
    "url": "https://eventospaloma.cl/panoramas/indie/santiago",
    "fuentes": [
@@ -15587,7 +15653,7 @@
    "region": "Región Metropolitana",
    "precio": "Gratis",
    "descripcion": "Concierto navideño en la Parroquia San Alberto Hurtado.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/web/web_dbe399ba5dbe34fd.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/musica/navidad",
    "fuentes": [
@@ -15649,7 +15715,7 @@
    "region": "Región Metropolitana",
    "precio": "Gratis",
    "descripcion": "Concierto de Navidad y karaoke sinfónico al aire libre en Puente Alto.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/web/web_88acc2f370ac3806.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/musica/navidad",
    "fuentes": [
@@ -17063,7 +17129,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Concierto de Niños Del Cerro en RBX por Navidad.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/rbxchile/DgXtkiCK7dV_0.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/musica/navidad",
    "fuentes": [
@@ -17162,7 +17228,7 @@
    "region": "Región Metropolitana",
    "precio": "Gratis",
    "descripcion": "Villancicos y música navideña en el Atrio del Centro Cívico de Vitacura.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/web/web_1c2fc71e72f45c7c.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/musica/navidad",
    "fuentes": [
@@ -17418,7 +17484,7 @@
    "region": "Región Metropolitana",
    "precio": "Desde $5.000",
    "descripcion": "Tocata de metal navideña con Ryf y Enemigo en MiBar.",
-   "imagen": null,
+   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/mibardemusica/Dfh0U-BjIcC_0.jpg",
    "fotos": null,
    "url": "https://salirsantiago.com/panoramas/musica/navidad",
    "fuentes": [
@@ -23972,7 +24038,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Concierto de la banda de rock e indie Nothing en Sala Epicentro.",
-   "imagen": null,
+   "imagen": "https://chilefestivales.cl/wp-content/uploads/2026/11/cf-nothing.jpg",
    "fotos": null,
    "url": "https://chilefestivales.cl/calendario/",
    "fuentes": [
@@ -27157,11 +27223,11 @@
    "titulo": "Homenaje a Cerati - 30 años del ultimo concierto de soda stereo",
    "categoria": "conciertos",
    "fecha_inicio": "2027-06-11",
-   "fecha_fin": null,
-   "hora": null,
+   "fecha_fin": "2027-06-12",
+   "hora": "21:00",
    "horario": null,
    "lugar": "Teatro Caupolicán - Santiago Centro",
-   "direccion": null,
+   "direccion": "San Diego 850, 8330840 Santiago, Región Metropolitana",
    "comuna": null,
    "ciudad": null,
    "region": null,
@@ -27174,6 +27240,10 @@
     {
      "nombre": "PuntoTicket",
      "url": "https://www.puntoticket.com/evento/homenaje-a-cerati-teatro-caupolican-jun-2027"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/homenaje-a-cerati-30-anos-del-ultimo-concierto-de-soda-stereo-22608"
     }
    ],
    "desde_imagen": false,
@@ -27785,6 +27855,37 @@
    "agregado": "2026-11-17",
    "actualizado": "2026-12-04",
    "genero": "indie"
+  },
+  {
+   "titulo": "Andes Metal Fest 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-11-05",
+   "fecha_fin": "2027-11-07",
+   "hora": null,
+   "horario": null,
+   "lugar": null,
+   "direccion": null,
+   "comuna": "Rancagua",
+   "ciudad": "Rancagua",
+   "region": "Región de O'Higgins",
+   "precio": null,
+   "descripcion": "Nueva edición del festival internacional de metal en Rancagua, con 3 días de música al aire libre, camping y bandas de todo el mundo.",
+   "imagen": "https://www.irock.cl/wp-content/uploads/2026/12/20240705-1827-20240705-1827-AMBIENTE-TV-BAJA-Z62_0550-1000x563.jpg",
+   "fotos": null,
+   "url": "https://www.irock.cl/andes-metal-fest-2027-sera-al-estilo-de-los-grandes-festivales-europeos/",
+   "fuentes": [
+    {
+     "nombre": "iRock.CL | Noticias, Reviews, Entrevistas y más.",
+     "url": "https://www.irock.cl/andes-metal-fest-2027-sera-al-estilo-de-los-grandes-festivales-europeos/"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "e0802ec916",
+   "agregado": "2026-12-08",
+   "actualizado": "2026-12-08",
+   "genero": "metal"
   },
   {
    "titulo": "Chile Game Conference",
