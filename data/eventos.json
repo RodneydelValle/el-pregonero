@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-08T18:18-03:00",
+ "actualizado": "2026-12-09T03:22-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-08T18:18-03:00",
+  "fecha": "2026-12-09T03:22-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 24,
-  "nuevos_esta_vez": 3,
+  "eventos_nuevos": 30,
+  "nuevos_esta_vez": 6,
   "nuevos_ids": [
    "db1201a0e5",
    "657bee15f1",
@@ -31,7 +31,13 @@
    "eed265f6a4",
    "e0802ec916",
    "9b59ff0920",
-   "a8ed48147f"
+   "a8ed48147f",
+   "4140ce2aae",
+   "518b66f9b0",
+   "b68627bd27",
+   "f76df231da",
+   "38dc023f20",
+   "1afaa27b83"
   ],
   "nuevos_desde": {
    "db1201a0e5": "2026-12-08T05:35-03:00",
@@ -57,24 +63,30 @@
    "eed265f6a4": "2026-12-08T05:35-03:00",
    "e0802ec916": "2026-12-08T18:18-03:00",
    "9b59ff0920": "2026-12-08T18:18-03:00",
-   "a8ed48147f": "2026-12-08T18:18-03:00"
+   "a8ed48147f": "2026-12-08T18:18-03:00",
+   "4140ce2aae": "2026-12-09T03:22-03:00",
+   "518b66f9b0": "2026-12-09T03:22-03:00",
+   "b68627bd27": "2026-12-09T03:22-03:00",
+   "f76df231da": "2026-12-09T03:22-03:00",
+   "38dc023f20": "2026-12-09T03:22-03:00",
+   "1afaa27b83": "2026-12-09T03:22-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 4,
+  "llamadas_ia": 8,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-08T17:25-03:00",
+  "ultima_completa": "2026-12-09T02:43-03:00",
   "modo": "completa",
   "paginas_revisadas": 3,
   "busquedas": 107,
   "fuentes_fijas": 9,
   "errores": 7,
   "noticias_desde": "2026-12-08",
-  "noticias_viejas_descartadas": 361,
+  "noticias_viejas_descartadas": 358,
   "redes_vistas": 0,
-  "generos_ia": 0,
-  "imagenes_encontradas": 8
+  "generos_ia": 2,
+  "imagenes_encontradas": 3
  },
- "total": 828,
+ "total": 818,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -1750,7 +1762,7 @@
    "origen": "datos-estructurados",
    "id": "b340c4f4c0",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "Del espacio de acá",
@@ -3280,7 +3292,7 @@
    "origen": "ia",
    "id": "dbb05270e5",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-06"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "Víctor Castillo. La jaula invisible",
@@ -5697,551 +5709,6 @@
    "actualizado": "2026-12-03"
   },
   {
-   "titulo": "Fiesta Mi Primer Reggaeton Edición Flúor",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-07",
-   "fecha_fin": "2026-12-08",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Buenos Aires 693, 2470416 Villa Alemana, Valparaíso, Chile",
-   "direccion": "Buenos Aires 693, 2470416 Villa Alemana, Valparaíso, Chile",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Estamos de vuelta Villa Alemana Este lunes 7 (martes feriado) de Diciembre vivimos la última fiesta Reggaeton OLD SCHOOL del año con una edición \"FLUOR\" Prepára",
-   "imagen": "https://cdn.keai.cl/events/22429-c2621d80093e9841a65f50106472e3dd.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/fiesta-mi-primer-reggaeton-edicion-fluor-22429",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/fiesta-mi-primer-reggaeton-edicion-fluor-22429"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "b699652a4e",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06",
-   "genero": "reggaeton"
-  },
-  {
-   "titulo": "Gustavo becerra",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-07",
-   "fecha_fin": "2026-12-08",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Av. Adolfo Eastman Cox 852, 2240000 Los Maitenes, Limache, Valparaíso, Chile",
-   "direccion": "Av. Adolfo Eastman Cox 852, 2240000 Los Maitenes, Limache, Valparaíso, Chile",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Nuestra apertura 20hrs stand up comedy + microfono abierto eastman 852 limache! gran invitado, El Guatón de la fruta.",
-   "imagen": "https://cdn.keai.cl/events/22430-819eaf4b3772e4d44e81620a806f045c.png",
-   "fotos": null,
-   "url": "https://keai.cl/evento/gustavo-becerra-22430",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/gustavo-becerra-22430"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "962d2a105e",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06"
-  },
-  {
-   "titulo": "Homenaje a Cerati - 30 años del ultimo concierto de soda stereo",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-07",
-   "fecha_fin": "2026-12-08",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Teatro Caupolicán",
-   "direccion": "San Diego 850, 8330840 Santiago, Región Metropolitana",
-   "comuna": "Santiago",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $23.000",
-   "descripcion": "A 30 años de uno de los momentos más memorables en la historia de Soda Stereo, llega al Teatro Caupolicán un homenaje que celebra la música y el legado de Gustavo Cerati. El destacado músico argentino Fernando Sosa será el encargado de lide",
-   "imagen": "https://img.vamoh.cl/events/221ea0dc-1467-4dc8-a2a2-3936f77e2ae9.webp",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/homenaje-a-cerati-30-anos-del-ultimo-concierto-de-soda-stereo-241ws/",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/homenaje-a-cerati-teatro-caupolican-dic-2026"
-    },
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/homenaje-a-cerati-30-anos-del-ultimo-concierto-de-soda-stereo-241ws/"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/homenaje-a-cerati-30-anos-del-ultimo-concierto-de-soda-stereo-21148"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "43484aa7e7",
-   "agregado": "2026-11-15",
-   "actualizado": "2026-12-01",
-   "genero": "rock"
-  },
-  {
-   "titulo": "Kidd Voodoo - Euforia Stadium",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-07",
-   "fecha_fin": "2026-12-08",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Estadio Monumental",
-   "direccion": "Av. Marathon 5300, Macul, Región Metropolitana",
-   "comuna": "Macul",
-   "ciudad": "Santiago",
-   "region": "Metropolitana",
-   "precio": null,
-   "descripcion": "Concierto masivo de Kidd Voodoo en el Estadio Monumental.",
-   "imagen": "https://cdn.keai.cl/events/21147-2ad02e344a2ac388318840f195d0ca99.jpg",
-   "fotos": null,
-   "url": "https://www.quehacerchile.cl/conciertos/trap/",
-   "fuentes": [
-    {
-     "nombre": "QuéHacer Chile",
-     "url": "https://www.quehacerchile.cl/conciertos/trap/"
-    },
-    {
-     "nombre": "puntoticket.com",
-     "url": "https://www.puntoticket.com/musica"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/kidd-voodoo-euforia-stadium-21147"
-    },
-    {
-     "nombre": "En Cancha",
-     "url": "https://www.encancha.cl/enlahora/panoramas/2026/11/19/panoramas-para-diciembre-2026-los-10-conciertos-que-se-tomaran-santiago-antes-de-fin-de-ano-326387.html"
-    },
-    {
-     "nombre": "En Cancha",
-     "url": "https://www.encancha.cl/enlahora/movilidad/2026/12/6/hasta-que-hora-funcionara-el-metro-para-el-concierto-de-kidd-voodoo-328023.html"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "ec7fdf3538",
-   "agregado": "2026-11-14",
-   "actualizado": "2026-12-06",
-   "genero": "trap"
-  },
-  {
-   "titulo": "OTAKU DANCE: SAILOR MOON 35 ANIVERSARIO, 7 Dic, Spot Freedom.",
-   "categoria": "anime",
-   "fecha_inicio": "2026-12-07",
-   "fecha_fin": "2026-12-08",
-   "hora": "23:30",
-   "horario": null,
-   "lugar": "Spot Freedom",
-   "direccion": "Av. Recoleta 345, 8420378 Recoleta, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Descubre OTAKU DANCE: SAILOR MOON 35 ANIVERSARIO, 7 Dic, Spot Freedom. en Keai. Evento en Recoleta el 07/12/2026.",
-   "imagen": "https://cdn.keai.cl/events/22067-3730c2aa51823bb1dfe0cfaef334250d.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/otaku-dance-sailor-moon-35-aniversario-7-dic-spot-freedom-22067",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/otaku-dance-sailor-moon-35-aniversario-7-dic-spot-freedom-22067"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "943ea52a0e",
-   "agregado": "2026-11-29",
-   "actualizado": "2026-11-29"
-  },
-  {
-   "titulo": "Cup · Deck Kingdom",
-   "categoria": "juegos",
-   "fecha_inicio": "2026-12-08",
-   "fecha_fin": null,
-   "hora": "11:00",
-   "horario": null,
-   "lugar": "DECK KINGDOM",
-   "direccion": "MERCED 832, LOCAL 78",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Torneo Pokémon TCG Cup en Deck Kingdom, Santiago.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.dondesejuega.cl/chile/santiago",
-   "fuentes": [
-    {
-     "nombre": "¿Dónde se juega?",
-     "url": "https://www.dondesejuega.cl/chile/santiago"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "66fdb6ee18",
-   "agregado": "2026-12-07",
-   "actualizado": "2026-12-07"
-  },
-  {
-   "titulo": "Vibra Fest 2026",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-08",
-   "fecha_fin": null,
-   "hora": "12:00",
-   "horario": "Martes 8 diciembre · desde las 12:00",
-   "lugar": "Hipódromo Chile",
-   "direccion": "Av. Hipódromo Chile 1715",
-   "comuna": "Independencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Festival musical Vibra Fest 2026 en el Hipódromo Chile.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://iguanalive.com/cl/",
-   "fuentes": [
-    {
-     "nombre": "Iguana Producciones",
-     "url": "https://iguanalive.com/cl/"
-    },
-    {
-     "nombre": "Iguana Producciones",
-     "url": "https://iguanalive.com/cl/proximos-shows.html"
-    },
-    {
-     "nombre": "songkick.com",
-     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/genre/electronic"
-    },
-    {
-     "nombre": "En Cancha",
-     "url": "https://www.encancha.cl/enlahora/panoramas/2026/12/7/los-mejores-conciertos-de-la-segunda-semana-de-diciembre-en-santiago-328198.html"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "01b589e0c6",
-   "agregado": "2026-11-13",
-   "actualizado": "2026-12-08",
-   "genero": "reggaeton"
-  },
-  {
-   "titulo": "Pelea Talla",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-08",
-   "fecha_fin": null,
-   "hora": "18:00",
-   "horario": null,
-   "lugar": "Palermo Teatro Bar",
-   "direccion": null,
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $15.000",
-   "descripcion": "Show de stand-up y comedia en Palermo Teatro Bar.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/web/web_d76d96f74413b215.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/show-de-humor",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/show-de-humor"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "b5117660f1",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06"
-  },
-  {
-   "titulo": "Queen Sinfónico",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-08",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Teatro Municipal de Santiago",
-   "direccion": "Agustinas 794",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "$10.500 a $70.000",
-   "descripcion": "Concierto sinfónico con 90 artistas reviviendo los grandes éxitos de Queen en el Teatro Municipal de Santiago.",
-   "imagen": "https://assets.radioagricultura.cl/2026/11/Queen-Sinfonico-1024x538.jpg",
-   "fotos": null,
-   "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/queen-como-nunca-antes-90-artistas-reviviran-sus-himnos-en-un-concierto-sinfonico-en-santiago_20261116/",
-   "fuentes": [
-    {
-     "nombre": "Home - Radio Agricultura",
-     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/queen-como-nunca-antes-90-artistas-reviviran-sus-himnos-en-un-concierto-sinfonico-en-santiago_20261116/"
-    },
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/concierto-queen-sinfonico-wjckb/"
-    },
-    {
-     "nombre": "CTXplorer",
-     "url": "https://ctxplorer.com/cl/santiago/agenda/2026"
-    },
-    {
-     "nombre": "Teatro Municipal de Santiago",
-     "url": "https://municipal.cl/"
-    },
-    {
-     "nombre": "Home - Radio Agricultura",
-     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/queen-sinfonico-llega-al-teatro-municipal-de-santiago-con-90-artistas-y-grandes-himnos-de-la-banda_20261130/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "8cad1edd65",
-   "agregado": "2026-11-16",
-   "actualizado": "2026-12-07",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Deep Purple",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-08",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "lugar": "Santander Arena - Santiago Centro",
-   "direccion": "Beaucheff 1204",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Concierto de la legendaria banda de rock duro y metal clásico Deep Purple en Santiago.",
-   "imagen": "https://static.ptocdn.net/images/eventos/rec112_calugalistado.jpg",
-   "url": "https://www.puntoticket.com/deep-purple",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/deep-purple"
-    },
-    {
-     "nombre": "puntoticket.com",
-     "url": "https://www.puntoticket.com/musica"
-    },
-    {
-     "nombre": "EN CONCIERTO",
-     "url": "https://enconcierto.cl/calendario"
-    },
-    {
-     "nombre": "concerts50.com",
-     "url": "https://concerts50.com/es/venues/chile/santiago/movistar-arena"
-    },
-    {
-     "nombre": "QuéHacer Chile",
-     "url": "https://quehacerchile.cl/conciertos/rock/"
-    },
-    {
-     "nombre": "En Cancha",
-     "url": "https://www.encancha.cl/enlahora/panoramas/2026/12/7/los-mejores-conciertos-de-la-segunda-semana-de-diciembre-en-santiago-328198.html"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "30f5e90162",
-   "agregado": "2026-11-06",
-   "actualizado": "2026-12-08",
-   "genero": "rock"
-  },
-  {
-   "titulo": "Candelabro - en teatro Caupolicán 2026",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-08",
-   "fecha_fin": null,
-   "hora": "20:30",
-   "lugar": "Teatro Caupolicán - Santiago Centro",
-   "direccion": "San Diego 850",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "desde $17.250",
-   "descripcion": "Festival Candelabro en el Teatro Caupolicán, evento destacado de música pesada.",
-   "imagen": "https://static.ptocdn.net/images/eventos/arm011_calugalistado.jpg",
-   "url": "https://www.puntoticket.com/evento/candelabro-caupolican-dic-2026",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/candelabro-caupolican-dic-2026"
-    },
-    {
-     "nombre": "concerts50.com",
-     "url": "https://concerts50.com/chile/santiago/g/alternative"
-    },
-    {
-     "nombre": "QuéHacer Chile",
-     "url": "https://quehacerchile.cl/conciertos/indie/"
-    },
-    {
-     "nombre": "QuéHacer Chile",
-     "url": "https://quehacerchile.cl/conciertos/rock/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "9345063da7",
-   "agregado": "2026-11-06",
-   "actualizado": "2026-12-06",
-   "genero": "metal"
-  },
-  {
-   "titulo": "Open Mike Stand Up con Lucas Espinoza",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-08",
-   "fecha_fin": null,
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "El Honesto Mike",
-   "direccion": "Av. Vitacura 4607",
-   "comuna": "Vitacura",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Show de stand-up comedy con Lucas Espinoza en El Honesto Mike.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://honestomike.evently.cl/",
-   "fuentes": [
-    {
-     "nombre": "panoramas.app",
-     "url": "https://www.panoramas.app/comedia"
-    }
-   ],
-   "desde_imagen": true,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "8dbf6c3ad6",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06"
-  },
-  {
-   "titulo": "Slaughter to Prevail",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-08",
-   "fecha_fin": null,
-   "hora": "21:00",
-   "lugar": "Teatro Coliseo - Santiago Centro",
-   "direccion": "Nataniel Cox 59",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Metropolitana",
-   "precio": "desde $46.000",
-   "descripcion": "Concierto de la banda de deathcore Slaughter to Prevail en el Teatro Coliseo.",
-   "imagen": "https://static.ptocdn.net/images/eventos/cco113v2_calugalistado.jpg",
-   "url": "https://www.puntoticket.com/slaughtertoprevail-coliseo",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/slaughtertoprevail-coliseo"
-    },
-    {
-     "nombre": "QuéHacer Chile",
-     "url": "https://quehacerchile.cl/conciertos/metal/"
-    },
-    {
-     "nombre": "SonorocK",
-     "url": "https://sonorock.com/cartelera-metal-chile/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "ebc364f471",
-   "agregado": "2026-11-06",
-   "actualizado": "2026-12-06",
-   "genero": "metal"
-  },
-  {
-   "titulo": "La Elvira",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-08",
-   "fecha_fin": null,
-   "hora": "22:00",
-   "horario": null,
-   "lugar": "Palermo Teatro Bar",
-   "direccion": null,
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $13.000",
-   "descripcion": "Presentación de stand-up en Palermo Teatro Bar.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/web/web_25c90b00f9789b95.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/show-de-humor",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/show-de-humor"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "0b14ceb434",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06"
-  },
-  {
-   "titulo": "Privilege Rio Electronic Music After Party",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-08",
-   "fecha_fin": null,
-   "hora": "22:00",
-   "horario": null,
-   "lugar": "Club Sie7e, Hotel W Santiago",
-   "direccion": null,
-   "comuna": "Las Condes",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "After party de música electrónica en Club Sie7e, Hotel W Santiago.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/djcrisocana/DgXcpbahcz9_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "d168fcdafa",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06",
-   "genero": "electronica"
-  },
-  {
    "titulo": "Paloma Elgueta - Ponte Tu",
    "categoria": "standup",
    "fecha_inicio": "2026-12-08",
@@ -6270,37 +5737,6 @@
    "id": "6cab1e2de5",
    "agregado": "2026-12-06",
    "actualizado": "2026-12-06"
-  },
-  {
-   "titulo": "Vibrafest",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-08",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Cerrillos",
-   "direccion": null,
-   "comuna": "Cerrillos",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Festival musical Vibrafest en la comuna de Cerrillos.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.encancha.cl/enlahora/panoramas/2026/11/19/panoramas-para-diciembre-2026-los-10-conciertos-que-se-tomaran-santiago-antes-de-fin-de-ano-326387.html",
-   "fuentes": [
-    {
-     "nombre": "En Cancha",
-     "url": "https://www.encancha.cl/enlahora/panoramas/2026/11/19/panoramas-para-diciembre-2026-los-10-conciertos-que-se-tomaran-santiago-antes-de-fin-de-ano-326387.html"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "e44a757a27",
-   "agregado": "2026-11-24",
-   "actualizado": "2026-12-02",
-   "genero": "otros"
   },
   {
    "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 09 DICIEMBRE ★ Club Subterráneo",
@@ -9089,7 +8525,7 @@
    "origen": "ticketera",
    "id": "de6f4a66da",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "trap"
   },
   {
@@ -9477,7 +8913,7 @@
    "origen": "ticketera",
    "id": "b84d5fac9a",
    "agregado": "2026-11-23",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "TEATRO CACHAFAZ Ciclo de teatro-Noche 3/4-Viernes 11 Diciembre 22:15 hrs 11 DIC Desde: CLP 8.800 CLP",
@@ -9823,7 +9259,7 @@
    "origen": "ticketera",
    "id": "03562fb925",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "Santiago Horror Film Festival en Cineteca Nacional",
@@ -12374,7 +11810,7 @@
    "origen": "ticketera",
    "id": "692c143bdd",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "pop"
   },
   {
@@ -12553,6 +11989,10 @@
     {
      "nombre": "Iguana Producciones",
      "url": "https://iguanalive.com/cl/shows/anuel-aa-movistar-arena-2026.html"
+    },
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/anuel-aa-world-tour"
     }
    ],
    "desde_imagen": false,
@@ -12560,7 +12000,7 @@
    "origen": "ia",
    "id": "eb3895d21a",
    "agregado": "2026-12-05",
-   "actualizado": "2026-12-05",
+   "actualizado": "2026-12-09",
    "genero": "reggaeton"
   },
   {
@@ -13369,6 +12809,10 @@
     {
      "nombre": "ticketplus.cl",
      "url": "https://ticketplus.cl/taxons/stand-up-y-shows"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/paloma-salas-pte-alto-ruta-78-13-de-noviembre-20-00-hrs"
     }
    ],
    "desde_imagen": false,
@@ -13376,7 +12820,7 @@
    "origen": "ia",
    "id": "a4991dcce1",
    "agregado": "2026-11-19",
-   "actualizado": "2026-11-27"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "Stand Up Comedy en La Grifería 16/12",
@@ -14876,7 +14320,7 @@
    "origen": "datos-estructurados",
    "id": "efe7f30b38",
    "agregado": "2026-11-30",
-   "actualizado": "2026-12-08"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "La Sociedad Chilena del Jass · última fecha del año",
@@ -15547,6 +14991,10 @@
     {
      "nombre": "Home - Radio Agricultura",
      "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/orquesta-sinfonica-y-coro-universidad-de-chile-daran-concierto-gratuito-en-el-estadio-nacional-fecha-y-entradas_20261202/"
+    },
+    {
+     "nombre": "CNN Chile",
+     "url": "https://www.cnnchile.com/pais/concierto-de-la-orquesta-sinfonica-nacional-y-el-coro-sinfonico-de-la-u-de-chile-como-acceder-a-entradas-gratis-para-el-show-en-el-estadio-nacional/"
     }
    ],
    "desde_imagen": false,
@@ -15554,7 +15002,7 @@
    "origen": "ticketera",
    "id": "9d423cf7bf",
    "agregado": "2026-12-03",
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-09",
    "genero": "clasica"
   },
   {
@@ -17713,7 +17161,7 @@
    "origen": "ticketera",
    "id": "4d659c8fb7",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "folclor"
   },
   {
@@ -18282,7 +17730,7 @@
    "origen": "datos-estructurados",
    "id": "f25b699d78",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "clasica"
   },
   {
@@ -18333,7 +17781,7 @@
    "origen": "ia",
    "id": "63ab3d3576",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "electronica"
   },
   {
@@ -18783,7 +18231,7 @@
    "origen": "ticketera",
    "id": "f386a6492e",
    "agregado": "2026-11-19",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "Gabriela",
@@ -18847,7 +18295,7 @@
    "origen": "ticketera",
    "id": "9361c76f89",
    "agregado": "2026-11-19",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "Historia de la violencia – Teatro a Mil 2027",
@@ -18881,7 +18329,7 @@
    "origen": "ia",
    "id": "b591073983",
    "agregado": "2026-11-25",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "Wuñelfe: Lucero del amanecer",
@@ -19544,7 +18992,7 @@
    "origen": "ticketera",
    "id": "db439ab52c",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "metal"
   },
   {
@@ -21504,7 +20952,7 @@
    "origen": "ticketera",
    "id": "98ba1c7d95",
    "agregado": "2026-11-15",
-   "actualizado": "2026-11-15",
+   "actualizado": "2026-12-09",
    "genero": "indie"
   },
   {
@@ -22880,7 +22328,7 @@
    "origen": "ticketera",
    "id": "50a9e6a62d",
    "agregado": "2026-11-23",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "Kidd Voodoo - Ojitos Verdes Tour",
@@ -23104,7 +22552,7 @@
    "origen": "ticketera",
    "id": "8d4306cddc",
    "agregado": "2026-11-23",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "Kamijo",
@@ -23443,7 +22891,7 @@
    "origen": "ticketera",
    "id": "600e599a69",
    "agregado": "2026-11-23",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "Rich Rose “el Concierto”",
@@ -24338,7 +23786,7 @@
    "origen": "ticketera",
    "id": "811308954e",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "metal"
   },
   {
@@ -24665,7 +24113,7 @@
    "origen": "ticketera",
    "id": "3e8348281a",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "metal"
   },
   {
@@ -24809,7 +24257,7 @@
    "origen": "ticketera",
    "id": "4d3b6f62e7",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "reggaeton"
   },
   {
@@ -24826,7 +24274,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Los referentes del death metal melódico Arch Enemy regresan a Chile junto a Lauren Hart.",
-   "imagen": null,
+   "imagen": "https://images.sk-static.com/images/media/img/col6/20260220-202851-871026.jpg",
    "fotos": null,
    "url": "https://klandestine.cl/v2/categoria/conciertos/",
    "fuentes": [
@@ -25346,7 +24794,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Concierto de la cantante japonesa Mika Kobayashi interpretando temas de anime con banda en vivo.",
-   "imagen": null,
+   "imagen": "https://chilefestivales.cl/wp-content/uploads/2026/11/afiche-oficial-de-attack-on-titan-mika-kobayashi-en-chile.jpg",
    "fotos": null,
    "url": "https://chilefestivales.cl/calendario/",
    "fuentes": [
@@ -25593,7 +25041,7 @@
    "origen": "ticketera",
    "id": "727eba8467",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-01"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "Faith No More, Alice in Chains y Mastodon en Chile",
@@ -25759,7 +25207,7 @@
    "origen": "ticketera",
    "id": "ef79e5fac8",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "rock"
   },
   {
@@ -25806,7 +25254,7 @@
    "origen": "ia",
    "id": "7d819db0a9",
    "agregado": "2026-11-25",
-   "actualizado": "2026-12-05",
+   "actualizado": "2026-12-09",
    "genero": "rock"
   },
   {
@@ -26231,7 +25679,7 @@
    "origen": "ticketera",
    "id": "d0f526c511",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-03",
+   "actualizado": "2026-12-09",
    "genero": "metal"
   },
   {
@@ -26338,7 +25786,7 @@
    "origen": "ticketera",
    "id": "7df15a74fa",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "metal"
   },
   {
@@ -26468,7 +25916,7 @@
    "origen": "ticketera",
    "id": "851cb68b37",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "metal"
   },
   {
@@ -26507,7 +25955,7 @@
    "origen": "ticketera",
    "id": "768760a2cb",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "clasica"
   },
   {
@@ -26666,7 +26114,38 @@
    "origen": "ticketera",
    "id": "0651ca14b4",
    "agregado": "2026-11-07",
-   "actualizado": "2026-11-15"
+   "actualizado": "2026-12-09"
+  },
+  {
+   "titulo": "Chicago",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-05-15",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Caupolicán - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto de la legendaria banda estadounidense de rock y jazz Chicago.",
+   "imagen": "https://static.ptocdn.net/images/eventos/div315_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/chicago-teatro-caupolican-may-2026",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/chicago-teatro-caupolican-may-2026"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "4140ce2aae",
+   "agregado": "2026-12-09",
+   "actualizado": "2026-12-09",
+   "genero": "rock"
   },
   {
    "titulo": "Magic Concert",
@@ -26758,7 +26237,7 @@
    "origen": "ticketera",
    "id": "cde6019a28",
    "agregado": "2026-11-15",
-   "actualizado": "2026-11-15",
+   "actualizado": "2026-12-09",
    "genero": "clasica"
   },
   {
@@ -26813,6 +26292,10 @@
     {
      "nombre": "Iguana Producciones",
      "url": "https://iguanalive.com/cl/shows/nicky-jam-movistar-arena-2026.html"
+    },
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/nicky-jam"
     }
    ],
    "desde_imagen": false,
@@ -26820,7 +26303,7 @@
    "origen": "datos-estructurados",
    "id": "0bbd4f37d4",
    "agregado": "2026-12-04",
-   "actualizado": "2026-12-04",
+   "actualizado": "2026-12-09",
    "genero": "reggaeton"
   },
   {
@@ -26851,7 +26334,7 @@
    "origen": "ticketera",
    "id": "5ae5fe6040",
    "agregado": "2026-11-07",
-   "actualizado": "2026-11-15",
+   "actualizado": "2026-12-09",
    "genero": "indie"
   },
   {
@@ -26929,7 +26412,7 @@
    "ciudad": null,
    "region": null,
    "precio": null,
-   "descripcion": null,
+   "descripcion": "Concierto del cantante puertorriqueño de reggaetón y R&B urbano Jay Wheeler.",
    "imagen": "https://static.ptocdn.net/images/eventos/mul083_calugalistado.jpg",
    "fotos": null,
    "url": "https://www.puntoticket.com/jay-wheeler",
@@ -26940,11 +26423,11 @@
     }
    ],
    "desde_imagen": false,
-   "confianza": "media",
+   "confianza": "alta",
    "origen": "ticketera",
    "id": "94d243a569",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-01",
+   "actualizado": "2026-12-09",
    "genero": "reggaeton"
   },
   {
@@ -27072,7 +26555,7 @@
    "origen": "ticketera",
    "id": "f3a97e5e58",
    "agregado": "2026-11-15",
-   "actualizado": "2026-11-15",
+   "actualizado": "2026-12-09",
    "genero": "indie"
   },
   {
@@ -27253,6 +26736,37 @@
    "agregado": "2026-12-08",
    "actualizado": "2026-12-08",
    "genero": "rock"
+  },
+  {
+   "titulo": "Entre Amigas - Yuri y Lucero",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-06-11",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Santander Arena - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto conjunto de las reconocidas artistas mexicanas Yuri y Lucero.",
+   "imagen": "https://static.ptocdn.net/images/eventos/swg173_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/entre-amigas",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/entre-amigas"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "518b66f9b0",
+   "agregado": "2026-12-09",
+   "actualizado": "2026-12-09",
+   "genero": "pop"
   },
   {
    "titulo": "Javier Zeta Dominguez presentando Mago de Oz Sinfonico",
@@ -27471,6 +26985,68 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Hilary Duff",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-08-20",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Santander Arena - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto de la cantante y actriz pop estadounidense Hilary Duff.",
+   "imagen": "https://static.ptocdn.net/images/eventos/dgm179_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/hilary-duff-en-vivo-scl-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/hilary-duff-en-vivo-scl-2027"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "f76df231da",
+   "agregado": "2026-12-09",
+   "actualizado": "2026-12-09",
+   "genero": "pop"
+  },
+  {
+   "titulo": "NSQK - Mosca Latam Tour 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-08-20",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Coliseo - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto del artista mexicano de R&B alternativo y urbano NSQK.",
+   "imagen": "https://static.ptocdn.net/images/eventos/cco126_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/nsqk-coliseo",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/nsqk-coliseo"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "b68627bd27",
+   "agregado": "2026-12-09",
+   "actualizado": "2026-12-09",
+   "genero": "indie"
+  },
+  {
    "titulo": "Pastor Rocha",
    "categoria": "standup",
    "fecha_inicio": "2027-09-02",
@@ -27570,7 +27146,7 @@
    "origen": "ticketera",
    "id": "aa4a4a261b",
    "agregado": "2026-11-07",
-   "actualizado": "2026-11-20"
+   "actualizado": "2026-12-09"
   },
   {
    "titulo": "Slipknot",
@@ -27618,6 +27194,37 @@
    "agregado": "2026-11-13",
    "actualizado": "2026-12-06",
    "genero": "metal"
+  },
+  {
+   "titulo": "Ruidosa Fest - Mujeres que hacen Ruido",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-10-02",
+   "fecha_fin": "2027-10-03",
+   "hora": null,
+   "horario": null,
+   "lugar": "Parque O'Higgins - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Festival musical que visibiliza y celebra el trabajo de mujeres en la industria.",
+   "imagen": "https://static.ptocdn.net/images/eventos/biz385_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/ruidosa-fest",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/ruidosa-fest"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "38dc023f20",
+   "agregado": "2026-12-09",
+   "actualizado": "2026-12-09",
+   "genero": "indie"
   },
   {
    "titulo": "SAFA - Santiago Festival de las Artes",
@@ -27694,7 +27301,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Tercera edición del festival que reúne a la comunidad del power y el heavy metal en Chile.",
-   "imagen": null,
+   "imagen": "https://www.irock.cl/wp-content/uploads/2026/12/POWERFEST-CHILE-III-PORTADA-FB-scaled.png",
    "fotos": null,
    "url": "https://www.irock.cl/vuelve-el-power-of-metal-fest-su-tercera-edicion-sera-en-el-cariola/",
    "fuentes": [
@@ -27780,6 +27387,37 @@
    "agregado": "2026-11-18",
    "actualizado": "2026-12-05",
    "genero": "reggaeton"
+  },
+  {
+   "titulo": "Eros Ramazzotti - World Tour",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-11-03",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Santander Arena - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto del reconocido cantautor italiano de pop romántico Eros Ramazzotti.",
+   "imagen": "https://static.ptocdn.net/images/eventos/mul074_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/eros-ramazzotti",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/eros-ramazzotti"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "1afaa27b83",
+   "agregado": "2026-12-09",
+   "actualizado": "2026-12-09",
+   "genero": "pop"
   },
   {
    "titulo": "Faith No More",
