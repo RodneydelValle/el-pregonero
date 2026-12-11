@@ -894,7 +894,7 @@
     "whatsapp.com"
   ],
   "comunidades": {
-    "_nota": "Cuentas de comunidades en redes sociales. La búsqueda automática no entra a Instagram ni Facebook; las revisa /buscar-eventos en Claude Code usando tu Chrome. Agrega aquí las que conozcas.",
+    "_nota": "Cuentas de comunidades en redes sociales. Las de Instagram las lee el robot en cada vuelta con la API oficial de Meta (ver \"instagram\"); el grupo de Facebook y lo que la API no ve (cuentas personales) lo revisa /buscar-eventos en Claude Code usando tu Chrome. Agrega aquí las que conozcas.",
     "cuentas": [
       {
         "nombre": "Ragnarok Fest (festival nórdico medieval)",
@@ -942,6 +942,13 @@
         "categoria": "medieval"
       }
     ]
+  },
+  "instagram": {
+    "_nota": "API oficial de Instagram (Business Discovery, gratis). Necesita los secretos IG_TOKEN e IG_USER_ID en GitHub (los saca scripts/instagram_token.py). Solo ve cuentas profesionales (de empresa o creador). Cada publicación nueva se lee una vez con la IA.",
+    "dias_atras": 30,
+    "publicaciones_por_cuenta": 8,
+    "max_publicaciones_por_vuelta": 20,
+    "version_api": ""
   },
   "redes_solo_resumen": [
     "instagram.com",

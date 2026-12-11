@@ -1290,6 +1290,9 @@ def unir(existentes: list[dict], nuevos: list[dict]) -> tuple[list[dict], list[s
             agregados.append(n["id"])
             continue
         mejor = RANGO_CONFIANZA.get(n["confianza"], 1) > RANGO_CONFIANZA.get(igual.get("confianza"), 1)
+        # Lo que publica el propio organizador en Instagram es lo más reciente (cambios de lugar, de fecha o de
+        # precio): si la IA lo leyó con confianza alta, sus datos mandan
+        mejor = mejor or (n.get("origen") == "instagram" and n["confianza"] == "alta")
         for c in CAMPOS:
             if n.get(c) and (not igual.get(c) or (mejor and c not in ("titulo", "categoria"))):
                 igual[c] = n[c]
@@ -1735,6 +1738,177 @@ def fuente_chilecultura(f: dict, cfg: dict) -> list[dict]:
     return res
 
 
+# ---------------------------------------------------------------- Instagram (API oficial de Meta, gratis)
+#
+# Las comunidades (ferias medievales, etc.) avisan casi solo en Instagram. El robot no entra a la página de
+# Instagram: le pregunta a la API oficial (Business Discovery), que entrega las últimas publicaciones públicas de
+# una cuenta profesional a una cuenta profesional propia (la de IMP TRAVEL). Se necesitan dos secretos en GitHub:
+#   IG_TOKEN    token de la página de Facebook conectada a la cuenta de IMP TRAVEL (no vence)
+#   IG_USER_ID  id de esa cuenta de Instagram
+# Los saca scripts/instagram_token.py. Sin ellos este paso se salta y todo lo demás sigue igual.
+# Cada publicación nueva se lee una sola vez con la IA (texto + afiche). El afiche se copia a img/ig/, porque los
+# enlaces de Instagram caducan; los de eventos que ya pasaron se borran solos.
+
+URL_GRAPH = "https://graph.facebook.com"
+CARPETA_IG = RAIZ / "img" / "ig"
+URL_SITIO = "https://rodneydelvalle.github.io/el-pregonero/"
+CLAVE_IG = "#ig "   # en data/vistos.json: "#ig <id de la publicación>" → fecha en que se leyó
+
+
+class SinInstagram(Exception):
+    pass
+
+
+def aviso_actions(texto: str):
+    """Aviso amarillo en el resumen de la ejecución de GitHub (y en el registro, como siempre)."""
+    log(texto)
+    if os.environ.get("GITHUB_ACTIONS"):
+        print(f"::warning::{texto}", flush=True)
+
+
+def ig_publicaciones(usuario: str, ig_id: str, token: str, version: str, cuantas: int) -> list[dict]:
+    campos = (f"business_discovery.username({usuario}){{username,media.limit({cuantas})"
+              "{id,caption,media_type,media_url,thumbnail_url,permalink,timestamp,children{media_type,media_url}}}")
+    base = f"{URL_GRAPH}/{version}/" if version else f"{URL_GRAPH}/"
+    url = base + ig_id + "?" + urllib.parse.urlencode({"fields": campos, "access_token": token})
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30) as r:
+            datos = json.loads(r.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        try:
+            err = json.loads(e.read().decode("utf-8", errors="replace")).get("error", {})
+        except Exception:  # noqa: BLE001
+            err = {}
+        codigo, msg = err.get("code"), str(err.get("message", ""))[:200]
+        if codigo == 190 or e.code == 401:
+            raise SinInstagram(f"el token de Instagram ya no sirve (venció o se revocó): {msg}") from e
+        if codigo in (4, 17, 32, 613) or e.code == 429:
+            raise SinInstagram(f"Instagram pide esperar (límite de consultas): {msg}") from e
+        if codigo == 110 or "cannot be found" in msg.lower() or "does not exist" in msg.lower():
+            # cuenta personal (la API solo ve cuentas profesionales), privada o que cambió de nombre
+            raise ValueError(f"no se puede ver @{usuario} (¿cuenta personal o cambió de nombre?): {msg}") from e
+        raise ValueError(f"error {e.code} {codigo}: {msg}") from e
+    return (((datos.get("business_discovery") or {}).get("media") or {}).get("data")) or []
+
+
+def ig_imagenes(p: dict, maximo: int = 3) -> list[str]:
+    """Las imágenes de la publicación: la foto, la portada del video o las primeras del carrusel."""
+    tipo = p.get("media_type")
+    if tipo == "CAROUSEL_ALBUM":
+        hijos = ((p.get("children") or {}).get("data")) or []
+        urls = [h.get("media_url") for h in hijos if h.get("media_type") == "IMAGE"]
+    elif tipo == "VIDEO":
+        urls = [p.get("thumbnail_url")]
+    else:
+        urls = [p.get("media_url")]
+    return [u for u in urls if u][:maximo]
+
+
+def ig_guardar_afiche(url: str, nombre: str) -> str | None:
+    """Copia el afiche a img/ig/<nombre>.webp (los enlaces de Instagram caducan) y devuelve su dirección pública."""
+    if Image is None:
+        return None
+    try:
+        datos, _, _ = descargar(url, binario=True, max_bytes=12_000_000, timeout=30, intentos=2)
+        im = Image.open(io.BytesIO(datos))
+        im.load()
+        im = im.convert("RGB")
+        im.thumbnail((1080, 1350))
+        CARPETA_IG.mkdir(parents=True, exist_ok=True)
+        im.save(CARPETA_IG / f"{nombre}.webp", "WEBP", quality=84)
+    except Exception as e:  # noqa: BLE001
+        log(f"   no pude copiar el afiche ({e})")
+        return None
+    return f"{URL_SITIO}img/ig/{nombre}.webp"
+
+
+def ig_limpiar_afiches(eventos: list[dict]):
+    """Borra los afiches copiados de Instagram que ya no usa ningún evento vigente (eventos pasados u ocultos)."""
+    if not CARPETA_IG.exists():
+        return
+    usados = set()
+    for e in eventos:
+        for u in [e.get("imagen")] + list(e.get("fotos") or []):
+            if isinstance(u, str) and "/img/ig/" in u:
+                usados.add(u.rsplit("/", 1)[-1])
+    for f in CARPETA_IG.glob("*.webp"):
+        if f.name not in usados:
+            f.unlink()
+
+
+def fuente_instagram(cfg: dict, ia: IA, vistos: dict, stats: dict) -> list[dict]:
+    conf = cfg.get("instagram") or {}
+    token, ig_id = os.environ.get("IG_TOKEN"), os.environ.get("IG_USER_ID")
+    cuentas = [c for c in cfg.get("comunidades", {}).get("cuentas", []) if "instagram.com/" in c.get("url", "")]
+    if not cuentas:
+        return []
+    if not (token and ig_id):
+        log("[instagram] sin configurar (faltan los secretos IG_TOKEN e IG_USER_ID): las cuentas las revisa /buscar-eventos")
+        return []
+    dias = int(conf.get("dias_atras", 30))
+    cuantas = int(conf.get("publicaciones_por_cuenta", 8))
+    tope = int(conf.get("max_publicaciones_por_vuelta", 20))
+    desde = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=dias)
+    encontrados: list[dict] = []
+    leidas = errores = 0
+    for c in cuentas:
+        usuario = c["url"].split("instagram.com/", 1)[1].strip("/").split("/")[0].split("?")[0]
+        if not usuario:
+            continue
+        try:
+            pubs = ig_publicaciones(usuario, ig_id, token, conf.get("version_api", ""), cuantas)
+        except SinInstagram as e:
+            aviso_actions(f"Instagram: {e}")
+            break
+        except Exception as e:  # noqa: BLE001
+            log(f"[instagram] @{usuario}: {e}")
+            errores += 1
+            continue
+        nuevas = []
+        for p in pubs:
+            try:
+                cuando = dt.datetime.fromisoformat(str(p.get("timestamp", "")).replace("+0000", "+00:00"))
+            except ValueError:
+                continue
+            if cuando >= desde and CLAVE_IG + str(p.get("id")) not in vistos:
+                nuevas.append((cuando, p))
+        log(f"[instagram] @{usuario}: {len(pubs)} publicaciones, {len(nuevas)} sin leer")
+        for cuando, p in sorted(nuevas, key=lambda x: x[0]):
+            if leidas >= tope or not ia.disponible():
+                break   # quedan sin marcar: se leen en la próxima vuelta
+            caption = limpiar(p.get("caption") or "")[:3500]
+            imagenes_ig = ig_imagenes(p)
+            preparadas = [x[0] for x in (preparar_imagen(u) for u in imagenes_ig) if x]
+            if not caption and not preparadas:
+                vistos[CLAVE_IG + str(p["id"])] = HOY.isoformat()
+                continue
+            texto = (f"Publicación de Instagram de @{usuario} ({c.get('nombre', '')}), publicada el "
+                     f"{cuando.astimezone(TZ).strftime('%d-%m-%Y')}. Puede anunciar uno o más eventos, o ninguno "
+                     f"(sorteos, fotos de una feria que ya pasó, productos). Si el afiche dice 'cambio de lugar' o "
+                     f"'cambio de fecha', usa los datos nuevos.\n\nTexto de la publicación:\n{caption or '(sin texto)'}")
+            try:
+                res = ia_pagina(ia, cfg, p.get("permalink") or c["url"], f"Instagram @{usuario}", texto, preparadas)
+            except SinCupo:
+                break
+            leidas += 1
+            vistos[CLAVE_IG + str(p["id"])] = HOY.isoformat()
+            permalink = p.get("permalink") or c["url"]
+            for e in res:
+                if not e.get("categoria"):
+                    e["categoria"] = c.get("categoria")
+                e["url_entradas"] = e.get("url_entradas") or permalink
+                n = normalizar_evento(e, cfg, f"Instagram @{usuario}", permalink, "instagram")
+                if not n:
+                    continue
+                if imagenes_ig and not n.get("imagen"):
+                    n["imagen"] = ig_guardar_afiche(imagenes_ig[0], f"{usuario}-{p['id']}")
+                log(f"   ✓ {n['fecha_inicio']} {n['titulo']} ({n['categoria']}, @{usuario})")
+                encontrados.append(n)
+    stats["instagram"] = {"cuentas": len(cuentas), "publicaciones_leidas": leidas, "eventos": len(encontrados),
+                          "errores": errores}
+    return encontrados
+
+
 def busqueda_completa(cfg: dict, ia: IA, vistos: dict, noticias_desde: dt.date | None = None,
                       completa: bool = True) -> tuple[list[dict], dict]:
     """noticias_desde: solo se leen noticias publicadas desde esa fecha (la búsqueda completa anterior).
@@ -1748,6 +1922,10 @@ def busqueda_completa(cfg: dict, ia: IA, vistos: dict, noticias_desde: dt.date |
              "noticias_desde": noticias_desde.isoformat(), "noticias_viejas_descartadas": 0}
     viejas: set[str] = set()
     limite_vistos = (HOY - dt.timedelta(days=cfg.get("dias_para_revisar_de_nuevo", 7))).isoformat()
+
+    # 0) Cuentas de comunidades en Instagram (API oficial): en todas las vueltas, rápidas y completas, y antes que
+    #    todo lo demás para que no se queden sin IA. Solo se lee con IA lo publicado desde la vuelta anterior.
+    encontrados.extend(fuente_instagram(cfg, ia, vistos, stats))
 
     # 1) Fuentes fijas (ticketeras y agendas)
     for f in cfg.get("fuentes", []):
@@ -2763,6 +2941,7 @@ def main():
 
     eventos, ids_nuevos = unir(eventos, nuevos)
     eventos = vigentes(compactar(eventos), ocultos)
+    ig_limpiar_afiches(eventos)
     if not args.limpiar and args.solo_imagenes is None:
         stats["generos_ia"] = generos_al_dia(eventos, cfg, ia)
     # Las imágenes que les faltan a los eventos (no gasta IA): en cada búsqueda, rápida o completa, con un tope de
