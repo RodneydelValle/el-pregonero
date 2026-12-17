@@ -25,7 +25,7 @@ sys.path.insert(0, str(RAIZ / "scripts"))
 import actualizar as A  # noqa: E402
 
 ARCHIVO = A.DATA / "ig_buscador.json"
-REGISTRO = Path.home() / "AppData" / "Local" / "ElPregonero" / "ig_buscador.log"
+REGISTRO = RAIZ / "herramientas" / "ig_buscador.log"   # no se sube (ver .gitignore)
 DIAS_GUARDADO = 45   # lo encontrado hace más de esto se borra del archivo
 PAUSA_S = (18, 28)   # segundos entre consultas (al azar), para no molestar al buscador
 
