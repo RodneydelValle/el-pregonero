@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-17T13:51-03:00",
+ "actualizado": "2026-12-17T18:19-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-17T13:51-03:00",
+  "fecha": "2026-12-17T18:19-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 99,
-  "nuevos_esta_vez": 20,
+  "eventos_nuevos": 112,
+  "nuevos_esta_vez": 14,
   "nuevos_ids": [
    "e394892aa1",
    "30afa8ccdb",
@@ -61,7 +61,6 @@
    "0dbde2d592",
    "35f9594426",
    "71fd381eec",
-   "cecdce9ebe",
    "0909c70739",
    "fc79fd7347",
    "3cb7d95ee3",
@@ -106,7 +105,21 @@
    "0bf53844b0",
    "b28c44a72f",
    "3637a1f9b4",
-   "9bd02dc4f6"
+   "9bd02dc4f6",
+   "05f4fd1d6a",
+   "98f3cdae78",
+   "21812f599e",
+   "342491ff2e",
+   "68c4df6169",
+   "e611a36f34",
+   "a4a7e46397",
+   "54be5a9f67",
+   "4999d66beb",
+   "de4ac1fad2",
+   "c0635b5bef",
+   "b43ff8720b",
+   "227cd2d5e3",
+   "d3fd703a3a"
   ],
   "nuevos_desde": {
    "e394892aa1": "2026-12-17T07:28-03:00",
@@ -162,7 +175,6 @@
    "0dbde2d592": "2026-12-17T07:28-03:00",
    "35f9594426": "2026-12-17T07:28-03:00",
    "71fd381eec": "2026-12-17T07:28-03:00",
-   "cecdce9ebe": "2026-12-17T07:28-03:00",
    "0909c70739": "2026-12-17T07:28-03:00",
    "fc79fd7347": "2026-12-17T07:28-03:00",
    "3cb7d95ee3": "2026-12-17T07:28-03:00",
@@ -207,25 +219,37 @@
    "0bf53844b0": "2026-12-17T13:51-03:00",
    "b28c44a72f": "2026-12-17T13:51-03:00",
    "3637a1f9b4": "2026-12-17T13:51-03:00",
-   "9bd02dc4f6": "2026-12-17T13:51-03:00"
+   "9bd02dc4f6": "2026-12-17T13:51-03:00",
+   "05f4fd1d6a": "2026-12-17T18:19-03:00",
+   "98f3cdae78": "2026-12-17T18:19-03:00",
+   "21812f599e": "2026-12-17T18:19-03:00",
+   "342491ff2e": "2026-12-17T18:19-03:00",
+   "68c4df6169": "2026-12-17T18:19-03:00",
+   "e611a36f34": "2026-12-17T18:19-03:00",
+   "a4a7e46397": "2026-12-17T18:19-03:00",
+   "54be5a9f67": "2026-12-17T18:19-03:00",
+   "4999d66beb": "2026-12-17T18:19-03:00",
+   "de4ac1fad2": "2026-12-17T18:19-03:00",
+   "c0635b5bef": "2026-12-17T18:19-03:00",
+   "b43ff8720b": "2026-12-17T18:19-03:00",
+   "227cd2d5e3": "2026-12-17T18:19-03:00",
+   "d3fd703a3a": "2026-12-17T18:19-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 12,
+  "llamadas_ia": 2,
   "ia_sin_cupo": false,
   "ultima_completa": "2026-12-17T13:33-03:00",
-  "modo": "completa",
-  "paginas_revisadas": 8,
-  "busquedas": 107,
+  "modo": "rapida",
+  "paginas_revisadas": 0,
+  "busquedas": 0,
   "fuentes_fijas": 9,
-  "errores": 8,
+  "errores": 2,
   "noticias_desde": "2026-12-17",
-  "noticias_viejas_descartadas": 393,
-  "instagram_buscador": 0,
-  "redes_vistas": 0,
-  "generos_ia": 4,
-  "imagenes_encontradas": 0
+  "noticias_viejas_descartadas": 0,
+  "generos_ia": 2,
+  "imagenes_encontradas": 4
  },
- "total": 698,
+ "total": 711,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -5978,6 +6002,37 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Avengers: Doomsday",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-17",
+   "fecha_fin": null,
+   "hora": "18:30",
+   "horario": null,
+   "lugar": "Sala Nemesio",
+   "direccion": "Av. Alcalde Fernando Castillo Velasco 8580 La Región Metropolitana CL, 7860506 Reina",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "AVENGERS: DOOMSDAYPrimera de las dos películas de Los Vengadores para la Fase 6 del MCU. La historia sigue al Doctor Doom (Robert Downey Jr.) emergiendo como la",
+   "imagen": "https://cdn.keai.cl/events/22675-c668fade3bb2d402165bb8117731ef52.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/avengers-doomsday-22675",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/avengers-doomsday-22675"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c0635b5bef",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "bandas_sonoras"
+  },
+  {
    "titulo": "Concierto Alumnos en Bar de René",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-17",
@@ -6459,6 +6514,37 @@
    "id": "13c2ff5da4",
    "agregado": "2026-12-08",
    "actualizado": "2026-12-08"
+  },
+  {
+   "titulo": "Marcos Soto Uribe Duo Jazz en Hidden Cocktail Room",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-17",
+   "fecha_fin": "2026-12-18",
+   "hora": "22:30",
+   "horario": null,
+   "lugar": "Hidden Cocktail Room",
+   "direccion": "Barón Pierre de Coubertin 62, 8330018 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "MARCOS SOTO URIBE DÚO JAZZ Una noche donde la música encuentra su propio lenguaje. Hay encuentros musicales que no necesitan grandes escenarios, solo buenos",
+   "imagen": "https://cdn.keai.cl/events/22689-b752b58f981742054762e14d61092373.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/marcos-soto-uribe-duo-jazz-en-hidden-cocktail-room-22689",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/marcos-soto-uribe-duo-jazz-en-hidden-cocktail-room-22689"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "de4ac1fad2",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "jazz"
   },
   {
    "titulo": "4ª Feria de Arte Popular Lacustre Andino",
@@ -7350,6 +7436,68 @@
    "genero": "metal"
   },
   {
+   "titulo": "Beer4Beats",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-18",
+   "fecha_fin": "2026-12-19",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Alameda Beer Co.",
+   "direccion": "Juan Vicuña 1446, 8360441 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Beat4Beat Sesión N°4 un encuentro entre la cultura de la música electrónica y la cerveza artesanal la sesión se llevara acabo en la cámara de frio (inactiva) de",
+   "imagen": "https://cdn.keai.cl/events/22823-afa241d7bf8c543d717d23c476978331.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/beer4beats-22823",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/beer4beats-22823"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "98f3cdae78",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "electronica"
+  },
+  {
+   "titulo": "Fiesta Mi Primer Reggaeton En EASTMAN Limache",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-18",
+   "fecha_fin": "2026-12-19",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Av. Adolfo Eastman Cox 852, 2240000 Los Maitenes, Limache, Valparaíso, Chile",
+   "direccion": "Av. Adolfo Eastman Cox 852, 2240000 Los Maitenes, Limache, Valparaíso, Chile",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Este viernes 18 de Diciembre Nos preparamos para vivir la última Fiesta Mi Primer Reggaeton 2026 en EASTMAN BEACH BAR LIMACHE",
+   "imagen": "https://cdn.keai.cl/events/22822-439fff0175b35a5d991955cc42cd741c.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/fiesta-mi-primer-reggaeton-en-eastman-limache-22822",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/fiesta-mi-primer-reggaeton-en-eastman-limache-22822"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "05f4fd1d6a",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "reggaeton"
+  },
+  {
    "titulo": "Julius Popper en Concierto",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-18",
@@ -8076,6 +8224,37 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Tarde de Jazz en Las Vertientes - Muestra de Estudiantes Jazztgo Academia",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": null,
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre Tarde de Jazz en Las Vertientes - Muestra de Estudiantes Jazztgo Academia en Keai. Evento en San José de Maipo el 19/12/2026.",
+   "imagen": "https://cdn.keai.cl/events/22708-516009fb19fcda1e9b8a098c66147db1.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/tarde-de-jazz-en-las-vertientes-muestra-de-estudiantes-jazztgo-academia-22708",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/tarde-de-jazz-en-las-vertientes-muestra-de-estudiantes-jazztgo-academia-22708"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "4999d66beb",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Conce Nü Metal Vol. 3.0",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-19",
@@ -8628,6 +8807,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/show-de-stand-up-comedy-viernes-18-diciembre-2030hrs-22489"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-ni-tan-joven-ni-tan-viejo-sabado-19-diciembre-19hrs-22735"
     }
    ],
    "desde_imagen": false,
@@ -8635,7 +8818,7 @@
    "origen": "datos-estructurados",
    "id": "1e7eb3a032",
    "agregado": "2026-11-20",
-   "actualizado": "2026-12-06"
+   "actualizado": "2026-12-17"
   },
   {
    "titulo": "Una Mágica Navidad con Jean Paul Olhaberry",
@@ -8840,6 +9023,37 @@
    "id": "fd3c2e5e83",
    "agregado": "2026-11-15",
    "actualizado": "2026-11-15"
+  },
+  {
+   "titulo": "200 - Reggaetón Classics - Hotel W - Sábado 19",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": "2026-12-20",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Club Siete",
+   "direccion": "Isidora Goyenechea 3000, piso 4, 7550653 Las Condes, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre 200 - REGGAETÓN CLASSICS - HOTEL W - SÁBADO 19 en Keai. Evento en Las Condes el 19/12/2026.",
+   "imagen": "https://cdn.keai.cl/events/22793-576a64b6c615658d80ae06ccbccecf65.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/200-reggaeton-classics-hotel-w-sabado-19-22793",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/200-reggaeton-classics-hotel-w-sabado-19-22793"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "a4a7e46397",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "reggaeton"
   },
   {
    "titulo": "ELITE VOL. 4 🕺🏽",
@@ -9305,6 +9519,37 @@
    "id": "3975d84981",
    "agregado": "2026-12-09",
    "actualizado": "2026-12-09"
+  },
+  {
+   "titulo": "El Bloque 8 - Concierto Fin de Año - Show Familiar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-20",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": null,
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre El Bloque 8 - Concierto Fin de Año - Show Familiar en Keai. Evento en Puente Alto el 20/12/2026.",
+   "imagen": "https://cdn.keai.cl/events/22803-fb6158fdaf677641f39352b028ecabea.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/el-bloque-8-concierto-fin-de-ano-show-familiar-22803",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/el-bloque-8-concierto-fin-de-ano-show-familiar-22803"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "e611a36f34",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "cumbia"
   },
   {
    "titulo": "Calenda Maia en Teatro Comunitario Novedades",
@@ -11142,7 +11387,7 @@
    "region": null,
    "precio": null,
    "descripcion": null,
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/34e556008521a4638573a888017c5d034513cc7c.png?1796516324",
    "fotos": null,
    "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-19-30-hrs",
    "fuentes": [
@@ -12153,7 +12398,7 @@
    "region": null,
    "precio": "Desde $74.165",
    "descripcion": "Abono para el prestigioso festival internacional de teatro Santiago a Mil 2027.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/79f68eaecd87f7708f363943413c28e6684963d0.jpeg?1785788982",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/pase-festival-FITAM-2027",
    "fuentes": [
@@ -12258,6 +12503,14 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/luis-slimming-happy-people-providencia-25-de-enero-1930-hrs-23073"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/fabrizio-copano-providencia-happy-people-11-de-enero-1930-hrs-22677"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/fabrizio-copano-providencia-happy-people-11-de-enero-2200-hrs-22678"
     }
    ],
    "desde_imagen": false,
@@ -12832,6 +13085,45 @@
    "actualizado": "2026-11-25"
   },
   {
+   "titulo": "La Previa / Concierto Aniversario Orquesta Sinfónica Nacional de Chile",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-08",
+   "fecha_fin": "2027-01-09",
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Foyer principal Gran Sala Sinfónica Nacional",
+   "direccion": "Avenida Vicuña Mackenna",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $10.450",
+   "descripcion": "Concierto aniversario y encuentro con la Orquesta Sinfónica Nacional de Chile.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/6b30e663d80cc687c0cc6338c6a702cc5f9c94bb.png?1796241585",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/la-previa-concierto-aniversario-orquesta-sinfonica-nacional-de-chile",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/la-previa-concierto-aniversario-orquesta-sinfonica-nacional-de-chile"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/concierto-aniversario-orquesta-sinfonica-nacional-de-chile"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/la-previa-concierto-aniversario-orquesta-sinfonica-nacional-de-chile-22736"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "1c50f00019",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Prima Facie - Festival Solo Zoco",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-08",
@@ -13017,41 +13309,6 @@
    "id": "8050145fd1",
    "agregado": "2026-11-19",
    "actualizado": "2026-12-07"
-  },
-  {
-   "titulo": "La Previa / Concierto Aniversario Orquesta Sinfónica Nacional de Chile",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-08",
-   "fecha_fin": "2027-01-09",
-   "hora": null,
-   "horario": null,
-   "lugar": "Foyer principal Gran Sala Sinfónica Nacional",
-   "direccion": "Avenida Vicuña Mackenna",
-   "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $10.450",
-   "descripcion": "Concierto aniversario y encuentro con la Orquesta Sinfónica Nacional de Chile.",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/6b30e663d80cc687c0cc6338c6a702cc5f9c94bb.png?1796241585",
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/la-previa-concierto-aniversario-orquesta-sinfonica-nacional-de-chile",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/la-previa-concierto-aniversario-orquesta-sinfonica-nacional-de-chile"
-    },
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/concierto-aniversario-orquesta-sinfonica-nacional-de-chile"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "1c50f00019",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
-   "genero": "clasica"
   },
   {
    "titulo": "Necrosis",
@@ -13660,6 +13917,40 @@
    "id": "06818cdd97",
    "agregado": "2026-11-11",
    "actualizado": "2026-11-11"
+  },
+  {
+   "titulo": "Fabrizio Copano / San Miguel / Club San Miguel / 12 de Enero / 19:30 Hrs",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-12",
+   "fecha_fin": "2027-01-13",
+   "hora": null,
+   "horario": "Funciones: 12 de enero",
+   "lugar": "Club San Miguel",
+   "direccion": "Llano Subercaseaux 3597, 8910183 San Miguel, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "FABRIZIO COPANO EN VIVOFabrizio Copano llega a Club San Miguel con un show de stand-up en formato íntimo: cerca del público, con espacio para improvisar y decir",
+   "imagen": "https://cdn.keai.cl/events/22679-7392de3e2066b5eca12eb9601cb826f5.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/fabrizio-copano-san-miguel-club-san-miguel-12-de-enero-1930-hrs-22679",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/fabrizio-copano-san-miguel-club-san-miguel-12-de-enero-1930-hrs-22679"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/fabrizio-copano-san-miguel-club-san-miguel-12-de-enero-2200-hrs-22680"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "d3fd703a3a",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17"
   },
   {
    "titulo": "La novicia rebelde",
@@ -14639,6 +14930,41 @@
    "genero": "bandas_sonoras"
   },
   {
+   "titulo": "Concierto Especial - Lo clasico y lo guachaca",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Gran Sala Sinfónica Nacional",
+   "direccion": "Avenida Vicuña Mackenna",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.500",
+   "descripcion": "Centro de Extensión Artística y Cultural Universidad de ChileGran Sala Sinfónica NacionalAv. Vicuña Mackenna 20, Providencia, Región MetropolitanaConcierto Especial / Lo clásico y lo guachacaSábado 16 de enero de 2027 / 19:30 horas.Orquesta",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/64b5c964919f5631df95abda5c47a987d04b2815.png?1796241531",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/concierto-especial-lo-clasico-y-lo-guachaca",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/concierto-especial-lo-clasico-y-lo-guachaca"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/concierto-especial-lo-clasico-y-lo-guachaca-22738"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f79503ff01",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "clasica"
+  },
+  {
    "titulo": "ASSKHA SUMATHRA en Punta Arenas",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-16",
@@ -14667,6 +14993,36 @@
    "id": "7b21cdc998",
    "agregado": "2026-11-27",
    "actualizado": "2026-11-27"
+  },
+  {
+   "titulo": "Fabrizio Copano / Peñaflor / Espacio Kütral / 16 de Enero / 22:00 Hrs",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": "2027-01-17",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Avenida Miraflores, Peñaflor",
+   "direccion": "Avenida Miraflores, Peñaflor",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "FABRIZIO COPANO EN VIVOFabrizio Copano llega a Espacio Kütral con un show de stand-up en formato íntimo: cerca del público, con espacio para improvisar y decir",
+   "imagen": "https://cdn.keai.cl/events/22681-7e2f19a373a6ed6164bc8ea0ef46c0ad.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/fabrizio-copano-penaflor-espacio-kutral-16-de-enero-2200-hrs-22681",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/fabrizio-copano-penaflor-espacio-kutral-16-de-enero-2200-hrs-22681"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "227cd2d5e3",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17"
   },
   {
    "titulo": "Chiqui Aguayo",
@@ -14701,37 +15057,6 @@
    "id": "26f6eb1641",
    "agregado": "2026-11-15",
    "actualizado": "2026-11-27"
-  },
-  {
-   "titulo": "Concierto Especial - Lo clasico y lo guachaca",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-16",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Gran Sala Sinfónica Nacional",
-   "direccion": "Avenida Vicuña Mackenna",
-   "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $5.500",
-   "descripcion": "Centro de Extensión Artística y Cultural Universidad de ChileGran Sala Sinfónica NacionalAv. Vicuña Mackenna 20, Providencia, Región MetropolitanaConcierto Especial / Lo clásico y lo guachacaSábado 16 de enero de 2027 / 19:30 horas.Orquesta",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/64b5c964919f5631df95abda5c47a987d04b2815.png?1796241531",
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/concierto-especial-lo-clasico-y-lo-guachaca",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/concierto-especial-lo-clasico-y-lo-guachaca"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "f79503ff01",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
-   "genero": "clasica"
   },
   {
    "titulo": "Geoff Tate",
@@ -14825,44 +15150,6 @@
    "agregado": "2026-12-06",
    "actualizado": "2026-12-06",
    "genero": "indie"
-  },
-  {
-   "titulo": "TEATRO CACHAFAZ Show de stand up-Francisco Retamal-Una hora de chistes-Sábado 16 Enero 20:30hrs 16 ENE Desde: CLP 6.600 CLP",
-   "categoria": "standup",
-   "fecha_inicio": "2027-01-16",
-   "fecha_fin": "2027-01-30",
-   "hora": null,
-   "horario": "Funciones: 16, 23 y 30 de enero",
-   "lugar": null,
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": null,
-   "imagen": null,
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-16-enero-20-30hrs",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-16-enero-20-30hrs"
-    },
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-23-enero-20-30hrs"
-    },
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-30-enero-20-30hrs"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "media",
-   "origen": "ticketera",
-   "id": "cecdce9ebe",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
   },
   {
    "titulo": "Tokin a Favor Regional en Radio Escena",
@@ -15076,7 +15363,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Concierto dedicado a la obra de Philip Glass a cargo del Dúo Tala.",
-   "imagen": null,
+   "imagen": "https://tmlascondes.cl/wp-content/uploads/2026/12/WEB_PHILIPGLASS_MEDIANO.jpg",
    "fotos": null,
    "url": "https://tmlascondes.cl/",
    "fuentes": [
@@ -15107,7 +15394,7 @@
    "region": null,
    "precio": "Desde $10.171",
    "descripcion": "Obra de teatro de la compañía Teatro y Su Doble, inspirada en Mario Benedetti, con dramaturgia de Guillermo Calderón.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/9395545e6b29f6b070c7c62212555ff22c2bd540.png?1796417208",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/feos-FITAM2027",
    "fuentes": [
@@ -16467,6 +16754,64 @@
    "actualizado": "2026-11-06"
   },
   {
+   "titulo": "TEATRO CACHAFAZ Show de Stand up-Noche de Trío- Sábado 23 Enero 19hrs 23 ENE Desde: CLP 6.600 CLP",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": "2027-01-31",
+   "hora": "19:00",
+   "horario": "Funciones: 16, 23 y 30 de enero, 20:30 h",
+   "lugar": "Avenida Italia, Ñuñoa",
+   "direccion": "Avenida Italia, Ñuñoa",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show en Sala Buenos AiresPorque a veces el dúo es aburrido y la escala es excesiva, llega al teatro noche de trío, donde estas tres personalidades únicas se jun",
+   "imagen": "https://cdn.keai.cl/events/22740-6227aabf8aee31f5ba0d95ee19b9d904.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/show-de-stand-up-noche-de-trio-sabado-23-enero-19hrs-22740",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-noche-de-trio-sabado-23-enero-19hrs"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-noche-de-trio-sabado-23-enero-19hrs-22740"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-16-enero-20-30hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-23-enero-20-30hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-30-enero-20-30hrs"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-16-enero-2030hrs-22739"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-23-enero-2030hrs-22741"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-30-enero-2030hrs-22742"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "0909c70739",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
+  {
    "titulo": "El Invencible Verano de Liliana",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-23",
@@ -16818,36 +17163,6 @@
    "id": "47273c166e",
    "agregado": "2026-11-15",
    "actualizado": "2026-12-10"
-  },
-  {
-   "titulo": "TEATRO CACHAFAZ Show de Stand up-Noche de Trío- Sábado 23 Enero 19hrs 23 ENE Desde: CLP 6.600 CLP",
-   "categoria": "standup",
-   "fecha_inicio": "2027-01-23",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": null,
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": null,
-   "imagen": null,
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/show-de-stand-up-noche-de-trio-sabado-23-enero-19hrs",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/show-de-stand-up-noche-de-trio-sabado-23-enero-19hrs"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "media",
-   "origen": "ticketera",
-   "id": "0909c70739",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
   },
   {
    "titulo": "Zoids en Insert Coin",
@@ -19141,6 +19456,37 @@
    "actualizado": "2026-11-08"
   },
   {
+   "titulo": "Yamandu Costa en concierto: Vitória",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-03-06",
+   "fecha_fin": "2027-03-07",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Rosario Norte, 660, Las Condes",
+   "direccion": "Rosario Norte, 660, Las Condes",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "YAMANDU COSTA EN CONCIERTOEL VIRTUOSO GUITARRISTA BRASILEÑO REGRESA A CHILE CON SU NUEVO ESPECTÁCULO “VITÓRIA”SÁBADO 6 DE MARZO | 20:00 HRS.Considerado uno de l",
+   "imagen": "https://cdn.keai.cl/events/22743-9f8648fba8457e4921e4fbf0064dfc8b.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/yamandu-costa-en-concierto-vitoria-22743",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/yamandu-costa-en-concierto-vitoria-22743"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "54be5a9f67",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Epica - Rhapsody - The Final Shows",
    "categoria": "conciertos",
    "fecha_inicio": "2027-03-06",
@@ -19429,6 +19775,37 @@
    "agregado": "2026-11-15",
    "actualizado": "2026-12-04",
    "genero": "indie"
+  },
+  {
+   "titulo": "Tomora - Side Show Lolla 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-03-11",
+   "fecha_fin": "2027-03-12",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Teatro Caupolicán",
+   "direccion": "San Diego 850, 8330840 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Tomora desembarca en el Teatro Caupolicán como una de las propuestas electrónicas estelares de la programación. El proyecto de música electrónica, integrado por",
+   "imagen": "https://cdn.keai.cl/events/22805-dbc1662b14aeabd64b3b3d6c4a922165.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/tomora-side-show-lolla-2027-22805",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/tomora-side-show-lolla-2027-22805"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "68c4df6169",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "electronica"
   },
   {
    "titulo": "Peter Hook & The Light",
@@ -20101,6 +20478,37 @@
    "genero": "folclor"
   },
   {
+   "titulo": "Concierto Beethoven 200: El legado inmortal",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-03-26",
+   "fecha_fin": "2027-03-27",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Rosario Norte, 660, Las Condes",
+   "direccion": "Rosario Norte, 660, Las Condes",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "“Beethoven 200: El legado inmortal”1827 – 2027Orquesta Filarmónica AntenaDirector: Daniel Flores Bennett | Pianista invitada: Anahí TorresVIERNES 26 MARZO | 20:",
+   "imagen": "https://cdn.keai.cl/events/22816-139a215300be825c48fe1e5b115d1cd1.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/concierto-beethoven-200-el-legado-inmortal-22816",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/concierto-beethoven-200-el-legado-inmortal-22816"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "342491ff2e",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Vomitory - In Death Throes Tour",
    "categoria": "conciertos",
    "fecha_inicio": "2027-03-26",
@@ -20196,6 +20604,37 @@
    "agregado": "2026-11-20",
    "actualizado": "2026-12-06",
    "genero": "folclor"
+  },
+  {
+   "titulo": "Concierto Réquiem de Mozart",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-03-27",
+   "fecha_fin": "2027-03-28",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Rosario Norte, 660, Las Condes",
+   "direccion": "Rosario Norte, 660, Las Condes",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "“Réquiem de Mozart”Gala de Semana SantaOrquesta Filarmónica AntenaDirector: Daniel Flores BennettSÁBADO 27 MARZO | 20:00 HRS.En los últimos días de 1791, Wolfga",
+   "imagen": "https://cdn.keai.cl/events/22817-c6beeee3acc28e0856ec35cdf6275897.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/concierto-requiem-de-mozart-22817",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/concierto-requiem-de-mozart-22817"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "21812f599e",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "clasica"
   },
   {
    "titulo": "Pixies en Santiago",
@@ -21679,6 +22118,36 @@
    "agregado": "2026-11-06",
    "actualizado": "2026-12-17",
    "genero": "metal"
+  },
+  {
+   "titulo": "La noche de los Agropecuarios en Chile",
+   "categoria": "standup",
+   "fecha_inicio": "2027-04-30",
+   "fecha_fin": "2027-05-01",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Teatro Caupolicán",
+   "direccion": "San Diego 850, 8330840 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Entradas para Andrés Franco, El Agropecuario, en Teatro Caupolicán, Santiago. 30 de abril 2027, 20:00 hrs. Disfruta de una noche de humor y entretenimiento junt",
+   "imagen": "https://cdn.keai.cl/events/22730-dca603f0076448d83a560669efde1c02.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/la-noche-de-los-agropecuarios-en-chile-22730",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/la-noche-de-los-agropecuarios-en-chile-22730"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b43ff8720b",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17"
   },
   {
    "titulo": "Ed Maverick - Sin Agua es Ruta Yerma",
