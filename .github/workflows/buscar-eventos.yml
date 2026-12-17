@@ -54,6 +54,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}               # API oficial de Instagram (ver scripts/instagram_token.py)
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           GITHUB_TOKEN: ${{ github.token }}                # leer el buzón (issues)
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}   # buscador gratis (1.000 al mes) para las cuentas de Instagram
           MODO: ${{ github.event_name == 'schedule' && 'auto' || 'completa' }}
         run: |
           if [ "${{ github.event_name }}" = "issues" ]; then

@@ -2002,33 +2002,91 @@ def instagram_en_buscador(cfg: dict, vistos: dict, stats: dict) -> dict[str, dic
     return encontrados
 
 
-ARCH_IG_PC = DATA / "ig_buscador.json"
+URL_TAVILY = "https://api.tavily.com/search"
+CLAVE_TAVILY = "#tavily "   # en data/vistos.json: "#tavily <usuario>" → día en que se buscó esa cuenta
 
 
-def fuente_instagram_pc(cfg: dict, ia: IA, vistos: dict, stats: dict) -> list[dict]:
-    """Lo que encontró scripts/ig_buscador_pc.py en tu PC (DuckDuckGo no responde a GitHub): el texto que muestra
-    el buscador de las publicaciones de las cuentas de comunidades. Se lee con la IA una vez cada publicación."""
-    pubs = [p for p in cargar_json(ARCH_IG_PC, {}).get("publicaciones", []) if p.get("url") not in vistos]
-    if not pubs or not ia.disponible():
+def buscar_tavily(consulta: str, clave: str, dominios: list[str], rango: str = "month", maximo: int = 10) -> list[dict]:
+    cuerpo = {"query": consulta, "search_depth": "basic", "max_results": maximo, "include_domains": dominios,
+              "time_range": rango, "topic": "general"}
+    req = urllib.request.Request(URL_TAVILY, data=json.dumps(cuerpo).encode(), method="POST",
+                                 headers={"Authorization": f"Bearer {clave}", "Content-Type": "application/json",
+                                          "User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            datos = json.loads(r.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        detalle = e.read().decode("utf-8", errors="replace")[:200]
+        if e.code in (401, 403):
+            raise SinInstagram(f"Tavily rechazó la clave ({e.code}): {detalle}") from e
+        if e.code in (429, 432, 433):
+            raise SinInstagram(f"Tavily: se acabaron las búsquedas gratis del mes o hay que esperar ({e.code})") from e
+        raise
+    return [{"url": x.get("url", ""), "titulo": limpiar(x.get("title")), "resumen": limpiar(x.get("content"))[:1200],
+             "publicado": x.get("published_date") or ""} for x in datos.get("results") or []]
+
+
+def fuente_instagram_tavily(cfg: dict, ia: IA, vistos: dict, stats: dict) -> list[dict]:
+    """Las cuentas de comunidades en Instagram vistas desde el buscador de Tavily (plan gratis: 1.000 búsquedas al
+    mes, sin tarjeta; si se acaban, se detiene sin cobrar). Una búsqueda por cuenta al día. No abre Instagram:
+    solo usa el texto que muestra el buscador, que lee la IA."""
+    clave = os.environ.get("TAVILY_API_KEY")
+    cuentas = cuentas_instagram(cfg)
+    if not (clave and cuentas):
+        if cuentas and not clave:
+            log("[instagram con Tavily] sin configurar (falta el secreto TAVILY_API_KEY)")
         return []
-    lista = [{"url": p["url"], "categoria": p.get("categoria"), "resumen": p.get("resumen", ""),
-              "titulo": f"Instagram @{p.get('cuenta')} ({p.get('nombre', '')}): {p.get('titulo', '')}"}
-             for p in pubs[:60]]
-    log(f"[instagram desde tu PC] {len(lista)} publicaciones sin leer")
-    encontrados = []
-    for r, e in ia_resumenes_redes(ia, cfg, lista):
-        if not e.get("categoria"):
-            e["categoria"] = r.get("categoria")
-        cuenta = r["titulo"].split(" ", 2)[1] if r["titulo"].startswith("Instagram @") else dominio(r["url"])
-        n = normalizar_evento(e, cfg, f"Instagram {cuenta}", r["url"], "ia-instagram")
-        if n:
-            n["confianza"] = "media" if n["confianza"] == "alta" else n["confianza"]
-            log(f"   ✓ {n['fecha_inicio']} {n['titulo']} ({n['categoria']}, {cuenta})")
-            encontrados.append(n)
-    for r in lista:
-        if r.get("_revisado"):   # las que no alcanzó a leer (sin cupo) quedan para la próxima vuelta
-            vistos[r["url"]] = HOY.isoformat()
-    stats["instagram_pc"] = {"publicaciones": len(lista), "eventos": len(encontrados)}
+    dias = int((cfg.get("instagram") or {}).get("dias_atras", 30))
+    desde = HOY - dt.timedelta(days=dias)
+    hoy = HOY.isoformat()
+    lista: list[dict] = []
+    buscadas = 0
+    for usuario, c in cuentas:
+        if vistos.get(CLAVE_TAVILY + usuario) == hoy:
+            continue   # esta cuenta ya se buscó hoy
+        try:
+            resultados = buscar_tavily(f"{usuario} instagram", clave, ["instagram.com"])
+        except SinInstagram as e:
+            aviso_actions(f"Instagram con Tavily: {e}")
+            break
+        except Exception as e:  # noqa: BLE001
+            log(f"[instagram con Tavily] @{usuario}: {e}")
+            continue
+        buscadas += 1
+        vistos[CLAVE_TAVILY + usuario] = hoy
+        nuevas = 0
+        for r in resultados:
+            url = r["url"].split("?", 1)[0]
+            if not RE_IG_PUBLICACION.match(url) or not r["resumen"] or url in vistos:
+                continue
+            publicada = fecha_publicacion_ig(r["resumen"]) or fecha_iso(r["publicado"])
+            if isinstance(publicada, str):
+                publicada = dt.date.fromisoformat(publicada)
+            if publicada and publicada < desde:
+                vistos[url] = hoy
+                continue
+            if publicada:
+                r["resumen"] = f"(publicado el {publicada.strftime('%d-%m-%Y')}) {r['resumen']}"
+            r.update(url=url, categoria=c.get("categoria"),
+                     titulo=f"Instagram @{usuario} ({c.get('nombre', '')}): {r['titulo']}")
+            lista.append(r)
+            nuevas += 1
+        log(f"[instagram con Tavily] @{usuario}: {len(resultados)} resultados, {nuevas} publicaciones sin leer")
+    encontrados: list[dict] = []
+    if lista and ia.disponible():
+        for r, e in ia_resumenes_redes(ia, cfg, lista[:60]):
+            if not e.get("categoria"):
+                e["categoria"] = r.get("categoria")
+            cuenta = r["titulo"].split(" ", 2)[1]
+            n = normalizar_evento(e, cfg, f"Instagram {cuenta}", r["url"], "ia-instagram")
+            if n:
+                n["confianza"] = "media" if n["confianza"] == "alta" else n["confianza"]
+                log(f"   ✓ {n['fecha_inicio']} {n['titulo']} ({n['categoria']}, {cuenta})")
+                encontrados.append(n)
+        for r in lista:
+            if r.get("_revisado"):   # las que no alcanzó a leer (sin cupo) quedan para la próxima vuelta
+                vistos[r["url"]] = hoy
+    stats["instagram_tavily"] = {"cuentas_buscadas": buscadas, "publicaciones": len(lista), "eventos": len(encontrados)}
     return encontrados
 
 
@@ -2246,8 +2304,8 @@ def busqueda_completa(cfg: dict, ia: IA, vistos: dict, noticias_desde: dt.date |
     encontrados.extend(fuente_instagram(cfg, ia, vistos, stats))
     # 0b) Capturas que mandó el dueño al buzón (issues de GitHub): en todas las vueltas
     encontrados.extend(fuente_buzon(cfg, ia, stats))
-    # 0c) Publicaciones de Instagram que encontró tu PC en el buscador (scripts/ig_buscador_pc.py)
-    encontrados.extend(fuente_instagram_pc(cfg, ia, vistos, stats))
+    # 0c) Las cuentas de comunidades en Instagram vistas desde el buscador de Tavily (una vez al día por cuenta)
+    encontrados.extend(fuente_instagram_tavily(cfg, ia, vistos, stats))
 
     # 1) Fuentes fijas (ticketeras y agendas)
     for f in cfg.get("fuentes", []):
