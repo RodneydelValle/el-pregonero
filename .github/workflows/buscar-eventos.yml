@@ -18,9 +18,12 @@ on:
         default: false
   push:
     branches: [main]         # cualquier cambio en la web o en los gustos se publica al tiro
+  issues:
+    types: [opened, reopened] # buzón: capturas de eventos que mandas con la plantilla «Evento desde Instagram»
 
 permissions:
   contents: write   # guardar data/eventos.json
+  issues: write     # responder y cerrar los mensajes del buzón
   pages: write
   id-token: write
 
@@ -30,7 +33,11 @@ concurrency:
 
 jobs:
   buscar:
-    if: github.event_name != 'push' && !inputs.solo_publicar
+    # Del buzón solo se leen los mensajes del dueño del repositorio que tengan la etiqueta "buzon"
+    if: >-
+      github.event_name != 'push' && !inputs.solo_publicar &&
+      (github.event_name != 'issues' || (github.event.issue.user.login == github.repository_owner &&
+       contains(github.event.issue.labels.*.name, 'buzon')))
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:
@@ -46,19 +53,27 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # IA gratis de Google AI Studio (lee páginas y afiches)
           IG_TOKEN: ${{ secrets.IG_TOKEN }}               # API oficial de Instagram (ver scripts/instagram_token.py)
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GITHUB_TOKEN: ${{ github.token }}                # leer el buzón (issues)
           MODO: ${{ github.event_name == 'schedule' && 'auto' || 'completa' }}
-        run: python scripts/actualizar.py --modo "$MODO"
+        run: |
+          if [ "${{ github.event_name }}" = "issues" ]; then
+            python scripts/actualizar.py --solo-buzon
+          else
+            python scripts/actualizar.py --modo "$MODO"
+          fi
       - name: Rellenar imágenes
         # Relleno a pedido: abre hasta 150 páginas (la búsqueda normal ya busca unas 30 por vuelta)
         if: ${{ inputs.solo_imagenes }}
         run: python scripts/actualizar.py --solo-imagenes 150
       - name: Guardar resultados
+        id: guardar
         run: |
           git config user.name "el-pregonero[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data img   # img/ig: afiches copiados de Instagram (y los que se borran por viejos)
           if git diff --cached --quiet; then
             echo "Sin cambios en la agenda"
+            echo "guardado=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git commit -m "Pregón del $(TZ=America/Santiago date '+%F %H:%M')"
@@ -70,11 +85,23 @@ jobs:
               echo "::warning::La agenda cambió mientras buscaba; esta vuelta no se guarda y la próxima la repite."
               exit 0
             fi
-            git push && exit 0
+            if git push; then
+              echo "guardado=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
             sleep 10
           done
           echo "::error::No se pudo guardar la agenda"
           exit 1
+      - name: Responder el buzón
+        # Solo si la agenda quedó guardada: si no, los mensajes siguen abiertos y la próxima vuelta los repite
+        if: steps.guardar.outputs.guardado == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f "$RUNNER_TEMP/buzon.json" ]; then
+            python scripts/actualizar.py --responder-buzon "$RUNNER_TEMP/buzon.json"
+          fi
 
   publicar:
     needs: buscar

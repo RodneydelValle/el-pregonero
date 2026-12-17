@@ -1,0 +1,22 @@
+name: "📸 Evento desde Instagram"
+description: "Manda una captura o el afiche de un evento; el robot lo lee y lo agrega a IMP TRAVEL."
+title: "Evento"
+labels: ["buzon"]
+body:
+  - type: textarea
+    id: capturas
+    attributes:
+      label: "Capturas o afiches"
+      description: "Pega o adjunta una o más imágenes (la publicación de Instagram con su afiche). Si la fecha está en el texto del post, agrega también una captura de ese texto."
+    validations:
+      required: true
+  - type: input
+    id: enlace
+    attributes:
+      label: "Enlace (opcional)"
+      description: "El link de la publicación o de las entradas, si lo tienes."
+  - type: textarea
+    id: nota
+    attributes:
+      label: "Nota (opcional)"
+      description: "Cualquier dato que no salga en la imagen (por ejemplo, la fecha o el lugar)."

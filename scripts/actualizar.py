@@ -272,9 +272,28 @@ def buscar_bing(consulta: str, tipo: str = "noticias") -> list[dict]:
     return res
 
 
+DDG_FALLAS = [0]   # fallas seguidas de DuckDuckGo en esta vuelta
+
+
 def buscar_ddg(consulta: str) -> list[dict]:
+    # DuckDuckGo a veces bloquea a los servidores de GitHub (403, desafío anti-robots o no responde): después de
+    # dos fallas seguidas no se le pregunta más en esta vuelta, para que la búsqueda no pase el tiempo límite
+    if DDG_FALLAS[0] >= 2:
+        raise RuntimeError("DuckDuckGo no está respondiendo en esta vuelta (se omite)")
     url = "https://html.duckduckgo.com/html/?" + urllib.parse.urlencode({"q": consulta, "kl": "cl-es"})
-    texto, _, _ = descargar(url)
+    try:
+        texto, _, _ = descargar(url, timeout=15, intentos=1)
+    except Exception:
+        DDG_FALLAS[0] += 1
+        if DDG_FALLAS[0] == 2:
+            aviso_actions("DuckDuckGo no responde a este servidor (403 o sin respuesta): se omite en esta vuelta")
+        raise
+    if 'class="result__a"' not in texto and re.search(r"anomaly|challenge", texto):
+        DDG_FALLAS[0] += 1
+        if DDG_FALLAS[0] == 2:
+            aviso_actions("DuckDuckGo pide verificar que no es un robot: se omite en esta vuelta")
+        raise RuntimeError("DuckDuckGo mostró su desafío anti-robots")
+    DDG_FALLAS[0] = 0
     res = []
     for m in re.finditer(r'class="result__a"[^>]*href="([^"]+)"[^>]*>(.*?)</a>.*?'
                          r'class="result__snippet"[^>]*>(.*?)</(?:a|td|div)>', texto, re.S):
@@ -921,7 +940,9 @@ def ia_resumenes_redes(ia: IA, cfg: dict, resultados: list[dict]) -> list[tuple[
     """Publicaciones de Instagram/Facebook vistas solo como resultado de búsqueda (título + resumen)."""
     sistema = instrucciones_base(cfg) + (
         "Recibirás resultados de búsqueda de publicaciones en redes sociales (solo título y resumen). "
-        "Extrae únicamente eventos con fecha clara. Responde solo JSON: "
+        "Extrae únicamente eventos con fecha clara. Ojo: «usuario on October 16, 2026:» o «el 16 de octubre de "
+        "2026» al comienzo del resumen es la fecha en que se PUBLICÓ, no la del evento; si el texto dice «este "
+        "sábado» o «mañana», cuenta desde esa fecha de publicación. Responde solo JSON: "
         '{"eventos": [{"n": número del resultado, ...campos...}]} donde los campos son los de este esquema: '
         + ESQUEMA_EVENTO + '. Si ninguno sirve: {"eventos": []}.')
     salida = []
@@ -1292,7 +1313,8 @@ def unir(existentes: list[dict], nuevos: list[dict]) -> tuple[list[dict], list[s
         mejor = RANGO_CONFIANZA.get(n["confianza"], 1) > RANGO_CONFIANZA.get(igual.get("confianza"), 1)
         # Lo que publica el propio organizador en Instagram es lo más reciente (cambios de lugar, de fecha o de
         # precio): si la IA lo leyó con confianza alta, sus datos mandan
-        mejor = mejor or (n.get("origen") == "instagram" and n["confianza"] == "alta")
+        # (lo mismo con las capturas que manda el dueño al buzón)
+        mejor = mejor or (n.get("origen") in ("instagram", "buzon") and n["confianza"] == "alta")
         for c in CAMPOS:
             if n.get(c) and (not igual.get(c) or (mejor and c not in ("titulo", "categoria"))):
                 igual[c] = n[c]
@@ -1909,6 +1931,272 @@ def fuente_instagram(cfg: dict, ia: IA, vistos: dict, stats: dict) -> list[dict]
     return encontrados
 
 
+# ---------------------------------------------------------------- Instagram visto desde el buscador
+
+RE_IG_PUBLICACION = re.compile(r"^https?://(?:www\.)?instagram\.com/(?:[\w.]+/)?(?:p|reel|reels|tv)/[\w-]+", re.I)
+MESES_EN = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+            "november", "december"]
+RE_FECHA_PUB_EN = re.compile(r"\bon (" + "|".join(MESES_EN) + r") (\d{1,2}), (\d{4})", re.I)
+RE_FECHA_PUB_ES = re.compile(r"\bel (\d{1,2}) de (" + "|".join(MESES) + r") de (\d{4})", re.I)
+
+
+def cuentas_instagram(cfg: dict) -> list[tuple[str, dict]]:
+    """(usuario, cuenta) de las cuentas de comunidades que son de Instagram."""
+    salida = []
+    for c in cfg.get("comunidades", {}).get("cuentas", []):
+        if "instagram.com/" in c.get("url", ""):
+            usuario = c["url"].split("instagram.com/", 1)[1].strip("/").split("/")[0].split("?")[0]
+            if usuario:
+                salida.append((usuario, c))
+    return salida
+
+
+def fecha_publicacion_ig(resumen: str) -> dt.date | None:
+    """Fecha en que se publicó, como la muestra el buscador: «… - usuario on October 16, 2026: "…"»."""
+    m = RE_FECHA_PUB_EN.search(resumen)
+    try:
+        if m:
+            return dt.date(int(m.group(3)), MESES_EN.index(m.group(1).lower()) + 1, int(m.group(2)))
+        m = RE_FECHA_PUB_ES.search(sin_tildes(resumen))
+        if m:
+            return dt.date(int(m.group(3)), MESES.index(m.group(2).lower()) + 1, int(m.group(1)))
+    except ValueError:
+        pass
+    return None
+
+
+def instagram_en_buscador(cfg: dict, vistos: dict, stats: dict) -> dict[str, dict]:
+    """Publicaciones de las cuentas de comunidades tal como las muestra DuckDuckGo («site:instagram.com usuario»).
+    No se abre Instagram: solo se guarda el texto del resultado (con la fecha de publicación), que después lee la IA
+    junto con lo demás de redes sociales. Lo publicado hace más de 'dias_atras' días no se lee."""
+    dias = int((cfg.get("instagram") or {}).get("dias_atras", 30))
+    desde = HOY - dt.timedelta(days=dias)
+    encontrados: dict[str, dict] = {}
+    for usuario, c in cuentas_instagram(cfg):
+        if DDG_FALLAS[0] >= 2:
+            log("[instagram en el buscador] DuckDuckGo no responde en esta vuelta: se omite")
+            break
+        stats["busquedas"] = stats.get("busquedas", 0) + 1
+        try:
+            resultados = buscar_ddg(f"site:instagram.com {usuario}")
+        except Exception as e:  # noqa: BLE001
+            log(f"  duckduckgo falló con @{usuario}: {e}")
+            continue
+        finally:
+            time.sleep(2.0)
+        nuevas = 0
+        for r in resultados:
+            url = r["url"].split("?", 1)[0]
+            if not RE_IG_PUBLICACION.match(url) or not r["resumen"] or url in vistos:
+                continue
+            publicada = fecha_publicacion_ig(r["resumen"])
+            if publicada and publicada < desde:
+                vistos[url] = HOY.isoformat()   # vieja: no se vuelve a mirar
+                continue
+            r.update(url=url, categoria=c.get("categoria"),
+                     titulo=f"Instagram @{usuario} ({c.get('nombre', '')}): {r['titulo']}")
+            encontrados[url] = r
+            nuevas += 1
+        log(f"[instagram en el buscador] @{usuario}: {nuevas} publicaciones sin leer")
+    stats["instagram_buscador"] = len(encontrados)
+    return encontrados
+
+
+# ---------------------------------------------------------------- buzón de capturas (issues de GitHub)
+# El dueño de la agenda abre un issue con la plantilla «Evento desde Instagram» y le adjunta capturas o afiches.
+# El robot las lee con la IA, recorta el afiche para usarlo de imagen, agrega el evento, responde en el issue
+# y lo cierra. Solo se leen los issues del dueño del repositorio (el repositorio es público).
+
+ETIQUETA_BUZON = "buzon"
+RE_IMG_ISSUE = re.compile(r'<img[^>]+src="([^"]+)"', re.I)
+HOSTS_ADJUNTOS = ("private-user-images.githubusercontent.com", "user-images.githubusercontent.com",
+                  "github.com/user-attachments/")
+
+
+def repo_github() -> str:
+    return os.environ.get("GITHUB_REPOSITORY", "RodneydelValle/el-pregonero")
+
+
+def api_github(ruta: str, token: str, metodo: str = "GET", datos: dict | None = None,
+               aceptar: str = "application/vnd.github+json"):
+    req = urllib.request.Request(f"https://api.github.com/{ruta}", method=metodo,
+                                 data=json.dumps(datos).encode() if datos is not None else None,
+                                 headers={"Authorization": f"Bearer {token}", "Accept": aceptar, "User-Agent": UA,
+                                          "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        cuerpo = r.read().decode("utf-8")
+    return json.loads(cuerpo) if cuerpo else {}
+
+
+def imagen_desde_bytes(datos: bytes):
+    """(data_url para la IA, imagen de Pillow) o None."""
+    if Image is None:
+        return None
+    try:
+        im = Image.open(io.BytesIO(datos))
+        im.load()
+    except Exception:  # noqa: BLE001
+        return None
+    im = im.convert("RGB")
+    chica = im.copy()
+    chica.thumbnail((1280, 1280))
+    buf = io.BytesIO()
+    chica.save(buf, "JPEG", quality=85)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode(), im
+
+
+def ia_caja_afiche(ia: IA, data_url: str) -> list[int] | None:
+    """Dónde está el afiche o la foto de la publicación dentro de la captura (sin la interfaz de la app)."""
+    sistema = ("Recibes una captura de pantalla de una publicación de Instagram (o directamente un afiche). "
+               "Ubica la imagen publicada (el afiche o la foto del post), sin la barra de la app, el nombre de la "
+               "cuenta, los botones, los 'me gusta' ni el texto de la descripción. Responde solo JSON: "
+               '{"caja": [y_min, x_min, y_max, x_max]} con coordenadas de 0 a 1000. Si no hay una imagen publicada '
+               'reconocible, responde {"caja": null}.')
+    try:
+        r = ia.json(sistema, [{"type": "text", "text": "Captura:"},
+                              {"type": "image_url", "image_url": {"url": data_url}}], max_tokens=300)
+    except ValueError:
+        return None
+    caja = r.get("caja") if isinstance(r, dict) else None
+    if not (isinstance(caja, list) and len(caja) == 4 and all(isinstance(v, (int, float)) for v in caja)):
+        return None
+    y0, x0, y1, x1 = (max(0, min(1000, int(v))) for v in caja)
+    if y1 - y0 < 150 or x1 - x0 < 150:
+        return None
+    return [y0, x0, y1, x1]
+
+
+def guardar_afiche_recortado(im, caja: list[int] | None, nombre: str) -> str | None:
+    if im is None:
+        return None
+    ancho, alto = im.size
+    if caja:
+        y0, x0, y1, x1 = caja
+        im = im.crop((x0 * ancho // 1000, y0 * alto // 1000, x1 * ancho // 1000, y1 * alto // 1000))
+    elif alto > ancho * 1.7:
+        return None   # captura de pantalla entera sin recorte: con la interfaz de la app no sirve de afiche
+    if min(im.size) < 250:
+        return None
+    im.thumbnail((1080, 1350))
+    CARPETA_IG.mkdir(parents=True, exist_ok=True)
+    im.save(CARPETA_IG / f"{nombre}.webp", "WEBP", quality=84)
+    return f"{URL_SITIO}img/ig/{nombre}.webp"
+
+
+def fuente_buzon(cfg: dict, ia: IA, stats: dict) -> list[dict]:
+    token = token_github()
+    if not token:
+        return []
+    repo = repo_github()
+    dueno = repo.split("/")[0].lower()
+    try:
+        issues = api_github(f"repos/{repo}/issues?state=open&labels={ETIQUETA_BUZON}&per_page=20", token,
+                            aceptar="application/vnd.github.full+json")
+    except Exception as e:  # noqa: BLE001
+        log(f"[buzón] no pude leer los issues: {e}")
+        return []
+    issues = [i for i in issues if "pull_request" not in i and (i.get("user") or {}).get("login", "").lower() == dueno]
+    if not issues:
+        return []
+    log(f"[buzón] {len(issues)} capturas por leer")
+    encontrados: list[dict] = []
+    for issue in issues:
+        if not ia.disponible():
+            log("[buzón] sin IA: quedan para la próxima vuelta")
+            break
+        numero = issue["number"]
+        urls = [html.unescape(u) for u in RE_IMG_ISSUE.findall(issue.get("body_html") or "")]
+        urls = [u for u in urls if u.startswith("https://") and "/emoji/" not in u][:4]
+        cuerpo = issue.get("body") or ""
+        nota = limpiar(re.sub(r"!\[[^\]]*\]\([^)]*\)|<img[^>]*>|^#+ .*$|_No response_", " ", cuerpo, flags=re.M))
+        enlaces = [u for u in re.findall(r"https?://[^\s)\]>\"']+", cuerpo) if not any(h in u for h in HOSTS_ADJUNTOS)]
+        enlace = enlaces[0] if enlaces else issue["html_url"]
+        imagenes = []
+        for u in urls:
+            try:
+                datos, _, _ = descargar(u, binario=True, max_bytes=15_000_000, timeout=30, revisar_robots=False)
+            except Exception as e:  # noqa: BLE001
+                log(f"   #{numero}: no pude bajar una imagen ({e})")
+                continue
+            par = imagen_desde_bytes(datos) if datos else None
+            if par:
+                imagenes.append(par)
+        titulo_issue = limpiar(issue.get("title") or "")
+        if not imagenes and not nota:
+            respuesta = "No encontré imágenes en este mensaje. Adjunta la captura o el afiche (pegándola o arrastrándola) y vuelve a abrirlo."
+            encontrados_issue, cerrar = [], True
+        else:
+            texto = (f"Capturas de una publicación de Instagram (o afiches) que el dueño de la agenda guardó porque "
+                     f"le interesa. Inclúyela aunque calce poco con los intereses: elige la categoría más cercana. "
+                     f"Puede anunciar uno o más eventos. Si dice 'cambio de lugar' o 'cambio de fecha', usa los datos "
+                     f"nuevos. Si en la captura se ve el nombre de la cuenta de Instagram que publicó y no hay un enlace de "
+                     f"entradas, pon en url_entradas https://www.instagram.com/<cuenta>/.\n\nTítulo que puso: {titulo_issue}\nLo que escribió: {nota or '(nada)'}")
+            try:
+                res = ia_pagina(ia, cfg, enlace, "Captura de Instagram", texto, [d for d, _ in imagenes])
+            except SinCupo:
+                log("[buzón] la IA se quedó sin cupo: quedan para la próxima vuelta")
+                break
+            afiche = None
+            if res and imagenes:
+                try:
+                    caja = ia_caja_afiche(ia, imagenes[0][0])
+                except SinCupo:
+                    caja = None
+                afiche = guardar_afiche_recortado(imagenes[0][1], caja, f"buzon-{numero}")
+            encontrados_issue, descartados = [], []
+            for e in res:
+                e["url_entradas"] = e.get("url_entradas") or (enlace if enlace != issue["html_url"] else None)
+                n = normalizar_evento(e, cfg, "Captura de Instagram", enlace, "buzon")
+                if not n:
+                    descartados.append(limpiar(e.get("titulo") or "sin título"))
+                    continue
+                if afiche:
+                    n["imagen"] = afiche
+                n["confianza"] = "alta" if e.get("confianza") != "baja" else "media"
+                log(f"   ✓ {n['fecha_inicio']} {n['titulo']} ({n['categoria']}, buzón #{numero})")
+                encontrados_issue.append(n)
+            lineas = [f"- **{n['titulo']}**: {n['fecha_inicio'][8:]}-{n['fecha_inicio'][5:7]}-{n['fecha_inicio'][:4]}"
+                      + (f", {n['lugar']}" if n.get("lugar") else "") for n in encontrados_issue]
+            if encontrados_issue:
+                respuesta = ("Agregado a la agenda:\n" + "\n".join(lineas)
+                             + ("\n\nSin imagen: no pude recortar el afiche de la captura." if not afiche else ""))
+            else:
+                respuesta = "No pude sacar un evento con fecha de esto."
+            if descartados:
+                respuesta += ("\n\nNo agregué (sin fecha clara, ya pasó o es de otro país): "
+                              + ", ".join(f"«{d}»" for d in descartados))
+            if not encontrados_issue:
+                respuesta += "\n\nSi la fecha está en otra imagen o en el texto del post, edita este mensaje, agrégala y vuelve a abrirlo."
+            else:
+                respuesta += f"\n\n[Ver IMP TRAVEL]({URL_SITIO})"
+            cerrar = True
+        encontrados.extend(encontrados_issue)
+        if cerrar:   # se responde después de guardar la agenda (si no se guarda, la próxima vuelta lo repite)
+            RESPUESTAS_BUZON.append({"numero": numero, "respuesta": respuesta,
+                                     "motivo": "completed" if encontrados_issue else "not_planned"})
+    stats["buzon"] = {"capturas": len(issues), "eventos": len(encontrados)}
+    return encontrados
+
+
+RESPUESTAS_BUZON: list[dict] = []
+
+
+def responder_buzon(respuestas: list[dict]):
+    """Comenta y cierra los issues del buzón ya leídos (solo cuando la agenda quedó guardada)."""
+    token = token_github()
+    if not (token and respuestas):
+        return
+    repo = repo_github()
+    for r in respuestas:
+        try:
+            api_github(f"repos/{repo}/issues/{r['numero']}/comments", token, "POST", {"body": r["respuesta"]})
+            api_github(f"repos/{repo}/issues/{r['numero']}", token, "PATCH",
+                       {"state": "closed", "state_reason": r["motivo"]})
+            log(f"[buzón] respondí y cerré el #{r['numero']}")
+        except Exception as e:  # noqa: BLE001
+            log(f"[buzón] #{r['numero']}: no pude responder ni cerrar ({e})")
+
+
 def busqueda_completa(cfg: dict, ia: IA, vistos: dict, noticias_desde: dt.date | None = None,
                       completa: bool = True) -> tuple[list[dict], dict]:
     """noticias_desde: solo se leen noticias publicadas desde esa fecha (la búsqueda completa anterior).
@@ -1926,6 +2214,8 @@ def busqueda_completa(cfg: dict, ia: IA, vistos: dict, noticias_desde: dt.date |
     # 0) Cuentas de comunidades en Instagram (API oficial): en todas las vueltas, rápidas y completas, y antes que
     #    todo lo demás para que no se queden sin IA. Solo se lee con IA lo publicado desde la vuelta anterior.
     encontrados.extend(fuente_instagram(cfg, ia, vistos, stats))
+    # 0b) Capturas que mandó el dueño al buzón (issues de GitHub): en todas las vueltas
+    encontrados.extend(fuente_buzon(cfg, ia, stats))
 
     # 1) Fuentes fijas (ticketeras y agendas)
     for f in cfg.get("fuentes", []):
@@ -2078,6 +2368,8 @@ def busqueda_completa(cfg: dict, ia: IA, vistos: dict, noticias_desde: dt.date |
                 previo = candidatos.get(r["url"])
                 if not previo or previo["puntaje"] < r["puntaje"]:
                     candidatos[r["url"]] = r
+    # 2b) Las cuentas de comunidades en Instagram, vistas desde el buscador (van primero entre las de redes)
+    de_redes = {**instagram_en_buscador(cfg, vistos, stats), **de_redes}
     ordenados = sorted(candidatos.values(), key=lambda c: -c["puntaje"])
     ordenados = [c for c in ordenados if c["puntaje"] >= 2]
     # Se intercalan las categorías (medieval, anime, conciertos, ...) para que el cupo de IA alcance para todas;
@@ -2873,6 +3165,10 @@ def main():
     ap.add_argument("--solo-imagenes", nargs="?", const=150, type=int, metavar="PAGINAS",
                     help="solo buscar las imágenes que les faltan a los eventos (sin IA ni búsqueda), abriendo hasta "
                          "PAGINAS páginas (150 si no se indica)")
+    ap.add_argument("--solo-buzon", action="store_true",
+                    help="solo leer las capturas del buzón (issues de GitHub con la etiqueta 'buzon')")
+    ap.add_argument("--responder-buzon", metavar="ARCHIVO",
+                    help="comentar y cerrar los issues del buzón anotados en ARCHIVO (después de guardar la agenda)")
     args = ap.parse_args()
     inicio = dt.datetime.now(TZ)
     try:  # errors="replace": una línea del registro con una letra partida no debe botar al robot
@@ -2880,6 +3176,9 @@ def main():
     except Exception:  # noqa: BLE001
         pass
 
+    if args.responder_buzon:
+        responder_buzon(cargar_json(Path(args.responder_buzon), []))
+        return
     cfg = cargar_json(CONFIG, None)
     if not cfg:
         sys.exit("No encuentro config/gustos.json")
@@ -2903,6 +3202,11 @@ def main():
             else:
                 log(f"  descartado (sin fecha válida, pasado o fuera de tus gustos): {e.get('titulo')}")
         stats = {"agregados_a_mano": len(lista)}
+    elif args.solo_buzon:
+        variable = conf_ia.get("clave_env")
+        clave = os.environ.get(variable) if variable else token_github()
+        ia = IA(conf_ia, clave, 12)
+        nuevos = fuente_buzon(cfg, ia, stats)
     elif not args.limpiar and args.solo_imagenes is None:
         variable = conf_ia.get("clave_env")
         clave = None if args.sin_ia else (os.environ.get(variable) if variable else token_github())
@@ -2942,11 +3246,11 @@ def main():
     eventos, ids_nuevos = unir(eventos, nuevos)
     eventos = vigentes(compactar(eventos), ocultos)
     ig_limpiar_afiches(eventos)
-    if not args.limpiar and args.solo_imagenes is None:
+    if not args.limpiar and args.solo_imagenes is None and not args.solo_buzon:
         stats["generos_ia"] = generos_al_dia(eventos, cfg, ia)
     # Las imágenes que les faltan a los eventos (no gasta IA): en cada búsqueda, rápida o completa, con un tope de
     # páginas por vuelta; con --solo-imagenes, solo este paso y con un tope más alto (para ponerse al día)
-    if args.solo_imagenes is not None or not (args.agregar or args.limpiar):
+    if args.solo_imagenes is not None or not (args.agregar or args.limpiar or args.solo_buzon):
         if args.solo_imagenes is not None:
             paginas_img, segundos_img = max(1, args.solo_imagenes), 3600.0
         else:
@@ -2979,7 +3283,7 @@ def main():
             return False
     marcas = {i: t for i, t in marcas.items() if i in ids_vigentes and reciente(t)}
     ids_recientes = sorted(marcas, key=lambda i: marcas[i])
-    if args.agregar and args.origen == "manual":
+    if (args.agregar and args.origen == "manual") or args.solo_buzon:
         # Agregar a mano no es una búsqueda: se suman a los "nuevos" sin cambiar la hora de la búsqueda
         ultima = {**ultima, "nuevos_ids": ids_recientes, "nuevos_desde": marcas, "eventos_nuevos": len(marcas)}
     elif not args.limpiar and args.solo_imagenes is None:   # buscar solo imágenes no es una búsqueda de eventos
@@ -2995,6 +3299,12 @@ def main():
     guardar_json(ARCH_VISTOS, vistos)
     if not ARCH_OCULTOS.exists():
         guardar_json(ARCH_OCULTOS, [])
+    if RESPUESTAS_BUZON:
+        if os.environ.get("GITHUB_ACTIONS"):
+            # En GitHub se responde en un paso aparte, solo si la agenda alcanzó a guardarse (git push)
+            guardar_json(Path(os.environ.get("RUNNER_TEMP", ".")) / "buzon.json", RESPUESTAS_BUZON)
+        else:
+            responder_buzon(RESPUESTAS_BUZON)
     log(f"\nListo: {len(eventos)} eventos vigentes, {agregados} nuevos, {ia.usadas} llamadas a la IA"
         + (f", {stats['imagenes_encontradas']} imágenes encontradas." if "imagenes_encontradas" in stats else "."))
 
