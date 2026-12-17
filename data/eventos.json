@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-17T12:57-03:00",
+ "actualizado": "2026-12-17T13:51-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-17T07:28-03:00",
+  "fecha": "2026-12-17T13:51-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 79,
-  "nuevos_esta_vez": 79,
+  "eventos_nuevos": 99,
+  "nuevos_esta_vez": 20,
   "nuevos_ids": [
    "e394892aa1",
    "30afa8ccdb",
@@ -86,7 +86,27 @@
    "4744337612",
    "c6a71b5e12",
    "ca131d234e",
-   "26845f6d49"
+   "26845f6d49",
+   "44c9abf64a",
+   "6df2cc4326",
+   "c848ad4851",
+   "8c6e395278",
+   "df0c8f3074",
+   "63b486d362",
+   "849494b848",
+   "6f53e3edf9",
+   "b5e687b056",
+   "58fd8a575a",
+   "83454b070f",
+   "9afcd15da9",
+   "0889d9ca37",
+   "e5aea3e144",
+   "1b93d23f31",
+   "2551d8edc1",
+   "0bf53844b0",
+   "b28c44a72f",
+   "3637a1f9b4",
+   "9bd02dc4f6"
   ],
   "nuevos_desde": {
    "e394892aa1": "2026-12-17T07:28-03:00",
@@ -167,24 +187,45 @@
    "4744337612": "2026-12-17T07:28-03:00",
    "c6a71b5e12": "2026-12-17T07:28-03:00",
    "ca131d234e": "2026-12-17T07:28-03:00",
-   "26845f6d49": "2026-12-17T07:28-03:00"
+   "26845f6d49": "2026-12-17T07:28-03:00",
+   "44c9abf64a": "2026-12-17T13:51-03:00",
+   "6df2cc4326": "2026-12-17T13:51-03:00",
+   "c848ad4851": "2026-12-17T13:51-03:00",
+   "8c6e395278": "2026-12-17T13:51-03:00",
+   "df0c8f3074": "2026-12-17T13:51-03:00",
+   "63b486d362": "2026-12-17T13:51-03:00",
+   "849494b848": "2026-12-17T13:51-03:00",
+   "6f53e3edf9": "2026-12-17T13:51-03:00",
+   "b5e687b056": "2026-12-17T13:51-03:00",
+   "58fd8a575a": "2026-12-17T13:51-03:00",
+   "83454b070f": "2026-12-17T13:51-03:00",
+   "9afcd15da9": "2026-12-17T13:51-03:00",
+   "0889d9ca37": "2026-12-17T13:51-03:00",
+   "e5aea3e144": "2026-12-17T13:51-03:00",
+   "1b93d23f31": "2026-12-17T13:51-03:00",
+   "2551d8edc1": "2026-12-17T13:51-03:00",
+   "0bf53844b0": "2026-12-17T13:51-03:00",
+   "b28c44a72f": "2026-12-17T13:51-03:00",
+   "3637a1f9b4": "2026-12-17T13:51-03:00",
+   "9bd02dc4f6": "2026-12-17T13:51-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 77,
+  "llamadas_ia": 12,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-17T06:47-03:00",
+  "ultima_completa": "2026-12-17T13:33-03:00",
   "modo": "completa",
-  "paginas_revisadas": 55,
+  "paginas_revisadas": 8,
   "busquedas": 107,
-  "fuentes_fijas": 26,
-  "errores": 9,
-  "noticias_desde": "2026-12-10",
-  "noticias_viejas_descartadas": 435,
+  "fuentes_fijas": 9,
+  "errores": 8,
+  "noticias_desde": "2026-12-17",
+  "noticias_viejas_descartadas": 393,
+  "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 16,
-  "imagenes_encontradas": 1
+  "generos_ia": 4,
+  "imagenes_encontradas": 0
  },
- "total": 678,
+ "total": 698,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -5853,6 +5894,14 @@
     {
      "nombre": "La Cuarta",
      "url": "https://www.lacuarta.com/servicios/noticia/la-gran-retrospectiva-de-damian-ortega-llega-al-centro-cultural-la-moneda-fechas-y-entradas/"
+    },
+    {
+     "nombre": "tvn.cl",
+     "url": "https://www.tvn.cl/hora-25/artes/desarma-lo-cotidiano-damian-ortega-llega-al-centro-cultural-la-moneda"
+    },
+    {
+     "nombre": "Diario Usach",
+     "url": "https://www.diariousach.cl/un-auto-en-el-aire-botellas-de-arcilla-y-esculturas-hechas-con-tortillas"
     }
    ],
    "desde_imagen": false,
@@ -6837,6 +6886,36 @@
    "actualizado": "2026-11-27"
   },
   {
+   "titulo": "Una Noche de Ruido, Distorsión y Cruces Sonoros en Multikatz Studio",
+   "categoria": "medieval",
+   "fecha_inicio": "2026-12-18",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "metro Bio Bio",
+   "direccion": "metro Bio Bio",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Una noche de ruido, distorsión, experimentación y cruces sonoros en Multikatz Studio. Desde Berlín, Revista Fantasía se encuentra c",
+   "imagen": "https://cdn.keai.cl/events/23113-a7459ca0c74f871c71cc980707486967.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/una-noche-de-ruido-distorsion-y-cruces-sonoros-en-multikatz-studio-23113",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/una-noche-de-ruido-distorsion-y-cruces-sonoros-en-multikatz-studio-23113"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "df0c8f3074",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
+  {
    "titulo": "Alejandro Silva | «hyperspaced» | Sala Scd Bellavista",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-18",
@@ -7375,6 +7454,36 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Nexocomedias Cementerio Pal Pito en Nexo Cinema",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-18",
+   "fecha_fin": "2026-12-19",
+   "hora": "21:30",
+   "horario": null,
+   "lugar": "Nexo Cinema",
+   "direccion": "Compañía de Jesús 1068, Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "🎄 NEXO NAVIDAD PRESENTA 🎄 🤡 Cierre del ciclo Cine Pésimo: Comediantes contra lo peor del cine. 😆 CEMENTERIO PALPITO 2 con",
+   "imagen": "https://cdn.keai.cl/events/22684-4d86d16a88ba79676146a350e68693ac.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/nexocomedias-cementerio-pal-pito-en-nexo-cinema-22684",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/nexocomedias-cementerio-pal-pito-en-nexo-cinema-22684"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b28c44a72f",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
+  {
    "titulo": "Feña Díaz en Bar la Otra Casa",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-18",
@@ -7440,6 +7549,36 @@
    "actualizado": "2026-11-10"
   },
   {
+   "titulo": "Show de stand up-Viernes Negro-Viernes 18 Diciembre 22:15 hrs",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-18",
+   "fecha_fin": "2026-12-19",
+   "hora": "22:15",
+   "horario": null,
+   "lugar": "Avenida Italia, Ñuñoa",
+   "direccion": "Avenida Italia, Ñuñoa",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show de stand up en la Sala Principal🖤 VIERNES NEGROS | Stand-up Comedy en El CachafazHay cosas de las que no deberíamos reírnos… y precisamente por eso hacemo",
+   "imagen": "https://cdn.keai.cl/events/22886-528c64d656a8e3aed26596120441500e.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/show-de-stand-up-viernes-negro-viernes-18-diciembre-2215-hrs-22886",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-viernes-negro-viernes-18-diciembre-2215-hrs-22886"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "9bd02dc4f6",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
+  {
    "titulo": "Cascanueces y Clarita en el Reino de los Confites",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-18",
@@ -7498,6 +7637,36 @@
    "id": "3612104fe6",
    "agregado": "2026-12-06",
    "actualizado": "2026-12-06"
+  },
+  {
+   "titulo": "Jam de Dibujo",
+   "categoria": "ilustracion",
+   "fecha_inicio": "2026-12-18",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Centro Cultural La Planta",
+   "direccion": "0165 Avenida Santa Isabel",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Un espacio para volver a conectar con el dibujo sin buscar la perfección. Dejarse llevar por divertidas actividades y desafíos",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199127556%2F2995120709235%2F1%2Foriginal.20261203-115522?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.045&fp-y=0.516&s=ca4767d53e2fe610d5c22d967fada3a5",
+   "fotos": null,
+   "url": "https://www.eventbrite.com/e/jam-de-dibujo-registration-2005868485637",
+   "fuentes": [
+    {
+     "nombre": "Eventbrite",
+     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "44c9abf64a",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17"
   },
   {
    "titulo": "Kuervos del Sur en Trotamundos",
@@ -7653,6 +7822,36 @@
    "origen": "manual",
    "id": "5535f12416",
    "agregado": "2026-12-11",
+   "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Santiago Renovatio Urbis. Claude-François Brunet de Baines, 1848-1864",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-18",
+   "fecha_fin": "2027-01-31",
+   "hora": null,
+   "horario": null,
+   "lugar": "Debaines Hotel Santiago",
+   "direccion": "Junto al Teatro Municipal",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Exposición gratuita con maquetas y planos históricos sobre la transformación urbana de Santiago en el siglo XIX y el legado de Brunet de Baines.",
+   "imagen": "https://media-front.elmostrador.cl/2026/12/Santiago-Renovatio-Urbis-700x319.jpg",
+   "fotos": null,
+   "url": "https://www.elmostrador.cl/revista-jengibre/panoramas/2026/12/16/panorama-gratuito-en-el-centro-de-santiago-exposicion-invita-a-descubrir-la-historia-de-la-capital/",
+   "fuentes": [
+    {
+     "nombre": "El Mostrador",
+     "url": "https://www.elmostrador.cl/revista-jengibre/panoramas/2026/12/16/panorama-gratuito-en-el-centro-de-santiago-exposicion-invita-a-descubrir-la-historia-de-la-capital/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "2551d8edc1",
+   "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
   },
   {
@@ -9328,6 +9527,37 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Jazzfluencers Projazz en Grez",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-21",
+   "fecha_fin": "2026-12-22",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Bar Grez",
+   "direccion": "Dr. Manuel Barros Borgoño 81, 7500593 Providencia, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "CONCIERTO NAVIDEÑO DE JAZZ ¡Prepárate para una velada mágica en el corazón de Providencia! Este lunes 21 de diciembre a las 2",
+   "imagen": "https://cdn.keai.cl/events/23118-550d712655dc903ffce256792a213243.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/jazzfluencers-projazz-en-grez-23118",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/jazzfluencers-projazz-en-grez-23118"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "8c6e395278",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Open Mike: Luis Slimming en El Honesto Mike Vitacura",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-21",
@@ -9693,6 +9923,37 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Concierto de Navidad en la Aldea",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-23",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Aldea del Encuentro",
+   "direccion": "Av. Alcalde Fernando Castillo Velasco 9750, 7860252 La Reina, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre Concierto de Navidad en la Aldea en Keai. Evento en La Reina el 23/12/2026.",
+   "imagen": "https://cdn.keai.cl/events/22837-d01606f5bfe9873d4130a97bd71d46a8.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/concierto-de-navidad-en-la-aldea-22837",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/concierto-de-navidad-en-la-aldea-22837"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "e5aea3e144",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Paola Molina presenta \"Ser Humano\"",
    "categoria": "standup",
    "fecha_inicio": "2026-12-23",
@@ -9813,6 +10074,37 @@
    "id": "8fd9711256",
    "agregado": "2026-12-08",
    "actualizado": "2026-12-08",
+   "genero": "jazz"
+  },
+  {
+   "titulo": "Navijazz en Hidden Cocktail Room",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-23",
+   "fecha_fin": "2026-12-24",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Hidden Cocktail Room",
+   "direccion": "Barón Pierre de Coubertin 62, 8330018 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "NAVIJAZZ Una Navidad con sabor a jazz. Hidden Cocktail Room celebra las fiestas con Navijazz, una noche donde los clásicos navideños se encuentr",
+   "imagen": "https://cdn.keai.cl/events/22926-40fe71a664ee0f1ef8e62f70d2da3399.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/navijazz-en-hidden-cocktail-room-22926",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/navijazz-en-hidden-cocktail-room-22926"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b5e687b056",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
    "genero": "jazz"
   },
   {
@@ -9966,6 +10258,10 @@
     {
      "nombre": "passline.com",
      "url": "https://www.passline.com/eventos/diciembre-medieval-party-factoria-franklin"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/diciembre-medieval-party-factoria-franklin-22846"
     }
    ],
    "desde_imagen": false,
@@ -9973,7 +10269,7 @@
    "origen": "datos-estructurados",
    "id": "5c379b5803",
    "agregado": "2026-11-20",
-   "actualizado": "2026-12-06"
+   "actualizado": "2026-12-17"
   },
   {
    "titulo": "Medieval Party - Versión Navidad",
@@ -10137,12 +10433,43 @@
    "genero": "cumbia"
   },
   {
+   "titulo": "4 Formas Distintas de Hacer Death Metal en Rbx",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-26",
+   "fecha_fin": "2026-12-27",
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Sala RBX",
+   "direccion": "Av. Vicuña Mackenna 1220, Ñuñoa, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre 4 FORMAS DISTINTAS DE HACER DEATH METAL EN RBX en Keai. Evento en Ñuñoa el 26/12/2026.",
+   "imagen": "https://cdn.keai.cl/events/22860-d7ff112f4aa43ac3caf26b26e55ada76.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/4-formas-distintas-de-hacer-death-metal-en-rbx-22860",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/4-formas-distintas-de-hacer-death-metal-en-rbx-22860"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "0889d9ca37",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "metal"
+  },
+  {
    "titulo": "Show de stand up-Noche de paz, noche de humor-Sábado 26 Diciembre 20:30hrs",
    "categoria": "standup",
    "fecha_inicio": "2026-12-26",
    "fecha_fin": "2026-12-27",
    "hora": "20:30",
-   "horario": null,
+   "horario": "Funciones: 18 y 26 de diciembre",
    "lugar": "Avenida Italia, Ñuñoa",
    "direccion": "Avenida Italia, Ñuñoa",
    "comuna": null,
@@ -10161,6 +10488,14 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/show-de-stand-up-los-3-reyes-vagos-sabado-26-diciembre-19hrs-22293"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-monologos-de-humor-viernes-18-diciembre-20-hrs-22885"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-monologos-de-humor-sabado-26-diciembre-2215-hrs-22887"
     }
    ],
    "desde_imagen": false,
@@ -10168,7 +10503,7 @@
    "origen": "datos-estructurados",
    "id": "569c3374cb",
    "agregado": "2026-12-03",
-   "actualizado": "2026-12-03"
+   "actualizado": "2026-12-17"
   },
   {
    "titulo": "Metal Christmas Party: Ryf y Enemigo",
@@ -11163,6 +11498,36 @@
    "genero": "otros"
   },
   {
+   "titulo": "OTAKU DANCE AÑO NUEVO, 31 Diciembre, La Jaula.",
+   "categoria": "anime",
+   "fecha_inicio": "2026-12-31",
+   "fecha_fin": "2027-01-01",
+   "hora": "23:30",
+   "horario": null,
+   "lugar": "LA JAULA",
+   "direccion": "Antonia López de Bello 49, 8420000 Recoleta, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre OTAKU DANCE AÑO NUEVO, 31 Diciembre, La Jaula. en Keai. Evento en Recoleta el 31/12/2026.",
+   "imagen": "https://cdn.keai.cl/events/22905-009ffff59406c5785b837c32bd1e4752.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/otaku-dance-ano-nuevo-31-diciembre-la-jaula-22905",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/otaku-dance-ano-nuevo-31-diciembre-la-jaula-22905"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "9afcd15da9",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
+  {
    "titulo": "Los Mirlos",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-31",
@@ -11565,6 +11930,10 @@
     {
      "nombre": "Diario y Radio Universidad Chile",
      "url": "https://radio.uchile.cl/2026/12/16/teatro-a-mil-2027-llevara-el-teatro-a-las-calles-122-funciones-gratuitas-recorreran-43-comunas-del-pais/"
+    },
+    {
+     "nombre": "El Mostrador",
+     "url": "https://www.elmostrador.cl/cultura/2026/12/17/teatro-a-mil-2027-desplegara-122-funciones-gratuitas-en-43-comunas-del-pais/"
     }
    ],
    "desde_imagen": false,
@@ -12875,6 +13244,45 @@
    "genero": "metal"
   },
   {
+   "titulo": "Cabron - En Sala Ramblas",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": "2027-01-10",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Avenida Manuel Montt 370, Providencia, Santiago Metropolitan Region 7500000, Chile",
+   "direccion": "Avenida Manuel Montt 370, Providencia, Santiago Metropolitan Region 7500000, Chile",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "CABRÓNCon 16 años de trayectoria, Cabrón llega a Sala Ramblas con una propuesta musical que combina rock, metal y rock alternativo, reviviendo los grandes sonid",
+   "imagen": "https://cdn.keai.cl/events/22881-f2ff5076afba5fdbf3b6888f9b6f3a66.webp",
+   "fotos": null,
+   "url": "https://keai.cl/evento/cabron-en-sala-ramblas-22881",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/en-sala-ramblas-cabron"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/cabron-en-sala-ramblas-22881"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/the-mix-takes-en-sala-ramblas-22880"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "0231a96ec0",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "indie"
+  },
+  {
    "titulo": "Pedro Mardones: Lanzamiento Ep Bailan las Sombras",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-09",
@@ -12935,37 +13343,6 @@
    "agregado": "2026-11-20",
    "actualizado": "2026-11-20",
    "genero": "clasica"
-  },
-  {
-   "titulo": "Cabron - En Sala Ramblas",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-09",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Ramblas - Providencia",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": null,
-   "imagen": "https://static.ptocdn.net/event-resources/images/MIN011_calugalistado.webp?v=1797109889",
-   "fotos": null,
-   "url": "https://www.puntoticket.com/evento/en-sala-ramblas-cabron",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/en-sala-ramblas-cabron"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "media",
-   "origen": "ticketera",
-   "id": "0231a96ec0",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
-   "genero": "indie"
   },
   {
    "titulo": "Festival de La Serena 2027 - Jornada 2",
@@ -13449,6 +13826,37 @@
    "genero": "rock"
   },
   {
+   "titulo": "Concierto Rock sin límites: Irazoqui Rock Band Academy",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Centro Cultural Carabineros de Chile",
+   "direccion": "1605 Vasconia",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "¡Ven a difrutar del Rock Pop nacional y anglo! Una muestra del talento y dedicación de los estudiantes de Irazoqui Rock Band Academy",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199972768%2F1170662714273%2F1%2Foriginal.20261217-141958?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ba6d1567aa2405e3c5f5bc7306efc370",
+   "fotos": null,
+   "url": "https://www.eventbrite.cl/e/concierto-rock-sin-limites-irazoqui-rock-band-academy-tickets-2006837300388",
+   "fuentes": [
+    {
+     "nombre": "Eventbrite",
+     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "6df2cc4326",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "rock"
+  },
+  {
    "titulo": "TEATRO CACHAFAZ Ciclo de teatro-Podcast en vivo-La terapia QL del panda-Jueves 14 de Enero 19:30 hrs 14 ENE Desde: CLP 22.000 CLP",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-14",
@@ -13743,6 +14151,37 @@
    "id": "fe27d32fcc",
    "agregado": "2026-11-14",
    "actualizado": "2026-11-14"
+  },
+  {
+   "titulo": "Dom Pachino (killarmy) + Bugsy Da God en Onaciú",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": "2027-01-16",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Onaciú Stage Magic",
+   "direccion": "Loreto 480",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "🔥 NEW YORK HIP HOP TAKEOVER — SANTIAGO, CHILE La esencia del Hip Hop neoyorquino llega a Santiago con una noche internacional protagonizada por D",
+   "imagen": "https://cdn.keai.cl/events/22911-6ac9b07e7aa04ba816df670c2f575e57.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/dom-pachino-killarmy-bugsy-da-god-en-onaciu-22911",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/dom-pachino-killarmy-bugsy-da-god-en-onaciu-22911"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "58fd8a575a",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "hiphop"
   },
   {
    "titulo": "Batalla de Comediantes",
@@ -14042,6 +14481,37 @@
    "id": "51f7182271",
    "agregado": "2026-11-29",
    "actualizado": "2026-11-29"
+  },
+  {
+   "titulo": "The Crimson Rise en Mirador Estudio",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": null,
+   "hora": "16:00",
+   "horario": null,
+   "lugar": "Millaray 200",
+   "direccion": "Millaray 200",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "The Crimson Rise es un encuentro de distintas expresiones del rock y el metal nacional, una jornada dedicada a la música independiente y a quienes mantie",
+   "imagen": "https://cdn.keai.cl/events/22909-94c44908e7572d93262a490c0df5382c.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/the-crimson-rise-en-mirador-estudio-22909",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/the-crimson-rise-en-mirador-estudio-22909"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "83454b070f",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "metal"
   },
   {
    "titulo": "The Jazz Room: Tributo a Frank Sinatra y Louis Armstrong",
@@ -16503,6 +16973,97 @@
    "genero": "indie"
   },
   {
+   "titulo": "Concierto Contrastes Sinfónicos - Orquesta Sinfónica Nacional Juvenil FOJI",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-25",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Centro Cultural Carabineros de Chile",
+   "direccion": "1605 Vasconia",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "¡Ven a disfrutar de na velada sinfónica imperdible junto a la Orquesta Sinfónica Nacional Juvenil de FOJI!",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.eventbrite.cl/e/concierto-contrastes-sinfonicos-orquesta-sinfonica-nacional-juvenil-foji-tickets-2007083717428",
+   "fuentes": [
+    {
+     "nombre": "Eventbrite",
+     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c848ad4851",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Como en casa - de Tomás Felds",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Palermo Teatro Bar - Providencia",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show de stand-up comedy del comediante Tomás Felds en Palermo Teatro Bar.",
+   "imagen": "https://static.ptocdn.net/images/eventos/nvd002_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/como-en-casa-enero",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/como-en-casa-enero"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "0bf53844b0",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Histeria de Chile - Nacho Navarrete",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-27",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Avenida La Dehesa 1500, Lo Barnechea, Santiago Metropolitan Region 7690000, Chile",
+   "direccion": "Avenida La Dehesa 1500, Lo Barnechea, Santiago Metropolitan Region 7690000, Chile",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Una comedia educativa que te lleva en un viaje divertido y memorable a través de 300 años de historia chilena, desde la llegada de Colón hasta la independencia",
+   "imagen": "https://cdn.keai.cl/events/22966-c5cfe8357e996b00c8c882de10145774.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/histeria-de-chile-nacho-navarrete-22966",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/histeria-de-chile-nacho-navarrete-22966"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "3637a1f9b4",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
+  {
    "titulo": "Los puentes de Madison",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-27",
@@ -16694,6 +17255,37 @@
    "id": "50a1437f96",
    "agregado": "2026-11-16",
    "actualizado": "2026-12-10"
+  },
+  {
+   "titulo": "Festival de Las Condes 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-29",
+   "fecha_fin": "2027-01-30",
+   "hora": null,
+   "horario": null,
+   "lugar": "Estadio Claro Arena",
+   "direccion": null,
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratuito",
+   "descripcion": "Festival musical y humorístico con David Bisbal, Leo Rey, Los Auténticos Decadentes, Ella Baila Sola y humoristas.",
+   "imagen": "https://www.cooperativa.cl/noticias/site/artic/20261217/imag/foto_0000000120261217125312.jpg",
+   "fotos": null,
+   "url": "https://www.cooperativa.cl/noticias/magazine/festivales/festival-de-las-condes-anuncia-artistas-humoristas-y-nuevo-recinto-para/2026-12-17/125312.html",
+   "fuentes": [
+    {
+     "nombre": "Cooperativa.cl",
+     "url": "https://www.cooperativa.cl/noticias/magazine/festivales/festival-de-las-condes-anuncia-artistas-humoristas-y-nuevo-recinto-para/2026-12-17/125312.html"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "1b93d23f31",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "pop"
   },
   {
    "titulo": "Respira Presenta Kuko y Johannes Schuster",
@@ -17155,6 +17747,37 @@
    "id": "6b4d85af2c",
    "agregado": "2026-12-02",
    "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Tributo a Frankie Ruiz en Salsoteca Maestra Vida",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-04",
+   "fecha_fin": "2027-02-05",
+   "hora": "22:30",
+   "horario": null,
+   "lugar": "Maestra Vida",
+   "direccion": "Pío Nono 380, Barrio Bellavista",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "MANUEL RAMIREZ & ORQUESTA se complacen en tener el honor de realizar el primer tributo a \"Frankie Ruiz\" en el mítico escenario de la Salsoteca Maestra Vi",
+   "imagen": "https://cdn.keai.cl/events/22934-92ca8de84bf140e8bff39c5455752140.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/tributo-a-frankie-ruiz-en-salsoteca-maestra-vida-22934",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/tributo-a-frankie-ruiz-en-salsoteca-maestra-vida-22934"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "6f53e3edf9",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "clasica"
   },
   {
    "titulo": "Despairs Ray",
@@ -17841,6 +18464,37 @@
    "agregado": "2026-11-15",
    "actualizado": "2026-11-15",
    "genero": "jazz"
+  },
+  {
+   "titulo": "Jairo Vera - Genesis 2026",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-20",
+   "fecha_fin": "2027-02-21",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Beaucheff 1204, Santiago Centro",
+   "direccion": "Beaucheff 1204, Santiago Centro",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Jairo Vera llega al Movistar Arena este 20 de febrero a las 21:00 hrs para protagonizar uno de los conciertos más esperados del año. Vive una noche llena de mús",
+   "imagen": "https://cdn.keai.cl/events/22967-6feb07ff9c0977610cafdcdd7efb9032.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/jairo-vera-genesis-2026-22967",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/jairo-vera-genesis-2026-22967"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "63b486d362",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "trap"
   },
   {
    "titulo": "Festival Internacional de la Canción de Viña del Mar 2027",
@@ -22520,6 +23174,37 @@
    "agregado": "2026-11-13",
    "actualizado": "2026-12-06",
    "genero": "metal"
+  },
+  {
+   "titulo": "Hoyoverse: Triple Concert en Teatro Cousiño",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-09-25",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Teatro Parque Cousiño",
+   "direccion": "San Ignacio de Loyola 1249, 8360326 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "¡Primera vez en Chile y Latinoamérica! ¡Un concierto que llega directo desde el mar de estrellas! Les traemos un concierto triple, que re&u",
+   "imagen": "https://cdn.keai.cl/events/22936-ccd29e95a19cef6e60f9dc696e0da27b.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/hoyoverse-triple-concert-en-teatro-cousino-22936",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/hoyoverse-triple-concert-en-teatro-cousino-22936"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "849494b848",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "bandas_sonoras"
   },
   {
    "titulo": "Ruidosa Fest - Mujeres que hacen Ruido",
