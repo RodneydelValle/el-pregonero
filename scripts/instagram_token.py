@@ -43,11 +43,29 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     except Exception:  # noqa: BLE001
         pass
-    print(__doc__)
-    token = getpass.getpass("Pega el token del Explorador de la API Graph (no se verá) y presiona Enter: ").strip()
-    if not token:
-        sys.exit("No pegaste nada.")
-    app_id = input("Id de la app (opcional, Enter para saltar): ").strip()
+    args = sys.argv[1:]
+    del_portapapeles = "--portapapeles" in args
+    cuenta = args[args.index("--cuenta") + 1].lstrip("@").lower() if "--cuenta" in args else ""
+    if del_portapapeles:
+        # Lee el token copiado (por ejemplo, el ampliado del depurador de tokens) sin mostrarlo y vacía el portapapeles.
+        leer = subprocess.run(["powershell", "-NoProfile", "-Command", "Get-Clipboard"], capture_output=True, text=True)
+        token = (leer.stdout or "").strip()
+        subprocess.run(["powershell", "-NoProfile", "-Command", "Set-Clipboard -Value ' '"], capture_output=True)
+        if not token or " " in token or len(token) < 50:
+            sys.exit("En el portapapeles no hay un token (copia el token con el botón de copiar y vuelve a correr).")
+        info = pedir("debug_token", input_token=token, access_token=token).get("data", {})
+        vence = info.get("expires_at") or 0
+        print("✓ Token leído del portapapeles"
+              + (" (no vence)." if not vence else f" (vence {__import__('datetime').datetime.fromtimestamp(vence):%d-%m-%Y %H:%M})."))
+        if vence and vence - __import__("time").time() < 7 * 86400:
+            sys.exit("Ese token es el corto (vence en horas): amplíalo en el depurador de tokens y copia el nuevo.")
+        app_id = ""
+    else:
+        print(__doc__)
+        token = getpass.getpass("Pega el token del Explorador de la API Graph (no se verá) y presiona Enter: ").strip()
+        if not token:
+            sys.exit("No pegaste nada.")
+        app_id = input("Id de la app (opcional, Enter para saltar): ").strip()
     if app_id:
         secreto = getpass.getpass("Clave secreta de la app (no se verá): ").strip()
         r = pedir("oauth/access_token", grant_type="fb_exchange_token", client_id=app_id,
@@ -63,7 +81,13 @@ def main():
         sys.exit(f"\nNo encontré una página de Facebook con Instagram conectado (páginas que veo: {nombres}).\n"
                  "Revisa que la cuenta de Instagram sea profesional, que esté conectada a la página y que el token "
                  "tenga los permisos pages_show_list, instagram_basic y business_management.")
-    if len(con_ig) > 1:
+    if cuenta:
+        elegidas = [p for p in con_ig if (p["instagram_business_account"].get("username") or "").lower() == cuenta]
+        if not elegidas:
+            sys.exit(f"\nNinguna página tiene conectada la cuenta @{cuenta} (veo: "
+                     + ", ".join("@" + (p["instagram_business_account"].get("username") or "?") for p in con_ig) + ").")
+        pagina = elegidas[0]
+    elif len(con_ig) > 1:
         for i, p in enumerate(con_ig, 1):
             print(f"  {i}. {p['name']} → @{p['instagram_business_account'].get('username')}")
         pagina = con_ig[int(input("¿Cuál uso? (número): ").strip()) - 1]
