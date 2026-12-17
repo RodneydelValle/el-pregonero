@@ -2002,6 +2002,36 @@ def instagram_en_buscador(cfg: dict, vistos: dict, stats: dict) -> dict[str, dic
     return encontrados
 
 
+ARCH_IG_PC = DATA / "ig_buscador.json"
+
+
+def fuente_instagram_pc(cfg: dict, ia: IA, vistos: dict, stats: dict) -> list[dict]:
+    """Lo que encontró scripts/ig_buscador_pc.py en tu PC (DuckDuckGo no responde a GitHub): el texto que muestra
+    el buscador de las publicaciones de las cuentas de comunidades. Se lee con la IA una vez cada publicación."""
+    pubs = [p for p in cargar_json(ARCH_IG_PC, {}).get("publicaciones", []) if p.get("url") not in vistos]
+    if not pubs or not ia.disponible():
+        return []
+    lista = [{"url": p["url"], "categoria": p.get("categoria"), "resumen": p.get("resumen", ""),
+              "titulo": f"Instagram @{p.get('cuenta')} ({p.get('nombre', '')}): {p.get('titulo', '')}"}
+             for p in pubs[:60]]
+    log(f"[instagram desde tu PC] {len(lista)} publicaciones sin leer")
+    encontrados = []
+    for r, e in ia_resumenes_redes(ia, cfg, lista):
+        if not e.get("categoria"):
+            e["categoria"] = r.get("categoria")
+        cuenta = r["titulo"].split(" ", 2)[1] if r["titulo"].startswith("Instagram @") else dominio(r["url"])
+        n = normalizar_evento(e, cfg, f"Instagram {cuenta}", r["url"], "ia-instagram")
+        if n:
+            n["confianza"] = "media" if n["confianza"] == "alta" else n["confianza"]
+            log(f"   ✓ {n['fecha_inicio']} {n['titulo']} ({n['categoria']}, {cuenta})")
+            encontrados.append(n)
+    for r in lista:
+        if r.get("_revisado"):   # las que no alcanzó a leer (sin cupo) quedan para la próxima vuelta
+            vistos[r["url"]] = HOY.isoformat()
+    stats["instagram_pc"] = {"publicaciones": len(lista), "eventos": len(encontrados)}
+    return encontrados
+
+
 # ---------------------------------------------------------------- buzón de capturas (issues de GitHub)
 # El dueño de la agenda abre un issue con la plantilla «Evento desde Instagram» y le adjunta capturas o afiches.
 # El robot las lee con la IA, recorta el afiche para usarlo de imagen, agrega el evento, responde en el issue
@@ -2216,6 +2246,8 @@ def busqueda_completa(cfg: dict, ia: IA, vistos: dict, noticias_desde: dt.date |
     encontrados.extend(fuente_instagram(cfg, ia, vistos, stats))
     # 0b) Capturas que mandó el dueño al buzón (issues de GitHub): en todas las vueltas
     encontrados.extend(fuente_buzon(cfg, ia, stats))
+    # 0c) Publicaciones de Instagram que encontró tu PC en el buscador (scripts/ig_buscador_pc.py)
+    encontrados.extend(fuente_instagram_pc(cfg, ia, vistos, stats))
 
     # 1) Fuentes fijas (ticketeras y agendas)
     for f in cfg.get("fuentes", []):
