@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-17T18:19-03:00",
+ "actualizado": "2026-12-17T21:49-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-17T18:19-03:00",
+  "fecha": "2026-12-17T21:49-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 112,
-  "nuevos_esta_vez": 14,
+  "eventos_nuevos": 119,
+  "nuevos_esta_vez": 7,
   "nuevos_ids": [
    "e394892aa1",
    "30afa8ccdb",
@@ -119,7 +119,14 @@
    "c0635b5bef",
    "b43ff8720b",
    "227cd2d5e3",
-   "d3fd703a3a"
+   "d3fd703a3a",
+   "3380675f0d",
+   "41873ec2b6",
+   "7557d04e7b",
+   "ce99a3324f",
+   "36d1bed97b",
+   "f8fc59cbb0",
+   "4b0a6842c4"
   ],
   "nuevos_desde": {
    "e394892aa1": "2026-12-17T07:28-03:00",
@@ -233,23 +240,32 @@
    "c0635b5bef": "2026-12-17T18:19-03:00",
    "b43ff8720b": "2026-12-17T18:19-03:00",
    "227cd2d5e3": "2026-12-17T18:19-03:00",
-   "d3fd703a3a": "2026-12-17T18:19-03:00"
+   "d3fd703a3a": "2026-12-17T18:19-03:00",
+   "3380675f0d": "2026-12-17T21:49-03:00",
+   "41873ec2b6": "2026-12-17T21:49-03:00",
+   "7557d04e7b": "2026-12-17T21:49-03:00",
+   "ce99a3324f": "2026-12-17T21:49-03:00",
+   "36d1bed97b": "2026-12-17T21:49-03:00",
+   "f8fc59cbb0": "2026-12-17T21:49-03:00",
+   "4b0a6842c4": "2026-12-17T21:49-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 2,
+  "llamadas_ia": 21,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-17T13:33-03:00",
-  "modo": "rapida",
-  "paginas_revisadas": 0,
-  "busquedas": 0,
+  "ultima_completa": "2026-12-17T21:33-03:00",
+  "modo": "completa",
+  "paginas_revisadas": 17,
+  "busquedas": 107,
   "fuentes_fijas": 9,
-  "errores": 2,
+  "errores": 7,
   "noticias_desde": "2026-12-17",
-  "noticias_viejas_descartadas": 0,
-  "generos_ia": 2,
-  "imagenes_encontradas": 4
+  "noticias_viejas_descartadas": 392,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
+  "generos_ia": 3,
+  "imagenes_encontradas": 15
  },
- "total": 711,
+ "total": 718,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -8456,6 +8472,10 @@
     {
      "nombre": "Home - Radio Agricultura",
      "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-gratis-en-santiago-que-hacer-este-fin-de-semana-del-19-y-20-de-diciembre_20261216/"
+    },
+    {
+     "nombre": "Diario y Radio Universidad Chile",
+     "url": "https://radio.uchile.cl/2026/12/17/u-de-chile-prepara-su-tercer-concierto-gratuito-en-el-estadio-nacional-cuando-ofreces-cultura-la-respuesta-es-maravillosa/"
     }
    ],
    "desde_imagen": false,
@@ -8515,6 +8535,14 @@
     {
      "nombre": "PuntoTicket",
      "url": "https://www.puntoticket.com/concierto-sinfonico-nacional"
+    },
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/concierto-sinfonico-nacional-conoce-el-repertorio-las-recomendaciones-y-donde-ver-la-transmision-en-vivo_20261217/"
+    },
+    {
+     "nombre": "La Nación",
+     "url": "https://www.lanacion.cl/autoridades-y-artistas-convocan-a-participar-y-seguir-el-concierto-sinfonico-de-este-sabado-19-en-el-estadio-nacional/"
     }
    ],
    "desde_imagen": false,
@@ -13695,6 +13723,36 @@
    "genero": "hiphop"
   },
   {
+   "titulo": "Sala de profes",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Cachafaz",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde CLP 6.600",
+   "descripcion": "Show de comedia stand up en vivo presentado en el Teatro Cachafaz.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/show-de-stand-up-sala-de-profes-sabado-9-enero-20-30hrs",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-sala-de-profes-sabado-9-enero-20-30hrs"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "4b0a6842c4",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17"
+  },
+  {
    "titulo": "Piknic Electronik - Pase De Temporada 2027",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-10",
@@ -13887,6 +13945,37 @@
    "agregado": "2026-11-25",
    "actualizado": "2026-11-25",
    "genero": "bandas_sonoras"
+  },
+  {
+   "titulo": "Critical Fear en Chile",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-10",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Bar RBX",
+   "direccion": "Avenida Vicuña Mackenna 1220",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Preventa: $5.000 / Día del evento: $8.000",
+   "descripcion": "La banda brasileña de thrash metal Critical Fear debuta en Chile junto a los exponentes nacionales Flying Battery, Slariox, Kombath y Lacrimogena.",
+   "imagen": "https://powerofmetal.cl/wp-content/uploads/2026/12/Portada-NOTICIAS-WEB-1-1000x600.jpg",
+   "fotos": null,
+   "url": "https://www.passline.com/eventos/critical-fear-en-chile",
+   "fuentes": [
+    {
+     "nombre": "PowerOfMetal.cl",
+     "url": "https://powerofmetal.cl/critical-fear-debutara-en-chile-junto-a-cuatro-exponentes-del-metal-chileno/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "7557d04e7b",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "metal"
   },
   {
    "titulo": "Amour | Amor Festival",
@@ -15489,7 +15578,7 @@
    "region": "Región de Valparaíso",
    "precio": "Desde $7.417",
    "descripcion": "Presentación en el marco del Festival Internacional Teatro a Mil 2027.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/c0d2f607630bf42c8083dc53b796b818399ff223.png?1793991020",
    "fotos": null,
    "url": "https://ticketplus.cl",
    "fuentes": [
@@ -15587,7 +15676,7 @@
    "region": null,
    "precio": "Desde $12.714",
    "descripcion": "Aclamada obra de teatro de títeres y actuación protagonizada por Tita Iacobelli y dirigida por Natacha Belova.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/b87cd9f2762609ad8bde07480ddca03596b4bd4a.png?1796415768",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/chayka-FITAM2027",
    "fuentes": [
@@ -15648,7 +15737,7 @@
    "region": null,
    "precio": "Desde $10.171",
    "descripcion": "Producción teatral en cartelera en el Teatro Universidad de Chile.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/3b7426a53d5bc81a28166cd2361895102b28034e.png?1796228339",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/te-amo-FITAM2027",
    "fuentes": [
@@ -15742,7 +15831,7 @@
    "region": "Región Metropolitana",
    "precio": "Desde $10.171",
    "descripcion": "Experiencia teatral surrealista del grupo BESA (Argentina) en Teatro a Mil 2027.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/5e80f0fbd27c4616e7122f140f059265014bbb88.png?1793025655",
    "fotos": null,
    "url": "https://www.m100.cl/programacion/teatro/festival-teatro-a-mil-2027/",
    "fuentes": [
@@ -15776,7 +15865,7 @@
    "region": null,
    "precio": "Desde $12.714",
    "descripcion": "Montaje teatral basado en la clásica obra dramática de August Strindberg.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/5ebcf3fc4613e60a6b098b0592c7379cd74288f5.png?1796227329",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/acreedores-FITAM2027",
    "fuentes": [
@@ -15806,7 +15895,7 @@
    "region": null,
    "precio": "Desde $11.866",
    "descripcion": "Adaptación teatral de la célebre novela de José Saramago en el Teatro Nacional Chileno.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/43f0af09054ef1e683dbe29d37c447d2f9554b59.png?1796228504",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/un-ensayo-sobre-la-ceguera-FITAM2027",
    "fuentes": [
@@ -15836,7 +15925,7 @@
    "region": null,
    "precio": "Desde $8.476",
    "descripcion": "Montaje teatral contemporáneo presentado en el Teatro Camilo Henríquez.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/f420f5440661274beea3b847f2f923ac50b4b41f.png?1796227788",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/jamas-visto-FITAM2027",
    "fuentes": [
@@ -15928,7 +16017,7 @@
    "region": null,
    "precio": "Desde $15.257",
    "descripcion": "Obra de teatro en cartelera en el Teatro UC en Plaza Ñuñoa.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/5c075149b7b55436bcae4fab2da56081d0747e9a.png?1796228066",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/mi-cuerpo-esta-aqui-FITAM2027",
    "fuentes": [
@@ -15958,7 +16047,7 @@
    "region": null,
    "precio": "Desde $8.476",
    "descripcion": "Obra dramática en cartelera en Teatro La Memoria.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/3277c99f4a8344be7762eec697f47a68f766b36b.png?1796418303",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/mi-madre-nada-FITAM2027",
    "fuentes": [
@@ -15988,7 +16077,7 @@
    "region": null,
    "precio": "Desde $13.774",
    "descripcion": "Concierto en vivo de la cantautora y artista chilena de folk y pop Rosario Alfonso en GAM.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/48a44688ed4584dfe8b94628b8285a522e393492.png?1796316208",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/rosario-alfonso-FITAM2027",
    "fuentes": [
@@ -16453,7 +16542,7 @@
    "region": null,
    "precio": "Desde $13.774",
    "descripcion": "Concierto de Rulo (David Eidelstein), mezclando música de raíz, cueca brava y pop latino en GAM.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/c10e87261704df8a8f60020d8796d461f3285bc7.png?1796316268",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/rulo-FITAM2027",
    "fuentes": [
@@ -16514,7 +16603,7 @@
    "region": null,
    "precio": "Desde $12.714",
    "descripcion": "Versión teatral del clásico de Henrik Ibsen sobre ética, poder y sociedad.",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/9f32c47269303390f56f17be7fc18a1f3306603d.png?1796419363",
    "fotos": null,
    "url": "https://teatro-a-mil.ticketplus.cl/events/un-enemigo-del-pueblo-FITAM2027",
    "fuentes": [
@@ -17301,7 +17390,7 @@
    "region": null,
    "precio": null,
    "descripcion": "¡Ven a disfrutar de na velada sinfónica imperdible junto a la Orquesta Sinfónica Nacional Juvenil de FOJI!",
-   "imagen": null,
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199981374%2F1170662714273%2F1%2Foriginal.20261217-163651?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ecd128b0c3a5cab0ed8e5b18e9558be1",
    "fotos": null,
    "url": "https://www.eventbrite.cl/e/concierto-contrastes-sinfonicos-orquesta-sinfonica-nacional-juvenil-foji-tickets-2007083717428",
    "fuentes": [
@@ -17592,9 +17681,33 @@
     {
      "nombre": "Cooperativa.cl",
      "url": "https://www.cooperativa.cl/noticias/magazine/festivales/festival-de-las-condes-anuncia-artistas-humoristas-y-nuevo-recinto-para/2026-12-17/125312.html"
+    },
+    {
+     "nombre": "Radio Pauta 100.5",
+     "url": "https://www.pauta.cl/actualidad/2026/12/17/festival-de-las-condes-2027-dos-noches-de-musica-y-humor-y-las-claves-para-acceder-gratis.html"
+    },
+    {
+     "nombre": "Chilevisión",
+     "url": "https://www.chilevision.cl/programas/festivales-chv/que-artistas-estaran-en-el-festival-de-las-condes-2027-revisa-la-parrilla-confirmada/"
+    },
+    {
+     "nombre": "Chilevisión",
+     "url": "https://www.chilevision.cl/programas/festivales-chv/festival-de-las-condes-2027-revelan-artistas-y-nueva-locacion-para-sus-dos-jornadas/"
+    },
+    {
+     "nombre": "Las Condes",
+     "url": "https://www.lascondes.cl/festival-de-las-condes-celebrara-sus-10-anos-con-un-historico-debut-en-claro-arena/"
+    },
+    {
+     "nombre": "LOS40",
+     "url": "https://los40.cl/2026/12/17/festival-de-las-condes-2027-cambia-de-escenario-y-confirma-su-parrilla-revisa-quienes-se-presentaran/"
+    },
+    {
+     "nombre": "Emol",
+     "url": "https://www.emol.com/noticias/Espectaculos/2026/12/17/1220295/festival-las-condes-2027.html"
     }
    ],
-   "desde_imagen": false,
+   "desde_imagen": true,
    "confianza": "alta",
    "origen": "ia",
    "id": "1b93d23f31",
@@ -18249,6 +18362,68 @@
    "genero": "reggaeton"
   },
   {
+   "titulo": "AKRIILA - El tour de Lucy en Concepción",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-10",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Havana Club",
+   "direccion": null,
+   "comuna": "Concepción",
+   "ciudad": "Concepción",
+   "region": "Biobío",
+   "precio": null,
+   "descripcion": "La artista chilena AKRIILA llega a Concepción con su gira \"El tour de Lucy\" antes de su paso por Coachella 2027.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/4afbb61f58a129b382c0a6fc12e7cb64d337d703.png?1797352984",
+   "fotos": null,
+   "url": "https://www.ticketplus.cl",
+   "fuentes": [
+    {
+     "nombre": "LOS40",
+     "url": "https://los40.cl/2026/12/17/antes-de-conquistar-coachella-2027-akriila-llevara-el-tour-de-lucy-a-tres-ciudades-de-chile-fechas-y-entradas/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "ce99a3324f",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "trap"
+  },
+  {
+   "titulo": "AKRIILA - El tour de Lucy en La Serena",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-11",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Centenario",
+   "direccion": null,
+   "comuna": "La Serena",
+   "ciudad": "La Serena",
+   "region": "Coquimbo",
+   "precio": null,
+   "descripcion": "La artista urbana AKRIILA se presenta en el Teatro Centenario de La Serena en el marco de \"El tour de Lucy\".",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/4afbb61f58a129b382c0a6fc12e7cb64d337d703.png?1797352984",
+   "fotos": null,
+   "url": "https://www.ticketplus.cl",
+   "fuentes": [
+    {
+     "nombre": "LOS40",
+     "url": "https://los40.cl/2026/12/17/antes-de-conquistar-coachella-2027-akriila-llevara-el-tour-de-lucy-a-tres-ciudades-de-chile-fechas-y-entradas/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "36d1bed97b",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "trap"
+  },
+  {
    "titulo": "Biohazard",
    "categoria": "conciertos",
    "fecha_inicio": "2027-02-11",
@@ -18601,6 +18776,37 @@
    "agregado": "2026-11-13",
    "actualizado": "2026-11-22",
    "genero": "electronica"
+  },
+  {
+   "titulo": "AKRIILA - El tour de Lucy en Valparaíso",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-14",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Trotamundos",
+   "direccion": null,
+   "comuna": "Valparaíso",
+   "ciudad": "Valparaíso",
+   "region": "Valparaíso",
+   "precio": null,
+   "descripcion": "Concierto de AKRIILA en Trotamundos de Valparaíso presentando su segundo álbum \"lucy miró al mundo y notó que está girando\".",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.ticketplus.cl",
+   "fuentes": [
+    {
+     "nombre": "LOS40",
+     "url": "https://los40.cl/2026/12/17/antes-de-conquistar-coachella-2027-akriila-llevara-el-tour-de-lucy-a-tres-ciudades-de-chile-fechas-y-entradas/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f8fc59cbb0",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "trap"
   },
   {
    "titulo": "Miranda! en Santiago",
@@ -21728,10 +21934,10 @@
    "hora": "20:00",
    "horario": null,
    "lugar": "Teatro Teletón",
-   "direccion": null,
+   "direccion": "Mario Kreutzberger 1531",
    "comuna": "Santiago",
-   "ciudad": null,
-   "region": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": "Desde $36.000",
    "descripcion": "Los fanáticos del hard rock tienen una cita imperdible el próximo 20 de abril de 2027, cuando Quiet Riot, una de las bandas más emblemáticas de la historia del rock estadounidense, regrese a Chile para ofrecer un concierto cargado de energí",
    "imagen": "https://img.vamoh.cl/events/ccf30b10-330b-4db7-9414-7d8650d21e7a.webp?v=27dd2f14",
@@ -21741,14 +21947,18 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/quiet-riot-metal-health-latin-america-tour-2027-cmglt/"
+    },
+    {
+     "nombre": "iRock.CL | Noticias, Reviews, Entrevistas y más.",
+     "url": "https://www.irock.cl/the-ocean-collective-regresa-a-chile-en-2027-con-conciertos-en-santiago-y-concepcion/"
     }
    ],
-   "desde_imagen": false,
+   "desde_imagen": true,
    "confianza": "alta",
    "origen": "datos-estructurados",
    "id": "0f7612191b",
    "agregado": "2026-11-08",
-   "actualizado": "2026-11-08",
+   "actualizado": "2026-12-17",
    "genero": "metal"
   },
   {
@@ -22181,6 +22391,37 @@
    "genero": "indie"
   },
   {
+   "titulo": "The Ocean Collective en Santiago",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-04-30",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Sala RBX",
+   "direccion": "Vicuña Mackenna 2740",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Preventa 1: $38.000 / Preventa 2: $42.000 / Día del evento: $45.000",
+   "descripcion": "El colectivo alemán de post metal progresivo The Ocean Collective se presenta en vivo en Santiago presentando su disco Solaris.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.passline.com/eventos/the-ocean-collective",
+   "fuentes": [
+    {
+     "nombre": "iRock.CL | Noticias, Reviews, Entrevistas y más.",
+     "url": "https://www.irock.cl/the-ocean-collective-regresa-a-chile-en-2027-con-conciertos-en-santiago-y-concepcion/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "3380675f0d",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "metal"
+  },
+  {
    "titulo": "Orquesta Fernández Fierro",
    "categoria": "conciertos",
    "fecha_inicio": "2027-05-01",
@@ -22253,6 +22494,37 @@
    "agregado": "2026-11-25",
    "actualizado": "2026-11-25",
    "genero": "pop"
+  },
+  {
+   "titulo": "The Ocean Collective en Concepción",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-05-01",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "La Bodeguita de Nicanor",
+   "direccion": "Av. Pedro de Valdivia 1080",
+   "comuna": "Concepción",
+   "ciudad": "Concepción",
+   "region": "Región del Biobío",
+   "precio": "Preventa 1: $38.000 / Preventa 2: $42.000 / Día del evento: $45.000",
+   "descripcion": "La banda alemana de post metal progresivo The Ocean Collective llega a Concepción en el marco de su gira por Sudamérica.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.passline.com/eventos/the-ocean-collective-en-concepcion",
+   "fuentes": [
+    {
+     "nombre": "iRock.CL | Noticias, Reviews, Entrevistas y más.",
+     "url": "https://www.irock.cl/the-ocean-collective-regresa-a-chile-en-2027-con-conciertos-en-santiago-y-concepcion/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "41873ec2b6",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-17",
+   "genero": "metal"
   },
   {
    "titulo": "Soen — Reliance Tour 2027 en Santiago",
@@ -23477,18 +23749,22 @@
    "ciudad": null,
    "region": null,
    "precio": null,
-   "descripcion": null,
+   "descripcion": "La clásica banda estadounidense de hard rock y glam metal se presenta en vivo celebrando cuatro décadas de trayectoria.",
    "imagen": "https://static.ptocdn.net/images/eventos/cco132_calugalistado.jpg",
    "fotos": null,
-   "url": "https://www.puntoticket.com/evento/white-lion-2027",
+   "url": "https://www.puntoticket.com/white-lion-2027",
    "fuentes": [
     {
      "nombre": "PuntoTicket",
      "url": "https://www.puntoticket.com/evento/white-lion-2027"
+    },
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/white-lion-2027"
     }
    ],
    "desde_imagen": false,
-   "confianza": "media",
+   "confianza": "alta",
    "origen": "ticketera",
    "id": "d5c71cab88",
    "agregado": "2026-12-17",
