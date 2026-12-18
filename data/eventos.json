@@ -1,26 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-18T15:57-03:00",
+ "actualizado": "2026-12-18T19:58-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-18T15:57-03:00",
+  "fecha": "2026-12-18T19:58-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 44,
-  "nuevos_esta_vez": 12,
+  "eventos_nuevos": 42,
+  "nuevos_esta_vez": 11,
   "nuevos_ids": [
-   "05f4fd1d6a",
-   "98f3cdae78",
-   "21812f599e",
-   "342491ff2e",
-   "68c4df6169",
-   "e611a36f34",
-   "a4a7e46397",
-   "54be5a9f67",
-   "4999d66beb",
-   "de4ac1fad2",
-   "b43ff8720b",
-   "227cd2d5e3",
-   "d3fd703a3a",
    "3380675f0d",
    "41873ec2b6",
    "7557d04e7b",
@@ -51,22 +38,20 @@
    "67bbacc895",
    "a4478aced1",
    "4500b5d4dc",
-   "9f43f42813"
+   "9f43f42813",
+   "928920fca4",
+   "f69a1d8b45",
+   "5f8b895df8",
+   "c321bd7714",
+   "71b56de59a",
+   "f4e5d3daac",
+   "8133f052a7",
+   "5c007ebab3",
+   "34f177ca57",
+   "788b7a2580",
+   "3c39461d6b"
   ],
   "nuevos_desde": {
-   "05f4fd1d6a": "2026-12-17T18:19-03:00",
-   "98f3cdae78": "2026-12-17T18:19-03:00",
-   "21812f599e": "2026-12-17T18:19-03:00",
-   "342491ff2e": "2026-12-17T18:19-03:00",
-   "68c4df6169": "2026-12-17T18:19-03:00",
-   "e611a36f34": "2026-12-17T18:19-03:00",
-   "a4a7e46397": "2026-12-17T18:19-03:00",
-   "54be5a9f67": "2026-12-17T18:19-03:00",
-   "4999d66beb": "2026-12-17T18:19-03:00",
-   "de4ac1fad2": "2026-12-17T18:19-03:00",
-   "b43ff8720b": "2026-12-17T18:19-03:00",
-   "227cd2d5e3": "2026-12-17T18:19-03:00",
-   "d3fd703a3a": "2026-12-17T18:19-03:00",
    "3380675f0d": "2026-12-17T21:49-03:00",
    "41873ec2b6": "2026-12-17T21:49-03:00",
    "7557d04e7b": "2026-12-17T21:49-03:00",
@@ -97,23 +82,36 @@
    "67bbacc895": "2026-12-18T15:57-03:00",
    "a4478aced1": "2026-12-18T15:57-03:00",
    "4500b5d4dc": "2026-12-18T15:57-03:00",
-   "9f43f42813": "2026-12-18T15:57-03:00"
+   "9f43f42813": "2026-12-18T15:57-03:00",
+   "928920fca4": "2026-12-18T19:58-03:00",
+   "f69a1d8b45": "2026-12-18T19:58-03:00",
+   "5f8b895df8": "2026-12-18T19:58-03:00",
+   "c321bd7714": "2026-12-18T19:58-03:00",
+   "71b56de59a": "2026-12-18T19:58-03:00",
+   "f4e5d3daac": "2026-12-18T19:58-03:00",
+   "8133f052a7": "2026-12-18T19:58-03:00",
+   "5c007ebab3": "2026-12-18T19:58-03:00",
+   "34f177ca57": "2026-12-18T19:58-03:00",
+   "788b7a2580": "2026-12-18T19:58-03:00",
+   "3c39461d6b": "2026-12-18T19:58-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 3,
+  "llamadas_ia": 22,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-18T10:51-03:00",
-  "modo": "rapida",
-  "paginas_revisadas": 0,
-  "busquedas": 0,
+  "ultima_completa": "2026-12-18T19:46-03:00",
+  "modo": "completa",
+  "paginas_revisadas": 18,
+  "busquedas": 107,
   "fuentes_fijas": 9,
-  "errores": 2,
+  "errores": 7,
   "noticias_desde": "2026-12-18",
-  "noticias_viejas_descartadas": 0,
-  "generos_ia": 4,
-  "imagenes_encontradas": 0
+  "noticias_viejas_descartadas": 381,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
+  "generos_ia": 5,
+  "imagenes_encontradas": 1
  },
- "total": 725,
+ "total": 736,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -5477,7 +5475,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Conciertos del artista urbano Anuel en el Santander Arena.",
-   "imagen": null,
+   "imagen": "https://assets.encancha.cl/social/326387-27654e2e2f.jpg",
    "fotos": null,
    "url": "https://www.encancha.cl/enlahora/panoramas/2026/11/19/panoramas-para-diciembre-2026-los-10-conciertos-que-se-tomaran-santiago-antes-de-fin-de-ano-326387.html",
    "fuentes": [
@@ -5491,7 +5489,7 @@
    "origen": "ia",
    "id": "10bd2c18d9",
    "agregado": "2026-11-24",
-   "actualizado": "2026-12-10",
+   "actualizado": "2026-12-18",
    "genero": "trap"
   },
   {
@@ -5592,6 +5590,10 @@
     {
      "nombre": "Diario Usach",
      "url": "https://www.diariousach.cl/un-auto-en-el-aire-botellas-de-arcilla-y-esculturas-hechas-con-tortillas"
+    },
+    {
+     "nombre": "La Tercera",
+     "url": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-19-y-20-de-diciembre/"
     }
    ],
    "desde_imagen": false,
@@ -5599,7 +5601,7 @@
    "origen": "ia",
    "id": "e0ebd15fdd",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-18"
   },
   {
    "titulo": "ELLENDE + THYRFING 2026 Chile",
@@ -6019,6 +6021,36 @@
    "confianza": "alta",
    "origen": "ia",
    "id": "1aa1e062d8",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
+   "titulo": "La Furia del Libro 2026",
+   "categoria": "ilustracion",
+   "fecha_inicio": "2026-12-17",
+   "fecha_fin": "2026-12-20",
+   "hora": null,
+   "horario": null,
+   "lugar": "Centro Cultural Gabriela Mistral (GAM)",
+   "direccion": "Av. Libertador Bernardo O'Higgins 227",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "25ª edición del festival literario y feria de editoriales independientes en el GAM.",
+   "imagen": "https://culturizarte.cl/wp-content/uploads/2026/12/Lanzamiento-temporada-2027.jpg",
+   "fotos": null,
+   "url": "https://lafuriadellibro.com",
+   "fuentes": [
+    {
+     "nombre": "CULTURIZARTE",
+     "url": "https://culturizarte.cl/construir-ciudad-memoria-cultura-gam-lanza-temporada-2027-con-mas-de-100-obras-conciertos-y-actividades-artisticas/"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "71b56de59a",
    "agregado": "2026-12-18",
    "actualizado": "2026-12-18"
   },
@@ -6473,6 +6505,10 @@
     {
      "nombre": "The Clinic",
      "url": "https://www.theclinic.cl/2026/12/07/improvisacion-comedia-y-ballet-con-grandes-clasicos-de-navidad-que-ver-este-diciembre-en-teatro-mori/"
+    },
+    {
+     "nombre": "La Tercera",
+     "url": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-19-y-20-de-diciembre/"
     }
    ],
    "desde_imagen": false,
@@ -6480,7 +6516,7 @@
    "origen": "ia",
    "id": "e819801516",
    "agregado": "2026-12-08",
-   "actualizado": "2026-12-08"
+   "actualizado": "2026-12-18"
   },
   {
    "titulo": "Concierto San Bernardo Big Band en Espacio Diana",
@@ -7234,6 +7270,36 @@
    "actualizado": "2026-12-06"
   },
   {
+   "titulo": "Exposición: Desbordar el archivo: Relatos textiles del Exilio",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-18",
+   "fecha_fin": "2027-02-28",
+   "hora": null,
+   "horario": null,
+   "lugar": "Museo de la Memoria y los Derechos Humanos",
+   "direccion": "Matucana 501",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Muestra textil de Anahí Macaroff en la Sala Audiovisual que reconstruye la historia de exilio de militantes argentinos durante la dictadura.",
+   "imagen": "https://uchile-media-storage.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/18112741/exposicion-desbordar-el-archivo-relatos-textiles-del-exilio-scaled.jpg",
+   "fotos": null,
+   "url": "https://radio.uchile.cl/2026/12/18/desbordar-el-archivo-exposicion-textil-sobre-el-exilio-se-toma-el-museo-de-la-memoria/",
+   "fuentes": [
+    {
+     "nombre": "Diario y Radio Universidad Chile",
+     "url": "https://radio.uchile.cl/2026/12/18/desbordar-el-archivo-exposicion-textil-sobre-el-exilio-se-toma-el-museo-de-la-memoria/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f4e5d3daac",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
    "titulo": "Jam de Dibujo",
    "categoria": "ilustracion",
    "fecha_inicio": "2026-12-18",
@@ -7640,6 +7706,37 @@
    "actualizado": "2026-12-04"
   },
   {
+   "titulo": "Crave Experience con Rafael Cerato",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "17:00",
+   "horario": "Sábado de 17:00 a 03:30",
+   "lugar": "Parque de los Gasómetros",
+   "direccion": "Antofagasta 3424",
+   "comuna": "Estación Central",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $36.000",
+   "descripcion": "Festival electrónico de 10 horas liderado por el DJ francés Rafael Cerato.",
+   "imagen": "https://www.latercera.com/resizer/v2/EIYULS75HVDX3ECUNFCI5RSHZU.png?auth=32e363d2abe39b48c1fdacce046460306b3cd34496eb9a91a9a2a093117e5aea&height=1800&width=1800&smart=true",
+   "fotos": null,
+   "url": "https://www.puntoticket.com",
+   "fuentes": [
+    {
+     "nombre": "La Tercera",
+     "url": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-19-y-20-de-diciembre/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "34f177ca57",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "electronica"
+  },
+  {
    "titulo": "Rafael Cerato y Temple Gate en Parque Los Gasómetros",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-19",
@@ -8036,6 +8133,10 @@
     {
      "nombre": "La Nación",
      "url": "https://www.lanacion.cl/autoridades-y-artistas-convocan-a-participar-y-seguir-el-concierto-sinfonico-de-este-sabado-19-en-el-estadio-nacional/"
+    },
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/concierto-sinfonico-nacional-en-el-estadio-nacional-horario-entradas-y-donde-ver-la-transmision-en-vivo_20261218/"
     }
    ],
    "desde_imagen": false,
@@ -8043,7 +8144,7 @@
    "origen": "ia",
    "id": "2da768049a",
    "agregado": "2026-12-03",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-18",
    "genero": "clasica"
   },
   {
@@ -8829,6 +8930,36 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Inauguración Bosque Miyawaki",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Parque de la Sustentabilidad",
+   "direccion": "Gamero 2748",
+   "comuna": "Independencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratuita",
+   "descripcion": "Inauguración del Bosque Miyawaki más grande de Chile con especies nativas, clases de tai chi y actividades.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-19-y-20-de-diciembre/",
+   "fuentes": [
+    {
+     "nombre": "La Tercera",
+     "url": "https://www.latercera.com/finde/noticia/guia-del-ocio-panoramas-escogidos-para-el-fin-de-semana-del-19-y-20-de-diciembre/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "5c007ebab3",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
    "titulo": "Kuervos del Sur en Teatro Lihuén",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-19",
@@ -9129,6 +9260,37 @@
    "confianza": "alta",
    "origen": "datos-estructurados",
    "id": "a4478aced1",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Concierto Candlelight: Clásicos de Navidad",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-20",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Teatro Municipal de Viña del Mar",
+   "direccion": "Fuschlocher 609",
+   "comuna": "Viña del Mar",
+   "ciudad": "Viña del Mar",
+   "region": "Región de Valparaíso",
+   "precio": "Desde $13.500",
+   "descripcion": "Concierto Candlelight con clásicos de Navidad en el Teatro Municipal de Viña del Mar.",
+   "imagen": "https://chileestuyo.cl/wp-content/uploads/2026/12/0U9A5335.jpg__1440x2000_q70_subsampling-2.jpg",
+   "fotos": null,
+   "url": "https://chileestuyo.cl/panoramas-y-destinos-para-disfrutar-la-navidad-2026-en-chile/",
+   "fuentes": [
+    {
+     "nombre": "Chile es TUYO",
+     "url": "https://chileestuyo.cl/panoramas-y-destinos-para-disfrutar-la-navidad-2026-en-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "788b7a2580",
    "agregado": "2026-12-18",
    "actualizado": "2026-12-18",
    "genero": "clasica"
@@ -11038,6 +11200,10 @@
     {
      "nombre": "Ticketplus",
      "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-19-30-hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-20-hrs"
     }
    ],
    "desde_imagen": false,
@@ -11045,7 +11211,7 @@
    "origen": "ticketera",
    "id": "71fd381eec",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-18"
   },
   {
    "titulo": "Atmo||terrorismos, Sinfonía⁺⁺ No. 2 en Plataforma Cultural-universidad de Chile",
@@ -13501,6 +13667,36 @@
    "genero": "reggaeton"
   },
   {
+   "titulo": "La edad de la razón",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Cachafaz",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "CLP 6.600",
+   "descripcion": "Show de stand-up comedy en vivo presentado en el Teatro Cachafaz.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/show-de-stand-up-la-edad-de-la-razon-sabado-9-enero-19hrs",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-la-edad-de-la-razon-sabado-9-enero-19hrs"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "3c39461d6b",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
    "titulo": "Leeroy, Féfé y Bubaseta",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-09",
@@ -15341,6 +15537,37 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Federico Danemann Trío - Concierto de Jazz",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-19",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Zoco - Lo Barnechea",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto de jazz a cargo del Federico Danemann Trío en el Teatro Zoco de Lo Barnechea.",
+   "imagen": "https://static.ptocdn.net/images/eventos/zoc109_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/federico-danemann-trio-teatro-zoco-enero-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/federico-danemann-trio-teatro-zoco-enero-2027"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "928920fca4",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Feos",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-19",
@@ -16029,6 +16256,37 @@
    "id": "08c011818a",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Ax el | «despertar» | Sala Scd Bellavista",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": "2027-01-23",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Sala SCD Bellavista",
+   "direccion": "Sta. Filomena 110, 8420433 Recoleta, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "De Barcelona a Santiago, el cantante y compositor chileno AX EL presenta «DESPERTAR», su primer concierto propio, el viernes 22 de enero de 2027 en",
+   "imagen": "https://cdn.keai.cl/events/23193-df51eebc117ca46191fb5e51091ffa21.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/ax-el-despertar-sala-scd-bellavista-23193",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/ax-el-despertar-sala-scd-bellavista-23193"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "5f8b895df8",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "indie"
   },
   {
    "titulo": "Alvaro Scaramelli - Concierto Sentido en Sala Scd Egaña",
@@ -17473,6 +17731,37 @@
    "actualizado": "2026-12-17"
   },
   {
+   "titulo": "Y Vicente + Cualmarcelo | «dejar Partir» y «calendarios» | Sala Scd Bellavista",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-28",
+   "fecha_fin": "2027-01-29",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Sala SCD Bellavista",
+   "direccion": "Sta. Filomena 110, 8420433 Recoleta, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Nuestro concierto será el día jueves 28 de enero y contará con la presentación de Y Vicente con banda completa despidiendo su disco «Dejar partir», además de l",
+   "imagen": "https://cdn.keai.cl/events/23198-5fedeeb6678b7f63ebf95ed2ca3f994f.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/y-vicente-cualmarcelo-dejar-partir-y-calendarios-sala-scd-bellavista-23198",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/y-vicente-cualmarcelo-dejar-partir-y-calendarios-sala-scd-bellavista-23198"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f69a1d8b45",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "indie"
+  },
+  {
    "titulo": "Karol G en Chile",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-28",
@@ -17650,6 +17939,10 @@
     {
      "nombre": "Emol",
      "url": "https://www.emol.com/noticias/Espectaculos/2026/12/17/1220295/festival-las-condes-2027.html"
+    },
+    {
+     "nombre": "DUPLOS",
+     "url": "https://duplos.cl/entretenimiento/festival-las-condes-2027-humor-dino-gordillo-bodoque-que-dia/295523/2026/12/18/"
     }
    ],
    "desde_imagen": true,
@@ -17657,7 +17950,7 @@
    "origen": "ia",
    "id": "1b93d23f31",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-18",
    "genero": "pop"
   },
   {
@@ -19607,6 +19900,36 @@
    "actualizado": "2026-11-08"
   },
   {
+   "titulo": "AniMIX 27",
+   "categoria": "anime",
+   "fecha_inicio": "2027-03-06",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Gimnasio Olímpico de San Miguel",
+   "direccion": null,
+   "comuna": "San Miguel",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $9.900 CLP",
+   "descripcion": "Convención de anime, manga y cosplay con invitados internacionales como la voz de Luffy y Maomao, y show de One Piece.",
+   "imagen": "https://www.alertageekchile.cl/wp-content/uploads/2026/12/Banner-noticia-AniMix-27.jpg",
+   "fotos": null,
+   "url": "https://www.alertageekchile.cl/2026/12/18/animix-27-confirma-su-edicion-2027-voz-latina-de-maomao-y-monkey-d-luffy-sera-una-de-las-invitadas/",
+   "fuentes": [
+    {
+     "nombre": "Alerta Geek",
+     "url": "https://www.alertageekchile.cl/2026/12/18/animix-27-confirma-su-edicion-2027-voz-latina-de-maomao-y-monkey-d-luffy-sera-una-de-las-invitadas/"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "8133f052a7",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
    "titulo": "Yamandu Costa en concierto: Vitória",
    "categoria": "conciertos",
    "fecha_inicio": "2027-03-06",
@@ -19857,6 +20180,37 @@
    "agregado": "2026-11-06",
    "actualizado": "2026-12-17",
    "genero": "metal"
+  },
+  {
+   "titulo": "Angel Du$t en Chile - Club Ámbar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-03-10",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Club Ambar",
+   "direccion": "Ernesto Pinto Lagarrigue 154, 8420492 Santiago, Recoleta, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "CONCIERTO BANDA ANGEL DU$T EN CLUB AMBAREvento sólo para mayores de 18 años",
+   "imagen": "https://cdn.keai.cl/events/23187-9d122ba18d48511eab11bba0006716db.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/angel-dut-en-chile-club-ambar-23187",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/angel-dut-en-chile-club-ambar-23187"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c321bd7714",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "rock"
   },
   {
    "titulo": "Piazzolla Eterno",
@@ -22345,10 +22699,10 @@
    "horario": null,
    "lugar": "Santander Arena - Santiago Centro",
    "direccion": null,
-   "comuna": null,
+   "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "Desde $51.750",
    "descripcion": "Concierto de heavy y death metal melódico con King Diamond y Amon Amarth en Santiago.",
    "imagen": "https://static.ptocdn.net/images/eventos/chj016_calugalistado.jpg",
    "fotos": null,
@@ -22361,9 +22715,21 @@
     {
      "nombre": "Cuartel del Metal",
      "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/"
+    },
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/king-diamond-amon-amarth-2027"
+    },
+    {
+     "nombre": "PowerOfMetal.cl",
+     "url": "https://powerofmetal.cl/king-diamond-y-amon-amarth-regresan-a-chile-con-un-monumental-encuentro-del-metal-escandinavo/"
+    },
+    {
+     "nombre": "Cooperativa.cl",
+     "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/king-diamond-regresa-a-chile-fecha-y-entradas/2026-12-18/142205.html"
     }
    ],
-   "desde_imagen": false,
+   "desde_imagen": true,
    "confianza": "alta",
    "origen": "ticketera",
    "id": "e56aa785eb",
@@ -22453,6 +22819,10 @@
     {
      "nombre": "iRock.CL | Noticias, Reviews, Entrevistas y más.",
      "url": "https://www.irock.cl/the-ocean-collective-regresa-a-chile-en-2027-con-conciertos-en-santiago-y-concepcion/"
+    },
+    {
+     "nombre": "Portal Metropolitano",
+     "url": "https://portalmetropolitano.cl/the-ocean-collective-regresa-a-chile-en-2027-con-conciertos-en-santiago-y-concepcion/"
     }
    ],
    "desde_imagen": false,
@@ -22460,7 +22830,7 @@
    "origen": "ia",
    "id": "3380675f0d",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-18",
    "genero": "metal"
   },
   {
@@ -23536,6 +23906,49 @@
    "genero": "metal"
   },
   {
+   "titulo": "Saiko + De Saloon",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-06-12",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Caupolicán - Santiago Centro",
+   "direccion": "San Diego 850",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Doble concierto de pop rock chileno con Saiko y De Saloon en el Teatro Caupolicán.",
+   "imagen": "https://static.ptocdn.net/images/eventos/div324_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/saiko-de-saloon-teatro-caupolican-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/saiko-de-saloon-teatro-caupolican-2027"
+    },
+    {
+     "nombre": "La Tercera",
+     "url": "https://www.latercera.com/culto/noticia/de-saloon-y-saiko-por-primera-vez-juntos-en-el-teatro-caupolican/"
+    },
+    {
+     "nombre": "La Cuarta",
+     "url": "https://www.lacuarta.com/musica/noticia/de-saloon-y-saiko-anuncian-su-primer-concierto-juntos-en-el-teatro-caupolican-fecha-y-entradas/"
+    },
+    {
+     "nombre": "24horas.cl",
+     "url": "https://www.24horas.cl/tendencias/espectaculos/de-saloon-y-saiko-confirman-primer-concierto-juntos-cuando-y-donde-sera"
+    }
+   ],
+   "desde_imagen": true,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "beae25a1cd",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "rock"
+  },
+  {
    "titulo": "Natalia Jiménez - La Jiménez",
    "categoria": "conciertos",
    "fecha_inicio": "2027-06-12",
@@ -23565,37 +23978,6 @@
    "agregado": "2026-11-30",
    "actualizado": "2026-12-08",
    "genero": "pop"
-  },
-  {
-   "titulo": "Saiko + De Saloon",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-06-12",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro Caupolicán - Santiago Centro",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Doble concierto de pop rock chileno con Saiko y De Saloon en el Teatro Caupolicán.",
-   "imagen": "https://static.ptocdn.net/images/eventos/div324_calugalistado.jpg",
-   "fotos": null,
-   "url": "https://www.puntoticket.com/saiko-de-saloon-teatro-caupolican-2027",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/saiko-de-saloon-teatro-caupolican-2027"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "beae25a1cd",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
-   "genero": "rock"
   },
   {
    "titulo": "The Legend Of Zelda: Concierto Sinfónico",
