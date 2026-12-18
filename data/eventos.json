@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-17T21:49-03:00",
+ "actualizado": "2026-12-18T03:44-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-17T21:49-03:00",
+  "fecha": "2026-12-18T03:44-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 119,
-  "nuevos_esta_vez": 7,
+  "eventos_nuevos": 121,
+  "nuevos_esta_vez": 5,
   "nuevos_ids": [
    "e394892aa1",
    "30afa8ccdb",
@@ -32,14 +32,12 @@
    "9430618cd7",
    "025fc491af",
    "f9cc7e5e7e",
-   "ed9df38572",
    "12ab4e7354",
    "1ee58f6285",
    "7d8f59ca48",
    "cd29bbb652",
    "9133a6f10a",
    "8afe8fae59",
-   "83a978ba3c",
    "175b741c89",
    "8e219b108d",
    "e0ebd15fdd",
@@ -116,7 +114,6 @@
    "54be5a9f67",
    "4999d66beb",
    "de4ac1fad2",
-   "c0635b5bef",
    "b43ff8720b",
    "227cd2d5e3",
    "d3fd703a3a",
@@ -126,7 +123,12 @@
    "ce99a3324f",
    "36d1bed97b",
    "f8fc59cbb0",
-   "4b0a6842c4"
+   "4b0a6842c4",
+   "f5de69c757",
+   "2823b54e3e",
+   "c39b3f122d",
+   "ba8d348803",
+   "f6b59da7c0"
   ],
   "nuevos_desde": {
    "e394892aa1": "2026-12-17T07:28-03:00",
@@ -153,14 +155,12 @@
    "9430618cd7": "2026-12-17T07:28-03:00",
    "025fc491af": "2026-12-17T07:28-03:00",
    "f9cc7e5e7e": "2026-12-17T07:28-03:00",
-   "ed9df38572": "2026-12-17T07:28-03:00",
    "12ab4e7354": "2026-12-17T07:28-03:00",
    "1ee58f6285": "2026-12-17T07:28-03:00",
    "7d8f59ca48": "2026-12-17T07:28-03:00",
    "cd29bbb652": "2026-12-17T07:28-03:00",
    "9133a6f10a": "2026-12-17T07:28-03:00",
    "8afe8fae59": "2026-12-17T07:28-03:00",
-   "83a978ba3c": "2026-12-17T07:28-03:00",
    "175b741c89": "2026-12-17T07:28-03:00",
    "8e219b108d": "2026-12-17T07:28-03:00",
    "e0ebd15fdd": "2026-12-17T07:28-03:00",
@@ -237,7 +237,6 @@
    "54be5a9f67": "2026-12-17T18:19-03:00",
    "4999d66beb": "2026-12-17T18:19-03:00",
    "de4ac1fad2": "2026-12-17T18:19-03:00",
-   "c0635b5bef": "2026-12-17T18:19-03:00",
    "b43ff8720b": "2026-12-17T18:19-03:00",
    "227cd2d5e3": "2026-12-17T18:19-03:00",
    "d3fd703a3a": "2026-12-17T18:19-03:00",
@@ -247,25 +246,30 @@
    "ce99a3324f": "2026-12-17T21:49-03:00",
    "36d1bed97b": "2026-12-17T21:49-03:00",
    "f8fc59cbb0": "2026-12-17T21:49-03:00",
-   "4b0a6842c4": "2026-12-17T21:49-03:00"
+   "4b0a6842c4": "2026-12-17T21:49-03:00",
+   "f5de69c757": "2026-12-18T03:44-03:00",
+   "2823b54e3e": "2026-12-18T03:44-03:00",
+   "c39b3f122d": "2026-12-18T03:44-03:00",
+   "ba8d348803": "2026-12-18T03:44-03:00",
+   "f6b59da7c0": "2026-12-18T03:44-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 21,
+  "llamadas_ia": 7,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-17T21:33-03:00",
+  "ultima_completa": "2026-12-18T03:33-03:00",
   "modo": "completa",
-  "paginas_revisadas": 17,
+  "paginas_revisadas": 3,
   "busquedas": 107,
   "fuentes_fijas": 9,
   "errores": 7,
   "noticias_desde": "2026-12-17",
-  "noticias_viejas_descartadas": 392,
+  "noticias_viejas_descartadas": 366,
   "instagram_buscador": 0,
   "redes_vistas": 0,
   "generos_ia": 3,
-  "imagenes_encontradas": 15
+  "imagenes_encontradas": 2
  },
- "total": 718,
+ "total": 706,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -4205,48 +4209,6 @@
    "actualizado": "2026-12-02"
   },
   {
-   "titulo": "Mi hermano es un idiota",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-03",
-   "fecha_fin": "2026-12-17",
-   "hora": "20:30",
-   "horario": "Jueves 3, 10 y 17 de diciembre a las 20:30 h",
-   "lugar": "Teatro Mori",
-   "direccion": "Av. Presidente Kennedy 5413",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Obra de teatro en Teatro Mori.",
-   "imagen": "https://telonticket.cl/wp-content/uploads/2026/09/1-75.jpg",
-   "fotos": null,
-   "url": "https://teatromori.com/cartelera",
-   "fuentes": [
-    {
-     "nombre": "Teatro Mori",
-     "url": "https://teatromori.com/cartelera"
-    },
-    {
-     "nombre": "Telon Ticket",
-     "url": "https://telonticket.cl/mep_cat/standup/"
-    },
-    {
-     "nombre": "Veamos.cl",
-     "url": "https://veamos.cl/agenda/standup"
-    },
-    {
-     "nombre": "The Clinic",
-     "url": "https://www.theclinic.cl/2026/12/07/improvisacion-comedia-y-ballet-con-grandes-clasicos-de-navidad-que-ver-este-diciembre-en-teatro-mori/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "31cd3d96f8",
-   "agregado": "2026-11-22",
-   "actualizado": "2026-12-10"
-  },
-  {
    "titulo": "V.E.R.A",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-03",
@@ -4644,7 +4606,7 @@
    "origen": "datos-estructurados",
    "id": "b36f8a15e7",
    "agregado": "2026-11-20",
-   "actualizado": "2026-12-10"
+   "actualizado": "2026-12-18"
   },
   {
    "titulo": "Arte botánico y bienestar: exposición reúne creaciones de personas mayores en el Museo",
@@ -5215,40 +5177,6 @@
    "actualizado": "2026-12-10"
   },
   {
-   "titulo": "Boîte Bijoux",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-10",
-   "fecha_fin": "2026-12-17",
-   "hora": "20:00",
-   "horario": "Jue, 20:00 hrs",
-   "lugar": "Teatro Estudio 13",
-   "direccion": null,
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Obra o musical en Teatro Estudio 13.",
-   "imagen": "https://telonticket.cl/wp-content/uploads/2026/03/1-68.jpg",
-   "fotos": null,
-   "url": "https://telonticket.cl/mep_cat/musical/",
-   "fuentes": [
-    {
-     "nombre": "Telon Ticket",
-     "url": "https://telonticket.cl/mep_cat/musical/"
-    },
-    {
-     "nombre": "TelonTicket (teatro)",
-     "url": "https://telonticket.cl/mep_cat/teatro/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "46ddde1bf0",
-   "agregado": "2026-11-18",
-   "actualizado": "2026-12-10"
-  },
-  {
    "titulo": "Arpilleras y libros con retazos de ternura e historias de cuidados cotidianos",
    "categoria": "museos",
    "fecha_inicio": "2026-12-10",
@@ -5788,128 +5716,6 @@
    "genero": "otros"
   },
   {
-   "titulo": "DÚO PAJARITO",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-16",
-   "fecha_fin": "2026-12-17",
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Teatro Ictus",
-   "direccion": "Merced 349, 8320115 Santiago, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Ciclo de conciertos ÍNTIMOS ICTUSDÚO PAJARITODúo Pajarito es una agrupación dedicada a la interpretación del cancionero latinoamericano, con especial énfasis en",
-   "imagen": "https://cdn.keai.cl/events/21425-2b6382f55d11eb3190bbe4351b9ea339.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/duo-pajarito-21425",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/duo-pajarito-21425"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "95707bf2c2",
-   "agregado": "2026-11-20",
-   "actualizado": "2026-11-20",
-   "genero": "folclor"
-  },
-  {
-   "titulo": "Evangelion en Ludum Bar V2",
-   "categoria": "anime",
-   "fecha_inicio": "2026-12-16",
-   "fecha_fin": "2026-12-17",
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Ludum Bar",
-   "direccion": "Condell 456, 7500862 Providencia, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "✨Porque muchos lo pidieron, les traemos una nueva fecha de nuestro concierto dedicado a Evangelion, un anime que marcó la infancia de millones de",
-   "imagen": "https://cdn.keai.cl/events/22536-c4e436b07dbd47c350ec2eb406980f7e.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/evangelion-en-ludum-bar-v2-22536",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/evangelion-en-ludum-bar-v2-22536"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "d4b820a9b4",
-   "agregado": "2026-12-08",
-   "actualizado": "2026-12-08"
-  },
-  {
-   "titulo": "Stand Up Comedy en La Grifería 16/12",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-16",
-   "fecha_fin": "2026-12-17",
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Bar La Grifería",
-   "direccion": "Loreley 87, 7850539 La Reina, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Descubre Stand Up Comedy en La Grifería 16/12 en Keai. Evento en Santiago el 16/12/2026.",
-   "imagen": "https://cdn.keai.cl/events/22473-4d497eeb88ddc83641442dea1366ac3c.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/stand-up-comedy-en-la-griferia-1612-22473",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/stand-up-comedy-en-la-griferia-1612-22473"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "5ed7920d04",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06"
-  },
-  {
-   "titulo": "Última del Año: Sangre y Polillas en Radio Escena",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-16",
-   "fecha_fin": "2026-12-17",
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Radio Escena",
-   "direccion": "metro República - Maturana 9, 8320000 Santiago, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "EL AÑO SE VA, GARY SE QUEDA!! Leyeron el diario?? Última tocata del año!! Esta vez estaremos junto a Sindicato imaginario y al debut de L",
-   "imagen": "https://cdn.keai.cl/events/21835-36acddebb4e8e5874569db3d59fdc19e.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/ultima-del-ano-sangre-y-polillas-en-radio-escena-21835",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/ultima-del-ano-sangre-y-polillas-en-radio-escena-21835"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "603d090251",
-   "agregado": "2026-11-25",
-   "actualizado": "2026-11-25",
-   "genero": "rock"
-  },
-  {
    "titulo": "Damián Ortega: Materia y energía",
    "categoria": "museos",
    "fecha_inicio": "2026-12-16",
@@ -5950,225 +5756,6 @@
    "id": "e0ebd15fdd",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
-  },
-  {
-   "titulo": "Orquesta Sinfónica ULS · ENSAYO GENERAL ABIERTO A PÚBLICO · CONCIERTO FIN DE AÑO",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": null,
-   "hora": "11:00",
-   "horario": null,
-   "lugar": "Salón de Conciertos, Dpto. Música Universidad de La Serena",
-   "direccion": null,
-   "comuna": "La Serena",
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "CONCIERTO FIN DE AÑO de la temporada 2026 de la Orquesta Sinfónica de la Universidad de La Serena.",
-   "imagen": "https://img.vamoh.cl/events/a88a30b3-9b31-430b-b123-8ac7fa08b170.webp?v=daeccee0",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/orquesta-sinfonica-uls-ensayo-general-abierto-a-publico-concierto-fin-de-ano-pm1rx/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/orquesta-sinfonica-uls-ensayo-general-abierto-a-publico-concierto-fin-de-ano-pm1rx/"
-    },
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/orquesta-sinfonica-uls-concierto-gala-concierto-fin-de-ano-klcyd/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "13c6b00c22",
-   "agregado": "2026-11-17",
-   "actualizado": "2026-11-17",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Concierto de Navidad de Jazzfluencers",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": null,
-   "hora": "18:00",
-   "horario": null,
-   "lugar": "Teatro UBO",
-   "direccion": "Avenida Viel 1497",
-   "comuna": "Santiago",
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Concierto de Navidad de Jazzfluencers en Teatro UBO, Santiago. Avenida Viel 1497 · inscripciones extension@ubo.cl · con Projazz",
-   "imagen": "https://chilejazz.cl/assets/images/logo-redes-487-x-487-px-2.png",
-   "fotos": null,
-   "url": "https://chilejazz.cl/conciertos.html",
-   "fuentes": [
-    {
-     "nombre": "Portal Chile Jazz Fest",
-     "url": "https://chilejazz.cl/conciertos.html"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "72f6d7e909",
-   "agregado": "2026-12-04",
-   "actualizado": "2026-12-04",
-   "genero": "jazz"
-  },
-  {
-   "titulo": "Avengers: Doomsday",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": null,
-   "hora": "18:30",
-   "horario": null,
-   "lugar": "Sala Nemesio",
-   "direccion": "Av. Alcalde Fernando Castillo Velasco 8580 La Región Metropolitana CL, 7860506 Reina",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "AVENGERS: DOOMSDAYPrimera de las dos películas de Los Vengadores para la Fase 6 del MCU. La historia sigue al Doctor Doom (Robert Downey Jr.) emergiendo como la",
-   "imagen": "https://cdn.keai.cl/events/22675-c668fade3bb2d402165bb8117731ef52.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/avengers-doomsday-22675",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/avengers-doomsday-22675"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "c0635b5bef",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
-   "genero": "bandas_sonoras"
-  },
-  {
-   "titulo": "Concierto Alumnos en Bar de René",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Av. Santa Isabel 0369",
-   "direccion": "Av. Santa Isabel 0369",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Concierto de alumnos de Alejandro Silva segundo semestre 2026 Primer punto de ventas del nuevo disco \"Hyperspaced\" --------------------------------------------",
-   "imagen": "https://cdn.keai.cl/events/23007-9d4fa6786884cbf86a56ef8c04bbd20f.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/concierto-alumnos-en-bar-de-rene-23007",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/concierto-alumnos-en-bar-de-rene-23007"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "ed9df38572",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
-   "genero": "rock"
-  },
-  {
-   "titulo": "Lanzamiento Los Desqueridos - Paula Gaensly",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Espacio Paris",
-   "direccion": null,
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Lanzamiento del libro Los Desqueridos de Paula Gaensly.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/ethan_sword/DgNZLFQhFH4_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/cultura/santiago-centro",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/cultura/santiago-centro"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "8feee986be",
-   "agregado": "2026-12-04",
-   "actualizado": "2026-12-04"
-  },
-  {
-   "titulo": "Orquesta Sinfónica Providencia: Sinfonía de Navidad en Aula Magna Fundadores",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Lord Cochrane 418",
-   "direccion": "Lord Cochrane 418",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "🎄✨ ¡La magia de la Navidad llega a la OSINP! ✨🎶 Te invitamos a vivir una noche especial llena de música, emoci&oacut",
-   "imagen": "https://cdn.keai.cl/events/21756-0c1744a66b1c01c8c10f34c01cecd0ab.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/orquesta-sinfonica-providencia-sinfonia-de-navidad-en-aula-magna-fundadores-21756",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/orquesta-sinfonica-providencia-sinfonia-de-navidad-en-aula-magna-fundadores-21756"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "79638a32c2",
-   "agregado": "2026-11-24",
-   "actualizado": "2026-11-24",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Ligue Cup 2",
-   "categoria": "juegos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": null,
-   "hora": "19:20",
-   "horario": null,
-   "lugar": "ADDICTION MODEL",
-   "direccion": "SAN IGNACIO DE LOYOLA 75, LOCAL 34",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "$8.000",
-   "descripcion": "Torneo Pokémon TCG League Cup en Addiction Model, Santiago.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.dondesejuega.cl/chile/santiago",
-   "fuentes": [
-    {
-     "nombre": "¿Dónde se juega?",
-     "url": "https://www.dondesejuega.cl/chile/santiago"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "98573d9195",
-   "agregado": "2026-12-07",
-   "actualizado": "2026-12-07"
   },
   {
    "titulo": "ELLENDE + THYRFING 2026 Chile",
@@ -6440,37 +6027,6 @@
    "actualizado": "2026-12-07"
   },
   {
-   "titulo": "Milonga Jueves en Teatro Cachafaz",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": null,
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Teatro Cachafaz",
-   "direccion": "Av. Italia #1679",
-   "comuna": "Ñuñoa",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Música en vivo junto a Vara Dorada, Tito Cerda y Pancho Miranda en una noche de tango.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.elcachafaz.cl/",
-   "fuentes": [
-    {
-     "nombre": "El Cachafaz",
-     "url": "https://www.elcachafaz.cl/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "83a978ba3c",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
-   "genero": "folclor"
-  },
-  {
    "titulo": "Qyntral + Derringer en Mibar",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-17",
@@ -6593,68 +6149,6 @@
    "actualizado": "2026-11-13"
   },
   {
-   "titulo": "Concierto Gloria Sinfónico - OSIM y CORO estudiantes y niños y niñas FOJI",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Centro Cultural Carabineros de Chile",
-   "direccion": "1605 Vasconia",
-   "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "La Fundación de Orquestas Juveniles e Infantiles de Chile (FOJI) presenta el concierto Gloria Sinfónico de OSIM y Coro de estudiantes",
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198312270%2F1170662714273%2F1%2Foriginal.20261119-113731?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=331b177b832fde198a43735600ef8b55",
-   "fotos": null,
-   "url": "https://www.eventbrite.cl/e/concierto-gloria-sinfonico-osim-y-coro-estudiantes-y-ninos-y-ninas-foji-tickets-2005047203159",
-   "fuentes": [
-    {
-     "nombre": "Eventbrite",
-     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "6fe4733e9d",
-   "agregado": "2026-11-23",
-   "actualizado": "2026-12-04",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Jairo Vera en Santander Arena",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Santander Arena",
-   "direccion": null,
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Concierto de Jairo Vera en Santiago.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://iguanalive.com/cl/proximos-shows.html",
-   "fuentes": [
-    {
-     "nombre": "Iguana Producciones",
-     "url": "https://iguanalive.com/cl/proximos-shows.html"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "3946452de0",
-   "agregado": "2026-11-14",
-   "actualizado": "2026-11-30",
-   "genero": "trap"
-  },
-  {
    "titulo": "STANDOS TOUR",
    "categoria": "standup",
    "fecha_inicio": "2026-12-17",
@@ -6685,34 +6179,35 @@
    "actualizado": "2026-11-30"
   },
   {
-   "titulo": "Visitas guiadas CEAC / Gran Sala Sinfónica Nacional",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Gran Sala Sinfónica Nacional",
-   "direccion": "Vicuña Mackenna 20",
-   "comuna": "Santiago",
+   "titulo": "Bazar Navidad Los Ingleses",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-18",
+   "fecha_fin": "2026-12-23",
+   "hora": "16:00",
+   "horario": "16:00 a 22:30",
+   "lugar": "Boulevard Los Ingleses",
+   "direccion": null,
+   "comuna": "Colina",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Nueva fecha de visitas guiadas por el Centro de Extensión Artística y Cultural Universidad de Chile.",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/0269b9c8205fde9bfae2bd2be748b07963c7b616.png?1796409586",
+   "precio": "Gratis",
+   "descripcion": "Feria navideña con emprendedores, opciones de regalos y un concierto de Navidad el 20 de diciembre.",
+   "imagen": null,
    "fotos": null,
-   "url": "https://ticketplus.cl/companies/gran-sala-sinfonica-nacional",
+   "url": "https://www.chicureohoy.cl/panoramas/se-acerca-navidad-revisa-los-panoramas-para-los-proximos-dias-en-la-rm/",
    "fuentes": [
     {
-     "nombre": "ticketplus.cl",
-     "url": "https://ticketplus.cl/companies/gran-sala-sinfonica-nacional"
+     "nombre": "Chicureo Hoy",
+     "url": "https://www.chicureohoy.cl/panoramas/se-acerca-navidad-revisa-los-panoramas-para-los-proximos-dias-en-la-rm/"
     }
    ],
    "desde_imagen": false,
    "confianza": "alta",
    "origen": "ia",
-   "id": "f09cab80c0",
-   "agregado": "2026-12-05",
-   "actualizado": "2026-12-05"
+   "id": "f5de69c757",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "otros"
   },
   {
    "titulo": "SG League Challenge Diciembre 2026",
@@ -6836,6 +6331,37 @@
    "agregado": "2026-11-18",
    "actualizado": "2026-11-18",
    "genero": "trap"
+  },
+  {
+   "titulo": "Carnaval Navideño y Concierto - Larapinta",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-18",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Parque Inundable Larapinta",
+   "direccion": null,
+   "comuna": "Lampa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Jornada navideña con música, danza y presentaciones de elencos culturales en Lampa.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.chicureohoy.cl/panoramas/se-acerca-navidad-revisa-los-panoramas-para-los-proximos-dias-en-la-rm/",
+   "fuentes": [
+    {
+     "nombre": "Chicureo Hoy",
+     "url": "https://www.chicureohoy.cl/panoramas/se-acerca-navidad-revisa-los-panoramas-para-los-proximos-dias-en-la-rm/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "2823b54e3e",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "otros"
   },
   {
    "titulo": "Cumbre del Metal Chileno 2026",
@@ -7352,7 +6878,7 @@
    "origen": "datos-estructurados",
    "id": "efe7f30b38",
    "agregado": "2026-11-30",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-18"
   },
   {
    "titulo": "La Sociedad Chilena del Jass · última fecha del año",
@@ -7580,7 +7106,7 @@
    "origen": "ticketera",
    "id": "09818f650f",
    "agregado": "2026-11-24",
-   "actualizado": "2026-12-10"
+   "actualizado": "2026-12-18"
   },
   {
    "titulo": "Ángel Piana Jazz Night, Temuco",
@@ -8362,6 +7888,37 @@
    "agregado": "2026-11-17",
    "actualizado": "2026-11-17",
    "genero": "bandas_sonoras"
+  },
+  {
+   "titulo": "Carnaval Navideño y Concierto de Orquesta Sinfónica - Valle Grande",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Parque del Sol",
+   "direccion": null,
+   "comuna": "Lampa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Carnaval navideño y presentación de la Orquesta Sinfónica en Valle Grande.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.chicureohoy.cl/panoramas/se-acerca-navidad-revisa-los-panoramas-para-los-proximos-dias-en-la-rm/",
+   "fuentes": [
+    {
+     "nombre": "Chicureo Hoy",
+     "url": "https://www.chicureohoy.cl/panoramas/se-acerca-navidad-revisa-los-panoramas-para-los-proximos-dias-en-la-rm/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "c39b3f122d",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "clasica"
   },
   {
    "titulo": "Fede Vigevani",
@@ -10062,7 +9619,7 @@
    "origen": "ticketera",
    "id": "d971166969",
    "agregado": "2026-11-16",
-   "actualizado": "2026-12-02"
+   "actualizado": "2026-12-18"
   },
   {
    "titulo": "Rodrigo Gonzalez y Mauricio Flores - Un abrazo para sol",
@@ -10126,7 +9683,7 @@
    "origen": "ticketera",
    "id": "631d5c2921",
    "agregado": "2026-12-02",
-   "actualizado": "2026-12-10",
+   "actualizado": "2026-12-18",
    "genero": "rock"
   },
   {
@@ -11467,7 +11024,7 @@
    "origen": "ticketera",
    "id": "1b466ad00e",
    "agregado": "2026-11-16",
-   "actualizado": "2026-12-02"
+   "actualizado": "2026-12-18"
   },
   {
    "titulo": "La Cumbia Choriza + Amigos en Maestra Vida",
@@ -11867,6 +11424,37 @@
    "genero": "trap"
   },
   {
+   "titulo": "Fiesta de Año Nuevo Torre Entel 2027: Ráfaga y Zúmbale Primo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-31",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Torre Entel",
+   "direccion": "Alameda con Amunátegui",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Gran celebración de Año Nuevo en la Torre Entel con música en vivo de Ráfaga, Zúmbale Primo, Amigo de Artistas y DJ Pablito Pesadilla.",
+   "imagen": "https://static.theclinic.cl/media/og-watermarked/20261217-1835598-diseno-sin-titulo-26-46.jpg",
+   "fotos": null,
+   "url": "https://www.theclinic.cl/2026/12/17/rafaga-zumbale-primo-y-mas-asi-sera-la-fiesta-de-ano-nuevo-en-la-torre-entel/",
+   "fuentes": [
+    {
+     "nombre": "The Clinic",
+     "url": "https://www.theclinic.cl/2026/12/17/rafaga-zumbale-primo-y-mas-asi-sera-la-fiesta-de-ano-nuevo-en-la-torre-entel/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f6b59da7c0",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "cumbia"
+  },
+  {
    "titulo": "The Project Año Nuevo 2027",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-31",
@@ -11957,6 +11545,37 @@
    "id": "bfc9ec4ad4",
    "agregado": "2026-12-03",
    "actualizado": "2026-12-03"
+  },
+  {
+   "titulo": "Festival de Jazz de Providencia 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-01",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Providencia",
+   "direccion": null,
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Tradicional festival de jazz al aire libre en la comuna de Providencia durante enero.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://disfrutasantiago.cl/sernatur-rm-y-hub-de-providencia-dan-inicio-oficial-a-la-temporada-de-verano-en-la-region-metropolitana/",
+   "fuentes": [
+    {
+     "nombre": "Disfruta Santiago",
+     "url": "https://disfrutasantiago.cl/sernatur-rm-y-hub-de-providencia-dan-inicio-oficial-a-la-temporada-de-verano-en-la-region-metropolitana/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "media",
+   "origen": "ia",
+   "id": "ba8d348803",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "jazz"
   },
   {
    "titulo": "Pablo Chill-e en San Felipe - Reset 2027",
@@ -12207,6 +11826,10 @@
     {
      "nombre": "El Mostrador",
      "url": "https://www.elmostrador.cl/cultura/2026/12/17/teatro-a-mil-2027-desplegara-122-funciones-gratuitas-en-43-comunas-del-pais/"
+    },
+    {
+     "nombre": "Disfruta Santiago",
+     "url": "https://disfrutasantiago.cl/sernatur-rm-y-hub-de-providencia-dan-inicio-oficial-a-la-temporada-de-verano-en-la-region-metropolitana/"
     }
    ],
    "desde_imagen": false,
@@ -12214,7 +11837,7 @@
    "origen": "ia",
    "id": "812cec76d6",
    "agregado": "2026-11-12",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-18"
   },
   {
    "titulo": "La Floripondio + Hesse Kassel",
@@ -13819,7 +13442,7 @@
    "origen": "ia",
    "id": "7fe57c0973",
    "agregado": "2026-11-22",
-   "actualizado": "2026-12-10",
+   "actualizado": "2026-12-18",
    "genero": "electronica"
   },
   {
@@ -17658,7 +17281,7 @@
    "origen": "ticketera",
    "id": "50a1437f96",
    "agregado": "2026-11-16",
-   "actualizado": "2026-12-10"
+   "actualizado": "2026-12-18"
   },
   {
    "titulo": "Festival de Las Condes 2027",
@@ -17918,7 +17541,7 @@
    "origen": "ticketera",
    "id": "6f7aac78ef",
    "agregado": "2026-11-24",
-   "actualizado": "2026-12-10",
+   "actualizado": "2026-12-18",
    "genero": "hiphop"
   },
   {
@@ -18791,7 +18414,7 @@
    "region": "Valparaíso",
    "precio": null,
    "descripcion": "Concierto de AKRIILA en Trotamundos de Valparaíso presentando su segundo álbum \"lucy miró al mundo y notó que está girando\".",
-   "imagen": null,
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/1f74e29f8047351540f4b6ab91ca1b911c44d7f8.png?1797354090",
    "fotos": null,
    "url": "https://www.ticketplus.cl",
    "fuentes": [
@@ -19293,7 +18916,7 @@
    "origen": "ticketera",
    "id": "b291488b46",
    "agregado": "2026-11-24",
-   "actualizado": "2026-12-10",
+   "actualizado": "2026-12-18",
    "genero": "indie"
   },
   {
@@ -22293,7 +21916,7 @@
    "origen": "ticketera",
    "id": "e4deb4ca02",
    "agregado": "2026-11-24",
-   "actualizado": "2026-12-10",
+   "actualizado": "2026-12-18",
    "genero": "indie"
   },
   {
@@ -22404,7 +22027,7 @@
    "region": "Región Metropolitana",
    "precio": "Preventa 1: $38.000 / Preventa 2: $42.000 / Día del evento: $45.000",
    "descripcion": "El colectivo alemán de post metal progresivo The Ocean Collective se presenta en vivo en Santiago presentando su disco Solaris.",
-   "imagen": null,
+   "imagen": "https://www.passline.com/imagenes/eventos/the-ocean-collective-588656-rec.jpg",
    "fotos": null,
    "url": "https://www.passline.com/eventos/the-ocean-collective",
    "fuentes": [
@@ -23053,7 +22676,7 @@
    "origen": "ticketera",
    "id": "24eb75f560",
    "agregado": "2026-11-16",
-   "actualizado": "2026-12-10",
+   "actualizado": "2026-12-18",
    "genero": "cumbia"
   },
   {
@@ -24132,7 +23755,7 @@
    "origen": "ticketera",
    "id": "0ab10c1c28",
    "agregado": "2026-12-02",
-   "actualizado": "2026-12-10",
+   "actualizado": "2026-12-18",
    "genero": "otros"
   },
   {
