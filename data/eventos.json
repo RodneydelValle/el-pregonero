@@ -1,33 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-18T11:06-03:00",
+ "actualizado": "2026-12-18T15:57-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-18T11:06-03:00",
+  "fecha": "2026-12-18T15:57-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 52,
-  "nuevos_esta_vez": 7,
+  "eventos_nuevos": 44,
+  "nuevos_esta_vez": 12,
   "nuevos_ids": [
-   "44c9abf64a",
-   "6df2cc4326",
-   "c848ad4851",
-   "8c6e395278",
-   "df0c8f3074",
-   "63b486d362",
-   "849494b848",
-   "6f53e3edf9",
-   "b5e687b056",
-   "58fd8a575a",
-   "83454b070f",
-   "9afcd15da9",
-   "0889d9ca37",
-   "e5aea3e144",
-   "1b93d23f31",
-   "2551d8edc1",
-   "0bf53844b0",
-   "b28c44a72f",
-   "3637a1f9b4",
-   "9bd02dc4f6",
    "05f4fd1d6a",
    "98f3cdae78",
    "21812f599e",
@@ -59,29 +39,21 @@
    "2fc10df900",
    "1aa1e062d8",
    "b05909ed4a",
-   "3c2cd58c25"
+   "3c2cd58c25",
+   "cade80a8e6",
+   "77510bfab8",
+   "5547b4ee5b",
+   "5bee689dbc",
+   "e56aa785eb",
+   "beae25a1cd",
+   "3119cc23cc",
+   "62abfc72f5",
+   "67bbacc895",
+   "a4478aced1",
+   "4500b5d4dc",
+   "9f43f42813"
   ],
   "nuevos_desde": {
-   "44c9abf64a": "2026-12-17T13:51-03:00",
-   "6df2cc4326": "2026-12-17T13:51-03:00",
-   "c848ad4851": "2026-12-17T13:51-03:00",
-   "8c6e395278": "2026-12-17T13:51-03:00",
-   "df0c8f3074": "2026-12-17T13:51-03:00",
-   "63b486d362": "2026-12-17T13:51-03:00",
-   "849494b848": "2026-12-17T13:51-03:00",
-   "6f53e3edf9": "2026-12-17T13:51-03:00",
-   "b5e687b056": "2026-12-17T13:51-03:00",
-   "58fd8a575a": "2026-12-17T13:51-03:00",
-   "83454b070f": "2026-12-17T13:51-03:00",
-   "9afcd15da9": "2026-12-17T13:51-03:00",
-   "0889d9ca37": "2026-12-17T13:51-03:00",
-   "e5aea3e144": "2026-12-17T13:51-03:00",
-   "1b93d23f31": "2026-12-17T13:51-03:00",
-   "2551d8edc1": "2026-12-17T13:51-03:00",
-   "0bf53844b0": "2026-12-17T13:51-03:00",
-   "b28c44a72f": "2026-12-17T13:51-03:00",
-   "3637a1f9b4": "2026-12-17T13:51-03:00",
-   "9bd02dc4f6": "2026-12-17T13:51-03:00",
    "05f4fd1d6a": "2026-12-17T18:19-03:00",
    "98f3cdae78": "2026-12-17T18:19-03:00",
    "21812f599e": "2026-12-17T18:19-03:00",
@@ -113,25 +85,35 @@
    "2fc10df900": "2026-12-18T11:06-03:00",
    "1aa1e062d8": "2026-12-18T11:06-03:00",
    "b05909ed4a": "2026-12-18T11:06-03:00",
-   "3c2cd58c25": "2026-12-18T11:06-03:00"
+   "3c2cd58c25": "2026-12-18T11:06-03:00",
+   "cade80a8e6": "2026-12-18T15:57-03:00",
+   "77510bfab8": "2026-12-18T15:57-03:00",
+   "5547b4ee5b": "2026-12-18T15:57-03:00",
+   "5bee689dbc": "2026-12-18T15:57-03:00",
+   "e56aa785eb": "2026-12-18T15:57-03:00",
+   "beae25a1cd": "2026-12-18T15:57-03:00",
+   "3119cc23cc": "2026-12-18T15:57-03:00",
+   "62abfc72f5": "2026-12-18T15:57-03:00",
+   "67bbacc895": "2026-12-18T15:57-03:00",
+   "a4478aced1": "2026-12-18T15:57-03:00",
+   "4500b5d4dc": "2026-12-18T15:57-03:00",
+   "9f43f42813": "2026-12-18T15:57-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 9,
+  "llamadas_ia": 3,
   "ia_sin_cupo": false,
   "ultima_completa": "2026-12-18T10:51-03:00",
-  "modo": "completa",
-  "paginas_revisadas": 6,
-  "busquedas": 107,
+  "modo": "rapida",
+  "paginas_revisadas": 0,
+  "busquedas": 0,
   "fuentes_fijas": 9,
-  "errores": 7,
+  "errores": 2,
   "noticias_desde": "2026-12-18",
-  "noticias_viejas_descartadas": 366,
-  "instagram_buscador": 0,
-  "redes_vistas": 0,
-  "generos_ia": 1,
-  "imagenes_encontradas": 2
+  "noticias_viejas_descartadas": 0,
+  "generos_ia": 4,
+  "imagenes_encontradas": 0
  },
- "total": 713,
+ "total": 725,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -9121,6 +9103,37 @@
    "actualizado": "2026-12-08"
   },
   {
+   "titulo": "Cantemos, Cantemos: Navidad con la Orquesta Latinoamericana de Chile en Parroquia de la Anunciación",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-20",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Plaza Pedro de Valdivia 1850",
+   "direccion": "Plaza Pedro de Valdivia 1850",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "La Navidad es una celebración que se ha extendido por todo el mundo, convirtiéndose en un momento de encuentro y comunión que trasciende la",
+   "imagen": "https://cdn.keai.cl/events/23162-2baeedeb3a78669e11d1de2aee05afc0.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/cantemos-cantemos-navidad-con-la-orquesta-latinoamericana-de-chile-en-parroquia-de-la-anunciacion-23162",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/cantemos-cantemos-navidad-con-la-orquesta-latinoamericana-de-chile-en-parroquia-de-la-anunciacion-23162"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "a4478aced1",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Alex Anwandter en Blondie",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-20",
@@ -9769,6 +9782,36 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Noelia y la Navidad Viral en Espacio Diana - 23 de Diciembre",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-23",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Espacio Diana",
+   "direccion": "Arturo Prat 435, 8330484 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Noelia y la Navidad Viral es una comedia musical familiar que combina la magia de la Navidad con un universo muy presente en la vida de niños, niñ",
+   "imagen": "https://cdn.keai.cl/events/23185-8a19c9512397c631af49f1f93f640d7e.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/noelia-y-la-navidad-viral-en-espacio-diana-23-de-diciembre-23185",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/noelia-y-la-navidad-viral-en-espacio-diana-23-de-diciembre-23185"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "9f43f42813",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18"
+  },
+  {
    "titulo": "Paola Molina presenta \"Ser Humano\"",
    "categoria": "standup",
    "fecha_inicio": "2026-12-23",
@@ -10383,6 +10426,37 @@
    "genero": "rock"
   },
   {
+   "titulo": "Sebastián Arriagada Experience en Grez",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-26",
+   "fecha_fin": "2026-12-27",
+   "hora": "21:30",
+   "horario": null,
+   "lugar": "Bar Grez",
+   "direccion": "Dr. Manuel Barros Borgoño 81, 7500593 Providencia, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "GREZ PRESENTA: Sebastián Arriagada Experience — Blues & Jazz Show ​ Este sábado 26 de diciembre, Grez presenta al destacado guitarri",
+   "imagen": "https://cdn.keai.cl/events/23159-3847160822f90324c0bee17c125337b5.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/sebastian-arriagada-experience-en-grez-23159",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/sebastian-arriagada-experience-en-grez-23159"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "4500b5d4dc",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Tributo a Kiss And Poison en Biker Chop",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-26",
@@ -10972,6 +11046,37 @@
    "id": "71fd381eec",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Atmo||terrorismos, Sinfonía⁺⁺ No. 2 en Plataforma Cultural-universidad de Chile",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-29",
+   "fecha_fin": null,
+   "hora": "18:45",
+   "horario": null,
+   "lugar": "Av. Grecia 3401",
+   "direccion": "Av. Grecia 3401",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Ensamble Aumentado Inc. interpreta un concierto inmersivo basado en la revisión de los balances del último año fiscal de las operaciones en",
+   "imagen": "https://cdn.keai.cl/events/23167-ce7953152a2359b23d8d8bf2a522113d.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/atmoterrorismos-sinfonia-no-2-en-plataforma-cultural-universidad-de-chile-23167",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/atmoterrorismos-sinfonia-no-2-en-plataforma-cultural-universidad-de-chile-23167"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "3119cc23cc",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "clasica"
   },
   {
    "titulo": "Luis Slimming en Comadre Lola",
@@ -12829,6 +12934,37 @@
    "actualizado": "2026-12-01"
   },
   {
+   "titulo": "Adelarosa + Karimaruza en Barrio Italia",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-08",
+   "fecha_fin": "2027-01-09",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Lugar Secreto",
+   "direccion": "Se anunciará al comprar el ticket",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Karimaruza + Adelarosa Un concierto íntimo donde dos universos musicales se mezclan en uno solo ¿Folk, fusion, pop? Todo al mismo tiempo y m&aacu",
+   "imagen": "https://cdn.keai.cl/events/23165-ef5327c78d47567082a45fc0cd0f9b33.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/adelarosa-karimaruza-en-barrio-italia-23165",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/adelarosa-karimaruza-en-barrio-italia-23165"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "62abfc72f5",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "pop"
+  },
+  {
    "titulo": "El beso de Rock Hudson",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-08",
@@ -13715,6 +13851,37 @@
    "actualizado": "2026-12-17"
   },
   {
+   "titulo": "Leslie Murray Quartet",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-12",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Zoco - Lo Barnechea",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Presentación en vivo de jazz a cargo de Leslie Murray Quartet en Lo Barnechea.",
+   "imagen": "https://static.ptocdn.net/images/eventos/zoc108_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/leslie-murray-quartet-teatro-zoco-enero-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/leslie-murray-quartet-teatro-zoco-enero-2027"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "cade80a8e6",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "jazz"
+  },
+  {
    "titulo": "La novicia rebelde",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-13",
@@ -14534,6 +14701,37 @@
    "id": "51f7182271",
    "agregado": "2026-11-29",
    "actualizado": "2026-11-29"
+  },
+  {
+   "titulo": "Carolina Toro Concierto Íntimo en Plaza Victoria",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": null,
+   "hora": "08:00",
+   "horario": null,
+   "lugar": "Plaza Victoria",
+   "direccion": "Av. Sta. Isabel 052, Providencia, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Quiero invitarte a compartir un tarde muy especial en el Bar Plaza Victoria, donde estaremos presentando en vivo las canciones de mi primer disco, Impulsos del",
+   "imagen": "https://cdn.keai.cl/events/23164-9942c92c17806845911f842540b83402.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/carolina-toro-concierto-intimo-en-plaza-victoria-23164",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/carolina-toro-concierto-intimo-en-plaza-victoria-23164"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "67bbacc895",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "pop"
   },
   {
    "titulo": "The Crimson Rise en Mirador Estudio",
@@ -15853,6 +16051,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/alvaro-scaramelli-concierto-sentido-en-sala-scd-egana-23094"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/rodrigo-gonzalez-sinatra-intimate-en-sala-scd-egana-23184"
     }
    ],
    "desde_imagen": false,
@@ -15860,7 +16062,7 @@
    "origen": "datos-estructurados",
    "id": "889e6141f6",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-18",
    "genero": "pop"
   },
   {
@@ -16235,6 +16437,37 @@
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17",
    "genero": "pop"
+  },
+  {
+   "titulo": "The Beatleback",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Ramblas - Providencia",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto tributo a The Beatles en Sala Ramblas, Providencia.",
+   "imagen": "https://static.ptocdn.net/event-resources/images/MIN013_calugalistado.webp?v=1797610741",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/en-sala-ramblas-the-beatleback",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/en-sala-ramblas-the-beatleback"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "77510bfab8",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "rock"
   },
   {
    "titulo": "The killing of the first person",
@@ -17117,6 +17350,37 @@
    "id": "0bf53844b0",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Nacho Mena Cuarteto",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Zoco - Lo Barnechea",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto de jazz contemporáneo con Nacho Mena Cuarteto en Teatro Zoco.",
+   "imagen": "https://static.ptocdn.net/images/eventos/zoc107_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/nacho-mena-cuarteto-teatro-zoco-enero-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/nacho-mena-cuarteto-teatro-zoco-enero-2027"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "5547b4ee5b",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "jazz"
   },
   {
    "titulo": "Histeria de Chile - Nacho Navarrete",
@@ -20740,6 +21004,37 @@
    "actualizado": "2026-12-01"
   },
   {
+   "titulo": "Respira Festival 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-04-02",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Espacio Riesco - Huechuraba",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Festival de música en vivo en Espacio Riesco, Huechuraba.",
+   "imagen": "https://static.ptocdn.net/images/eventos/sou075_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/respirafestival2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/respirafestival2027"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "5bee689dbc",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "electronica"
+  },
+  {
    "titulo": "Victor Wooten and the Wooten Brothers",
    "categoria": "conciertos",
    "fecha_inicio": "2027-04-02",
@@ -22042,6 +22337,41 @@
    "genero": "metal"
   },
   {
+   "titulo": "King Diamond + Amon Amarth",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-04-29",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Santander Arena - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Concierto de heavy y death metal melódico con King Diamond y Amon Amarth en Santiago.",
+   "imagen": "https://static.ptocdn.net/images/eventos/chj016_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/king-diamond-amon-amarth-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/king-diamond-amon-amarth-2027"
+    },
+    {
+     "nombre": "Cuartel del Metal",
+     "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "e56aa785eb",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "metal"
+  },
+  {
    "titulo": "La noche de los Agropecuarios en Chile",
    "categoria": "standup",
    "fecha_inicio": "2027-04-30",
@@ -23235,6 +23565,37 @@
    "agregado": "2026-11-30",
    "actualizado": "2026-12-08",
    "genero": "pop"
+  },
+  {
+   "titulo": "Saiko + De Saloon",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-06-12",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Caupolicán - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Doble concierto de pop rock chileno con Saiko y De Saloon en el Teatro Caupolicán.",
+   "imagen": "https://static.ptocdn.net/images/eventos/div324_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/saiko-de-saloon-teatro-caupolican-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/saiko-de-saloon-teatro-caupolican-2027"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "beae25a1cd",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-18",
+   "genero": "rock"
   },
   {
    "titulo": "The Legend Of Zelda: Concierto Sinfónico",
