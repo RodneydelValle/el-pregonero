@@ -1,23 +1,17 @@
 {
  "version": 1,
- "actualizado": "2026-12-18T23:09-03:00",
+ "actualizado": "2026-12-19T05:06-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-18T23:09-03:00",
+  "fecha": "2026-12-19T05:06-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 35,
-  "nuevos_esta_vez": 0,
+  "eventos_nuevos": 53,
+  "nuevos_esta_vez": 24,
   "nuevos_ids": [
-   "f5de69c757",
-   "2823b54e3e",
-   "c39b3f122d",
-   "ba8d348803",
-   "f6b59da7c0",
    "2bfe775c8d",
    "8570ef5745",
    "5effb0452a",
    "2fc10df900",
-   "1aa1e062d8",
    "b05909ed4a",
    "3c2cd58c25",
    "cade80a8e6",
@@ -42,19 +36,37 @@
    "5c007ebab3",
    "34f177ca57",
    "788b7a2580",
-   "3c39461d6b"
+   "3c39461d6b",
+   "8178f96fb6",
+   "5c8e2ed194",
+   "b04576eb99",
+   "e30376e421",
+   "84316ca0ab",
+   "7a01684267",
+   "2d1b8d98d8",
+   "78a1836910",
+   "03adee3b2f",
+   "deb1eaa74b",
+   "169e127312",
+   "95bf2aa6f0",
+   "47fb0b1cab",
+   "f22fe0f22b",
+   "94a24ac7c3",
+   "4b5b7efdcd",
+   "13ffd58b4a",
+   "686ac8447f",
+   "2f383d9bb5",
+   "6333cfd1b8",
+   "3a3644479e",
+   "e6c20135e5",
+   "8dbe1156fc",
+   "4cfb8721dc"
   ],
   "nuevos_desde": {
-   "f5de69c757": "2026-12-18T03:44-03:00",
-   "2823b54e3e": "2026-12-18T03:44-03:00",
-   "c39b3f122d": "2026-12-18T03:44-03:00",
-   "ba8d348803": "2026-12-18T03:44-03:00",
-   "f6b59da7c0": "2026-12-18T03:44-03:00",
    "2bfe775c8d": "2026-12-18T11:06-03:00",
    "8570ef5745": "2026-12-18T11:06-03:00",
    "5effb0452a": "2026-12-18T11:06-03:00",
    "2fc10df900": "2026-12-18T11:06-03:00",
-   "1aa1e062d8": "2026-12-18T11:06-03:00",
    "b05909ed4a": "2026-12-18T11:06-03:00",
    "3c2cd58c25": "2026-12-18T11:06-03:00",
    "cade80a8e6": "2026-12-18T15:57-03:00",
@@ -79,23 +91,49 @@
    "5c007ebab3": "2026-12-18T19:58-03:00",
    "34f177ca57": "2026-12-18T19:58-03:00",
    "788b7a2580": "2026-12-18T19:58-03:00",
-   "3c39461d6b": "2026-12-18T19:58-03:00"
+   "3c39461d6b": "2026-12-18T19:58-03:00",
+   "8178f96fb6": "2026-12-19T05:06-03:00",
+   "5c8e2ed194": "2026-12-19T05:06-03:00",
+   "b04576eb99": "2026-12-19T05:06-03:00",
+   "e30376e421": "2026-12-19T05:06-03:00",
+   "84316ca0ab": "2026-12-19T05:06-03:00",
+   "7a01684267": "2026-12-19T05:06-03:00",
+   "2d1b8d98d8": "2026-12-19T05:06-03:00",
+   "78a1836910": "2026-12-19T05:06-03:00",
+   "03adee3b2f": "2026-12-19T05:06-03:00",
+   "deb1eaa74b": "2026-12-19T05:06-03:00",
+   "169e127312": "2026-12-19T05:06-03:00",
+   "95bf2aa6f0": "2026-12-19T05:06-03:00",
+   "47fb0b1cab": "2026-12-19T05:06-03:00",
+   "f22fe0f22b": "2026-12-19T05:06-03:00",
+   "94a24ac7c3": "2026-12-19T05:06-03:00",
+   "4b5b7efdcd": "2026-12-19T05:06-03:00",
+   "13ffd58b4a": "2026-12-19T05:06-03:00",
+   "686ac8447f": "2026-12-19T05:06-03:00",
+   "2f383d9bb5": "2026-12-19T05:06-03:00",
+   "6333cfd1b8": "2026-12-19T05:06-03:00",
+   "3a3644479e": "2026-12-19T05:06-03:00",
+   "e6c20135e5": "2026-12-19T05:06-03:00",
+   "8dbe1156fc": "2026-12-19T05:06-03:00",
+   "4cfb8721dc": "2026-12-19T05:06-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 2,
+  "llamadas_ia": 18,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-18T19:46-03:00",
-  "modo": "rapida",
-  "paginas_revisadas": 0,
-  "busquedas": 0,
-  "fuentes_fijas": 9,
-  "errores": 2,
+  "ultima_completa": "2026-12-19T04:53-03:00",
+  "modo": "completa",
+  "paginas_revisadas": 13,
+  "busquedas": 107,
+  "fuentes_fijas": 12,
+  "errores": 7,
   "noticias_desde": "2026-12-18",
-  "noticias_viejas_descartadas": 0,
-  "generos_ia": 0,
-  "imagenes_encontradas": 0
+  "noticias_viejas_descartadas": 348,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
+  "generos_ia": 7,
+  "imagenes_encontradas": 17
  },
- "total": 736,
+ "total": 726,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -3304,66 +3342,6 @@
    "actualizado": "2026-11-25"
   },
   {
-   "titulo": "Exposición «Chile a través del arte y la IA»",
-   "categoria": "museos",
-   "fecha_inicio": "2026-11-25",
-   "fecha_fin": "2026-12-18",
-   "hora": null,
-   "horario": null,
-   "lugar": "Campus República, Universidad Andrés Bello",
-   "direccion": null,
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Exposición que fusiona el arte y la inteligencia artificial en la UNAB.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/exposicion/gratis",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/exposicion/gratis"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "41cf345705",
-   "agregado": "2026-11-25",
-   "actualizado": "2026-11-25"
-  },
-  {
-   "titulo": "Exposición “Olea, 25 años ilustrando”",
-   "categoria": "ilustracion",
-   "fecha_inicio": "2026-11-25",
-   "fecha_fin": "2026-12-18",
-   "hora": null,
-   "horario": null,
-   "lugar": "Campus Casona Las Condes, Universidad Andrés Bello",
-   "direccion": null,
-   "comuna": "Las Condes",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Retrospectiva de los 25 años de trayectoria del ilustrador Olea.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/exposicion/gratis",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/exposicion/gratis"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "c7c70d6e93",
-   "agregado": "2026-11-25",
-   "actualizado": "2026-11-25"
-  },
-  {
    "titulo": "Inauguración exposición: “Criaturas del Sol” de Javier Coronado",
    "categoria": "museos",
    "fecha_inicio": "2026-11-26",
@@ -3580,6 +3558,10 @@
     {
      "nombre": "FMDOS",
      "url": "https://www.fmdos.cl/noticias/panorama-gratis-en-santiago-mas-de-20-artistas-argentinos-llegan-a-santiago-con-una-increible-exposicion/"
+    },
+    {
+     "nombre": "En Cancha",
+     "url": "https://www.encancha.cl/enlahora/panoramas/2026/12/13/la-exposicion-sin-costo-que-estara-hasta-marzo-en-santiago-329091.html"
     }
    ],
    "desde_imagen": false,
@@ -3587,7 +3569,7 @@
    "origen": "ia",
    "id": "d7d0c6b44a",
    "agregado": "2026-11-23",
-   "actualizado": "2026-11-24"
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Candlelight: Tributo a Phil Collins",
@@ -4362,7 +4344,7 @@
    "origen": "ia",
    "id": "c6e2438819",
    "agregado": "2026-12-02",
-   "actualizado": "2026-12-10"
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Luis Slimming",
@@ -4556,7 +4538,7 @@
    "origen": "ia",
    "id": "e6b6cee1c1",
    "agregado": "2026-12-02",
-   "actualizado": "2026-12-02"
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Del amor que mueve el sol y las otras estrellas",
@@ -4853,36 +4835,6 @@
    "actualizado": "2026-12-17"
   },
   {
-   "titulo": "Alison Mandel en Santiago",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-10",
-   "fecha_fin": "2026-12-18",
-   "hora": "19:30",
-   "horario": "Jueves a las 19:30",
-   "lugar": "Comedy Restobar",
-   "direccion": null,
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Presentación de stand-up comedy de Alison Mandel.",
-   "imagen": "https://d1j41obag63mfa.cloudfront.net/foto/afiches/e440fdb3-3695-4808-a154-04540f860090-a72fdb58cf50.webp",
-   "fotos": null,
-   "url": "https://resonarapp.cl/humor/santiago",
-   "fuentes": [
-    {
-     "nombre": "Resonar",
-     "url": "https://resonarapp.cl/humor/santiago"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "5c4adbf2bc",
-   "agregado": "2026-12-01",
-   "actualizado": "2026-12-01"
-  },
-  {
    "titulo": "El hombre más feliz de Calama",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-10",
@@ -4910,7 +4862,7 @@
    "origen": "ia",
    "id": "4217015038",
    "agregado": "2026-12-06",
-   "actualizado": "2026-12-10"
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Temporada Lírica Internacional: Il Trovatore",
@@ -5588,367 +5540,6 @@
    "actualizado": "2026-12-18"
   },
   {
-   "titulo": "ELLENDE + THYRFING 2026 Chile",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2026-12-18",
-   "hora": "20:00",
-   "lugar": "Blondie - Santiago Centro",
-   "direccion": "Huérfanos 786, 8320193 Santiago, Región Metropolitana",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Concierto conjunto de Ellende y Thyrfing en Blondie, exponentes del metal extremo.",
-   "imagen": "https://static.ptocdn.net/images/eventos/hvp015_calugalistado.jpg",
-   "url": "https://www.puntoticket.com/evento/ellende-thyrfing-2026-chile-blondie-dic-2026",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/ellende-thyrfing-2026-chile-blondie-dic-2026"
-    },
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/ellende-thyrfing-2026-chile-epicentro-dic-2026"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/ellende-thyrfing-2026-chile-21167"
-    },
-    {
-     "nombre": "Poleras de Rock",
-     "url": "https://polerasderock.cl/pages/proximos-conciertos"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "2dafda391c",
-   "agregado": "2026-11-06",
-   "actualizado": "2026-12-17",
-   "genero": "metal"
-  },
-  {
-   "titulo": "Galanes Vintage",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2026-12-18",
-   "hora": "20:00",
-   "horario": "Jueves 17 y viernes 18 de diciembre a las 20:00 h",
-   "lugar": "Teatro Mori",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Obra de teatro en funciones especiales en Teatro Mori.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://teatromori.com/cartelera",
-   "fuentes": [
-    {
-     "nombre": "Teatro Mori",
-     "url": "https://teatromori.com/cartelera"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "73018a3293",
-   "agregado": "2026-12-04",
-   "actualizado": "2026-12-10"
-  },
-  {
-   "titulo": "Mamma Mia - Academia Teatro Chile",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2026-12-18",
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Centro Cultural Teatro del Puente",
-   "direccion": "Río Mapocho, entre puentes Pío Nono y Purísima, 8420488 Santiago, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Mamma Mia – Academia Teatro ChileEl 17 y 18 de diciembre llega al Teatro del Puente la reconocida obra de teatro musical Mamma Mia!. Estrenada en 1999 en el Wes",
-   "imagen": "https://cdn.keai.cl/events/22176-4f829b40da30e1986dd0888cb522213d.png",
-   "fotos": null,
-   "url": "https://keai.cl/evento/mamma-mia-academia-teatro-chile-22176",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/mamma-mia-academia-teatro-chile-22176"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "88b11f1a55",
-   "agregado": "2026-12-01",
-   "actualizado": "2026-12-01"
-  },
-  {
-   "titulo": "Barbaridades: Show Íntimo de Comedia en Hidden Cocktail Room",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2026-12-18",
-   "hora": "20:30",
-   "horario": null,
-   "lugar": "Hidden Cocktail Room",
-   "direccion": "Barón Pierre de Coubertin 62, 8330018 Santiago, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "😂🔥 ¡Vuelve BARBARIDADES a Hidden Cocktail Room! Un show íntimo de comedia para una noche de humor, risas y situaciones que no pued",
-   "imagen": "https://cdn.keai.cl/events/22533-71dda6a7d26eb31f39745e8e4ba286db.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/barbaridades-show-intimo-de-comedia-en-hidden-cocktail-room-22533",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/barbaridades-show-intimo-de-comedia-en-hidden-cocktail-room-22533"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "482b8ef90c",
-   "agregado": "2026-12-08",
-   "actualizado": "2026-12-08"
-  },
-  {
-   "titulo": "Javier Silvera: ¿lo Dejamos Hasta Acá? en Cantares Bar",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2026-12-18",
-   "hora": "20:30",
-   "horario": null,
-   "lugar": "Bar Cantares",
-   "direccion": "Antonia López de Bello 0175, 7520359 Santiago, Providencia, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Antes de que se acabe el año, ¿lo dejamos hasta acá? Una noche de Mupsicología: canciones, psicología y humor para soltar lo que este 2026 pesó. Una noche para",
-   "imagen": "https://cdn.keai.cl/events/20625-d6bc4145898b55205d0398f0ac3bd3a6.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/javier-silvera-lo-dejamos-hasta-aca-en-cantares-bar-20625",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/javier-silvera-lo-dejamos-hasta-aca-en-cantares-bar-20625"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "bb2fea1255",
-   "agregado": "2026-11-12",
-   "actualizado": "2026-11-12"
-  },
-  {
-   "titulo": "Celebración 30 años Congelador",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2026-12-18",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Matucana 100",
-   "direccion": "Matucana 100",
-   "comuna": "Estación Central",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Fecha: 17 de diciembre de 2026.Hora: Apertura de puertas a las 20:00 h. Concierto a las 21:00 h. Fiesta posterior al show hasta las 02:00 h del 18 de diciembre.",
-   "imagen": "https://cdn.keai.cl/events/21430-a7123cb559be7df327b7c87802a430da.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/celebracion-30-anos-congelador-21430",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/celebracion-30-anos-congelador-21430"
-    },
-    {
-     "nombre": "Poleras de Rock",
-     "url": "https://polerasderock.cl/pages/proximos-conciertos"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "d314218b34",
-   "agregado": "2026-11-20",
-   "actualizado": "2026-12-07",
-   "genero": "indie"
-  },
-  {
-   "titulo": "Jairo Vera - Genesis 2026",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2026-12-18",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Beaucheff 1204, Santiago Centro",
-   "direccion": "Beaucheff 1204, Santiago Centro",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "desde $11.990",
-   "descripcion": "Jairo Vera llega al Movistar Arena este 17 de diciembre a las 21:00 hrs para protagonizar uno de los conciertos más esperados del año. Vive una noche llena de m",
-   "imagen": "https://cdn.keai.cl/events/21168-6feb07ff9c0977610cafdcdd7efb9032.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/jairo-vera-genesis-2026-21168",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/jairo-vera-genesis-2026-21168"
-    },
-    {
-     "nombre": "QuéHacer Chile",
-     "url": "https://www.quehacerchile.cl/conciertos/trap/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "28b4a1974a",
-   "agregado": "2026-11-20",
-   "actualizado": "2026-11-25",
-   "genero": "trap"
-  },
-  {
-   "titulo": "León Murillo - La noche es en Casa Comedia",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2026-12-18",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Constitución 97, Providencia, Santiago Metropolitan Region 7500000, Chile",
-   "direccion": "Constitución 97, Providencia, Santiago Metropolitan Region 7500000, Chile",
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "León nos trae un unipersonal tan personal como único, un show con material permanente renovado. Ven a ser parte de esta experiencia y ríe de principio a fin con",
-   "imagen": "https://cdn.keai.cl/events/21169-452493456e69f8a7d70b09ef4560a24d.webp",
-   "fotos": null,
-   "url": "https://keai.cl/evento/leon-murillo-la-noche-es-en-casa-comedia-21169",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/leon-murillo-la-noche-es-en-casa-comedia-21169"
-    },
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/la-noche-es-en-casa-comedia"
-    },
-    {
-     "nombre": "casacomedia.cl",
-     "url": "https://www.casacomedia.cl/cartelera/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "1e470353dc",
-   "agregado": "2026-11-20",
-   "actualizado": "2026-12-07"
-  },
-  {
-   "titulo": "Qyntral + Derringer en Mibar",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2026-12-18",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "MiBar",
-   "direccion": "Av. Sta. Isabel 0350, 7501422 Providencia, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "🔥 QYNTRAL + DERRINGER — NOCHE DE HARD ROCK EN MIBAR 🔥 Dos bandas, un mismo idioma: Hard Rock con riffs potentes, actitud y volumen. El ju",
-   "imagen": "https://cdn.keai.cl/events/20025-fcee0b5faa8c9402d226bb40c0d2857a.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/qyntral-derringer-en-mibar-20025",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/qyntral-derringer-en-mibar-20025"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "9d0deb2fe5",
-   "agregado": "2026-11-07",
-   "actualizado": "2026-11-07",
-   "genero": "rock"
-  },
-  {
-   "titulo": "Invasión: Especial Navideño de Stand Up",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2026-12-18",
-   "hora": "22:00",
-   "horario": null,
-   "lugar": null,
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Descubre Invasión: Especial Navideño de Stand Up en Keai. Evento en Santiago el 17/12/2026.",
-   "imagen": "https://cdn.keai.cl/events/22509-22e75bc9bccaac4f189f0773999575a2.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/invasion-especial-navideno-de-stand-up-22509",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/invasion-especial-navideno-de-stand-up-22509"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "13c2ff5da4",
-   "agregado": "2026-12-08",
-   "actualizado": "2026-12-08"
-  },
-  {
-   "titulo": "Marcos Soto Uribe Duo Jazz en Hidden Cocktail Room",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2026-12-18",
-   "hora": "22:30",
-   "horario": null,
-   "lugar": "Hidden Cocktail Room",
-   "direccion": "Barón Pierre de Coubertin 62, 8330018 Santiago, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "MARCOS SOTO URIBE DÚO JAZZ Una noche donde la música encuentra su propio lenguaje. Hay encuentros musicales que no necesitan grandes escenarios, solo buenos",
-   "imagen": "https://cdn.keai.cl/events/22689-b752b58f981742054762e14d61092373.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/marcos-soto-uribe-duo-jazz-en-hidden-cocktail-room-22689",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/marcos-soto-uribe-duo-jazz-en-hidden-cocktail-room-22689"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "de4ac1fad2",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
-   "genero": "jazz"
-  },
-  {
    "titulo": "4ª Feria de Arte Popular Lacustre Andino",
    "categoria": "museos",
    "fecha_inicio": "2026-12-17",
@@ -5977,36 +5568,6 @@
    "id": "f8d9e2c0dc",
    "agregado": "2026-11-13",
    "actualizado": "2026-11-13"
-  },
-  {
-   "titulo": "Exposición y muestra de patrimonio marroquí",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-17",
-   "fecha_fin": "2026-12-18",
-   "hora": null,
-   "horario": null,
-   "lugar": "Centro Cultural La Moneda",
-   "direccion": null,
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Muestra cultural de Marruecos con exposición de zellige (mosaico), pintura, artesanía y caftanes por el Día del Arte Islámico y de la Lengua Árabe.",
-   "imagen": "https://es.le360.ma/resizer/v2/O3RFEPVLMRCVDBWUD3CP5GSGH4.png?auth=5bccc7d53bc60c0cced9487f887bc87b863c7df3b7d4ff904d8c2a60a3c10efc&smart=true&width=1200&height=630",
-   "fotos": null,
-   "url": "https://es.le360.ma/cultura/el-caftan-y-el-zellige-llevan-el-patrimonio-marroqui-hasta-santiago-de-chile_LSQPXYPH6FAWVAL34QVJKD3MSI/",
-   "fuentes": [
-    {
-     "nombre": "Le 360 Espagnol",
-     "url": "https://es.le360.ma/cultura/el-caftan-y-el-zellige-llevan-el-patrimonio-marroqui-hasta-santiago-de-chile_LSQPXYPH6FAWVAL34QVJKD3MSI/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "1aa1e062d8",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18"
   },
   {
    "titulo": "La Furia del Libro 2026",
@@ -6100,215 +5661,6 @@
    "genero": "otros"
   },
   {
-   "titulo": "SG League Challenge Diciembre 2026",
-   "categoria": "juegos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "17:00",
-   "horario": null,
-   "lugar": "SANTIAGO GAMES",
-   "direccion": "PASEO AHUMADA 83, LOCAL 322",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "$9.000",
-   "descripcion": "Torneo Pokémon TCG League Challenge en Santiago Games.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.dondesejuega.cl/chile/santiago",
-   "fuentes": [
-    {
-     "nombre": "¿Dónde se juega?",
-     "url": "https://www.dondesejuega.cl/chile/santiago"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "213837c7b1",
-   "agregado": "2026-12-07",
-   "actualizado": "2026-12-07"
-  },
-  {
-   "titulo": "ZAJA Y MAZHIEL ★ VIERNES 18 DICIEMBRE ★ Club Subterráneo",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "18:00",
-   "horario": null,
-   "lugar": "Club Gordos Provi",
-   "direccion": "Orrego Luco 40, 7500944 Providencia, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Este VIERNES 18 DE DICIEMBRE ♫ ZAJA Y MAZHIEL★ Main Stage 🎤 Zaja y MazhielReencuentro histórico de una de las duplas más grandes del reggaetón chileno. Zaja y",
-   "imagen": "https://cdn.keai.cl/events/21431-402055e2b68aed862e64200258dd03c4.png",
-   "fotos": null,
-   "url": "https://keai.cl/evento/zaja-y-mazhiel-viernes-18-diciembre-club-subterraneo-21431",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/zaja-y-mazhiel-viernes-18-diciembre-club-subterraneo-21431"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "0ca89d7bee",
-   "agregado": "2026-11-20",
-   "actualizado": "2026-11-20",
-   "genero": "reggaeton"
-  },
-  {
-   "titulo": "Ensamble Vocal Selah",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "18:30",
-   "horario": null,
-   "lugar": "Museo Casa Colorada",
-   "direccion": "Merced 860",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Concierto navideño gratuito del Ensamble Vocal Selah en el Museo Casa Colorada.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/",
-   "fuentes": [
-    {
-     "nombre": "Home - Radio Agricultura",
-     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "983930924c",
-   "agregado": "2026-12-02",
-   "actualizado": "2026-12-02",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "BABY JEY EN COPIAPÓ | VIERNES 18 DE DICIEMBRE (Concierto para todas las edades)",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Amma Club",
-   "direccion": null,
-   "comuna": "Copiapó",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $25.000",
-   "descripcion": "Copiapó será el epicentro del Trap & Plug: Baby Jey, uno de los artistas más sólidos de la escena en Chile, desembarca por primera vez en la Región de Atacama en medio de su exitosa gira nacional e internacional por Sudamérica y tras el lan",
-   "imagen": "https://img.vamoh.cl/events/d94b8ad2-8f88-4388-9372-bb50e0f77e27.webp?v=34275f2d",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/baby-jey-en-copiapo-viernes-18-de-diciembre-concierto-para-todas-las-edades-xwxrj/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/baby-jey-en-copiapo-viernes-18-de-diciembre-concierto-para-todas-las-edades-xwxrj/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "060b0b1d7e",
-   "agregado": "2026-11-18",
-   "actualizado": "2026-11-18",
-   "genero": "trap"
-  },
-  {
-   "titulo": "Carnaval Navideño y Concierto - Larapinta",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Parque Inundable Larapinta",
-   "direccion": null,
-   "comuna": "Lampa",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Jornada navideña con música, danza y presentaciones de elencos culturales en Lampa.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.chicureohoy.cl/panoramas/se-acerca-navidad-revisa-los-panoramas-para-los-proximos-dias-en-la-rm/",
-   "fuentes": [
-    {
-     "nombre": "Chicureo Hoy",
-     "url": "https://www.chicureohoy.cl/panoramas/se-acerca-navidad-revisa-los-panoramas-para-los-proximos-dias-en-la-rm/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "2823b54e3e",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
-   "genero": "otros"
-  },
-  {
-   "titulo": "Cumbre del Metal Chileno 2026",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Teatro Cariola",
-   "direccion": "San Diego 246, 8330309 Santiago, Región Metropolitana, Chile",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $12.000",
-   "descripcion": "𝗖𝗨𝗠𝗕𝗥𝗘 𝗗𝗘𝗟 𝗠𝗘𝗧𝗔𝗟 𝗖𝗛𝗜𝗟𝗘𝗡𝗢 𝟮𝟬𝟮𝟲 El 𝘃𝗶𝗲𝗿𝗻𝗲𝘀 𝟭𝟴 𝗱𝗲 𝗱𝗶𝗰𝗶𝗲𝗺𝗯𝗿𝗲 𝗱𝗲 𝟮𝟬𝟮𝟲, 𝗧𝗲𝗮𝘁𝗿𝗼 𝗖𝗮𝗿𝗶𝗼𝗹𝗮 recibirá la 𝗖𝘂𝗺𝗯𝗿𝗲 𝗱𝗲𝗹 𝗠𝗲𝘁𝗮𝗹 𝗖𝗵𝗶𝗹𝗲𝗻𝗼, una jornada que reunirá a 𝗗𝗼𝗿𝘀𝗼, 𝗗𝗲𝗰𝗲𝘀𝘀𝘂𝘀, 𝗠𝗮𝘄𝗶𝘇𝗮, 𝗖𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝗗𝗲𝗳𝗶",
-   "imagen": "https://img.vamoh.cl/events/75c1b8d5-26b5-4399-894f-6a3f7525d017.webp?v=9d965a64",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/cumbre-del-metal-chileno-2026-2i2av/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/cumbre-del-metal-chileno-2026-2i2av/"
-    },
-    {
-     "nombre": "passline.com",
-     "url": "https://www.passline.com/eventos/cumbre-del-metal-chileno-2026"
-    },
-    {
-     "nombre": "musicachilena.cl",
-     "url": "https://www.musicachilena.cl/v2/cumbre-del-metal-chileno-2026-seis-bandas-legendarias-en-teatro-cariola/"
-    },
-    {
-     "nombre": "klandestine.cl",
-     "url": "https://klandestine.cl/v2/categoria/conciertos/"
-    },
-    {
-     "nombre": "Rockaxis",
-     "url": "https://www.rockaxis.com/rock/noticia/45300/entrada-en-mano-los-conciertos-que-se-vienen/"
-    },
-    {
-     "nombre": "GoAllConcerts",
-     "url": "https://goallconcerts.com/es/conciertos/cl/santiago"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/cumbre-del-metal-chileno-2026-22514"
-    }
-   ],
-   "desde_imagen": true,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "5442a68a62",
-   "agregado": "2026-11-08",
-   "actualizado": "2026-12-08",
-   "genero": "metal"
-  },
-  {
    "titulo": "Juan Pablo López presenta – UN POCO CHILL",
    "categoria": "standup",
    "fecha_inicio": "2026-12-18",
@@ -6341,97 +5693,6 @@
    "id": "429b049d6f",
    "agregado": "2026-11-26",
    "actualizado": "2026-12-04"
-  },
-  {
-   "titulo": "Laró en Concepción, Concierto para Todas Las Edades",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Balmaceda Arte Joven",
-   "direccion": null,
-   "comuna": "Concepción",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $5.000",
-   "descripcion": "LARÓ cierra el año recorriendo Chile con una gira nacional en formato de cuarteto acústico, acompañado de contrabajo y guitarras. El cantautor presenta un espectáculo que reúne canciones de sus trabajos anteriores, composiciones de su nuevo",
-   "imagen": "https://img.vamoh.cl/events/08ce2716-6e40-4975-8c0b-99b765cf0ce0.webp?v=fd6da714",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/laro-en-concepcion-concierto-para-todas-las-edades-slucx/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/laro-en-concepcion-concierto-para-todas-las-edades-slucx/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "eca89149c5",
-   "agregado": "2026-11-13",
-   "actualizado": "2026-11-13",
-   "genero": "indie"
-  },
-  {
-   "titulo": "Un Poco Chill",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": null,
-   "direccion": null,
-   "comuna": "La Florida",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Show de stand-up de Juan Pablo López.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/lopezcomediante/DgBcH29BsoF_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/top/stand-up",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/top/stand-up"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "67c4e8a36f",
-   "agregado": "2026-11-27",
-   "actualizado": "2026-11-27"
-  },
-  {
-   "titulo": "Una Noche de Ruido, Distorsión y Cruces Sonoros en Multikatz Studio",
-   "categoria": "medieval",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "metro Bio Bio",
-   "direccion": "metro Bio Bio",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Una noche de ruido, distorsión, experimentación y cruces sonoros en Multikatz Studio. Desde Berlín, Revista Fantasía se encuentra c",
-   "imagen": "https://cdn.keai.cl/events/23113-a7459ca0c74f871c71cc980707486967.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/una-noche-de-ruido-distorsion-y-cruces-sonoros-en-multikatz-studio-23113",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/una-noche-de-ruido-distorsion-y-cruces-sonoros-en-multikatz-studio-23113"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "df0c8f3074",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
   },
   {
    "titulo": "Alejandro Silva | «hyperspaced» | Sala Scd Bellavista",
@@ -6531,41 +5792,6 @@
    "id": "841591f820",
    "agregado": "2026-11-24",
    "actualizado": "2026-11-24",
-   "genero": "jazz"
-  },
-  {
-   "titulo": "Concierto de Jazz: Sequía en el Elqui",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Colegio Alemán de La Serena",
-   "direccion": "Temporada de Conciertos 2026",
-   "comuna": "La Serena",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde CLP 4.400",
-   "descripcion": "Concierto de jazz en vivo titulado 'Sequía en el Elqui' en La Serena.",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/a5604ec32048eccd6e7b78740ca90618fdc9d62d.png?1795986791",
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/concierto-de-jazz-sequia-en-el-elqui",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/concierto-de-jazz-sequia-en-el-elqui"
-    },
-    {
-     "nombre": "Portal Chile Jazz Fest",
-     "url": "https://chilejazz.cl/conciertos.html"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "09a75647fe",
-   "agregado": "2026-11-29",
-   "actualizado": "2026-12-17",
    "genero": "jazz"
   },
   {
@@ -6689,9 +5915,9 @@
    "horario": null,
    "lugar": "Sala Tessier",
    "direccion": "Dardignac 172, Recoleta, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
+   "comuna": "Recoleta",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "UN ESPACTÁCULO SIN PREPARAR es una adaptación de la obra de teatro de Luigi Pirandello \"Seis Personajes en busca de un autor\". Montaje que abre a muestra, el pr",
    "imagen": "https://cdn.keai.cl/events/21434-5695b52c9d36d299aab067b740d35ff3.png",
@@ -6701,6 +5927,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/un-espactaculo-sin-preparar-21434"
+    },
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
     }
    ],
    "desde_imagen": false,
@@ -6708,7 +5938,7 @@
    "origen": "datos-estructurados",
    "id": "ba08d24191",
    "agregado": "2026-11-20",
-   "actualizado": "2026-11-20"
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Viernes al Gratín Junto a la Clásica Orquesta",
@@ -6740,136 +5970,6 @@
    "agregado": "2026-12-18",
    "actualizado": "2026-12-18",
    "genero": "clasica"
-  },
-  {
-   "titulo": "Álvaro Salas - El Rey del Chiste Corto",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Bar Ruta 78",
-   "direccion": null,
-   "comuna": "Puente Alto",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $12.000",
-   "descripcion": "Show de humor con Álvaro Salas en Puente Alto.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/comediafest.cl/Df2UNS8x4e4_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/show-de-humor",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/show-de-humor"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "b326eb3bb3",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06"
-  },
-  {
-   "titulo": "BOMBO FICA",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "20:30",
-   "horario": null,
-   "lugar": "Centro Cultural Mallinkrodt 76",
-   "direccion": "Providencia, Barrio Bellavista",
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $17.000",
-   "descripcion": "Bombo Fica llega al Centro Cultural San Ginés con su nuevo show llamado “Llegué a los cuarenta y no me di cuenta”. Con su inconfundible manera de contar historias, el humorista chileno encuentra la comedia en esos detalles de la vida cotidi",
-   "imagen": "https://www.sangines.cl/wp-content/uploads/2026/11/800x800-1-copia.png",
-   "fotos": null,
-   "url": "https://www.sangines.cl/evento/bombo-fica/",
-   "fuentes": [
-    {
-     "nombre": "Teatro San Ginés",
-     "url": "https://www.sangines.cl/"
-    },
-    {
-     "nombre": "Veamos.cl",
-     "url": "https://veamos.cl/agenda/standup"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "efe7f30b38",
-   "agregado": "2026-11-30",
-   "actualizado": "2026-12-18"
-  },
-  {
-   "titulo": "La Sociedad Chilena del Jass · última fecha del año",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "20:30",
-   "horario": null,
-   "lugar": "Mesón Nerudiano",
-   "direccion": "Dominica 35, Bellavista",
-   "comuna": "Santiago",
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "La Sociedad Chilena del Jass · última fecha del año en Mesón Nerudiano, Santiago. Dominica 35, Bellavista · jazz bailable de los años 20 con estrenos · entradas en la bio de @lasociedadchilenade.jass",
-   "imagen": "https://chilejazz.cl/assets/images/logo-redes-487-x-487-px-2.png",
-   "fotos": null,
-   "url": "https://chilejazz.cl/conciertos.html",
-   "fuentes": [
-    {
-     "nombre": "Portal Chile Jazz Fest",
-     "url": "https://chilejazz.cl/conciertos.html"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "69ee0e1107",
-   "agregado": "2026-12-04",
-   "actualizado": "2026-12-04",
-   "genero": "jazz"
-  },
-  {
-   "titulo": "Anuel AA en Santander Arena",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Santander Arena",
-   "direccion": null,
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "desde $18.400",
-   "descripcion": "Concierto de Anuel AA en Santiago.",
-   "imagen": "https://static.ptocdn.net/images/eventos/jts123_rs.jpg",
-   "fotos": null,
-   "url": "https://iguanalive.com/cl/proximos-shows.html",
-   "fuentes": [
-    {
-     "nombre": "Iguana Producciones",
-     "url": "https://iguanalive.com/cl/proximos-shows.html"
-    },
-    {
-     "nombre": "QuéHacer Chile",
-     "url": "https://quehacerchile.cl/conciertos/reggaeton/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "e2970e04cc",
-   "agregado": "2026-11-14",
-   "actualizado": "2026-11-21",
-   "genero": "trap"
   },
   {
    "titulo": "Battlerage + Witches Sabbath en Mibar",
@@ -6963,37 +6063,6 @@
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17",
    "genero": "reggaeton"
-  },
-  {
-   "titulo": "Julius Popper en Concierto",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Teatro Lihuen - Concepción",
-   "direccion": null,
-   "comuna": "Concepción",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $10.000",
-   "descripcion": "JULIUS POPPER EN CONCIERTO Teatro Lihuén presenta a Julius Popper en vivo. La banda penquista Julius Popper regresa al escenario del Teatro Lihuén para ofrecer un concierto cargado de rock, blues y toda la energía que caracteriza su propues",
-   "imagen": "https://img.vamoh.cl/events/44003b8a-d023-4379-a4a9-ffef792e3a91.webp?v=05773b32",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/julius-popper-en-concierto-rdaur/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/julius-popper-en-concierto-rdaur/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "57b7e81ed7",
-   "agregado": "2026-11-14",
-   "actualizado": "2026-11-14",
-   "genero": "rock"
   },
   {
    "titulo": "Vicho Viciani en bares",
@@ -7224,36 +6293,6 @@
    "actualizado": "2026-12-17"
   },
   {
-   "titulo": "Comedy",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro Cachafaz",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde: CLP 6.600",
-   "descripcion": "Show de stand up comedy en vivo en Teatro Cachafaz.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/show-de-stand-up-comedy-viernes-18-diciembre-20-30hrs",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/show-de-stand-up-comedy-viernes-18-diciembre-20-30hrs"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "3612104fe6",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06"
-  },
-  {
    "titulo": "Exposición: Desbordar el archivo: Relatos textiles del Exilio",
    "categoria": "museos",
    "fecha_inicio": "2026-12-18",
@@ -7284,67 +6323,6 @@
    "actualizado": "2026-12-18"
   },
   {
-   "titulo": "Jam de Dibujo",
-   "categoria": "ilustracion",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Centro Cultural La Planta",
-   "direccion": "0165 Avenida Santa Isabel",
-   "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Un espacio para volver a conectar con el dibujo sin buscar la perfección. Dejarse llevar por divertidas actividades y desafíos",
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199127556%2F2995120709235%2F1%2Foriginal.20261203-115522?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.045&fp-y=0.516&s=ca4767d53e2fe610d5c22d967fada3a5",
-   "fotos": null,
-   "url": "https://www.eventbrite.com/e/jam-de-dibujo-registration-2005868485637",
-   "fuentes": [
-    {
-     "nombre": "Eventbrite",
-     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "44c9abf64a",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
-  },
-  {
-   "titulo": "Kuervos del Sur en Trotamundos",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Trotamundos Terraza",
-   "direccion": "Aníbal Pinto 851",
-   "comuna": "Quilpué",
-   "ciudad": "Quilpué",
-   "region": "Región de Valparaíso",
-   "precio": null,
-   "descripcion": "Concierto de cierre de año de Kuervos del Sur en la Región de Valparaíso, recorriendo lo mejor de su repertorio.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://linktr.ee/kuervosdelsur",
-   "fuentes": [
-    {
-     "nombre": "La Cuarta",
-     "url": "https://www.lacuarta.com/espectaculos/noticia/kuervos-del-sur-anuncia-conciertos-de-fin-de-ano-en-santiago-valparaiso-y-concepcion/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "21411f29b3",
-   "agregado": "2026-11-20",
-   "actualizado": "2026-11-20",
-   "genero": "rock"
-  },
-  {
    "titulo": "Mercado Navidad Santiago 2026",
    "categoria": "museos",
    "fecha_inicio": "2026-12-18",
@@ -7373,37 +6351,6 @@
    "id": "fa1b01f1d1",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
-  },
-  {
-   "titulo": "Nando García",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Matucana 100",
-   "direccion": "Matucana 100",
-   "comuna": "Estación Central",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Concierto de Nando García en Centro Cultural Matucana 100.",
-   "imagen": "https://www.rockaxis.com/img/newsList/2420590.JPG",
-   "fotos": null,
-   "url": "https://www.rockaxis.com/rock/noticia/45300/entrada-en-mano-los-conciertos-que-se-vienen/",
-   "fuentes": [
-    {
-     "nombre": "Rockaxis",
-     "url": "https://www.rockaxis.com/rock/noticia/45300/entrada-en-mano-los-conciertos-que-se-vienen/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "94fcf8af76",
-   "agregado": "2026-11-14",
-   "actualizado": "2026-11-24",
-   "genero": "indie"
   },
   {
    "titulo": "Not Panel en Vivo",
@@ -7721,6 +6668,36 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Dog",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "17:00",
+   "horario": null,
+   "lugar": "Teatro UC",
+   "direccion": "Jorge Washington 26",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Montaje teatral en cartelera en la sala Teatro UC de Plaza Ñuñoa.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "169e127312",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
+  },
+  {
    "titulo": "Rafael Cerato y Temple Gate en Parque Los Gasómetros",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-19",
@@ -7845,6 +6822,36 @@
    "genero": "cumbia"
   },
   {
+   "titulo": "V.E.R.A",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": "2026-12-20",
+   "hora": "18:30",
+   "horario": null,
+   "lugar": "Centro Cultural Matucana 100",
+   "direccion": "Av. Matucana 100",
+   "comuna": "Estación Central",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Obra de teatro contemporáneo en el Centro Cultural Matucana 100.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "5c8e2ed194",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
+  },
+  {
    "titulo": "Avatar la Leyenda de Aang en Bar 44",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-19",
@@ -7939,6 +6946,36 @@
    "id": "5b324f41f4",
    "agregado": "2026-11-20",
    "actualizado": "2026-12-06"
+  },
+  {
+   "titulo": "Mockba, a Moscú…",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": "2026-12-23",
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Sala Pedro Orthous Club de Teatro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Montaje teatral en temporada en la Sala Pedro Orthous del Club de Teatro.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "95bf2aa6f0",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Ni tan joven, ni tan viejo",
@@ -8061,6 +7098,36 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Lavandas, girasoles y rosas marchitas",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro Sidarte",
+   "direccion": "Ernesto Pinto Lagarrigue 131",
+   "comuna": "Recoleta",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Obra de teatro en cartelera en Teatro Sidarte, Barrio Bellavista.",
+   "imagen": "https://telonticket.cl/wp-content/uploads/2026/11/1-73.jpg",
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f22fe0f22b",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
+  },
+  {
    "titulo": "Tercer Concierto Sinfónico en el Estadio Nacional",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-19",
@@ -8128,8 +7195,68 @@
    "origen": "ia",
    "id": "2da768049a",
    "agregado": "2026-12-03",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-19",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Viejas de Mierda",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro Estudio 13",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Comedia teatral 'Viejas de Mierda' en el Teatro Estudio 13.",
+   "imagen": "https://telonticket.cl/wp-content/uploads/2025/04/1-88.jpg",
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "47fb0b1cab",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
+  },
+  {
+   "titulo": "Carmen Hamlet",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Biobío",
+   "direccion": "Av. Cardenal Raúl Silva Henríquez 100",
+   "comuna": "Concepción",
+   "ciudad": "Concepción",
+   "region": "Región del Biobío",
+   "precio": null,
+   "descripcion": "Montaje de artes escénicas en la cartelera del Teatro Biobío.",
+   "imagen": "https://telonticket.cl/wp-content/uploads/2026/09/1-70.jpg",
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "94a24ac7c3",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Concierto MALSUM ART + ROCK en Teatro del Puente",
@@ -8287,6 +7414,36 @@
    "genero": "cumbia"
   },
   {
+   "titulo": "Mejor no decirlo",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Mori Vitacura",
+   "direccion": "Av. Bicentenario 3800",
+   "comuna": "Vitacura",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Comedia dramática en cartelera en Teatro Mori Vitacura.",
+   "imagen": "https://telonticket.cl/wp-content/uploads/2026/10/1-27.jpg",
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "4b5b7efdcd",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
+  },
+  {
    "titulo": "Monólogos de Humor en Teatro Cachafaz",
    "categoria": "standup",
    "fecha_inicio": "2026-12-19",
@@ -8315,6 +7472,36 @@
    "id": "26845f6d49",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Shadia",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Sidarte",
+   "direccion": "Ernesto Pinto Lagarrigue 131",
+   "comuna": "Recoleta",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Obra teatral en cartelera en el Teatro Sidarte.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "13ffd58b4a",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Show impro-Una serie de historias improvisadas-Sábado 19 Diciembre 20 hrs",
@@ -8349,6 +7536,37 @@
    "id": "f1bedd37fc",
    "agregado": "2026-12-04",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Cerati Xperience - Bocanada Tour",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Teatro San Ginés",
+   "direccion": "Mallinkrodt 112, Barrio Bellavista",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$13.500",
+   "descripcion": "Show tributo y experiencia musical dedicada al álbum Bocanada de Gustavo Cerati en Teatro San Ginés.",
+   "imagen": "https://www.sangines.cl/wp-content/uploads/2026/10/1000239958.jpg",
+   "fotos": null,
+   "url": "https://www.sangines.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro San Ginés",
+     "url": "https://www.sangines.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "b04576eb99",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19",
+   "genero": "rock"
   },
   {
    "titulo": "Sala de profes",
@@ -9346,6 +8564,40 @@
    "genero": "bandas_sonoras"
   },
   {
+   "titulo": "Feria Nacional de Artesanías (FENART 2026)",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-20",
+   "fecha_fin": "2026-12-23",
+   "hora": null,
+   "horario": "10:00 a 20:00 horas",
+   "lugar": "Centro Cultural La Moneda",
+   "direccion": "Plaza de la Ciudadanía 26",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratuita",
+   "descripcion": "Encuentro que reúne a artesanos de las 16 regiones del país con exposición de obras del Sello Artesanía Indígena 2026 y talleres.",
+   "imagen": "https://media.pauta.cl/2026/12/feria_artesanias_pauta_1200x630-1024x538.jpg",
+   "fotos": null,
+   "url": "https://www.pauta.cl/actualidad/2026/12/18/feria-nacional-de-artesanias-llega-a-santiago-con-entrada-gratuita-fechas-horarios-y-actividades.html",
+   "fuentes": [
+    {
+     "nombre": "Radio Pauta 100.5",
+     "url": "https://www.pauta.cl/actualidad/2026/12/18/feria-nacional-de-artesanias-llega-a-santiago-con-entrada-gratuita-fechas-horarios-y-actividades.html"
+    },
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panorama-gratuito-en-santiago-feria-nacional-de-artesanias-reunira-a-exponentes-de-las-16-regiones-del-pais_20261218/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "84316ca0ab",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
+  },
+  {
    "titulo": "Parklive - Franky Rizardo",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-20",
@@ -9375,6 +8627,37 @@
    "agregado": "2026-11-22",
    "actualizado": "2026-11-22",
    "genero": "electronica"
+  },
+  {
+   "titulo": "Princesa Alba - Summer Love Tour 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-20",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": null,
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Concierto de Princesa Alba en Santiago dando inicio a su gira Summer Love Tour 2027.",
+   "imagen": "https://www.corazon.cl/wp-content/uploads/2026/12/Princesa-Alba-tour.webp",
+   "fotos": null,
+   "url": "https://www.corazon.cl/2026/12/princesa-alba-anuncia-su-summer-love-tour-2027-con-fechas-en-chile-y-mexico/",
+   "fuentes": [
+    {
+     "nombre": "Radio Corazón",
+     "url": "https://www.corazon.cl/2026/12/princesa-alba-anuncia-su-summer-love-tour-2027-con-fechas-en-chile-y-mexico/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "78a1836910",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19",
+   "genero": "pop"
   },
   {
    "titulo": "Construkto",
@@ -10406,6 +9689,36 @@
    "genero": "metal"
   },
   {
+   "titulo": "CLUE: ¿Quién es el asesino?",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-26",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Mori Parque Arauco",
+   "direccion": "Av. Kennedy 5413",
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Comedia teatral de misterio basada en el clásico juego Clue, en Mori Parque Arauco.",
+   "imagen": "https://telonticket.cl/wp-content/uploads/2026/12/1-18.jpg",
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "686ac8447f",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
+  },
+  {
    "titulo": "Los Asociados Concierto de Fin de Año en la Chimba",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-26",
@@ -11389,6 +10702,36 @@
    "actualizado": "2026-12-06"
   },
   {
+   "titulo": "¿Y ahora qué?",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-30",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Parque Cultural de Valparaíso",
+   "direccion": "Calle Cárcel 471",
+   "comuna": "Valparaíso",
+   "ciudad": "Valparaíso",
+   "region": "Región de Valparaíso",
+   "precio": "Gratis",
+   "descripcion": "Obra de teatro con entrada liberada en el Parque Cultural de Valparaíso.",
+   "imagen": "https://telonticket.cl/wp-content/uploads/2026/12/1-21.jpg",
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "2f383d9bb5",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
+  },
+  {
    "titulo": "Los Martin Revolver",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-30",
@@ -11900,6 +11243,10 @@
     {
      "nombre": "Telon Ticket",
      "url": "https://telonticket.cl/mep_cat/musical/"
+    },
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
     }
    ],
    "desde_imagen": false,
@@ -11907,7 +11254,7 @@
    "origen": "ia",
    "id": "92481dd16a",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-04"
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Empieza con D, 7 letras",
@@ -11938,6 +11285,36 @@
    "id": "bd80a8fe51",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Empieza con D, siete letras",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-02",
+   "fecha_fin": "2027-01-16",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Mori Vitacura",
+   "direccion": "Av. Bicentenario 3800",
+   "comuna": "Vitacura",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Montaje teatral en cartelera durante enero en Teatro Mori Vitacura.",
+   "imagen": "https://telonticket.cl/wp-content/uploads/2026/06/1-14.jpg",
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "6333cfd1b8",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "CLUE: ¿Quién es el culpable?",
@@ -12101,6 +11478,10 @@
     {
      "nombre": "Disfruta Santiago",
      "url": "https://disfrutasantiago.cl/sernatur-rm-y-hub-de-providencia-dan-inicio-oficial-a-la-temporada-de-verano-en-la-region-metropolitana/"
+    },
+    {
+     "nombre": "Pajaritos FM",
+     "url": "https://pajaritosfm.cl/teatro-a-mil-2027-llegara-a-maipu-y-estacion-central-gratis/"
     }
    ],
    "desde_imagen": false,
@@ -12108,7 +11489,7 @@
    "origen": "ia",
    "id": "812cec76d6",
    "agregado": "2026-11-12",
-   "actualizado": "2026-12-18"
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "La Floripondio + Hesse Kassel",
@@ -12950,6 +12331,36 @@
    "actualizado": "2026-12-01"
   },
   {
+   "titulo": "La casa de Bernarda Alba",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-07",
+   "fecha_fin": "2027-01-08",
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro San Ginés (Sala 2)",
+   "direccion": "Mallinkrodt 112, Barrio Bellavista",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$12.000",
+   "descripcion": "Montaje del clásico teatral de Federico García Lorca en Sala 2 de Teatro San Ginés.",
+   "imagen": "https://www.sangines.cl/wp-content/uploads/2026/12/640X640-TICKETMASTER-copia.png",
+   "fotos": null,
+   "url": "https://www.sangines.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro San Ginés",
+     "url": "https://www.sangines.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "3a3644479e",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
+  },
+  {
    "titulo": "Marineros",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-07",
@@ -13266,6 +12677,36 @@
    "id": "8050145fd1",
    "agregado": "2026-11-19",
    "actualizado": "2026-12-07"
+  },
+  {
+   "titulo": "La sociedad de los poetas muertos",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-08",
+   "fecha_fin": "2027-01-16",
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro San Ginés",
+   "direccion": "Mallinkrodt 112, Barrio Bellavista",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$16.000",
+   "descripcion": "Obra teatral basada en la célebre historia sobre la libertad y el pensamiento crítico en Teatro San Ginés.",
+   "imagen": "https://www.sangines.cl/wp-content/uploads/2026/11/640x640-copia-1.png",
+   "fotos": null,
+   "url": "https://www.sangines.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro San Ginés",
+     "url": "https://www.sangines.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "e6c20135e5",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Necrosis",
@@ -13587,6 +13028,36 @@
    "id": "3c2cd58c25",
    "agregado": "2026-12-18",
    "actualizado": "2026-12-18"
+  },
+  {
+   "titulo": "Eufóricas Emociones",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro San Ginés",
+   "direccion": "Mallinkrodt 112, Barrio Bellavista",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$8.000",
+   "descripcion": "Montaje teatral en cartelera de Teatro San Ginés.",
+   "imagen": "https://www.sangines.cl/wp-content/uploads/2026/12/Emociones_640x640-px.png",
+   "fotos": null,
+   "url": "https://www.sangines.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro San Ginés",
+     "url": "https://www.sangines.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "media",
+   "origen": "ia",
+   "id": "8dbe1156fc",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Festival de La Serena 2027 - Jornada 2",
@@ -13997,6 +13468,37 @@
    "actualizado": "2026-11-11"
   },
   {
+   "titulo": "Princesa Alba - Summer Love Tour 2027 (Coquimbo)",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-11",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Enjoy Coquimbo",
+   "direccion": null,
+   "comuna": "Coquimbo",
+   "ciudad": "Coquimbo",
+   "region": "Región de Coquimbo",
+   "precio": null,
+   "descripcion": "Concierto de Princesa Alba en Enjoy Coquimbo en el marco de su Summer Love Tour 2027.",
+   "imagen": "https://www.corazon.cl/wp-content/uploads/2026/12/Princesa-Alba-tour.webp",
+   "fotos": null,
+   "url": "https://www.corazon.cl/2026/12/princesa-alba-anuncia-su-summer-love-tour-2027-con-fechas-en-chile-y-mexico/",
+   "fuentes": [
+    {
+     "nombre": "Radio Corazón",
+     "url": "https://www.corazon.cl/2026/12/princesa-alba-anuncia-su-summer-love-tour-2027-con-fechas-en-chile-y-mexico/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "03adee3b2f",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19",
+   "genero": "pop"
+  },
+  {
    "titulo": "Fabrizio Copano / San Miguel / Club San Miguel / 12 de Enero / 19:30 Hrs",
    "categoria": "standup",
    "fecha_inicio": "2027-01-12",
@@ -14224,6 +13726,37 @@
    "agregado": "2026-11-17",
    "actualizado": "2026-11-17",
    "genero": "rock"
+  },
+  {
+   "titulo": "Buena Vista Social Club «El Legado»",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Centro Cultural San Ginés",
+   "direccion": "Mallinkrodt 76, Barrio Bellavista",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$12.750",
+   "descripcion": "Concierto homenaje a la música tradicional cubana y el legado de Buena Vista Social Club.",
+   "imagen": "https://www.sangines.cl/wp-content/uploads/2025/03/640x640-copia-3.png",
+   "fotos": null,
+   "url": "https://www.sangines.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro San Ginés",
+     "url": "https://www.sangines.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "e30376e421",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19",
+   "genero": "cumbia"
   },
   {
    "titulo": "Concierto Rock sin límites: Irazoqui Rock Band Academy",
@@ -15230,6 +14763,36 @@
    "genero": "metal"
   },
   {
+   "titulo": "La fantástica vida de los martinolio «la poesía volvió»",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro San Ginés (Sala 2)",
+   "direccion": "Mallinkrodt 112, Barrio Bellavista",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$18.000",
+   "descripcion": "Obra teatral en cartelera de la Sala 2 de Teatro San Ginés.",
+   "imagen": "https://www.sangines.cl/wp-content/uploads/2026/12/640x640.jpg",
+   "fotos": null,
+   "url": "https://www.sangines.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro San Ginés",
+     "url": "https://www.sangines.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "media",
+   "origen": "ia",
+   "id": "4cfb8721dc",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
+  },
+  {
    "titulo": "Leeroy, Féfé y Bubaseta",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-16",
@@ -15321,6 +14884,37 @@
    "agregado": "2026-12-03",
    "actualizado": "2026-12-03",
    "genero": "rock"
+  },
+  {
+   "titulo": "Princesa Alba - Summer Love Tour 2027 (Viña del Mar)",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-17",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Enjoy Viña del Mar",
+   "direccion": null,
+   "comuna": "Viña del Mar",
+   "ciudad": "Viña del Mar",
+   "region": "Región de Valparaíso",
+   "precio": null,
+   "descripcion": "Concierto de Princesa Alba en Enjoy Viña del Mar durante su Summer Love Tour 2027.",
+   "imagen": "https://www.corazon.cl/wp-content/uploads/2026/12/Princesa-Alba-tour.webp",
+   "fotos": null,
+   "url": "https://www.corazon.cl/2026/12/princesa-alba-anuncia-su-summer-love-tour-2027-con-fechas-en-chile-y-mexico/",
+   "fuentes": [
+    {
+     "nombre": "Radio Corazón",
+     "url": "https://www.corazon.cl/2026/12/princesa-alba-anuncia-su-summer-love-tour-2027-con-fechas-en-chile-y-mexico/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "deb1eaa74b",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19",
+   "genero": "pop"
   },
   {
    "titulo": "Rush",
@@ -20406,6 +20000,37 @@
    "genero": "metal"
   },
   {
+   "titulo": "Joe Vasconcellos - El Despertar del Sol",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-03-14",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Municipal de Santiago",
+   "direccion": "Agustinas 794",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Joe Vasconcellos celebra 50 años de trayectoria con 'El Despertar del Sol', su debut en el Teatro Municipal de Santiago.",
+   "imagen": "https://www.concierto.cl/wp-content/uploads/2026/12/Joe-Vasconcellos.webp",
+   "fotos": null,
+   "url": "https://www.concierto.cl/2026/12/joe-vasconcellos-abre-la-celebracion-de-sus-50-anos-con-el-despertar-del-sol/",
+   "fuentes": [
+    {
+     "nombre": "Radio Concierto Chile",
+     "url": "https://www.concierto.cl/2026/12/joe-vasconcellos-abre-la-celebracion-de-sus-50-anos-con-el-despertar-del-sol/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "2d1b8d98d8",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19",
+   "genero": "rock"
+  },
+  {
    "titulo": "Babymonster",
    "categoria": "conciertos",
    "fecha_inicio": "2027-03-16",
@@ -24399,6 +24024,37 @@
    "genero": "bandas_sonoras"
   },
   {
+   "titulo": "Omnium Gatherum en Chile",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-09-25",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": null,
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Metropolitana",
+   "precio": null,
+   "descripcion": "Debut en Chile de la banda finlandesa de death metal melódico Omnium Gatherum.",
+   "imagen": "https://cuarteldelmetal.com/wp-content/uploads/2026/12/omnium-gatherum-confirma-su-debut-en-chile-en-2027-portada.jpg",
+   "fotos": null,
+   "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/",
+   "fuentes": [
+    {
+     "nombre": "Cuartel del Metal",
+     "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "8178f96fb6",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19",
+   "genero": "metal"
+  },
+  {
    "titulo": "Ruidosa Fest - Mujeres que hacen Ruido",
    "categoria": "conciertos",
    "fecha_inicio": "2027-10-02",
@@ -24922,6 +24578,37 @@
    "id": "52ee9042b2",
    "agregado": "2026-12-08",
    "actualizado": "2026-12-08",
+   "genero": "pop"
+  },
+  {
+   "titulo": "Luis Miguel en Chile - Tour 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-12-19",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Estadio Nacional",
+   "direccion": "Av. Grecia 2001",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "El aclamado cantante mexicano Luis Miguel se presentará en el Estadio Nacional en el marco de su gira 2027.",
+   "imagen": "https://media.pauta.cl/2026/09/LUIS-MIGUEL-1024x576.jpg",
+   "fotos": null,
+   "url": "https://www.pauta.cl/actualidad/2026/12/18/luis-miguel-en-chile-2027-anuncian-nuevo-concierto-tras-exito-de-ventas-y-confirman-fecha-de-preventa.html",
+   "fuentes": [
+    {
+     "nombre": "Radio Pauta 100.5",
+     "url": "https://www.pauta.cl/actualidad/2026/12/18/luis-miguel-en-chile-2027-anuncian-nuevo-concierto-tras-exito-de-ventas-y-confirman-fecha-de-preventa.html"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "7a01684267",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19",
    "genero": "pop"
   }
  ]
