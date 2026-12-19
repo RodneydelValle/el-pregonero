@@ -1,19 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-19T05:06-03:00",
+ "actualizado": "2026-12-19T11:22-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-19T05:06-03:00",
+  "fecha": "2026-12-19T11:22-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 53,
-  "nuevos_esta_vez": 24,
+  "eventos_nuevos": 52,
+  "nuevos_esta_vez": 5,
   "nuevos_ids": [
-   "2bfe775c8d",
-   "8570ef5745",
-   "5effb0452a",
-   "2fc10df900",
-   "b05909ed4a",
-   "3c2cd58c25",
    "cade80a8e6",
    "77510bfab8",
    "5547b4ee5b",
@@ -60,15 +54,14 @@
    "3a3644479e",
    "e6c20135e5",
    "8dbe1156fc",
-   "4cfb8721dc"
+   "4cfb8721dc",
+   "ca57c8686d",
+   "d4168c29d2",
+   "2ad2ea241d",
+   "867cabc621",
+   "b0873d04a6"
   ],
   "nuevos_desde": {
-   "2bfe775c8d": "2026-12-18T11:06-03:00",
-   "8570ef5745": "2026-12-18T11:06-03:00",
-   "5effb0452a": "2026-12-18T11:06-03:00",
-   "2fc10df900": "2026-12-18T11:06-03:00",
-   "b05909ed4a": "2026-12-18T11:06-03:00",
-   "3c2cd58c25": "2026-12-18T11:06-03:00",
    "cade80a8e6": "2026-12-18T15:57-03:00",
    "77510bfab8": "2026-12-18T15:57-03:00",
    "5547b4ee5b": "2026-12-18T15:57-03:00",
@@ -115,25 +108,30 @@
    "3a3644479e": "2026-12-19T05:06-03:00",
    "e6c20135e5": "2026-12-19T05:06-03:00",
    "8dbe1156fc": "2026-12-19T05:06-03:00",
-   "4cfb8721dc": "2026-12-19T05:06-03:00"
+   "4cfb8721dc": "2026-12-19T05:06-03:00",
+   "ca57c8686d": "2026-12-19T11:22-03:00",
+   "d4168c29d2": "2026-12-19T11:22-03:00",
+   "2ad2ea241d": "2026-12-19T11:22-03:00",
+   "867cabc621": "2026-12-19T11:22-03:00",
+   "b0873d04a6": "2026-12-19T11:22-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 18,
+  "llamadas_ia": 6,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-19T04:53-03:00",
+  "ultima_completa": "2026-12-19T11:09-03:00",
   "modo": "completa",
-  "paginas_revisadas": 13,
+  "paginas_revisadas": 4,
   "busquedas": 107,
-  "fuentes_fijas": 12,
+  "fuentes_fijas": 9,
   "errores": 7,
-  "noticias_desde": "2026-12-18",
-  "noticias_viejas_descartadas": 348,
+  "noticias_desde": "2026-12-19",
+  "noticias_viejas_descartadas": 364,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 7,
-  "imagenes_encontradas": 17
+  "generos_ia": 1,
+  "imagenes_encontradas": 0
  },
- "total": 726,
+ "total": 731,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -3287,7 +3285,7 @@
    "fecha_inicio": "2026-11-25",
    "fecha_fin": "2027-01-14",
    "hora": null,
-   "horario": null,
+   "horario": "Lun a dom, 09:00–18:30",
    "lugar": "Centro Cultural El Tranque",
    "direccion": null,
    "comuna": "Lo Barnechea",
@@ -3302,6 +3300,10 @@
     {
      "nombre": "Salir Santiago",
      "url": "https://salirsantiago.com/panoramas/exposicion/gratis"
+    },
+    {
+     "nombre": "Chicureo Hoy",
+     "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/"
     }
    ],
    "desde_imagen": false,
@@ -3309,7 +3311,7 @@
    "origen": "ia",
    "id": "98c59b0924",
    "agregado": "2026-11-25",
-   "actualizado": "2026-11-25"
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Exposición \"Mollusca. Poesía de caracolas\"",
@@ -5650,6 +5652,10 @@
     {
      "nombre": "Chicureo Hoy",
      "url": "https://www.chicureohoy.cl/panoramas/se-acerca-navidad-revisa-los-panoramas-para-los-proximos-dias-en-la-rm/"
+    },
+    {
+     "nombre": "Chicureo Hoy",
+     "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/"
     }
    ],
    "desde_imagen": false,
@@ -5657,7 +5663,7 @@
    "origen": "ia",
    "id": "f5de69c757",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-19",
    "genero": "otros"
   },
   {
@@ -6447,6 +6453,37 @@
    "actualizado": "2026-12-17"
   },
   {
+   "titulo": "Encuentro Musical 2026",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "11:00",
+   "horario": null,
+   "lugar": "Boulevard Business Center de Puertas de Chicureo",
+   "direccion": null,
+   "comuna": "Colina",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Encuentro musical con la Banda Concierto de Colina, orquestas sinfónicas infantiles y juveniles, y bandas escolares.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/",
+   "fuentes": [
+    {
+     "nombre": "Chicureo Hoy",
+     "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "ca57c8686d",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19",
+   "genero": "clasica"
+  },
+  {
    "titulo": "AniSport Edición Uma Musume Cosplay Derby 2026: Gran Nacional",
    "categoria": "anime",
    "fecha_inicio": "2026-12-19",
@@ -6903,6 +6940,10 @@
     {
      "nombre": "Chicureo Hoy",
      "url": "https://www.chicureohoy.cl/panoramas/se-acerca-navidad-revisa-los-panoramas-para-los-proximos-dias-en-la-rm/"
+    },
+    {
+     "nombre": "Chicureo Hoy",
+     "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/"
     }
    ],
    "desde_imagen": false,
@@ -6910,7 +6951,7 @@
    "origen": "ia",
    "id": "c39b3f122d",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-19",
    "genero": "clasica"
   },
   {
@@ -6946,6 +6987,36 @@
    "id": "5b324f41f4",
    "agregado": "2026-11-20",
    "actualizado": "2026-12-06"
+  },
+  {
+   "titulo": "Gala Esmudan 2026",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Polideportivo Colina Deportes",
+   "direccion": null,
+   "comuna": "Colina",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Presentación que marca el cierre del ciclo anual de la escuela de danza Esmudan.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/",
+   "fuentes": [
+    {
+     "nombre": "Chicureo Hoy",
+     "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "867cabc621",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Mockba, a Moscú…",
@@ -7188,6 +7259,10 @@
     {
      "nombre": "Home - Radio Agricultura",
      "url": "https://www.radioagricultura.cl/entretencion/concierto-sinfonico-nacional-en-el-estadio-nacional-horario-entradas-y-donde-ver-la-transmision-en-vivo_20261218/"
+    },
+    {
+     "nombre": "Diario y Radio Universidad Chile",
+     "url": "https://radio.uchile.cl/2026/12/19/estadio-nacional-recibe-el-concierto-sinfonico-nacional-de-la-u-de-chile-con-transmision-en-vivo-a-todo-el-pais/"
     }
    ],
    "desde_imagen": false,
@@ -7297,7 +7372,7 @@
    "hora": "20:00",
    "horario": null,
    "lugar": "Parroquia San Alberto Hurtado",
-   "direccion": null,
+   "direccion": "La Parroquia 12.108",
    "comuna": "Las Condes",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -7310,6 +7385,10 @@
     {
      "nombre": "Salir Santiago",
      "url": "https://salirsantiago.com/panoramas/musica/navidad"
+    },
+    {
+     "nombre": "Chicureo Hoy",
+     "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/"
     }
    ],
    "desde_imagen": false,
@@ -7317,7 +7396,7 @@
    "origen": "ia",
    "id": "706c24ae26",
    "agregado": "2026-12-07",
-   "actualizado": "2026-12-07",
+   "actualizado": "2026-12-19",
    "genero": "clasica"
   },
   {
@@ -7847,6 +7926,37 @@
    "id": "fd3c2e5e83",
    "agregado": "2026-11-15",
    "actualizado": "2026-11-15"
+  },
+  {
+   "titulo": "School of Rock en El Establo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-19",
+   "fecha_fin": null,
+   "hora": "21:30",
+   "horario": null,
+   "lugar": "El Establo",
+   "direccion": null,
+   "comuna": "Colina",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Noche de música en vivo con School of Rock Chicureo en El Establo.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/",
+   "fuentes": [
+    {
+     "nombre": "Chicureo Hoy",
+     "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "d4168c29d2",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19",
+   "genero": "rock"
   },
   {
    "titulo": "200 - Reggaetón Classics - Hotel W - Sábado 19",
@@ -8465,6 +8575,36 @@
    "agregado": "2026-12-18",
    "actualizado": "2026-12-18",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Carnaval Navideño y Ballet Cascanueces en Villa Esperanza",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-20",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Villa Esperanza",
+   "direccion": null,
+   "comuna": "Lampa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Carnaval navideño con presentación del Ballet Cascanueces en Estación Colina.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/",
+   "fuentes": [
+    {
+     "nombre": "Chicureo Hoy",
+     "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "b0873d04a6",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Concierto Candlelight: Clásicos de Navidad",
@@ -10442,6 +10582,44 @@
    "genero": "indie"
   },
   {
+   "titulo": "TEATRO CACHAFAZ Ciclo de teatro-Podcast en vivo-La terapia QL del panda-Lunes 28 de Diciembre 19:30 hrs 28 DIC Desde: CLP 3.300 CLP",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-28",
+   "fecha_fin": "2026-12-29",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Avenida Italia, Ñuñoa",
+   "direccion": "Avenida Italia, Ñuñoa",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show en la Sala Buenos Aires🗓 Lunes 28 de Enero📍Teatro El Cachafaz, Sala Buenos Aires🕔19:30 hrsAquí podrás encontrar el podcast \"La Terapia QL del Panda\", un",
+   "imagen": "https://cdn.keai.cl/events/23239-3034913de74c42ea748651f4aa0adbbc.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-20-hrs-23239",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-19-30-hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-20-hrs"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-20-hrs-23239"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "71fd381eec",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-19"
+  },
+  {
    "titulo": "Eva Ayllón, Inti-Illimani Histórico y Cuarteto Austral",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-28",
@@ -10475,40 +10653,6 @@
    "agregado": "2026-11-16",
    "actualizado": "2026-12-17",
    "genero": "folclor"
-  },
-  {
-   "titulo": "TEATRO CACHAFAZ Ciclo de teatro-Podcast en vivo-La terapia QL del panda-Lunes 28 de Diciembre 19:30 hrs 28 DIC Desde: CLP 3.300 CLP",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-28",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": null,
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": null,
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/34e556008521a4638573a888017c5d034513cc7c.png?1796516324",
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-19-30-hrs",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-19-30-hrs"
-    },
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-20-hrs"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "media",
-   "origen": "ticketera",
-   "id": "71fd381eec",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-18"
   },
   {
    "titulo": "Atmo||terrorismos, Sinfonía⁺⁺ No. 2 en Plataforma Cultural-universidad de Chile",
@@ -13020,6 +13164,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/show-de-stand-up-sala-de-profes-sabado-9-enero-2030hrs-23152"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-la-edad-de-la-razon-sabado-9-enero-19hrs-23242"
     }
    ],
    "desde_imagen": false,
@@ -13027,7 +13175,7 @@
    "origen": "datos-estructurados",
    "id": "3c2cd58c25",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-18"
+   "actualizado": "2026-12-19"
   },
   {
    "titulo": "Eufóricas Emociones",
@@ -13499,6 +13647,41 @@
    "genero": "pop"
   },
   {
+   "titulo": "Leslie Murray Quartet",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-12",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro Zoco - Lo Barnechea",
+   "direccion": "Avenida La Dehesa 1500, Lo Barnechea, Santiago Metropolitan Region 7690000, Chile",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Presentación en vivo de jazz a cargo de Leslie Murray Quartet en Lo Barnechea.",
+   "imagen": "https://static.ptocdn.net/images/eventos/zoc108_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/leslie-murray-quartet-teatro-zoco-enero-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/leslie-murray-quartet-teatro-zoco-enero-2027"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/leslie-murray-quartet-concierto-de-jazz-23231"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "cade80a8e6",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-19",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Fabrizio Copano / San Miguel / Club San Miguel / 12 de Enero / 19:30 Hrs",
    "categoria": "standup",
    "fecha_inicio": "2027-01-12",
@@ -13531,37 +13714,6 @@
    "id": "d3fd703a3a",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
-  },
-  {
-   "titulo": "Leslie Murray Quartet",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-12",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro Zoco - Lo Barnechea",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Presentación en vivo de jazz a cargo de Leslie Murray Quartet en Lo Barnechea.",
-   "imagen": "https://static.ptocdn.net/images/eventos/zoc108_calugalistado.jpg",
-   "fotos": null,
-   "url": "https://www.puntoticket.com/evento/leslie-murray-quartet-teatro-zoco-enero-2027",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/leslie-murray-quartet-teatro-zoco-enero-2027"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "cade80a8e6",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
-   "genero": "jazz"
   },
   {
    "titulo": "La novicia rebelde",
@@ -15084,6 +15236,41 @@
    "actualizado": "2026-11-24"
   },
   {
+   "titulo": "Federico Danemann Trío - Concierto de Jazz",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-19",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro Zoco - Lo Barnechea",
+   "direccion": "Avenida La Dehesa 1500, Lo Barnechea, Santiago Metropolitan Region 7690000, Chile",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto de jazz a cargo del Federico Danemann Trío en el Teatro Zoco de Lo Barnechea.",
+   "imagen": "https://static.ptocdn.net/images/eventos/zoc109_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/federico-danemann-trio-teatro-zoco-enero-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/federico-danemann-trio-teatro-zoco-enero-2027"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/federico-danemann-trio-concierto-de-jazz-23232"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "928920fca4",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-19",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Concierto Philip Glass – Dúo Tala",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-19",
@@ -15113,37 +15300,6 @@
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17",
    "genero": "clasica"
-  },
-  {
-   "titulo": "Federico Danemann Trío - Concierto de Jazz",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-19",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro Zoco - Lo Barnechea",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Concierto de jazz a cargo del Federico Danemann Trío en el Teatro Zoco de Lo Barnechea.",
-   "imagen": "https://static.ptocdn.net/images/eventos/zoc109_calugalistado.jpg",
-   "fotos": null,
-   "url": "https://www.puntoticket.com/evento/federico-danemann-trio-teatro-zoco-enero-2027",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/federico-danemann-trio-teatro-zoco-enero-2027"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "928920fca4",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
-   "genero": "jazz"
   },
   {
    "titulo": "Feos",
@@ -17158,6 +17314,41 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Nacho Mena Cuarteto",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro Zoco - Lo Barnechea",
+   "direccion": "Avenida La Dehesa 1500, Lo Barnechea, Santiago Metropolitan Region 7690000, Chile",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto de jazz contemporáneo con Nacho Mena Cuarteto en Teatro Zoco.",
+   "imagen": "https://static.ptocdn.net/images/eventos/zoc107_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/nacho-mena-cuarteto-teatro-zoco-enero-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/nacho-mena-cuarteto-teatro-zoco-enero-2027"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/nacho-mena-cuarteto-concierto-de-jazz-23234"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "5547b4ee5b",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-19",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Como en casa - de Tomás Felds",
    "categoria": "standup",
    "fecha_inicio": "2027-01-26",
@@ -17188,35 +17379,35 @@
    "actualizado": "2026-12-17"
   },
   {
-   "titulo": "Nacho Mena Cuarteto",
+   "titulo": "Concierto de Cierre Orquesta Festival Portillo 2027",
    "categoria": "conciertos",
-   "fecha_inicio": "2027-01-26",
+   "fecha_inicio": "2027-01-27",
    "fecha_fin": null,
-   "hora": null,
+   "hora": "19:30",
    "horario": null,
-   "lugar": "Teatro Zoco - Lo Barnechea",
+   "lugar": "Gran Sala Sinfónica Nacional",
    "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": null,
-   "descripcion": "Concierto de jazz contemporáneo con Nacho Mena Cuarteto en Teatro Zoco.",
-   "imagen": "https://static.ptocdn.net/images/eventos/zoc107_calugalistado.jpg",
+   "descripcion": "Concierto de clausura de PortilloFest 2027 con la Orquesta dirigida por Alejandra Urrutia interpretando a Beethoven y Smetana.",
+   "imagen": "https://portalmetropolitano.cl/wp-content/uploads/2026/12/PortilloFest-Orquesta.jpeg",
    "fotos": null,
-   "url": "https://www.puntoticket.com/evento/nacho-mena-cuarteto-teatro-zoco-enero-2027",
+   "url": "https://ticketplus.cl/es/events/concierto-de-cierre-orquesta-festival-portillo-2027",
    "fuentes": [
     {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/nacho-mena-cuarteto-teatro-zoco-enero-2027"
+     "nombre": "Portal Metropolitano",
+     "url": "https://portalmetropolitano.cl/jovenes-musicos-de-nueve-paises-interpretaran-a-beethoven-en-santiago/"
     }
    ],
    "desde_imagen": false,
    "confianza": "alta",
-   "origen": "ticketera",
-   "id": "5547b4ee5b",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
-   "genero": "jazz"
+   "origen": "ia",
+   "id": "2ad2ea241d",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-19",
+   "genero": "clasica"
   },
   {
    "titulo": "Histeria de Chile - Nacho Navarrete",
@@ -22303,11 +22494,11 @@
    "titulo": "King Diamond + Amon Amarth",
    "categoria": "conciertos",
    "fecha_inicio": "2027-04-29",
-   "fecha_fin": null,
-   "hora": null,
+   "fecha_fin": "2027-04-30",
+   "hora": "20:00",
    "horario": null,
    "lugar": "Santander Arena - Santiago Centro",
-   "direccion": null,
+   "direccion": "Beaucheff 1204, Santiago Centro",
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -22336,6 +22527,10 @@
     {
      "nombre": "Cooperativa.cl",
      "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/king-diamond-regresa-a-chile-fecha-y-entradas/2026-12-18/142205.html"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/king-diamond-amon-amarth-23237"
     }
    ],
    "desde_imagen": true,
@@ -22343,7 +22538,7 @@
    "origen": "ticketera",
    "id": "e56aa785eb",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-19",
    "genero": "metal"
   },
   {
