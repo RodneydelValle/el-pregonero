@@ -1,14 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-20T15:23-03:00",
+ "actualizado": "2026-12-20T19:32-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-20T15:23-03:00",
+  "fecha": "2026-12-20T19:32-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 16,
+  "eventos_nuevos": 15,
   "nuevos_esta_vez": 0,
   "nuevos_ids": [
-   "36f3c16c9f",
    "326d13390a",
    "9d69765eea",
    "3c5d0c9ffb",
@@ -26,7 +25,6 @@
    "d6e31ae5ec"
   ],
   "nuevos_desde": {
-   "36f3c16c9f": "2026-12-19T19:19-03:00",
    "326d13390a": "2026-12-19T21:56-03:00",
    "9d69765eea": "2026-12-20T03:36-03:00",
    "3c5d0c9ffb": "2026-12-20T03:36-03:00",
@@ -44,16 +42,18 @@
    "d6e31ae5ec": "2026-12-20T10:30-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 2,
+  "llamadas_ia": 4,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-20T10:17-03:00",
-  "modo": "rapida",
-  "paginas_revisadas": 0,
-  "busquedas": 0,
+  "ultima_completa": "2026-12-20T19:22-03:00",
+  "modo": "completa",
+  "paginas_revisadas": 3,
+  "busquedas": 107,
   "fuentes_fijas": 9,
-  "errores": 2,
+  "errores": 7,
   "noticias_desde": "2026-12-20",
-  "noticias_viejas_descartadas": 0,
+  "noticias_viejas_descartadas": 366,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
   "generos_ia": 0,
   "imagenes_encontradas": 0
  },
