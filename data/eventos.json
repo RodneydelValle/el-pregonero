@@ -1,19 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-21T06:01-03:00",
+ "actualizado": "2026-12-21T16:07-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-21T06:01-03:00",
+  "fecha": "2026-12-21T16:07-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 14,
-  "nuevos_esta_vez": 8,
+  "eventos_nuevos": 17,
+  "nuevos_esta_vez": 9,
   "nuevos_ids": [
-   "b3d51ccabe",
-   "f6e7c5e92b",
-   "67b8a47803",
-   "27b615786f",
-   "d5b6ec73ce",
-   "d6e31ae5ec",
    "887baff0d0",
    "bd8b8c16bd",
    "eba5c82c6c",
@@ -21,15 +15,18 @@
    "42f6d6f9f1",
    "3c827c4d1b",
    "47b7b6b407",
-   "f20a2709a9"
+   "f20a2709a9",
+   "51b02564aa",
+   "8bd7e422d9",
+   "72e9e1d9bd",
+   "3c19d26ae5",
+   "d40bbeff5d",
+   "fbfd7f9d72",
+   "da60e04396",
+   "06e9e6bc10",
+   "08a04bd555"
   ],
   "nuevos_desde": {
-   "b3d51ccabe": "2026-12-20T10:30-03:00",
-   "f6e7c5e92b": "2026-12-20T10:30-03:00",
-   "67b8a47803": "2026-12-20T10:30-03:00",
-   "27b615786f": "2026-12-20T10:30-03:00",
-   "d5b6ec73ce": "2026-12-20T10:30-03:00",
-   "d6e31ae5ec": "2026-12-20T10:30-03:00",
    "887baff0d0": "2026-12-21T06:01-03:00",
    "bd8b8c16bd": "2026-12-21T06:01-03:00",
    "eba5c82c6c": "2026-12-21T06:01-03:00",
@@ -37,25 +34,34 @@
    "42f6d6f9f1": "2026-12-21T06:01-03:00",
    "3c827c4d1b": "2026-12-21T06:01-03:00",
    "47b7b6b407": "2026-12-21T06:01-03:00",
-   "f20a2709a9": "2026-12-21T06:01-03:00"
+   "f20a2709a9": "2026-12-21T06:01-03:00",
+   "51b02564aa": "2026-12-21T16:07-03:00",
+   "8bd7e422d9": "2026-12-21T16:07-03:00",
+   "72e9e1d9bd": "2026-12-21T16:07-03:00",
+   "3c19d26ae5": "2026-12-21T16:07-03:00",
+   "d40bbeff5d": "2026-12-21T16:07-03:00",
+   "fbfd7f9d72": "2026-12-21T16:07-03:00",
+   "da60e04396": "2026-12-21T16:07-03:00",
+   "06e9e6bc10": "2026-12-21T16:07-03:00",
+   "08a04bd555": "2026-12-21T16:07-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 6,
+  "llamadas_ia": 20,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-21T05:51-03:00",
+  "ultima_completa": "2026-12-21T15:56-03:00",
   "modo": "completa",
-  "paginas_revisadas": 4,
+  "paginas_revisadas": 16,
   "busquedas": 107,
-  "fuentes_fijas": 12,
+  "fuentes_fijas": 9,
   "errores": 7,
-  "noticias_desde": "2026-12-20",
-  "noticias_viejas_descartadas": 355,
+  "noticias_desde": "2026-12-21",
+  "noticias_viejas_descartadas": 349,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 0,
-  "imagenes_encontradas": 4
+  "generos_ia": 3,
+  "imagenes_encontradas": 0
  },
- "total": 633,
+ "total": 642,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -4920,6 +4926,36 @@
    "genero": "cumbia"
   },
   {
+   "titulo": "Exposición “Las que no se dejaron borrar” - Laura Rojbel",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-21",
+   "fecha_fin": "2027-01-09",
+   "hora": null,
+   "horario": null,
+   "lugar": "Centro de Extensión de la Universidad de Talca (Sala Pedro Olmos)",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Muestra de collage de gran formato de la artista Laura Rojbel que enaltece historias de mujeres, acompañada de microcuentos.",
+   "imagen": "https://prensaeventos.cl/wp-content/uploads/2026/12/Laura-Rojbel-lleva-su-exposicion-Las-que-no-se-dejaron-borrar-a-la-UTalca.jpg",
+   "fotos": null,
+   "url": "https://prensaeventos.cl/laura-rojbel-lleva-su-exposicion-las-que-no-se-dejaron-borrar-a-la-utalca/",
+   "fuentes": [
+    {
+     "nombre": "Prensa Eventos",
+     "url": "https://prensaeventos.cl/laura-rojbel-lleva-su-exposicion-las-que-no-se-dejaron-borrar-a-la-utalca/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "06e9e6bc10",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21"
+  },
+  {
    "titulo": "Copa Círculo de Honor Centro Freestyle",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-22",
@@ -4979,6 +5015,37 @@
    "id": "8cc82d6db5",
    "agregado": "2026-11-18",
    "actualizado": "2026-11-18",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Concierto de la Orquesta Sinfónica Estudiantil Metropolitana",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-22",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Centro Cultural Matucana 100 (Teatro Principal)",
+   "direccion": "Matucana 100",
+   "comuna": "Estación Central",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratuito",
+   "descripcion": "Concierto gratuito de la OSEM celebrando los 25 años de Matucana 100 y de la FOJI.",
+   "imagen": "https://www.elperiodista.cl/wp-content/uploads/2026/12/foji_slidehome_1920x1488.jpg",
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/matucana-100-celebra-su-25-anos-con-concierto-gratuito-de-la-orquesta-sinfonica-estudiantil-metropolitana/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/matucana-100-celebra-sus-25-anos-con-concierto-gratuito-de-la-orquesta-sinfonica-estudiantil-metropolitana/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "08a04bd555",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
    "genero": "clasica"
   },
   {
@@ -6514,13 +6581,17 @@
    "region": "Región Metropolitana",
    "precio": "Gratis",
    "descripcion": "Cierre de la 4ta edición del Festival Pulso Lírico con feria de libros, poesía, videopoemas y rap en vivo de Nalen y Cevladé.",
-   "imagen": null,
+   "imagen": "https://lamaquinamedio.com/wp-content/uploads/2026/12/PORTADA-1-1.jpg",
    "fotos": null,
    "url": "https://www.elmostrador.cl/cultura/2026/12/21/festival-pulso-lirico-cierra-el-ano-en-matucana-100-con-gran-fiestade-poesia-rap-y-mas/",
    "fuentes": [
     {
      "nombre": "El Mostrador",
      "url": "https://www.elmostrador.cl/cultura/2026/12/21/festival-pulso-lirico-cierra-el-ano-en-matucana-100-con-gran-fiestade-poesia-rap-y-mas/"
+    },
+    {
+     "nombre": "La Máquina Medio",
+     "url": "https://lamaquinamedio.com/ana-tijoux-nalen-y-cevlade-protagonizaran-el-cierre-del-festival-pulso-lirico-en-matucana-100/"
     }
    ],
    "desde_imagen": true,
@@ -8702,6 +8773,37 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Las Pecadoras en Pupuya Restaurant",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-07",
+   "fecha_fin": "2027-01-08",
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Pupuya restaurant",
+   "direccion": "San Ignacio de Loyola 1955, 8361160 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Las Pecadoras llegan a Pupuya Restaurant ✨🎶 Una noche de cueca y tradición te espera junto a Las Pecadoras y cumbia andina con Grupo Reen",
+   "imagen": "https://cdn.keai.cl/events/23342-d0139b62b54e1f8c71a72e5fdc2f1f86.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/las-pecadoras-en-pupuya-restaurant-23342",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/las-pecadoras-en-pupuya-restaurant-23342"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "72e9e1d9bd",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "cumbia"
+  },
+  {
    "titulo": "Popurrí",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-07",
@@ -9712,6 +9814,37 @@
    "actualizado": "2026-12-20"
   },
   {
+   "titulo": "Homenaje a Black Sabbath en Biker Chop",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": "2027-01-10",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Biker Chop",
+   "direccion": "Carlos Valdovinos 1989",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Una noche para rendir tributo a los padres del Heavy Metal. 🤘 Black Sabbath marcó un antes y un después en la historia del rock, creando",
+   "imagen": "https://cdn.keai.cl/events/23338-67f856db05088c3f3872ac789fdfb904.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/homenaje-a-black-sabbath-en-biker-chop-23338",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/homenaje-a-black-sabbath-en-biker-chop-23338"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "3c19d26ae5",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "metal"
+  },
+  {
    "titulo": "Eufóricas Emociones",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-09",
@@ -10353,6 +10486,37 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Fuente Carrasco",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-13",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Club San Miguel",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto en vivo de Fuente Carrasco en el Club San Miguel.",
+   "imagen": "https://static.ptocdn.net/images/eventos/edo154_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/fuentecarrasco-club-sanmiguel-enero",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/fuentecarrasco-club-sanmiguel-enero"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "51b02564aa",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "folclor"
+  },
+  {
    "titulo": "Ludocrónicas Reforjadas",
    "categoria": "medieval",
    "fecha_inicio": "2027-01-14",
@@ -10381,6 +10545,37 @@
    "id": "28f9bcd097",
    "agregado": "2026-11-18",
    "actualizado": "2026-11-18"
+  },
+  {
+   "titulo": "Media Luna: Concierto Colectivo en Espacio Incluir",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Espacio Incluir",
+   "direccion": "Av, Alcalde Jorge Monckeberg 581, 7760247 Ñuñoa, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "🌙 Media Luna, concierto colectivo 🗓️ Jueves 14 de enero – 🕢 19:30 hrs 📍 Espacio Incluir Una noche, cinco voces y u",
+   "imagen": "https://cdn.keai.cl/events/23332-0d3aac235e8dee8c86943c7dc6da8d5b.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/media-luna-concierto-colectivo-en-espacio-incluir-23332",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/media-luna-concierto-colectivo-en-espacio-incluir-23332"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "d40bbeff5d",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "folclor"
   },
   {
    "titulo": "Caliente, Caliente, Eo! Concierto de Coro Queer Chile",
@@ -13720,6 +13915,36 @@
    "genero": "pop"
   },
   {
+   "titulo": "Museo del Carmen – Día de los Patrimonios de Verano",
+   "categoria": "museos",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Museo del Carmen",
+   "direccion": "Camino Rinconada 700",
+   "comuna": "Maipú",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "El Museo del Carmen abre sus puertas con entrada liberada por el Día de los Patrimonios de Verano 2027.",
+   "imagen": "https://lavozdemaipu.cl/_variantes/social/factoria-origen/lvdm/17712/lvdm-wp-02fa48d01c8a3d2f2891900ca8633ab517cfde9cfa9193688e4752a7742fc43a.jpg",
+   "fotos": null,
+   "url": "https://lavozdemaipu.cl/museo-del-carmen-dia-de-los-patrimonios-de-verano-2027/",
+   "fuentes": [
+    {
+     "nombre": "La Voz de Maipú",
+     "url": "https://lavozdemaipu.cl/museo-del-carmen-dia-de-los-patrimonios-de-verano-2027/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "da60e04396",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21"
+  },
+  {
    "titulo": "Neo",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-23",
@@ -14046,7 +14271,7 @@
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "Desde CLP 9.200",
    "descripcion": "Concierto de clausura de PortilloFest 2027 con la Orquesta dirigida por Alejandra Urrutia interpretando a Beethoven y Smetana.",
    "imagen": "https://portalmetropolitano.cl/wp-content/uploads/2026/12/PortilloFest-Orquesta.jpeg",
    "fotos": null,
@@ -14059,6 +14284,14 @@
     {
      "nombre": "aquitedateamos.cl",
      "url": "https://aquitedateamos.cl/musica-clasica-que-baja-desde-la-cordillera-a-la-capital-orquesta-de-jovenes-musicos-seleccionados-en-nueve-paises-da-vida-a-la-sinfonia-pastoral-de-beethoven/"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/concierto-de-cierre-orquesta-festival-portillo-2027"
+    },
+    {
+     "nombre": "La Cuarta",
+     "url": "https://www.lacuarta.com/musica/noticia/orquesta-de-jovenes-musicos-seleccionados-de-nueve-paises-dara-vida-a-la-sinfonia-pastoral-de-beethoven/"
     }
    ],
    "desde_imagen": false,
@@ -14066,7 +14299,7 @@
    "origen": "ia",
    "id": "2ad2ea241d",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-21",
    "genero": "clasica"
   },
   {
@@ -16855,7 +17088,7 @@
    "categoria": "conciertos",
    "fecha_inicio": "2027-03-14",
    "fecha_fin": null,
-   "hora": null,
+   "hora": "19:00",
    "horario": null,
    "lugar": "Teatro Municipal de Santiago",
    "direccion": "Agustinas 794",
@@ -16871,6 +17104,14 @@
     {
      "nombre": "Radio Concierto Chile",
      "url": "https://www.concierto.cl/2026/12/joe-vasconcellos-abre-la-celebracion-de-sus-50-anos-con-el-despertar-del-sol/"
+    },
+    {
+     "nombre": "La Cuarta",
+     "url": "https://www.lacuarta.com/musica/noticia/para-celebrar-sus-50-anos-de-trayectoria-joe-vasconcellos-llegara-por-primera-vez-al-teatro-municipal/"
+    },
+    {
+     "nombre": "Rock&Pop",
+     "url": "https://www.rockandpop.cl/2026/12/joe-vasconcellos-anuncia-historico-concierto-en-santiago-para-celebrar-sus-50-anos-de-carrera-fecha-y-venta-de-entradas/"
     }
    ],
    "desde_imagen": false,
@@ -16878,7 +17119,7 @@
    "origen": "ia",
    "id": "2d1b8d98d8",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-19",
+   "actualizado": "2026-12-21",
    "genero": "rock"
   },
   {
@@ -19496,6 +19737,37 @@
    "genero": "rock"
   },
   {
+   "titulo": "Buena Vista Social Club",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-05-14",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Caupolicán - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto de la legendaria agrupación de música tradicional cubana en el Teatro Caupolicán.",
+   "imagen": "https://static.ptocdn.net/images/eventos/div325_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/buena-vista-social-club-teatro-caupolican-may-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/buena-vista-social-club-teatro-caupolican-may-2027"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "8bd7e422d9",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "folclor"
+  },
+  {
    "titulo": "Centimillimental - Latin America Tour 2027 in Santiago de Chile",
    "categoria": "anime",
    "fecha_inicio": "2027-05-14",
@@ -20061,6 +20333,37 @@
    "id": "7d8f59ca48",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-18",
+   "genero": "metal"
+  },
+  {
+   "titulo": "Royal Hunt en Chile",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-05-29",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Club Ámbar",
+   "direccion": "Ernesto Pinto Lagarrigue 154",
+   "comuna": "Recoleta",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$35.000",
+   "descripcion": "Debut en Chile de la histórica banda danesa de metal progresivo Royal Hunt, con Mark Boals como vocalista.",
+   "imagen": "https://www.futuro.cl/wp-content/uploads/2026/12/Royal-Hunt.webp",
+   "fotos": null,
+   "url": "https://www.portaltickets.com",
+   "fuentes": [
+    {
+     "nombre": "Futuro Chile",
+     "url": "https://www.futuro.cl/2026/12/tras-35-anos-de-trayectoria-y-sin-haber-pisado-jamas-sudamerica-historica-banda-de-metal-progresivo-confirma-debut-en-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "fbfd7f9d72",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
    "genero": "metal"
   },
   {
