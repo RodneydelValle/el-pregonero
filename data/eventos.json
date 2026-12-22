@@ -1,21 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-21T22:43-03:00",
+ "actualizado": "2026-12-22T06:01-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-21T22:43-03:00",
+  "fecha": "2026-12-22T06:01-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 32,
-  "nuevos_esta_vez": 15,
+  "eventos_nuevos": 24,
+  "nuevos_esta_vez": 1,
   "nuevos_ids": [
-   "887baff0d0",
-   "bd8b8c16bd",
-   "eba5c82c6c",
-   "9e7a7a44e3",
-   "42f6d6f9f1",
-   "3c827c4d1b",
-   "47b7b6b407",
-   "f20a2709a9",
    "51b02564aa",
    "8bd7e422d9",
    "72e9e1d9bd",
@@ -35,21 +27,13 @@
    "e0dc14a3f7",
    "1f0d5a5dd7",
    "768782d2c2",
-   "7631d7dbbb",
    "f36b572b9f",
    "e8f4a18aed",
    "40975b9ec6",
-   "afa38ecbad"
+   "afa38ecbad",
+   "fe30775eb6"
   ],
   "nuevos_desde": {
-   "887baff0d0": "2026-12-21T06:01-03:00",
-   "bd8b8c16bd": "2026-12-21T06:01-03:00",
-   "eba5c82c6c": "2026-12-21T06:01-03:00",
-   "9e7a7a44e3": "2026-12-21T06:01-03:00",
-   "42f6d6f9f1": "2026-12-21T06:01-03:00",
-   "3c827c4d1b": "2026-12-21T06:01-03:00",
-   "47b7b6b407": "2026-12-21T06:01-03:00",
-   "f20a2709a9": "2026-12-21T06:01-03:00",
    "51b02564aa": "2026-12-21T16:07-03:00",
    "8bd7e422d9": "2026-12-21T16:07-03:00",
    "72e9e1d9bd": "2026-12-21T16:07-03:00",
@@ -69,29 +53,29 @@
    "e0dc14a3f7": "2026-12-21T22:43-03:00",
    "1f0d5a5dd7": "2026-12-21T22:43-03:00",
    "768782d2c2": "2026-12-21T22:43-03:00",
-   "7631d7dbbb": "2026-12-21T22:43-03:00",
    "f36b572b9f": "2026-12-21T22:43-03:00",
    "e8f4a18aed": "2026-12-21T22:43-03:00",
    "40975b9ec6": "2026-12-21T22:43-03:00",
-   "afa38ecbad": "2026-12-21T22:43-03:00"
+   "afa38ecbad": "2026-12-21T22:43-03:00",
+   "fe30775eb6": "2026-12-22T06:01-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 12,
+  "llamadas_ia": 6,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-21T22:23-03:00",
+  "ultima_completa": "2026-12-22T05:52-03:00",
   "modo": "completa",
-  "paginas_revisadas": 9,
+  "paginas_revisadas": 5,
   "busquedas": 107,
   "fuentes_fijas": 9,
   "errores": 7,
   "noticias_desde": "2026-12-21",
-  "noticias_viejas_descartadas": 355,
+  "noticias_viejas_descartadas": 350,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 4,
-  "imagenes_encontradas": 2
+  "generos_ia": 0,
+  "imagenes_encontradas": 0
  },
- "total": 657,
+ "total": 652,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -2978,44 +2962,6 @@
    "actualizado": "2026-11-22"
   },
   {
-   "titulo": "Paloma Salas en Santiago",
-   "categoria": "standup",
-   "fecha_inicio": "2026-11-23",
-   "fecha_fin": "2026-12-21",
-   "hora": "19:30",
-   "horario": "Funciones: 30 de noviembre",
-   "lugar": "Comedy Restobar",
-   "direccion": null,
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $12.000",
-   "descripcion": "Temporada de stand-up de Paloma Salas en Comedy Restobar.",
-   "imagen": "https://d1j41obag63mfa.cloudfront.net/foto/afiches/4649e293-1469-46f0-afc0-f96b61cd683c-46bbb16e0d1e.webp",
-   "fotos": null,
-   "url": "https://resonarapp.cl/humor/santiago",
-   "fuentes": [
-    {
-     "nombre": "Resonar",
-     "url": "https://resonarapp.cl/humor/santiago"
-    },
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/show-de-stand-up/hoy"
-    },
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/paloma-salas-pte-alto-ruta-78-13-de-noviembre-20-00-hrs"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "a20746cf0e",
-   "agregado": "2026-11-23",
-   "actualizado": "2026-12-01"
-  },
-  {
    "titulo": "Imitación a la vida",
    "categoria": "museos",
    "fecha_inicio": "2026-11-24",
@@ -4759,130 +4705,6 @@
    "actualizado": "2026-12-19"
   },
   {
-   "titulo": "Construkto",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-21",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Sala Nemesio",
-   "direccion": "Av. Alcalde Fernando Castillo Velasco 8580 La Región Metropolitana CL, 7860506 Reina",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "“Construkto” llega a Sala Nemesio con una experiencia de música electrónica y arte audiovisual en vivo21 de diciembre · 19:00 horas · Cine Sala Nemesio, Av. Fer",
-   "imagen": "https://cdn.keai.cl/events/22292-423088dc3d33f1e386a3aeca8f8bec19.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/construkto-22292",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/construkto-22292"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "e839a45264",
-   "agregado": "2026-12-03",
-   "actualizado": "2026-12-03",
-   "genero": "electronica"
-  },
-  {
-   "titulo": "Sacred Emmuzikal Vocale",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-21",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Palacio Cousiño",
-   "direccion": "Calle Diez de Julio 179",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Presentación musical gratuita de Sacred Emmuzikal Vocale en el Palacio Cousiño.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/",
-   "fuentes": [
-    {
-     "nombre": "Home - Radio Agricultura",
-     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-navidenos-gratis-santiago-diciembre-2026_20261201/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "4b58364ed4",
-   "agregado": "2026-12-02",
-   "actualizado": "2026-12-02",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Concierto: Un Puerto para Navidad en Iglesia San Lázaro",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-21",
-   "fecha_fin": null,
-   "hora": "19:30",
-   "horario": null,
-   "lugar": "Avda. Ejército Libertador 415",
-   "direccion": "Avda. Ejército Libertador 415",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Un puerto para Navidad | Concierto de Navidad Accentus 2026 Esta Navidad, Accentus te invita a compartir una velada donde la música y el teatro se encuentran e",
-   "imagen": "https://cdn.keai.cl/events/22209-03a768ff775051d907c55849417d3d87.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/concierto-un-puerto-para-navidad-en-iglesia-san-lazaro-22209",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/concierto-un-puerto-para-navidad-en-iglesia-san-lazaro-22209"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "c1dd838841",
-   "agregado": "2026-12-02",
-   "actualizado": "2026-12-02",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Caravana de Navidad Coca-Cola en Providencia",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-21",
-   "fecha_fin": null,
-   "hora": "20:30",
-   "horario": "20:30 a 22:30 hrs",
-   "lugar": "Frontis de la Municipalidad de Providencia",
-   "direccion": "Av. Pedro de Valdivia 963",
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Cierre de la gira 2026 de la Caravana de Navidad de Coca-Cola con recorrido circular en Providencia.",
-   "imagen": "https://static.theclinic.cl/media/2026/12/21-175442_uhno_navidad.png",
-   "fotos": null,
-   "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/",
-   "fuentes": [
-    {
-     "nombre": "The Clinic",
-     "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "7631d7dbbb",
-   "agregado": "2026-12-21",
-   "actualizado": "2026-12-21",
-   "genero": "otros"
-  },
-  {
    "titulo": "Jazzfluencers Projazz en Grez",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-21",
@@ -4942,49 +4764,6 @@
    "id": "7a481859a7",
    "agregado": "2026-11-20",
    "actualizado": "2026-11-20"
-  },
-  {
-   "titulo": "Caribe Music Fest 2026 @ Santander Arena",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-21",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Santander Arena",
-   "direccion": "Av. Beaucheff, 1204",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Caribe Music Fest 2026 at Santander Arena at 2026-12-21",
-   "imagen": "https://images.sk-static.com/images/media/profile_images/events/43430677/huge_avatar?series_id=3806656",
-   "fotos": null,
-   "url": "https://www.songkick.com/es/festivals/3806656-caribe-music-fest/id/43430677-caribe-music-fest-2026?utm_medium=organic&utm_source=microformat",
-   "fuentes": [
-    {
-     "nombre": "songkick.com",
-     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/genre/jazz"
-    },
-    {
-     "nombre": "songkick.com",
-     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/genre/indie-alternative"
-    },
-    {
-     "nombre": "Cooperativa.cl",
-     "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html"
-    },
-    {
-     "nombre": "songkick.com",
-     "url": "https://www.songkick.com/es/metro-areas/27525-chile-santiago/2026/genre/indie-alternative"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "b2f4ac4e18",
-   "agregado": "2026-11-14",
-   "actualizado": "2026-12-04",
-   "genero": "cumbia"
   },
   {
    "titulo": "Exposición “Las que no se dejaron borrar” - Laura Rojbel",
@@ -5302,6 +5081,36 @@
    "id": "0ceee00ba2",
    "agregado": "2026-12-03",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Feria Navideña Juguetex",
+   "categoria": "anime",
+   "fecha_inicio": "2026-12-22",
+   "fecha_fin": "2026-12-23",
+   "hora": null,
+   "horario": null,
+   "lugar": "VIVO Outlet Parque Los Toros",
+   "direccion": "Av. Concha y Toro 25",
+   "comuna": "Puente Alto",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Feria navideña de coleccionismo, cultura pop, juguetes clásicos y artículos de anime liderada por Juan Pablo Alfonso.",
+   "imagen": "https://www.lacuarta.com/resizer/v2/NZ24KG4TOVD4RJQV6T4R6BQX4Q.jpg?auth=fe5a0e61d11e4f8a51e50b5e07cd6861d50f8e0af299fb0048611a07fd4b54c1&height=630&width=1200&smart=true",
+   "fotos": null,
+   "url": "https://www.lacuarta.com/glamorama/noticia/de-chico-reality-a-amante-del-coleccionismo-juan-pablo-alfonso-lidera-una-novedosa-feria-navidena-en-puente-alto/",
+   "fuentes": [
+    {
+     "nombre": "La Cuarta",
+     "url": "https://www.lacuarta.com/glamorama/noticia/de-chico-reality-a-amante-del-coleccionismo-juan-pablo-alfonso-lidera-una-novedosa-feria-navidena-en-puente-alto/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "fe30775eb6",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
   },
   {
    "titulo": "Morfina & Suerte de Ludópata",
@@ -14735,6 +14544,14 @@
     {
      "nombre": "La Cuarta",
      "url": "https://www.lacuarta.com/musica/noticia/orquesta-de-jovenes-musicos-seleccionados-de-nueve-paises-dara-vida-a-la-sinfonia-pastoral-de-beethoven/"
+    },
+    {
+     "nombre": "ADN Radio",
+     "url": "https://www.adnradio.cl/2026/12/21/con-un-homenaje-a-beethoven-el-concierto-que-reunira-a-jovenes-musicos-de-nueve-paises-en-santiago/"
+    },
+    {
+     "nombre": "El Mostrador",
+     "url": "https://www.elmostrador.cl/cultura/2026/12/22/orquesta-de-jovenes-musicos-seleccionados-en-9-paises-da-vida-a-la-sinfonia-pastoral-de-beethoven/"
     }
    ],
    "desde_imagen": false,
@@ -14742,7 +14559,7 @@
    "origen": "ia",
    "id": "2ad2ea241d",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-21",
+   "actualizado": "2026-12-22",
    "genero": "clasica"
   },
   {
@@ -15079,6 +14896,10 @@
     {
      "nombre": "DUPLOS",
      "url": "https://duplos.cl/entretenimiento/festival-las-condes-2027-humor-dino-gordillo-bodoque-que-dia/295523/2026/12/18/"
+    },
+    {
+     "nombre": "Chilevisión",
+     "url": "https://www.chilevision.cl/programas/festivales-chv/dos-noches-para-reir-estos-son-los-humoristas-que-se-presentaran-en-el-festival-de-las-condes-2027/"
     }
    ],
    "desde_imagen": true,
@@ -15086,7 +14907,7 @@
    "origen": "ia",
    "id": "1b93d23f31",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-22",
    "genero": "pop"
   },
   {
