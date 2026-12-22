@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-22T06:01-03:00",
+ "actualizado": "2026-12-22T14:01-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-22T06:01-03:00",
+  "fecha": "2026-12-22T14:01-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 24,
-  "nuevos_esta_vez": 1,
+  "eventos_nuevos": 43,
+  "nuevos_esta_vez": 19,
   "nuevos_ids": [
    "51b02564aa",
    "8bd7e422d9",
@@ -31,7 +31,26 @@
    "e8f4a18aed",
    "40975b9ec6",
    "afa38ecbad",
-   "fe30775eb6"
+   "fe30775eb6",
+   "cccc93ee8a",
+   "b9139a2dc3",
+   "62f03a9854",
+   "1c970341f4",
+   "40d33ec2be",
+   "203548a997",
+   "26fb3607a6",
+   "32a219df55",
+   "cbbbf3c897",
+   "e56f2904cf",
+   "9b2fbc4ccd",
+   "33f95e98da",
+   "99ba95bb72",
+   "29f4dcecb2",
+   "67661baff7",
+   "1cce75a227",
+   "3a4e530488",
+   "ce69bbd120",
+   "88d3ab0f7d"
   ],
   "nuevos_desde": {
    "51b02564aa": "2026-12-21T16:07-03:00",
@@ -57,25 +76,44 @@
    "e8f4a18aed": "2026-12-21T22:43-03:00",
    "40975b9ec6": "2026-12-21T22:43-03:00",
    "afa38ecbad": "2026-12-21T22:43-03:00",
-   "fe30775eb6": "2026-12-22T06:01-03:00"
+   "fe30775eb6": "2026-12-22T06:01-03:00",
+   "cccc93ee8a": "2026-12-22T14:01-03:00",
+   "b9139a2dc3": "2026-12-22T14:01-03:00",
+   "62f03a9854": "2026-12-22T14:01-03:00",
+   "1c970341f4": "2026-12-22T14:01-03:00",
+   "40d33ec2be": "2026-12-22T14:01-03:00",
+   "203548a997": "2026-12-22T14:01-03:00",
+   "26fb3607a6": "2026-12-22T14:01-03:00",
+   "32a219df55": "2026-12-22T14:01-03:00",
+   "cbbbf3c897": "2026-12-22T14:01-03:00",
+   "e56f2904cf": "2026-12-22T14:01-03:00",
+   "9b2fbc4ccd": "2026-12-22T14:01-03:00",
+   "33f95e98da": "2026-12-22T14:01-03:00",
+   "99ba95bb72": "2026-12-22T14:01-03:00",
+   "29f4dcecb2": "2026-12-22T14:01-03:00",
+   "67661baff7": "2026-12-22T14:01-03:00",
+   "1cce75a227": "2026-12-22T14:01-03:00",
+   "3a4e530488": "2026-12-22T14:01-03:00",
+   "ce69bbd120": "2026-12-22T14:01-03:00",
+   "88d3ab0f7d": "2026-12-22T14:01-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 6,
+  "llamadas_ia": 5,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-22T05:52-03:00",
+  "ultima_completa": "2026-12-22T13:44-03:00",
   "modo": "completa",
-  "paginas_revisadas": 5,
+  "paginas_revisadas": 3,
   "busquedas": 107,
   "fuentes_fijas": 9,
   "errores": 7,
-  "noticias_desde": "2026-12-21",
-  "noticias_viejas_descartadas": 350,
+  "noticias_desde": "2026-12-22",
+  "noticias_viejas_descartadas": 364,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 0,
-  "imagenes_encontradas": 0
+  "generos_ia": 1,
+  "imagenes_encontradas": 2
  },
- "total": 652,
+ "total": 671,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -8630,6 +8668,36 @@
    "genero": "indie"
   },
   {
+   "titulo": "Natalia Valdebenito – Gira Bares en Quilicura",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-06",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Comadre Lola",
+   "direccion": null,
+   "comuna": "Quilicura",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$20.000 aprox.",
+   "descripcion": "La comediante Natalia Valdebenito inicia su Gira Bares 2027 con un show de stand-up comedy íntimo y cercano en Quilicura.",
+   "imagen": "https://www.elperiodista.cl/wp-content/uploads/2026/12/Natalia_Valdebenito.jpeg",
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "32a219df55",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
    "titulo": "Una lucha contra",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-06",
@@ -8864,6 +8932,36 @@
    "id": "d76f986fb6",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-20"
+  },
+  {
+   "titulo": "Exit Lo Barnechea - Teatro a Mil 2027",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-07",
+   "fecha_fin": "2027-01-08",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "El Rodeo, Lo Barnechea",
+   "direccion": "El Rodeo, Lo Barnechea",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "EXITDe: Cirque Inextremiste | Dirección: Yann EcauvrePaís: FranciaDisciplina: Circo aéreoDuración: 50 minutosRecomendación: Todo públicoIdioma: Sin diálogosRESE",
+   "imagen": "https://cdn.keai.cl/events/23406-cbccb5eaede99d10507ccedf0e9f4b17.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/exit-lo-barnechea-teatro-a-mil-2027-23406",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/exit-lo-barnechea-teatro-a-mil-2027-23406"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "203548a997",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
   },
   {
    "titulo": "Amiga, date cuenta",
@@ -10549,6 +10647,41 @@
    "actualizado": "2026-11-19"
   },
   {
+   "titulo": "Fuente Carrasco",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-13",
+   "fecha_fin": "2027-01-14",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Club San Miguel",
+   "direccion": "Llano Subercaseaux 3597, 8910183 San Miguel, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto en vivo de Fuente Carrasco en el Club San Miguel.",
+   "imagen": "https://static.ptocdn.net/images/eventos/edo154_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/fuentecarrasco-club-sanmiguel-enero",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/fuentecarrasco-club-sanmiguel-enero"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/fuente-carrasco-fuente-carrasco-23404"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "51b02564aa",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-22",
+   "genero": "folclor"
+  },
+  {
    "titulo": "Martin Benavides & Ed Neidhart",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-13",
@@ -10578,37 +10711,6 @@
    "agregado": "2026-11-20",
    "actualizado": "2026-11-20",
    "genero": "electronica"
-  },
-  {
-   "titulo": "Fuente Carrasco",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-13",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Club San Miguel",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Concierto en vivo de Fuente Carrasco en el Club San Miguel.",
-   "imagen": "https://static.ptocdn.net/images/eventos/edo154_calugalistado.jpg",
-   "fotos": null,
-   "url": "https://www.puntoticket.com/evento/fuentecarrasco-club-sanmiguel-enero",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/fuentecarrasco-club-sanmiguel-enero"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "51b02564aa",
-   "agregado": "2026-12-21",
-   "actualizado": "2026-12-21",
-   "genero": "folclor"
   },
   {
    "titulo": "Ludocrónicas Reforjadas",
@@ -10825,6 +10927,36 @@
    "agregado": "2026-12-17",
    "actualizado": "2026-12-20",
    "genero": "rock"
+  },
+  {
+   "titulo": "Natalia Valdebenito – Gira Bares en Chillán",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Magnolia Bar",
+   "direccion": null,
+   "comuna": "Chillán",
+   "ciudad": "Chillán",
+   "region": "Región de Ñuble",
+   "precio": "$20.000 aprox.",
+   "descripcion": "Show de stand-up comedy de Natalia Valdebenito en Chillán como parte de su Gira Bares 2027.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "cbbbf3c897",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
   },
   {
    "titulo": "TEATRO CACHAFAZ Ciclo de teatro-Podcast en vivo-La terapia QL del panda-Jueves 14 de Enero 19:30 hrs 14 ENE Desde: CLP 22.000 CLP",
@@ -11413,6 +11545,36 @@
    "id": "aa2b754e1d",
    "agregado": "2026-11-21",
    "actualizado": "2026-12-06"
+  },
+  {
+   "titulo": "Natalia Valdebenito – Gira Bares en Concepción",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Lihuen",
+   "direccion": null,
+   "comuna": "Concepción",
+   "ciudad": "Concepción",
+   "region": "Región del Biobío",
+   "precio": "$20.000 aprox.",
+   "descripcion": "Natalia Valdebenito se presenta en Concepción con su show de stand-up comedy dentro de la Gira Bares 2027.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "e56f2904cf",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
   },
   {
    "titulo": "Show de stand up-Batalla de Comediantes-Viernes 15 Enero 22:15 hrs",
@@ -12602,6 +12764,36 @@
    "genero": "metal"
   },
   {
+   "titulo": "Natalia Valdebenito – Gira Bares en Iquique",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-20",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Jardín del Jolgorio",
+   "direccion": null,
+   "comuna": "Iquique",
+   "ciudad": "Iquique",
+   "region": "Región de Tarapacá",
+   "precio": "$20.000 aprox.",
+   "descripcion": "La comediante Natalia Valdebenito llega a Iquique con su rutina de stand-up comedy en el marco de su Gira Bares 2027.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "9b2fbc4ccd",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
    "titulo": "Te amo",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-20",
@@ -12936,6 +13128,36 @@
    "id": "636188b260",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Natalia Valdebenito – Gira Bares en Quillota",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-21",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Garage 597",
+   "direccion": null,
+   "comuna": "Quillota",
+   "ciudad": "Quillota",
+   "region": "Región de Valparaíso",
+   "precio": "$20.000 aprox.",
+   "descripcion": "Show de stand-up comedy de Natalia Valdebenito en Garage 597 de Quillota.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "33f95e98da",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
   },
   {
    "titulo": "Rosario Alfonso",
@@ -13440,6 +13662,36 @@
    "id": "b06c2481db",
    "agregado": "2026-11-15",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Natalia Valdebenito – Gira Bares en Punta Arenas",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Gyros Bar",
+   "direccion": null,
+   "comuna": "Punta Arenas",
+   "ciudad": "Punta Arenas",
+   "region": "Región de Magallanes y de la Antártica Chilena",
+   "precio": "$20.000 aprox.",
+   "descripcion": "Natalia Valdebenito presenta su rutina de comedia e improvisación en Punta Arenas.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "99ba95bb72",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
   },
   {
    "titulo": "Rulo",
@@ -14166,6 +14418,36 @@
    "actualizado": "2026-12-21"
   },
   {
+   "titulo": "Natalia Valdebenito – Gira Bares en Puerto Natales",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "El Club Sport Bar",
+   "direccion": null,
+   "comuna": "Natales",
+   "ciudad": "Puerto Natales",
+   "region": "Región de Magallanes y de la Antártica Chilena",
+   "precio": "$20.000 aprox.",
+   "descripcion": "Presentación de stand-up comedy de Natalia Valdebenito en El Club Sport Bar de Puerto Natales.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "29f4dcecb2",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
    "titulo": "Neo",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-23",
@@ -14385,6 +14667,36 @@
    "genero": "indie"
   },
   {
+   "titulo": "LA NUEVA OBRA",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-25",
+   "fecha_fin": "2027-01-26",
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Avenida Libertador Bernardo O'Higgins, Santiago",
+   "direccion": "Avenida Libertador Bernardo O'Higgins, Santiago",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Duración: 70 minutos Edad recomendada: +14Una compañía de teatro se queda sin dinero y ya no puede pagar la bodega donde guarda sus escenografías,vestuarios y u",
+   "imagen": "https://cdn.keai.cl/events/23420-447d6866ea73f31e7a6078c3b048d232.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/la-nueva-obra-23420",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/la-nueva-obra-23420"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "40d33ec2be",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
    "titulo": "Concierto Contrastes Sinfónicos - Orquesta Sinfónica Nacional Juvenil FOJI",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-25",
@@ -14449,6 +14761,36 @@
    "agregado": "2026-12-18",
    "actualizado": "2026-12-19",
    "genero": "jazz"
+  },
+  {
+   "titulo": "Cerdo, Una Comedia en Tres Actos con Un Final Feliz",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": "2027-01-27",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Centro Cultural Teatro del Puente",
+   "direccion": "Río Mapocho, entre puentes Pío Nono y Purísima, 8420488 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Edad recomendada: +14Duración: 90 minutosCerdo, una comedia en tres actos con un final feliz cuenta la historia del primer centro de estudiantes de izquierda en",
+   "imagen": "https://cdn.keai.cl/events/23428-981471a7297279dd1bded276720665fe.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/cerdo-una-comedia-en-tres-actos-con-un-final-feliz-23428",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/cerdo-una-comedia-en-tres-actos-con-un-final-feliz-23428"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "1c970341f4",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
   },
   {
    "titulo": "Hermanos Ilabaca: Después de la Canción",
@@ -15148,6 +15490,66 @@
    "genero": "metal"
   },
   {
+   "titulo": "El nacimiento del payaso",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-30",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Sala 2",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.000",
+   "descripcion": "Juglaresca para payaso cuentero, es un unipersonal que explora los orígenes del payaso criollo chileno fusionando la comedia del arte, el lenguaje clown, la poesía popular chilena y la música en vivo, narrando la historia de un niño abandon",
+   "imagen": "https://www.sangines.cl/wp-content/uploads/2026/12/OPCION-1-640X640-copia.png",
+   "fotos": null,
+   "url": "https://www.sangines.cl/evento/el-nacimiento-del-payaso/",
+   "fuentes": [
+    {
+     "nombre": "Teatro San Ginés",
+     "url": "https://www.sangines.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "26fb3607a6",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
+   "titulo": "El sastrecillo valiente",
+   "categoria": "medieval",
+   "fecha_inicio": "2027-01-30",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Sala 2",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.000",
+   "descripcion": "Basándonos en un teatro ligado a la comicidad, el clown y la comedia del arte, desarrollamos este espectáculo del cuento de los hermanos Grimm \"El Sastrecillo valiente\" que cuenta la historia de un pequeño sastrecillo que luchará contra gig",
+   "imagen": "https://www.sangines.cl/wp-content/uploads/2026/12/Merlina_640x640-px-copia.png",
+   "fotos": null,
+   "url": "https://www.sangines.cl/evento/el-sastrecillo-valiente/",
+   "fuentes": [
+    {
+     "nombre": "Teatro San Ginés",
+     "url": "https://www.sangines.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "62f03a9854",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
    "titulo": "Hernán Cattaneo",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-30",
@@ -15300,6 +15702,36 @@
    "actualizado": "2026-12-02"
   },
   {
+   "titulo": "Natalia Valdebenito – Gira Bares en San Antonio",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-03",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Araukasa",
+   "direccion": null,
+   "comuna": "San Antonio",
+   "ciudad": "San Antonio",
+   "region": "Región de Valparaíso",
+   "precio": "$20.000 aprox.",
+   "descripcion": "Natalia Valdebenito lleva su show de stand-up comedy a Araukasa en San Antonio.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "67661baff7",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
    "titulo": "D'espairsRay",
    "categoria": "anime",
    "fecha_inicio": "2027-02-04",
@@ -15434,6 +15866,36 @@
    "genero": "rock"
   },
   {
+   "titulo": "Natalia Valdebenito – Gira Bares en Valdivia",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-04",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "La Bota Cervecera",
+   "direccion": null,
+   "comuna": "Valdivia",
+   "ciudad": "Valdivia",
+   "region": "Región de Los Ríos",
+   "precio": "$20.000 aprox.",
+   "descripcion": "Show de comedia en vivo de Natalia Valdebenito en La Bota Cervecera de Valdivia.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "1cce75a227",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
+  },
+  {
    "titulo": "Comer, Rezar, We!@r",
    "categoria": "standup",
    "fecha_inicio": "2027-02-05",
@@ -15462,6 +15924,36 @@
    "id": "50a9e6a62d",
    "agregado": "2026-11-23",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Natalia Valdebenito – Gira Bares en Osorno",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-05",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Matureo Bar",
+   "direccion": null,
+   "comuna": "Osorno",
+   "ciudad": "Osorno",
+   "region": "Región de Los Lagos",
+   "precio": "$20.000 aprox.",
+   "descripcion": "Presentación de la comediante Natalia Valdebenito en Osorno como parte de su Gira Bares 2027.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "3a4e530488",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
   },
   {
    "titulo": "Kidd Voodoo - Ojitos Verdes Tour",
@@ -15524,6 +16016,36 @@
    "agregado": "2026-11-14",
    "actualizado": "2026-11-14",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Natalia Valdebenito – Gira Bares en Puerto Montt",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-06",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Los 3 Platos",
+   "direccion": null,
+   "comuna": "Puerto Montt",
+   "ciudad": "Puerto Montt",
+   "region": "Región de Los Lagos",
+   "precio": "$20.000 aprox.",
+   "descripcion": "Show de stand-up comedy de Natalia Valdebenito en Los 3 Platos de Puerto Montt.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "ce69bbd120",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
   },
   {
    "titulo": "Perreolandia 2027",
@@ -15656,6 +16178,36 @@
    "agregado": "2026-11-29",
    "actualizado": "2026-11-30",
    "genero": "metal"
+  },
+  {
+   "titulo": "Natalia Valdebenito – Gira Bares en Valparaíso",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-11",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Trotamundos",
+   "direccion": null,
+   "comuna": "Valparaíso",
+   "ciudad": "Valparaíso",
+   "region": "Región de Valparaíso",
+   "precio": "$20.000 aprox.",
+   "descripcion": "Cierre de la Gira Bares 2027 de Natalia Valdebenito con su show de comedia en Trotamundos Valparaíso.",
+   "imagen": "https://www.elperiodista.cl/wp-content/uploads/2026/12/Natalia_Valdebenito.jpeg",
+   "fotos": null,
+   "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/natalia-valdebenito-anuncia-gira-de-verano-en-12-ciudades-de-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "88d3ab0f7d",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22"
   },
   {
    "titulo": "Pitbull en Santiago",
@@ -18579,6 +19131,37 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Omar Courtz",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-04-06",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Santander Arena - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto del artista urbano Omar Courtz en Santiago.",
+   "imagen": "https://static.ptocdn.net/images/eventos/jts138_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/omar-courtz",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/omar-courtz"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "cccc93ee8a",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22",
+   "genero": "trap"
+  },
+  {
    "titulo": "Sinfonía de Abril: Shigatsu Wa Kimi No Uso en Concierto",
    "categoria": "conciertos",
    "fecha_inicio": "2027-04-10",
@@ -19906,6 +20489,37 @@
    "agregado": "2026-11-15",
    "actualizado": "2026-12-17",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Marky Ramone",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-05-01",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Cúpula Parque O'Higgins - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto de Marky Ramone, baterista histórico de los Ramones, tocando punk rock en vivo.",
+   "imagen": "https://static.ptocdn.net/images/eventos/tom058_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/marky-ramone-cupula-parque-ohiggins-may-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/marky-ramone-cupula-parque-ohiggins-may-2027"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "b9139a2dc3",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22",
+   "genero": "rock"
   },
   {
    "titulo": "Mon Laferte en el Estadio Nacional",
