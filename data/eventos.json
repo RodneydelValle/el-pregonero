@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-21T16:07-03:00",
+ "actualizado": "2026-12-21T22:43-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-21T16:07-03:00",
+  "fecha": "2026-12-21T22:43-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 17,
-  "nuevos_esta_vez": 9,
+  "eventos_nuevos": 32,
+  "nuevos_esta_vez": 15,
   "nuevos_ids": [
    "887baff0d0",
    "bd8b8c16bd",
@@ -24,7 +24,22 @@
    "fbfd7f9d72",
    "da60e04396",
    "06e9e6bc10",
-   "08a04bd555"
+   "08a04bd555",
+   "60de5cd0fd",
+   "1a0cea262e",
+   "c7c195b36a",
+   "8f90e24a48",
+   "3c47460161",
+   "e972e9b8dd",
+   "2c8240894e",
+   "e0dc14a3f7",
+   "1f0d5a5dd7",
+   "768782d2c2",
+   "7631d7dbbb",
+   "f36b572b9f",
+   "e8f4a18aed",
+   "40975b9ec6",
+   "afa38ecbad"
   ],
   "nuevos_desde": {
    "887baff0d0": "2026-12-21T06:01-03:00",
@@ -43,25 +58,40 @@
    "fbfd7f9d72": "2026-12-21T16:07-03:00",
    "da60e04396": "2026-12-21T16:07-03:00",
    "06e9e6bc10": "2026-12-21T16:07-03:00",
-   "08a04bd555": "2026-12-21T16:07-03:00"
+   "08a04bd555": "2026-12-21T16:07-03:00",
+   "60de5cd0fd": "2026-12-21T22:43-03:00",
+   "1a0cea262e": "2026-12-21T22:43-03:00",
+   "c7c195b36a": "2026-12-21T22:43-03:00",
+   "8f90e24a48": "2026-12-21T22:43-03:00",
+   "3c47460161": "2026-12-21T22:43-03:00",
+   "e972e9b8dd": "2026-12-21T22:43-03:00",
+   "2c8240894e": "2026-12-21T22:43-03:00",
+   "e0dc14a3f7": "2026-12-21T22:43-03:00",
+   "1f0d5a5dd7": "2026-12-21T22:43-03:00",
+   "768782d2c2": "2026-12-21T22:43-03:00",
+   "7631d7dbbb": "2026-12-21T22:43-03:00",
+   "f36b572b9f": "2026-12-21T22:43-03:00",
+   "e8f4a18aed": "2026-12-21T22:43-03:00",
+   "40975b9ec6": "2026-12-21T22:43-03:00",
+   "afa38ecbad": "2026-12-21T22:43-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 20,
+  "llamadas_ia": 12,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-21T15:56-03:00",
+  "ultima_completa": "2026-12-21T22:23-03:00",
   "modo": "completa",
-  "paginas_revisadas": 16,
+  "paginas_revisadas": 9,
   "busquedas": 107,
   "fuentes_fijas": 9,
   "errores": 7,
   "noticias_desde": "2026-12-21",
-  "noticias_viejas_descartadas": 349,
+  "noticias_viejas_descartadas": 355,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 3,
-  "imagenes_encontradas": 0
+  "generos_ia": 4,
+  "imagenes_encontradas": 2
  },
- "total": 642,
+ "total": 657,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -4822,6 +4852,37 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Caravana de Navidad Coca-Cola en Providencia",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-21",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": "20:30 a 22:30 hrs",
+   "lugar": "Frontis de la Municipalidad de Providencia",
+   "direccion": "Av. Pedro de Valdivia 963",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Cierre de la gira 2026 de la Caravana de Navidad de Coca-Cola con recorrido circular en Providencia.",
+   "imagen": "https://static.theclinic.cl/media/2026/12/21-175442_uhno_navidad.png",
+   "fotos": null,
+   "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/",
+   "fuentes": [
+    {
+     "nombre": "The Clinic",
+     "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "7631d7dbbb",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "otros"
+  },
+  {
    "titulo": "Jazzfluencers Projazz en Grez",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-21",
@@ -5274,6 +5335,36 @@
    "genero": "rock"
   },
   {
+   "titulo": "Cuentacuentos de Navidad en la Biblioteca de Vitacura",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-23",
+   "fecha_fin": null,
+   "hora": "17:00",
+   "horario": "17:00 hrs",
+   "lugar": "Biblioteca de Vitacura",
+   "direccion": "Av. San Josemaría Escrivá de Balaguer 6420",
+   "comuna": "Vitacura",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Lectura gratuita del cuento navideño '¡Cucu, Papá Noel!' a cargo del actor y autor Nico Toro.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/",
+   "fuentes": [
+    {
+     "nombre": "The Clinic",
+     "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f36b572b9f",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21"
+  },
+  {
    "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 23 DICIEMBRE ★ Club Subterráneo",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-23",
@@ -5459,6 +5550,37 @@
    "id": "7e8c45619d",
    "agregado": "2026-11-27",
    "actualizado": "2026-11-27"
+  },
+  {
+   "titulo": "Concierto navideño: Orquesta Municipal Latinoamericana y Coro Sinfónico Usach",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-23",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": "19:30 hrs",
+   "lugar": "Parroquia Santa Cruz",
+   "direccion": "Pingüinos 4255",
+   "comuna": "Estación Central",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Concierto navideño gratuito abierto a todo espectador en el sector de Los Nogales.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/",
+   "fuentes": [
+    {
+     "nombre": "The Clinic",
+     "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "e8f4a18aed",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "clasica"
   },
   {
    "titulo": "Piazzolla por Sexteto Bandó en Sala Master",
@@ -7146,6 +7268,37 @@
    "actualizado": "2026-12-21"
   },
   {
+   "titulo": "Perrogato + Magnolia Nojutsu en Bar de René",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-30",
+   "fecha_fin": "2026-12-31",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Av. Santa Isabel 0369",
+   "direccion": "Av. Santa Isabel 0369",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Bar de René presenta a PERROGATO + MAGNOLIA NOJUTSU en vivo! Dos bandas iconicas de la escena indie nacional se unen para tocar por primera vez juntas y",
+   "imagen": "https://cdn.keai.cl/events/23361-192b2e724171ca5941663af844751b26.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/perrogato-magnolia-nojutsu-en-bar-de-rene-23361",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/perrogato-magnolia-nojutsu-en-bar-de-rene-23361"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c7c195b36a",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "indie"
+  },
+  {
    "titulo": "Los Martin Revolver",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-30",
@@ -7294,6 +7447,37 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Anyma: ÆDEN – New Year’s Eve Experience",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-31",
+   "fecha_fin": "2027-01-01",
+   "hora": "20:00",
+   "horario": "Desde las 20:00 hrs",
+   "lugar": "Espacio Riesco Open Air",
+   "direccion": null,
+   "comuna": "Huechuraba",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $81.550",
+   "descripcion": "Experiencia de música electrónica de gran formato para recibir el Año Nuevo 2027 con Matteo Milleri y otros DJs.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.puntoticket.com",
+   "fuentes": [
+    {
+     "nombre": "Chile es TUYO",
+     "url": "https://chileestuyo.cl/panoramas-ano-nuevo-2027-fiestas-en-santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "40975b9ec6",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "electronica"
+  },
+  {
    "titulo": "Disco Night Fever 2027",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-31",
@@ -7325,18 +7509,53 @@
    "genero": "otros"
   },
   {
+   "titulo": "Fiesta de Año Nuevo Torre Entel 2027: Ráfaga y Zúmbale Primo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-31",
+   "fecha_fin": "2027-01-01",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Torre Entel",
+   "direccion": "Alameda con Amunátegui",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Gran celebración de Año Nuevo en la Torre Entel con música en vivo de Ráfaga, Zúmbale Primo, Amigo de Artistas y DJ Pablito Pesadilla.",
+   "imagen": "https://static.theclinic.cl/media/og-watermarked/20261217-1835598-diseno-sin-titulo-26-46.jpg",
+   "fotos": null,
+   "url": "https://www.theclinic.cl/2026/12/17/rafaga-zumbale-primo-y-mas-asi-sera-la-fiesta-de-ano-nuevo-en-la-torre-entel/",
+   "fuentes": [
+    {
+     "nombre": "The Clinic",
+     "url": "https://www.theclinic.cl/2026/12/17/rafaga-zumbale-primo-y-mas-asi-sera-la-fiesta-de-ano-nuevo-en-la-torre-entel/"
+    },
+    {
+     "nombre": "Chile es TUYO",
+     "url": "https://chileestuyo.cl/panoramas-ano-nuevo-2027-fiestas-en-santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "f6b59da7c0",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-21",
+   "genero": "cumbia"
+  },
+  {
    "titulo": "Reload 2027: Fiesta de Año Nuevo en el Club Hípico",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-31",
    "fecha_fin": "2027-01-01",
    "hora": "22:30",
-   "horario": null,
+   "horario": "22:30 a 07:30 hrs",
    "lugar": "Club Hípico de Santiago",
    "direccion": "Avenida Blanco Encalada 2540",
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "Desde $25.000",
    "descripcion": "Clásica fiesta de Año Nuevo con tres ambientes musicales y música en vivo de La Combo Tortuga, DJs y más para despedir el 2026.",
    "imagen": "https://img.editor80.com/2K_gHDjmqKVFmTuSxGWm3bbNWU_u8hkqs4X8UY9N5Qg/rs:fill:1200:630:1/g:fp:0.5:0.5/f:jpg/aHR0cHM6Ly9tZWRpYS5lZGl0b3I4MC5jb20vdGVuYW50cy9lbi1jYW5jaGEvYXJjL1pVRVE0WjI3MkJIUlJHQVNHMlRSN0xLN1g0LnBuZw",
    "fotos": null,
@@ -7345,6 +7564,10 @@
     {
      "nombre": "En Cancha",
      "url": "https://www.encancha.cl/enlahora/panoramas/2026/12/11/reload-2027-artistas-y-precios-del-evento-en-el-club-hipico-328735.html"
+    },
+    {
+     "nombre": "Chile es TUYO",
+     "url": "https://chileestuyo.cl/panoramas-ano-nuevo-2027-fiestas-en-santiago/"
     }
    ],
    "desde_imagen": false,
@@ -7352,7 +7575,7 @@
    "origen": "ia",
    "id": "b05909ed4a",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-21",
    "genero": "cumbia"
   },
   {
@@ -7452,37 +7675,6 @@
    "genero": "trap"
   },
   {
-   "titulo": "Fiesta de Año Nuevo Torre Entel 2027: Ráfaga y Zúmbale Primo",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Torre Entel",
-   "direccion": "Alameda con Amunátegui",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Gran celebración de Año Nuevo en la Torre Entel con música en vivo de Ráfaga, Zúmbale Primo, Amigo de Artistas y DJ Pablito Pesadilla.",
-   "imagen": "https://static.theclinic.cl/media/og-watermarked/20261217-1835598-diseno-sin-titulo-26-46.jpg",
-   "fotos": null,
-   "url": "https://www.theclinic.cl/2026/12/17/rafaga-zumbale-primo-y-mas-asi-sera-la-fiesta-de-ano-nuevo-en-la-torre-entel/",
-   "fuentes": [
-    {
-     "nombre": "The Clinic",
-     "url": "https://www.theclinic.cl/2026/12/17/rafaga-zumbale-primo-y-mas-asi-sera-la-fiesta-de-ano-nuevo-en-la-torre-entel/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "f6b59da7c0",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
-   "genero": "cumbia"
-  },
-  {
    "titulo": "The Project Año Nuevo 2027",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-31",
@@ -7512,6 +7704,37 @@
    "agregado": "2026-12-06",
    "actualizado": "2026-12-06",
    "genero": "electronica"
+  },
+  {
+   "titulo": "Adrenalina: Fiesta de Año Nuevo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-01",
+   "fecha_fin": null,
+   "hora": "00:45",
+   "horario": "Desde las 00:45 hrs",
+   "lugar": "Matucana 100",
+   "direccion": "Avenida Matucana 100",
+   "comuna": "Estación Central",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $22.000",
+   "descripcion": "Fiesta organizada por Blondie para recibir el 2027 con clásicos de los 90, pop, eurobeat y dance en dos pistas.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.passline.com",
+   "fuentes": [
+    {
+     "nombre": "Chile es TUYO",
+     "url": "https://chileestuyo.cl/panoramas-ano-nuevo-2027-fiestas-en-santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "afa38ecbad",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "pop"
   },
   {
    "titulo": "Classic Open Air Park",
@@ -9776,6 +9999,37 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Héctor Pavez + los Insobornables en Pupuya Restaurant",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": "2027-01-10",
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Pupuya restaurant",
+   "direccion": "San Ignacio de Loyola 1955, 8361160 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Vuelve el concierto de Hector Pavez Pizarro y Los Insobornables a pedido del público. \"De Naranjas y Aguacates\" es un sentido homenaje a dos grandes figuras de",
+   "imagen": "https://cdn.keai.cl/events/23350-19e1409840339d3443b687dd575755c7.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/hector-pavez-los-insobornables-en-pupuya-restaurant-23350",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/hector-pavez-los-insobornables-en-pupuya-restaurant-23350"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "1a0cea262e",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "folclor"
+  },
+  {
    "titulo": "Show de stand up-Sala de profes-Sábado 9 Enero 20:30hrs",
    "categoria": "standup",
    "fecha_inicio": "2027-01-09",
@@ -10253,6 +10507,37 @@
    "genero": "metal"
   },
   {
+   "titulo": "Katseye - The Tribute Experience",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-10",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Coliseo - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show tributo en vivo dedicado a la música del grupo pop Katseye en el Teatro Coliseo.",
+   "imagen": "https://static.ptocdn.net/images/eventos/cco134_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/katseye-teatro-coliseo-ene-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/katseye-teatro-coliseo-ene-2027"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "60de5cd0fd",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "pop"
+  },
+  {
    "titulo": "Amour | Amor Festival",
    "categoria": "museos",
    "fecha_inicio": "2027-01-11",
@@ -10607,6 +10892,37 @@
    "agregado": "2026-12-20",
    "actualizado": "2026-12-20",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Syderall | Viaje Sonoro Sideral en Sala Scd Egaña",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": "2027-01-15",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Sala SCD Egaña",
+   "direccion": "Avenida Larraín 5862 - Mall Plaza Egaña - Local T4038, La Reina, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Primer show del año 2027 donde descargaremos toda la potencia de nuestro implacable Hard Rock y te llevaremos en un viaje sonoro por nuestro espacio sideral. Ad",
+   "imagen": "https://cdn.keai.cl/events/23352-33eb9d12441ffeaea8752779066a2b2c.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/syderall-viaje-sonoro-sideral-en-sala-scd-egana-23352",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/syderall-viaje-sonoro-sideral-en-sala-scd-egana-23352"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "e972e9b8dd",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "rock"
   },
   {
    "titulo": "Sodamania Sinfónico: Tributo Soda Stereo en Aula Magna Manuel de Salas",
@@ -11581,6 +11897,37 @@
    "genero": "folclor"
   },
   {
+   "titulo": "Ame & Koke + Claudio Cordero en Rockstar Stage",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": "2027-01-17",
+   "hora": "21:30",
+   "horario": null,
+   "lugar": "Rockstar Stage",
+   "direccion": "Bombero Núñez 343",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Noche de Metal Progresivo en Rockstar Stage Este 16 de enero, Ame & Koke y Claudio Cordero se reúnen en Rockstar Stage para una noche dedicada al metal",
+   "imagen": "https://cdn.keai.cl/events/23360-9ddcd6e1d1a5c308688981306077d6d3.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/ame-koke-claudio-cordero-en-rockstar-stage-23360",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/ame-koke-claudio-cordero-en-rockstar-stage-23360"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "8f90e24a48",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "metal"
+  },
+  {
    "titulo": "ASSKHA SUMATHRA en Punta Arenas",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-16",
@@ -11639,6 +11986,37 @@
    "id": "227cd2d5e3",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Villalobos Cuarteto de Jazz en Hidden Cocktail Room",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": "2027-01-17",
+   "hora": "22:30",
+   "horario": null,
+   "lugar": "Hidden Cocktail Room",
+   "direccion": "Barón Pierre de Coubertin 62, 8330018 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "VILLALOBOS CUARTETO DE JAZZ Jazz en vivo, de cerca. Hidden Cocktail Room abre el año con Villalobos Cuarteto de Jazz, una noche de standards, swing e i",
+   "imagen": "https://cdn.keai.cl/events/23351-cef3d2014bb7222d8ddc427b5e246592.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/villalobos-cuarteto-de-jazz-en-hidden-cocktail-room-23351",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/villalobos-cuarteto-de-jazz-en-hidden-cocktail-room-23351"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2c8240894e",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "jazz"
   },
   {
    "titulo": "Chiqui Aguayo",
@@ -12475,6 +12853,36 @@
    "actualizado": "2026-12-06"
   },
   {
+   "titulo": "Fusion Host Club | «anime Music: Re-mix» en Sala Scd Bellavista",
+   "categoria": "anime",
+   "fecha_inicio": "2027-01-21",
+   "fecha_fin": "2027-01-22",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Sala SCD Bellavista",
+   "direccion": "Sta. Filomena 110, 8420433 Recoleta, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Este jueves 21 de enero a las 20:00 horas, Fusion Host Club llega por primera vez al escenario de SCD Bellavista con un show en el cual podemos celebrar la músi",
+   "imagen": "https://cdn.keai.cl/events/23353-ca6368eec7e8faf361036f5e3d2b9b9f.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/fusion-host-club-anime-music-re-mix-en-sala-scd-bellavista-23353",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/fusion-host-club-anime-music-re-mix-en-sala-scd-bellavista-23353"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "3c47460161",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21"
+  },
+  {
    "titulo": "Parque Nacional - Festival Teatro a Mil 2027",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-21",
@@ -12868,6 +13276,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/rodrigo-gonzalez-sinatra-intimate-en-sala-scd-egana-23184"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/matahari-soul-de-verano-en-sala-scd-egana-23362"
     }
    ],
    "desde_imagen": false,
@@ -12875,7 +13287,7 @@
    "origen": "datos-estructurados",
    "id": "889e6141f6",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-21",
    "genero": "pop"
   },
   {
@@ -14230,6 +14642,37 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Hermanos Ilabaca: Después de la Canción",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "iF San Pedro de la Paz",
+   "direccion": null,
+   "comuna": "San Pedro de la Paz",
+   "ciudad": "Concepción",
+   "region": "Biobío",
+   "precio": null,
+   "descripcion": "Encuentro íntimo de Pablo y Felipe Ilabaca con música en vivo y las historias detrás de sus canciones.",
+   "imagen": "https://www.rockandpop.cl/wp-content/uploads/2026/12/Hermanos-Ilabaca.webp",
+   "fotos": null,
+   "url": "https://www.rockandpop.cl/2026/12/hermanos-ilabaca-anuncian-conciertos-intimos-en-santiago-y-concepcion-fechas-y-venta-de-entradas/",
+   "fuentes": [
+    {
+     "nombre": "Rock&Pop",
+     "url": "https://www.rockandpop.cl/2026/12/hermanos-ilabaca-anuncian-conciertos-intimos-en-santiago-y-concepcion-fechas-y-venta-de-entradas/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "e0dc14a3f7",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "rock"
+  },
+  {
    "titulo": "Como en casa - de Tomás Felds",
    "categoria": "standup",
    "fecha_inicio": "2027-01-26",
@@ -14422,6 +14865,37 @@
    "agregado": "2026-12-18",
    "actualizado": "2026-12-18",
    "genero": "indie"
+  },
+  {
+   "titulo": "Hermanos Ilabaca: Después de la Canción",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-28",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "iF El Bosque",
+   "direccion": null,
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Metropolitana",
+   "precio": null,
+   "descripcion": "Presentación acústica e íntima de Pablo y Felipe Ilabaca repasando sus composiciones, historias y carrera.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.rockandpop.cl/2026/12/hermanos-ilabaca-anuncian-conciertos-intimos-en-santiago-y-concepcion-fechas-y-venta-de-entradas/",
+   "fuentes": [
+    {
+     "nombre": "Rock&Pop",
+     "url": "https://www.rockandpop.cl/2026/12/hermanos-ilabaca-anuncian-conciertos-intimos-en-santiago-y-concepcion-fechas-y-venta-de-entradas/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "1f0d5a5dd7",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
+   "genero": "rock"
   },
   {
    "titulo": "Karol G en Chile",
@@ -18347,6 +18821,41 @@
    "id": "9490ab82d0",
    "agregado": "2026-11-17",
    "actualizado": "2026-11-17",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Los Jaivas: Grandes Obras Sinfónicas",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-04-10",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Quinta Vergara",
+   "direccion": "Prolongación Errázuriz 596",
+   "comuna": "Viña del Mar",
+   "ciudad": "Viña del Mar",
+   "region": "Valparaíso",
+   "precio": "$28.750 - $138.000",
+   "descripcion": "Los Jaivas presentarán sus grandes obras sinfónicas acompañados por la Orquesta Sinfónica Mozarte y un coro de 80 voces, reuniendo a más de 140 artistas en escena.",
+   "imagen": "https://ww2.tvn.cl/tvn/site/artic/20261221/imag/foto_0000000720261221175818/comedy.jpg",
+   "fotos": null,
+   "url": "https://www.tvn.cl/hora-25/columnas/stand-up-comedy-como-influyen-las-redes-sociales-en-las-carreras-humoristas",
+   "fuentes": [
+    {
+     "nombre": "tvn.cl",
+     "url": "https://www.tvn.cl/hora-25/columnas/stand-up-comedy-como-influyen-las-redes-sociales-en-las-carreras-humoristas"
+    },
+    {
+     "nombre": "ADN Radio",
+     "url": "https://www.adnradio.cl/2026/12/21/los-jaivas-regresan-a-la-quinta-vergara-con-un-concierto-sinfonico-y-mas-de-140-artistas-en-escena-fecha-y-venta-de-entradas/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "768782d2c2",
+   "agregado": "2026-12-21",
+   "actualizado": "2026-12-21",
    "genero": "clasica"
   },
   {
