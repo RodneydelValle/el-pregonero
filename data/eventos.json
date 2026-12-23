@@ -1,27 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-22T18:58-03:00",
+ "actualizado": "2026-12-22T23:29-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-22T18:58-03:00",
+  "fecha": "2026-12-22T23:29-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 34,
-  "nuevos_esta_vez": 0,
+  "eventos_nuevos": 21,
+  "nuevos_esta_vez": 1,
   "nuevos_ids": [
-   "60de5cd0fd",
-   "1a0cea262e",
-   "c7c195b36a",
-   "8f90e24a48",
-   "3c47460161",
-   "e972e9b8dd",
-   "2c8240894e",
-   "e0dc14a3f7",
-   "1f0d5a5dd7",
-   "768782d2c2",
-   "f36b572b9f",
-   "e8f4a18aed",
-   "40975b9ec6",
-   "afa38ecbad",
    "fe30775eb6",
    "cccc93ee8a",
    "b9139a2dc3",
@@ -41,23 +27,10 @@
    "1cce75a227",
    "3a4e530488",
    "ce69bbd120",
-   "88d3ab0f7d"
+   "88d3ab0f7d",
+   "37435205ac"
   ],
   "nuevos_desde": {
-   "60de5cd0fd": "2026-12-21T22:43-03:00",
-   "1a0cea262e": "2026-12-21T22:43-03:00",
-   "c7c195b36a": "2026-12-21T22:43-03:00",
-   "8f90e24a48": "2026-12-21T22:43-03:00",
-   "3c47460161": "2026-12-21T22:43-03:00",
-   "e972e9b8dd": "2026-12-21T22:43-03:00",
-   "2c8240894e": "2026-12-21T22:43-03:00",
-   "e0dc14a3f7": "2026-12-21T22:43-03:00",
-   "1f0d5a5dd7": "2026-12-21T22:43-03:00",
-   "768782d2c2": "2026-12-21T22:43-03:00",
-   "f36b572b9f": "2026-12-21T22:43-03:00",
-   "e8f4a18aed": "2026-12-21T22:43-03:00",
-   "40975b9ec6": "2026-12-21T22:43-03:00",
-   "afa38ecbad": "2026-12-21T22:43-03:00",
    "fe30775eb6": "2026-12-22T06:01-03:00",
    "cccc93ee8a": "2026-12-22T14:01-03:00",
    "b9139a2dc3": "2026-12-22T14:01-03:00",
@@ -77,23 +50,26 @@
    "1cce75a227": "2026-12-22T14:01-03:00",
    "3a4e530488": "2026-12-22T14:01-03:00",
    "ce69bbd120": "2026-12-22T14:01-03:00",
-   "88d3ab0f7d": "2026-12-22T14:01-03:00"
+   "88d3ab0f7d": "2026-12-22T14:01-03:00",
+   "37435205ac": "2026-12-22T23:29-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 1,
+  "llamadas_ia": 7,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-22T13:44-03:00",
-  "modo": "rapida",
-  "paginas_revisadas": 0,
-  "busquedas": 0,
+  "ultima_completa": "2026-12-22T23:18-03:00",
+  "modo": "completa",
+  "paginas_revisadas": 6,
+  "busquedas": 107,
   "fuentes_fijas": 9,
-  "errores": 2,
+  "errores": 7,
   "noticias_desde": "2026-12-22",
-  "noticias_viejas_descartadas": 0,
+  "noticias_viejas_descartadas": 458,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
   "generos_ia": 0,
   "imagenes_encontradas": 0
  },
- "total": 671,
+ "total": 672,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -12188,6 +12164,37 @@
    "genero": "rock"
   },
   {
+   "titulo": "Festival Bienvenido Verano 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-17",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Hipódromo Chile (Arena Hipódromo)",
+   "direccion": "Av. Hipódromo Chile 1715",
+   "comuna": "Independencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$20.700",
+   "descripcion": "Festival de cumbia con Pibes Chorros, Garras de Amor, Antonio Ríos, La Noche, Sonora Dinamita y más.",
+   "imagen": "https://www.cooperativa.cl/noticias/site/artic/20261222/imag/foto_0000000120261222105055.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com",
+   "fuentes": [
+    {
+     "nombre": "Cooperativa.cl",
+     "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/festival-de-cumbia-llega-al-hipodromo-chile-artistas-fecha-y-entradas/2026-12-22/105055.html"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "37435205ac",
+   "agregado": "2026-12-22",
+   "actualizado": "2026-12-22",
+   "genero": "cumbia"
+  },
+  {
    "titulo": "Princesa Alba - Summer Love Tour 2027 (Viña del Mar)",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-17",
@@ -15177,7 +15184,7 @@
    "hora": null,
    "horario": null,
    "lugar": "Estadio Claro Arena",
-   "direccion": null,
+   "direccion": "San Carlos de Apoquindo",
    "comuna": "Las Condes",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -15222,6 +15229,14 @@
     {
      "nombre": "Chilevisión",
      "url": "https://www.chilevision.cl/programas/festivales-chv/dos-noches-para-reir-estos-son-los-humoristas-que-se-presentaran-en-el-festival-de-las-condes-2027/"
+    },
+    {
+     "nombre": "Chilevisión",
+     "url": "https://www.chilevision.cl/programas/festivales-chv/festival-de-las-condes-2027-conoce-los-artistas-que-se-presentaran-el-viernes-29-de-enero/"
+    },
+    {
+     "nombre": "Chilevisión",
+     "url": "https://www.chilevision.cl/programas/festivales-chv/festival-de-las-condes-2027-estos-son-los-artistas-que-se-presentaran-el-sabado-30-de-enero/"
     }
    ],
    "desde_imagen": true,
@@ -19114,14 +19129,14 @@
    "titulo": "Omar Courtz",
    "categoria": "conciertos",
    "fecha_inicio": "2027-04-06",
-   "fecha_fin": null,
+   "fecha_fin": "2027-04-07",
    "hora": null,
    "horario": null,
    "lugar": "Santander Arena - Santiago Centro",
    "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Concierto del artista urbano Omar Courtz en Santiago.",
    "imagen": "https://static.ptocdn.net/images/eventos/jts138_calugalistado.jpg",
@@ -19131,6 +19146,10 @@
     {
      "nombre": "PuntoTicket",
      "url": "https://www.puntoticket.com/omar-courtz"
+    },
+    {
+     "nombre": "LOS40",
+     "url": "https://los40.cl/2026/12/22/omar-courtz-suma-un-segundo-concierto-en-chile-2027-fecha-lugar-y-venta-de-entradas/"
     }
    ],
    "desde_imagen": false,
