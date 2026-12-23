@@ -1,14 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-22T23:29-03:00",
+ "actualizado": "2026-12-23T07:16-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-22T23:29-03:00",
+  "fecha": "2026-12-23T07:16-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 21,
-  "nuevos_esta_vez": 1,
+  "eventos_nuevos": 41,
+  "nuevos_esta_vez": 21,
   "nuevos_ids": [
-   "fe30775eb6",
    "cccc93ee8a",
    "b9139a2dc3",
    "62f03a9854",
@@ -28,10 +27,30 @@
    "3a4e530488",
    "ce69bbd120",
    "88d3ab0f7d",
-   "37435205ac"
+   "37435205ac",
+   "66da9aa14f",
+   "6655daf697",
+   "63aba18445",
+   "2daca162bb",
+   "1b031e92e2",
+   "4b046bf334",
+   "281735d908",
+   "a181af40be",
+   "871d9a16ae",
+   "1cb661be86",
+   "5d4fd6a38c",
+   "7a0ec5585d",
+   "13754983d0",
+   "3f40034cf5",
+   "4ae3209fe0",
+   "40ae915f0e",
+   "85191a51f4",
+   "d418a79bf6",
+   "9e9151de41",
+   "c62421520f",
+   "c8f7865dc3"
   ],
   "nuevos_desde": {
-   "fe30775eb6": "2026-12-22T06:01-03:00",
    "cccc93ee8a": "2026-12-22T14:01-03:00",
    "b9139a2dc3": "2026-12-22T14:01-03:00",
    "62f03a9854": "2026-12-22T14:01-03:00",
@@ -51,25 +70,46 @@
    "3a4e530488": "2026-12-22T14:01-03:00",
    "ce69bbd120": "2026-12-22T14:01-03:00",
    "88d3ab0f7d": "2026-12-22T14:01-03:00",
-   "37435205ac": "2026-12-22T23:29-03:00"
+   "37435205ac": "2026-12-22T23:29-03:00",
+   "66da9aa14f": "2026-12-23T07:16-03:00",
+   "6655daf697": "2026-12-23T07:16-03:00",
+   "63aba18445": "2026-12-23T07:16-03:00",
+   "2daca162bb": "2026-12-23T07:16-03:00",
+   "1b031e92e2": "2026-12-23T07:16-03:00",
+   "4b046bf334": "2026-12-23T07:16-03:00",
+   "281735d908": "2026-12-23T07:16-03:00",
+   "a181af40be": "2026-12-23T07:16-03:00",
+   "871d9a16ae": "2026-12-23T07:16-03:00",
+   "1cb661be86": "2026-12-23T07:16-03:00",
+   "5d4fd6a38c": "2026-12-23T07:16-03:00",
+   "7a0ec5585d": "2026-12-23T07:16-03:00",
+   "13754983d0": "2026-12-23T07:16-03:00",
+   "3f40034cf5": "2026-12-23T07:16-03:00",
+   "4ae3209fe0": "2026-12-23T07:16-03:00",
+   "40ae915f0e": "2026-12-23T07:16-03:00",
+   "85191a51f4": "2026-12-23T07:16-03:00",
+   "d418a79bf6": "2026-12-23T07:16-03:00",
+   "9e9151de41": "2026-12-23T07:16-03:00",
+   "c62421520f": "2026-12-23T07:16-03:00",
+   "c8f7865dc3": "2026-12-23T07:16-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 7,
+  "llamadas_ia": 9,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-22T23:18-03:00",
+  "ultima_completa": "2026-12-23T06:57-03:00",
   "modo": "completa",
-  "paginas_revisadas": 6,
+  "paginas_revisadas": 0,
   "busquedas": 107,
-  "fuentes_fijas": 9,
+  "fuentes_fijas": 26,
   "errores": 7,
   "noticias_desde": "2026-12-22",
-  "noticias_viejas_descartadas": 458,
+  "noticias_viejas_descartadas": 342,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 0,
-  "imagenes_encontradas": 0
+  "generos_ia": 2,
+  "imagenes_encontradas": 8
  },
- "total": 672,
+ "total": 684,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -3688,7 +3728,7 @@
    "origen": "ia",
    "id": "c6e2438819",
    "agregado": "2026-12-02",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Luis Slimming",
@@ -3882,7 +3922,7 @@
    "origen": "ia",
    "id": "e6b6cee1c1",
    "agregado": "2026-12-02",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Del amor que mueve el sol y las otras estrellas",
@@ -4015,36 +4055,6 @@
    "id": "fc0fdb10cd",
    "agregado": "2026-11-22",
    "actualizado": "2026-12-03"
-  },
-  {
-   "titulo": "Paloma Elgueta - Ponte Tu",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-08",
-   "fecha_fin": "2026-12-22",
-   "hora": null,
-   "horario": "Funciones: 8 y 22 de diciembre, 20:00 h",
-   "lugar": "Happy People",
-   "direccion": null,
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Show de stand-up de Paloma Elgueta en Happy People.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/palomoza/DgNRSS_G-87_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/show-de-humor",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/show-de-humor"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "6cab1e2de5",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06"
   },
   {
    "titulo": "Colores del Norte",
@@ -4662,7 +4672,7 @@
    "origen": "ia",
    "id": "95bf2aa6f0",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Feria Nacional de Artesanías (FENART 2026)",
@@ -4699,67 +4709,6 @@
    "actualizado": "2026-12-19"
   },
   {
-   "titulo": "Jazzfluencers Projazz en Grez",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-21",
-   "fecha_fin": "2026-12-22",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Bar Grez",
-   "direccion": "Dr. Manuel Barros Borgoño 81, 7500593 Providencia, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "CONCIERTO NAVIDEÑO DE JAZZ ¡Prepárate para una velada mágica en el corazón de Providencia! Este lunes 21 de diciembre a las 2",
-   "imagen": "https://cdn.keai.cl/events/23118-550d712655dc903ffce256792a213243.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/jazzfluencers-projazz-en-grez-23118",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/jazzfluencers-projazz-en-grez-23118"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "8c6e395278",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
-   "genero": "jazz"
-  },
-  {
-   "titulo": "Open Mike: Luis Slimming en El Honesto Mike Vitacura",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-21",
-   "fecha_fin": "2026-12-22",
-   "hora": "21:30",
-   "horario": null,
-   "lugar": "El Honesto Mike Vitacura",
-   "direccion": "Vitacura #4607",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Open Mike presenta: Luis Slimming Armando Chistes es el nuevo show de Luis Slimming, una oportunidad única para ver a Don Comedia en su estado más real. Luis se",
-   "imagen": "https://cdn.keai.cl/events/21061-1e90d7fc0b66637355f40a74819af25d.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/open-mike-luis-slimming-en-el-honesto-mike-vitacura-21061",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/open-mike-luis-slimming-en-el-honesto-mike-vitacura-21061"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "7a481859a7",
-   "agregado": "2026-11-20",
-   "actualizado": "2026-11-20"
-  },
-  {
    "titulo": "Exposición “Las que no se dejaron borrar” - Laura Rojbel",
    "categoria": "museos",
    "fecha_inicio": "2026-12-21",
@@ -4788,130 +4737,6 @@
    "id": "06e9e6bc10",
    "agregado": "2026-12-21",
    "actualizado": "2026-12-21"
-  },
-  {
-   "titulo": "Copa Círculo de Honor Centro Freestyle",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-22",
-   "fecha_fin": null,
-   "hora": "16:00",
-   "horario": null,
-   "lugar": "Casa de la Cultura PAC",
-   "direccion": null,
-   "comuna": "Pedro Aguirre Cerda",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Batallas de rap y freestyle en la Casa de la Cultura de Pedro Aguirre Cerda.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/centrofreestyle/Df2b0c_Fh_c_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/jam-open-mic",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/jam-open-mic"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "080d9ce7f4",
-   "agregado": "2026-11-26",
-   "actualizado": "2026-11-26",
-   "genero": "hiphop"
-  },
-  {
-   "titulo": "Ensamble de la Escuela de Flautistas en Concierto con el Cuarteto Tahay y Añañuca en Plectrum Studio",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-22",
-   "fecha_fin": null,
-   "hora": "17:30",
-   "horario": null,
-   "lugar": "Plectrum Studio",
-   "direccion": "Padre Orellana 1265, 8360090 Santiago, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Dos formaciones de flautas alternan música de cámara y melodías latinoamericanas, desde Bozza y Piazzolla hasta «El cóndor pas",
-   "imagen": "https://cdn.keai.cl/events/20913-9b385b59136c88a61261e10edc888468.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/ensamble-de-la-escuela-de-flautistas-en-concierto-con-el-cuarteto-tahay-y-ananuca-en-plectrum-studio-20913",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/ensamble-de-la-escuela-de-flautistas-en-concierto-con-el-cuarteto-tahay-y-ananuca-en-plectrum-studio-20913"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "8cc82d6db5",
-   "agregado": "2026-11-18",
-   "actualizado": "2026-11-18",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Concierto de la Orquesta Sinfónica Estudiantil Metropolitana",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-22",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Centro Cultural Matucana 100 (Teatro Principal)",
-   "direccion": "Matucana 100",
-   "comuna": "Estación Central",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratuito",
-   "descripcion": "Concierto gratuito de la OSEM celebrando los 25 años de Matucana 100 y de la FOJI.",
-   "imagen": "https://www.elperiodista.cl/wp-content/uploads/2026/12/foji_slidehome_1920x1488.jpg",
-   "fotos": null,
-   "url": "https://www.elperiodista.cl/2026/12/matucana-100-celebra-su-25-anos-con-concierto-gratuito-de-la-orquesta-sinfonica-estudiantil-metropolitana/",
-   "fuentes": [
-    {
-     "nombre": "El Periodista",
-     "url": "https://www.elperiodista.cl/2026/12/matucana-100-celebra-sus-25-anos-con-concierto-gratuito-de-la-orquesta-sinfonica-estudiantil-metropolitana/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "08a04bd555",
-   "agregado": "2026-12-21",
-   "actualizado": "2026-12-21",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "FOJI & M100 25 años",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-22",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Matucana, 100, Estación Central",
-   "direccion": "Matucana, 100, Estación Central",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Fecha: 22/12Hora: 19 hFOJI & M100 25 añosMatucana 100 y FOJI celebran 25 años de trayectoria con un concierto especial a cargo de la Orquesta Sinfónica Estu",
-   "imagen": "https://cdn.keai.cl/events/23148-060f017795a90e3989e02ab39700d3a4.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/foji-m100-25-anos-23148",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/foji-m100-25-anos-23148"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "8570ef5745",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
-   "genero": "clasica"
   },
   {
    "titulo": "Obra para público familiar",
@@ -4973,36 +4798,6 @@
    "agregado": "2026-11-25",
    "actualizado": "2026-11-25",
    "genero": "clasica"
-  },
-  {
-   "titulo": "Boardgames Meetup (BlaBla)",
-   "categoria": "juegos",
-   "fecha_inicio": "2026-12-22",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Restaurant Bristol",
-   "direccion": "Alameda Libertador B. O'Higgins 816",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Encuentro social para jugar juegos de mesa en Santiago Centro.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/fotos_web/extranjeros/9eec3b7e26fbe5ec.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/santiago-centro?lang=en",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/juegos-de-mesa/santiago-centro?lang=en"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "7165d146a4",
-   "agregado": "2026-12-04",
-   "actualizado": "2026-12-04"
   },
   {
    "titulo": "Luis Slimming en Patio Bulnes",
@@ -5105,37 +4900,6 @@
    "id": "fe30775eb6",
    "agregado": "2026-12-22",
    "actualizado": "2026-12-22"
-  },
-  {
-   "titulo": "Morfina & Suerte de Ludópata",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-22",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Ramblas - Providencia",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Concierto en vivo de las bandas Morfina y Suerte de Ludópata en Sala Ramblas.",
-   "imagen": "https://static.ptocdn.net/event-resources/images/MIN007_calugalistado.webp?v=1796145231",
-   "fotos": null,
-   "url": "https://www.puntoticket.com/evento/en-sala-ramblas-morfina-suerte-de-ludopata",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/en-sala-ramblas-morfina-suerte-de-ludopata"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "631d5c2921",
-   "agregado": "2026-12-02",
-   "actualizado": "2026-12-18",
-   "genero": "rock"
   },
   {
    "titulo": "Cuentacuentos de Navidad en la Biblioteca de Vitacura",
@@ -5260,7 +5024,7 @@
    "origen": "datos-estructurados",
    "id": "0a30df09da",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-23",
    "genero": "clasica"
   },
   {
@@ -5773,6 +5537,36 @@
    "actualizado": "2026-11-27"
   },
   {
+   "titulo": "Sueño de una noche de verano",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-26",
+   "fecha_fin": "2026-12-27",
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Aldea del Encuentro",
+   "direccion": "Av. Alcalde Fernando Castillo Velasco 9750",
+   "comuna": "La Reina",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Adaptación teatral del clásico de Shakespeare en el espacio cultural Aldea del Encuentro.",
+   "imagen": "https://telonticket.cl/wp-content/uploads/2026/12/1-30.jpg",
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "13754983d0",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Chinchorro Macabre Fest - Simposio Doom Metal",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-26",
@@ -5831,7 +5625,7 @@
    "origen": "ia",
    "id": "61279057a9",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "CLUE: ¿Quién es el asesino?",
@@ -5861,7 +5655,7 @@
    "origen": "ia",
    "id": "686ac8447f",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Jorge Alís - MALÓN",
@@ -5891,7 +5685,7 @@
    "origen": "ia",
    "id": "1f825b937f",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Los Asociados Concierto de Fin de Año en la Chimba",
@@ -5983,7 +5777,7 @@
    "origen": "ia",
    "id": "7bf6eee397",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Show de stand up-Noche de paz, noche de humor-Sábado 26 Diciembre 20:30hrs",
@@ -6035,7 +5829,7 @@
    "hora": "21:00",
    "horario": null,
    "lugar": "Gran Arena Monticello",
-   "direccion": null,
+   "direccion": "Panamericana Sur km 57",
    "comuna": "San Francisco de Mostazal",
    "ciudad": "Mostazal",
    "region": "Región de O'Higgins",
@@ -6055,7 +5849,7 @@
    "origen": "ia",
    "id": "42f6d6f9f1",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Metal Christmas Party: Ryf y Enemigo",
@@ -6240,7 +6034,7 @@
    "origen": "ia",
    "id": "e9cd6fbecd",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Fiesta Otaku [Adiós 2026]",
@@ -6666,7 +6460,7 @@
    "origen": "ticketera",
    "id": "a70cbb63d5",
    "agregado": "2026-11-12",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Ser humano",
@@ -6712,7 +6506,7 @@
    "origen": "ia",
    "id": "08e8b063ce",
    "agregado": "2026-11-18",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Inti-Illimani Histórico + Eva Ayllón y Cuarteto Austral",
@@ -6846,7 +6640,7 @@
    "origen": "ia",
    "id": "42bd07ed5e",
    "agregado": "2026-11-16",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-23",
    "genero": "folclor"
   },
   {
@@ -7068,7 +6862,37 @@
    "origen": "ia",
    "id": "2f383d9bb5",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "Razzia",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-30",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Aldea del Encuentro",
+   "direccion": "Av. Alcalde Fernando Castillo Velasco 9750",
+   "comuna": "La Reina",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Montaje teatral dramático en la Aldea del Encuentro.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "3f40034cf5",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Perrogato + Magnolia Nojutsu en Bar de René",
@@ -7694,7 +7518,7 @@
    "origen": "ia",
    "id": "92481dd16a",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Empieza con D, 7 letras",
@@ -7724,7 +7548,7 @@
    "origen": "ia",
    "id": "bd80a8fe51",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Empieza con D, siete letras",
@@ -7754,7 +7578,7 @@
    "origen": "ia",
    "id": "6333cfd1b8",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "CLUE: ¿Quién es el asesino?",
@@ -7762,9 +7586,9 @@
    "fecha_inicio": "2027-01-02",
    "fecha_fin": "2027-01-10",
    "hora": "20:30",
-   "horario": null,
+   "horario": "20:30 hrs",
    "lugar": "Teatro Mori Recoleta",
-   "direccion": null,
+   "direccion": "Bellavista 67",
    "comuna": "Recoleta",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -7777,6 +7601,10 @@
     {
      "nombre": "TelonTicket (teatro)",
      "url": "https://telonticket.cl/mep_cat/teatro/"
+    },
+    {
+     "nombre": "Teatro Mori",
+     "url": "https://teatromori.com/cartelera"
     }
    ],
    "desde_imagen": false,
@@ -7784,7 +7612,7 @@
    "origen": "ia",
    "id": "3c827c4d1b",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "CLUE: ¿Quién es el culpable?",
@@ -7844,7 +7672,7 @@
    "origen": "ia",
    "id": "f9d184d452",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Insecurity + Evil Madness",
@@ -7885,7 +7713,7 @@
    "hora": "21:00",
    "horario": "Enero 2027: 2, 3, del 7 al 10 y del 14 al 16 (Jueves a sábados 21:00 h, domingos",
    "lugar": "Teatro Mori",
-   "direccion": null,
+   "direccion": "Constitución 183",
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -7909,7 +7737,7 @@
    "origen": "ia",
    "id": "0e280d7aa2",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Festival Internacional Teatro a Mil 2027",
@@ -8089,7 +7917,7 @@
    "origen": "datos-estructurados",
    "id": "caf67bfcd5",
    "agregado": "2026-11-28",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "La clausura del amor",
@@ -8099,7 +7927,7 @@
    "hora": "18:00",
    "horario": null,
    "lugar": "GAM",
-   "direccion": null,
+   "direccion": "Av. Libertador Bernardo O'Higgins 227",
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -8127,7 +7955,37 @@
    "origen": "ticketera",
    "id": "f386a6492e",
    "agregado": "2026-11-19",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "Casting Lear",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-03",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Municipal de Iquique",
+   "direccion": null,
+   "comuna": "Iquique",
+   "ciudad": "Iquique",
+   "region": "Región de Tarapacá",
+   "precio": "Gratis",
+   "descripcion": "Montaje teatral inspirado en el Rey Lear de Shakespeare.",
+   "imagen": "https://telonticket.cl/wp-content/uploads/2026/11/1-4.jpg",
+   "fotos": null,
+   "url": "https://telonticket.cl/mep_cat/teatro/",
+   "fuentes": [
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "4ae3209fe0",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Inauguracion Festival Antof a Mil 2027: Concierto Gratuito Banda Otra Otra",
@@ -8233,7 +8091,7 @@
    "hora": "19:00",
    "horario": null,
    "lugar": "GAM",
-   "direccion": null,
+   "direccion": "Av. Libertador Bernardo O'Higgins 227",
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -8261,7 +8119,7 @@
    "origen": "ticketera",
    "id": "9361c76f89",
    "agregado": "2026-11-19",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Gabriela",
@@ -8271,7 +8129,7 @@
    "hora": "20:30",
    "horario": null,
    "lugar": "GAM",
-   "direccion": null,
+   "direccion": "Av. Libertador Bernardo O'Higgins 227",
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -8295,7 +8153,7 @@
    "origen": "ticketera",
    "id": "c0e2f6f61a",
    "agregado": "2026-12-01",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Luis Slimming / Happy People / Providencia / 4 de Enero / 19:30 hrs",
@@ -8375,7 +8233,7 @@
    "origen": "ia",
    "id": "b591073983",
    "agregado": "2026-11-25",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Show Fin de Año Bunkerstudio: Pbp + Undercover + Brillo Roto + Reckless + Mecha Corta en Bar de René",
@@ -8476,7 +8334,7 @@
    "hora": "20:00",
    "horario": "Del 6 al 10 y del 13 al 17 de enero de 2027 (Miércoles a sábado 20:00 h, domingo",
    "lugar": "Teatro Mori",
-   "direccion": null,
+   "direccion": "Av. Presidente Kennedy 5413",
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -8500,7 +8358,7 @@
    "origen": "ia",
    "id": "42e688cfec",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Experiencias a través del universo",
@@ -8510,7 +8368,7 @@
    "hora": "20:00",
    "horario": null,
    "lugar": "Teatro Camilo Henríquez",
-   "direccion": null,
+   "direccion": "Amunátegui 31",
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -8530,7 +8388,7 @@
    "origen": "ia",
    "id": "47b7b6b407",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Chaika",
@@ -8887,7 +8745,7 @@
    "origen": "ia",
    "id": "d76f986fb6",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Exit Lo Barnechea - Teatro a Mil 2027",
@@ -8920,6 +8778,37 @@
    "actualizado": "2026-12-22"
   },
   {
+   "titulo": "Jueves de Jazz con Vicente “Vilgo” Spralja Cuarteto",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-07",
+   "fecha_fin": "2027-01-08",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": null,
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre Jueves de Jazz con Vicente “Vilgo” Spralja Cuarteto en Keai. Evento en Santiago el 07/01/2027.",
+   "imagen": "https://cdn.keai.cl/events/23471-1a6f999d7dccdc33d7d3e2fcc5de7436.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/jueves-de-jazz-con-vicente-vilgo-spralja-cuarteto-23471",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/jueves-de-jazz-con-vicente-vilgo-spralja-cuarteto-23471"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "66da9aa14f",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Amiga, date cuenta",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-07",
@@ -8947,7 +8836,7 @@
    "origen": "ia",
    "id": "4744337612",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "El Rucio de los Cuchillos",
@@ -9572,7 +9461,7 @@
    "origen": "ia",
    "id": "09897b6a7f",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Veredicto",
@@ -10570,7 +10459,7 @@
    "origen": "ia",
    "id": "df115faab7",
    "agregado": "2026-11-11",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Los Huesos - Festival Teatro a Mil 2027",
@@ -11381,7 +11270,7 @@
    "origen": "ia",
    "id": "dbfe2bce06",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Las Cosas Extraordinarias - Festival Solo Zoco",
@@ -12485,7 +12374,7 @@
    "origen": "ia",
    "id": "8afe8fae59",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-23",
    "genero": "clasica"
   },
   {
@@ -13236,7 +13125,7 @@
    "origen": "ia",
    "id": "08c011818a",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Ax el | «despertar» | Sala Scd Bellavista",
@@ -13337,6 +13226,36 @@
    "id": "4959f405f9",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Esteban Duch / Show Veranüch la Cisterna",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": "2027-01-23",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Club Footloose",
+   "direccion": "Av. El Parrón 01140, 8320000 La Cisterna, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "¡Esteban Duch llega a La Cisterna con VERANÜCH, su gira de verano 2027! Más chistes, nuevas historias, sorpresas, música y mucha comedia en tu bar favorito. Ven",
+   "imagen": "https://cdn.keai.cl/events/23481-5624eb7b2664691fa8a608a1032a5677.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/esteban-duch-show-veranuch-la-cisterna-23481",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/esteban-duch-show-veranuch-la-cisterna-23481"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "281735d908",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Arde",
@@ -14715,6 +14634,36 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Donde existe la posibilidad de ver y no ver",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-25",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Museo de la Memoria, Santiago",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $4.238",
+   "descripcion": "Obra teatral y de perfomance presentada en el Museo de la Memoria.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/7cb2b89ec46f75129eed4d13df6925ba7d209771.png?1798004240",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/donde-existe-la-posibilidad-de-ver-y-no-ver",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus (teatros)",
+     "url": "https://ticketplus.cl/events/donde-existe-la-posibilidad-de-ver-y-no-ver"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "40ae915f0e",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Nacho Mena Cuarteto",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-26",
@@ -14811,6 +14760,36 @@
    "genero": "rock"
   },
   {
+   "titulo": "Cerebro",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro UC, Ñuñoa",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.264",
+   "descripcion": "Obra dramática en la cartelera del Teatro Universidad Católica.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/fd625c9c071252c87d07c83d2409a42ad59bbd48.png?1798005256",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/cerebro-2027-01-26-20-30-00-0300",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus (teatros)",
+     "url": "https://ticketplus.cl/events/cerebro-2027-01-26-20-30-00-0300"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "d418a79bf6",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Como en casa - de Tomás Felds",
    "categoria": "standup",
    "fecha_inicio": "2027-01-26",
@@ -14839,6 +14818,66 @@
    "id": "0bf53844b0",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Festival Santiago Off 2027",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": "2027-01-30",
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Principal, Matucana 100",
+   "direccion": "Av. Matucana 100",
+   "comuna": "Estación Central",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Llega a Matucana 100 una nueva edición del encuentro de artes escénicas con destacadas obras nacionales e internacionales.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.m100.cl/programacion/teatro/",
+   "fuentes": [
+    {
+     "nombre": "Matucana 100 (teatro)",
+     "url": "https://www.m100.cl/programacion/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "a181af40be",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "Gaymale",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Sidarte, Recoleta",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.357",
+   "descripcion": "Obra de teatro en la cartelera de Teatro Sidarte.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/cab03e4bd984fe7fd6109b70d6c86b32c43da9ae.png?1798003187",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/gaymale-2027-01-26-19-00-00-0300",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus (teatros)",
+     "url": "https://ticketplus.cl/events/gaymale-2027-01-26-19-00-00-0300"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "85191a51f4",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Concierto de Cierre Orquesta Festival Portillo 2027",
@@ -14949,7 +14988,7 @@
    "origen": "ia",
    "id": "f286a4e5a4",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Luis Slimming / Club San Miguel / 27 de Enero / 22:00 hrs",
@@ -15113,6 +15152,36 @@
    "actualizado": "2026-12-17"
   },
   {
+   "titulo": "Alberto Kurapel: Diálogo con el exilio",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-28",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Museo de la Memoria, Santiago",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $4.238",
+   "descripcion": "Performance y obra escénica del destacado dramaturgo Alberto Kurapel.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/6c6806fb28595cc5c4cbd543001dd17431a1a980.png?1798001046",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/alberto-kurapel-dialogo-con-el-exilio",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus (teatros)",
+     "url": "https://ticketplus.cl/events/alberto-kurapel-dialogo-con-el-exilio"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "9e9151de41",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Historias de Maltrimonios | Comedia CA660",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-29",
@@ -15248,6 +15317,36 @@
    "genero": "pop"
   },
   {
+   "titulo": "Re-producirse",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-29",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro UC, Ñuñoa",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.264",
+   "descripcion": "Obra de teatro contemporáneo en el Teatro Universidad Católica.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/f125340afb68152fecd72e5d298047cb80bd8d1b.png?1798006067",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/re-producirse-2027-01-29-20-30-00-0300",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus (teatros)",
+     "url": "https://ticketplus.cl/events/re-producirse-2027-01-29-20-30-00-0300"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "c62421520f",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Respira Presenta Kuko y Johannes Schuster",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-29",
@@ -15281,6 +15380,36 @@
    "agregado": "2026-11-30",
    "actualizado": "2026-12-03",
    "genero": "electronica"
+  },
+  {
+   "titulo": "Yeguas sueltas",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-29",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Centro Cultural Matucana 100, Estación Central",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.357",
+   "descripcion": "Montaje teatral de la compañía Teatro Sur en Matucana 100.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/0a95e588cf9b7634a3a1317ea322070365095041.png?1797997992",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/yeguas-sueltas-2027-01-29-20-30-00-0300",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus (teatros)",
+     "url": "https://ticketplus.cl/events/yeguas-sueltas-2027-01-29-20-30-00-0300"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "c8f7865dc3",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "16 Años de Fiebre de Cumbia",
@@ -15512,7 +15641,7 @@
    "origen": "datos-estructurados",
    "id": "26fb3607a6",
    "agregado": "2026-12-22",
-   "actualizado": "2026-12-22"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "El sastrecillo valiente",
@@ -15542,7 +15671,7 @@
    "origen": "datos-estructurados",
    "id": "62f03a9854",
    "agregado": "2026-12-22",
-   "actualizado": "2026-12-22"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Hernán Cattaneo",
@@ -17748,7 +17877,7 @@
    "origen": "ia",
    "id": "16ea2e2edf",
    "agregado": "2026-11-28",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Lollapalooza Chile 2027",
@@ -17848,6 +17977,37 @@
    "genero": "indie"
   },
   {
+   "titulo": "Concierto 1: Tiempo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-03-12",
+   "fecha_fin": "2027-03-13",
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Municipal de Santiago",
+   "direccion": "Agustinas 792",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $5.000",
+   "descripcion": "La violonchelista Camille Thomas junto a la Orquesta Filarmónica de Santiago interpretan a Philip Glass y Mahler bajo la dirección de Paolo Bortolameolli.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://municipal.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro Municipal de Santiago",
+     "url": "https://municipal.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "6655daf697",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Lollapalooza Chile 2027",
    "categoria": "conciertos",
    "fecha_inicio": "2027-03-12",
@@ -17937,7 +18097,7 @@
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "Desde $13.000",
    "descripcion": "Joe Vasconcellos celebra 50 años de trayectoria con 'El Despertar del Sol', su debut en el Teatro Municipal de Santiago.",
    "imagen": "https://www.concierto.cl/wp-content/uploads/2026/12/Joe-Vasconcellos.webp",
    "fotos": null,
@@ -17954,6 +18114,10 @@
     {
      "nombre": "Rock&Pop",
      "url": "https://www.rockandpop.cl/2026/12/joe-vasconcellos-anuncia-historico-concierto-en-santiago-para-celebrar-sus-50-anos-de-carrera-fecha-y-venta-de-entradas/"
+    },
+    {
+     "nombre": "Teatro Municipal de Santiago",
+     "url": "https://municipal.cl/"
     }
    ],
    "desde_imagen": false,
@@ -17961,7 +18125,7 @@
    "origen": "ia",
    "id": "2d1b8d98d8",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-21",
+   "actualizado": "2026-12-23",
    "genero": "rock"
   },
   {
@@ -18205,6 +18369,37 @@
    "agregado": "2026-11-26",
    "actualizado": "2026-11-26",
    "genero": "indie"
+  },
+  {
+   "titulo": "Bach Santiago - Música UC",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-03-19",
+   "fecha_fin": "2027-03-20",
+   "hora": null,
+   "horario": null,
+   "lugar": "Sala Arrau, Teatro Municipal de Santiago",
+   "direccion": "Agustinas 792",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$14.000",
+   "descripcion": "El Coro y Orquesta Bach Santiago interpretan la versión original de 1727 de La pasión según san Mateo de J. S. Bach.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://municipal.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro Municipal de Santiago",
+     "url": "https://municipal.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "63aba18445",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "genero": "clasica"
   },
   {
    "titulo": "Estereo Picnic 2027",
@@ -18827,6 +19022,36 @@
    "agregado": "2026-11-20",
    "actualizado": "2026-12-06",
    "genero": "pop"
+  },
+  {
+   "titulo": "Tristán e Isolda",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-04-01",
+   "fecha_fin": "2027-04-13",
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Municipal de Santiago",
+   "direccion": "Agustinas 792",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $9.000",
+   "descripcion": "Ópera de Richard Wagner con dirección escénica de Pablo Larraín, ambientada en el extremo austral de Chile.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://municipal.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro Municipal de Santiago",
+     "url": "https://municipal.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "871d9a16ae",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Slash - Featuring Myles Kennedy and The Conspirators",
@@ -19570,6 +19795,37 @@
    "agregado": "2026-11-20",
    "actualizado": "2026-11-20",
    "genero": "hiphop"
+  },
+  {
+   "titulo": "C2: Éxtasis",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-04-16",
+   "fecha_fin": "2027-04-17",
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Municipal de Santiago",
+   "direccion": "Agustinas 792",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Segundo concierto de la Temporada de Conciertos y Recitales 2027 del Teatro Municipal de Santiago.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://municipal.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro Municipal de Santiago",
+     "url": "https://municipal.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "2daca162bb",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "genero": "clasica"
   },
   {
    "titulo": "Fito Páez",
@@ -21210,7 +21466,37 @@
    "origen": "ia",
    "id": "d154f4ccd6",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "Tosca",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-05-27",
+   "fecha_fin": "2027-06-05",
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Municipal de Santiago",
+   "direccion": "Agustinas 792",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Producción lírica de la célebre ópera de Giacomo Puccini dentro de la Temporada 2027 del Teatro Municipal.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://municipal.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro Municipal de Santiago",
+     "url": "https://municipal.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "1cb661be86",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Tove Lo - Club Fauna Presenta:",
@@ -21844,6 +22130,36 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Aída",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-08-17",
+   "fecha_fin": "2027-08-28",
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Municipal de Santiago",
+   "direccion": "Agustinas 792",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Presentación de la monumental ópera de Giuseppe Verdi como parte de la Temporada 2027 del Teatro Municipal de Santiago.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://municipal.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro Municipal de Santiago",
+     "url": "https://municipal.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "5d4fd6a38c",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Hilary Duff",
    "categoria": "conciertos",
    "fecha_inicio": "2027-08-20",
@@ -21943,6 +22259,37 @@
    "agregado": "2026-12-17",
    "actualizado": "2026-12-18",
    "genero": "rock"
+  },
+  {
+   "titulo": "C3: Beethoven200",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-09-01",
+   "fecha_fin": "2027-09-02",
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Municipal de Santiago",
+   "direccion": "Agustinas 792",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Tercer concierto de la temporada de música del Teatro Municipal, dedicado a conmemorar la obra de Beethoven.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://municipal.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro Municipal de Santiago",
+     "url": "https://municipal.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "1b031e92e2",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "genero": "clasica"
   },
   {
    "titulo": "Pastor Rocha",
@@ -22156,6 +22503,36 @@
    "genero": "metal"
   },
   {
+   "titulo": "Fidelio",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-09-30",
+   "fecha_fin": "2027-10-12",
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Municipal de Santiago",
+   "direccion": "Agustinas 792",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Única ópera compuesta por Ludwig van Beethoven, presentada en el Teatro Municipal de Santiago.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://municipal.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro Municipal de Santiago",
+     "url": "https://municipal.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "7a0ec5585d",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Ruidosa Fest - Mujeres que hacen Ruido",
    "categoria": "conciertos",
    "fecha_inicio": "2027-10-02",
@@ -22307,6 +22684,37 @@
    "agregado": "2026-12-02",
    "actualizado": "2026-12-02",
    "genero": "metal"
+  },
+  {
+   "titulo": "C4: El mar y las preguntas",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-10-15",
+   "fecha_fin": "2027-10-16",
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Municipal de Santiago",
+   "direccion": "Agustinas 792",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Cuarto concierto de la Temporada 2027 de música en vivo en el Teatro Municipal de Santiago.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://municipal.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro Municipal de Santiago",
+     "url": "https://municipal.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "4b046bf334",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "genero": "clasica"
   },
   {
    "titulo": "Salvatore Adamo - Una Vez Mas",
