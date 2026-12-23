@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-23T14:28-03:00",
+ "actualizado": "2026-12-23T18:59-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-23T14:28-03:00",
+  "fecha": "2026-12-23T18:59-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 28,
-  "nuevos_esta_vez": 6,
+  "eventos_nuevos": 30,
+  "nuevos_esta_vez": 2,
   "nuevos_ids": [
    "37435205ac",
    "66da9aa14f",
@@ -35,7 +35,9 @@
    "f28e798aa3",
    "8f5d5b26c0",
    "394cac1383",
-   "aa2bc108a9"
+   "aa2bc108a9",
+   "423ce4f30f",
+   "a3694ca216"
   ],
   "nuevos_desde": {
    "37435205ac": "2026-12-22T23:29-03:00",
@@ -65,25 +67,25 @@
    "f28e798aa3": "2026-12-23T14:28-03:00",
    "8f5d5b26c0": "2026-12-23T14:28-03:00",
    "394cac1383": "2026-12-23T14:28-03:00",
-   "aa2bc108a9": "2026-12-23T14:28-03:00"
+   "aa2bc108a9": "2026-12-23T14:28-03:00",
+   "423ce4f30f": "2026-12-23T18:59-03:00",
+   "a3694ca216": "2026-12-23T18:59-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 9,
+  "llamadas_ia": 3,
   "ia_sin_cupo": false,
   "ultima_completa": "2026-12-23T14:16-03:00",
-  "modo": "completa",
-  "paginas_revisadas": 5,
-  "busquedas": 107,
-  "fuentes_fijas": 8,
-  "errores": 8,
+  "modo": "rapida",
+  "paginas_revisadas": 0,
+  "busquedas": 0,
+  "fuentes_fijas": 9,
+  "errores": 2,
   "noticias_desde": "2026-12-23",
-  "noticias_viejas_descartadas": 336,
-  "instagram_buscador": 0,
-  "redes_vistas": 0,
+  "noticias_viejas_descartadas": 0,
   "generos_ia": 1,
-  "imagenes_encontradas": 1
+  "imagenes_encontradas": 0
  },
- "total": 690,
+ "total": 692,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -10601,6 +10603,37 @@
    "actualizado": "2026-12-23"
   },
   {
+   "titulo": "sueño de una noche de verano",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-13",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Centro Cultural Mallinkrodt 76",
+   "direccion": "Providencia, Barrio Bellavista",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.000",
+   "descripcion": "Inspirada en la célebre comedia de William Shakespeare, Sueño de una Noche de Verano es una obra de danza que combina lo fantástico y lo humano, la magia y el deseo, el humor y la poesía. Esta versión escénica revive la historia a través de",
+   "imagen": "https://www.sangines.cl/wp-content/uploads/2026/12/640x640-1.png",
+   "fotos": null,
+   "url": "https://www.sangines.cl/evento/sueno-de-una-noche-de-verano/",
+   "fuentes": [
+    {
+     "nombre": "Teatro San Ginés",
+     "url": "https://www.sangines.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "423ce4f30f",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Ludocrónicas Reforjadas",
    "categoria": "medieval",
    "fecha_inicio": "2027-01-14",
@@ -14338,6 +14371,36 @@
    "id": "175b741c89",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "El nacimiento del payaso",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Sala 2",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.000",
+   "descripcion": "Juglaresca para payaso cuentero, es un unipersonal que explora los orígenes del payaso criollo chileno fusionando la comedia del arte, el lenguaje clown, la poesía popular chilena y la música en vivo, narrando la historia de un niño abandon",
+   "imagen": "https://www.sangines.cl/wp-content/uploads/2026/12/OPCION-1-640X640-copia.png",
+   "fotos": null,
+   "url": "https://www.sangines.cl/evento/el-nacimiento-del-payaso/",
+   "fuentes": [
+    {
+     "nombre": "Teatro San Ginés",
+     "url": "https://www.sangines.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "a3694ca216",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Exhumar",
