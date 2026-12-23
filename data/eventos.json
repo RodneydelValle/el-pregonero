@@ -1,32 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-23T07:16-03:00",
+ "actualizado": "2026-12-23T14:28-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-23T07:16-03:00",
+  "fecha": "2026-12-23T14:28-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 41,
-  "nuevos_esta_vez": 21,
+  "eventos_nuevos": 28,
+  "nuevos_esta_vez": 6,
   "nuevos_ids": [
-   "cccc93ee8a",
-   "b9139a2dc3",
-   "62f03a9854",
-   "1c970341f4",
-   "40d33ec2be",
-   "203548a997",
-   "26fb3607a6",
-   "32a219df55",
-   "cbbbf3c897",
-   "e56f2904cf",
-   "9b2fbc4ccd",
-   "33f95e98da",
-   "99ba95bb72",
-   "29f4dcecb2",
-   "67661baff7",
-   "1cce75a227",
-   "3a4e530488",
-   "ce69bbd120",
-   "88d3ab0f7d",
    "37435205ac",
    "66da9aa14f",
    "6655daf697",
@@ -48,28 +29,15 @@
    "d418a79bf6",
    "9e9151de41",
    "c62421520f",
-   "c8f7865dc3"
+   "c8f7865dc3",
+   "2f56de3f83",
+   "8c7c3276f1",
+   "f28e798aa3",
+   "8f5d5b26c0",
+   "394cac1383",
+   "aa2bc108a9"
   ],
   "nuevos_desde": {
-   "cccc93ee8a": "2026-12-22T14:01-03:00",
-   "b9139a2dc3": "2026-12-22T14:01-03:00",
-   "62f03a9854": "2026-12-22T14:01-03:00",
-   "1c970341f4": "2026-12-22T14:01-03:00",
-   "40d33ec2be": "2026-12-22T14:01-03:00",
-   "203548a997": "2026-12-22T14:01-03:00",
-   "26fb3607a6": "2026-12-22T14:01-03:00",
-   "32a219df55": "2026-12-22T14:01-03:00",
-   "cbbbf3c897": "2026-12-22T14:01-03:00",
-   "e56f2904cf": "2026-12-22T14:01-03:00",
-   "9b2fbc4ccd": "2026-12-22T14:01-03:00",
-   "33f95e98da": "2026-12-22T14:01-03:00",
-   "99ba95bb72": "2026-12-22T14:01-03:00",
-   "29f4dcecb2": "2026-12-22T14:01-03:00",
-   "67661baff7": "2026-12-22T14:01-03:00",
-   "1cce75a227": "2026-12-22T14:01-03:00",
-   "3a4e530488": "2026-12-22T14:01-03:00",
-   "ce69bbd120": "2026-12-22T14:01-03:00",
-   "88d3ab0f7d": "2026-12-22T14:01-03:00",
    "37435205ac": "2026-12-22T23:29-03:00",
    "66da9aa14f": "2026-12-23T07:16-03:00",
    "6655daf697": "2026-12-23T07:16-03:00",
@@ -91,25 +59,31 @@
    "d418a79bf6": "2026-12-23T07:16-03:00",
    "9e9151de41": "2026-12-23T07:16-03:00",
    "c62421520f": "2026-12-23T07:16-03:00",
-   "c8f7865dc3": "2026-12-23T07:16-03:00"
+   "c8f7865dc3": "2026-12-23T07:16-03:00",
+   "2f56de3f83": "2026-12-23T14:28-03:00",
+   "8c7c3276f1": "2026-12-23T14:28-03:00",
+   "f28e798aa3": "2026-12-23T14:28-03:00",
+   "8f5d5b26c0": "2026-12-23T14:28-03:00",
+   "394cac1383": "2026-12-23T14:28-03:00",
+   "aa2bc108a9": "2026-12-23T14:28-03:00"
   },
   "horas_nuevos": 24,
   "llamadas_ia": 9,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-23T06:57-03:00",
+  "ultima_completa": "2026-12-23T14:16-03:00",
   "modo": "completa",
-  "paginas_revisadas": 0,
+  "paginas_revisadas": 5,
   "busquedas": 107,
-  "fuentes_fijas": 26,
-  "errores": 7,
-  "noticias_desde": "2026-12-22",
-  "noticias_viejas_descartadas": 342,
+  "fuentes_fijas": 8,
+  "errores": 8,
+  "noticias_desde": "2026-12-23",
+  "noticias_viejas_descartadas": 336,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 2,
-  "imagenes_encontradas": 8
+  "generos_ia": 1,
+  "imagenes_encontradas": 1
  },
- "total": 684,
+ "total": 690,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -7023,6 +6997,37 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Manuel García: Concierto Sinfónico",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-30",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Gran Sala Sinfónica Nacional",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Manuel García despide el año con un concierto sinfónico acompañado por 23 instrumentistas.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/e6e6bb3f6903c101829b614f5abd93bbfc2246b5.png?1790696666",
+   "fotos": null,
+   "url": "https://www.ticketplus.cl",
+   "fuentes": [
+    {
+     "nombre": "Diario y Radio Universidad Chile",
+     "url": "https://radio.uchile.cl/2026/12/23/manuel-garcia-despedira-el-2026-con-un-concierto-sinfonico-en-la-gran-sala-sinfonica-nacional/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "8c7c3276f1",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Anyma Presents Æden",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-31",
@@ -8396,9 +8401,9 @@
    "fecha_inicio": "2027-01-06",
    "fecha_fin": "2027-01-09",
    "hora": "20:30",
-   "horario": null,
+   "horario": "Miércoles a sábado a las 20:30 horas",
    "lugar": "Teatro UC",
-   "direccion": null,
+   "direccion": "Jorge Washington 26",
    "comuna": "Ñuñoa",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -8411,6 +8416,10 @@
     {
      "nombre": "TelonTicket (teatro)",
      "url": "https://telonticket.cl/mep_cat/teatro/"
+    },
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-verano-santiago-cartelera-teatro-uc-enero-2027_20261223/"
     }
    ],
    "desde_imagen": false,
@@ -8418,7 +8427,7 @@
    "origen": "ia",
    "id": "f20a2709a9",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-21"
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Luis Slimming / El Bistro / Maipú / 6 de Enero / 21:00 hrs",
@@ -8656,6 +8665,40 @@
    "actualizado": "2026-12-06"
   },
   {
+   "titulo": "El cala",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-07",
+   "fecha_fin": "2027-01-09",
+   "hora": "20:00",
+   "horario": "Jueves a sábado a las 20:00 horas",
+   "lugar": "Teatro UC",
+   "direccion": "Jorge Washington 26",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde: CLP 10.171 CLP",
+   "descripcion": "Obra de teatro en Teatro UC.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/f779c4ad72ab29a97ccf4a4398f04ccbe679116a.png?1796416377",
+   "fotos": null,
+   "url": "https://teatro-a-mil.ticketplus.cl/events/el-cala-FITAM2027",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://teatro-a-mil.ticketplus.cl/events/el-cala-FITAM2027"
+    },
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-verano-santiago-cartelera-teatro-uc-enero-2027_20261223/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "8a5e52dd2f",
+   "agregado": "2026-12-01",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "GUAYI",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-07",
@@ -8867,36 +8910,6 @@
    "id": "170680230d",
    "agregado": "2026-11-19",
    "actualizado": "2026-12-05"
-  },
-  {
-   "titulo": "El cala",
-   "categoria": "teatro",
-   "fecha_inicio": "2027-01-07",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro UC",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde: CLP 10.171 CLP",
-   "descripcion": "Obra de teatro en Teatro UC.",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/f779c4ad72ab29a97ccf4a4398f04ccbe679116a.png?1796416377",
-   "fotos": null,
-   "url": "https://teatro-a-mil.ticketplus.cl/events/el-cala-FITAM2027",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://teatro-a-mil.ticketplus.cl/events/el-cala-FITAM2027"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "8a5e52dd2f",
-   "agregado": "2026-12-01",
-   "actualizado": "2026-12-01"
   },
   {
    "titulo": "La casa de Bernarda Alba",
@@ -10558,6 +10571,36 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Nimiedades",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-13",
+   "fecha_fin": "2027-01-16",
+   "hora": "20:30",
+   "horario": "Miércoles a sábado a las 20:30 horas",
+   "lugar": "Teatro UC",
+   "direccion": "Jorge Washington 26",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Clásico de la dramaturgia estadounidense con las actuaciones de Catalina Saavedra y Blanca Lewin.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-verano-santiago-cartelera-teatro-uc-enero-2027_20261223/",
+   "fuentes": [
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-verano-santiago-cartelera-teatro-uc-enero-2027_20261223/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "8f5d5b26c0",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Ludocrónicas Reforjadas",
    "categoria": "medieval",
    "fecha_inicio": "2027-01-14",
@@ -10648,6 +10691,36 @@
    "agregado": "2026-12-20",
    "actualizado": "2026-12-20",
    "genero": "clasica"
+  },
+  {
+   "titulo": "ROBOT: ecos neurodivergentes",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": "2027-01-16",
+   "hora": "20:00",
+   "horario": "Jueves a sábado a las 20:00 horas",
+   "lugar": "Teatro UC",
+   "direccion": "Jorge Washington 26",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Propuesta que combina teatro, danza y ciencias cognitivas con recursos de autorregulación sensorial.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-verano-santiago-cartelera-teatro-uc-enero-2027_20261223/",
+   "fuentes": [
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-verano-santiago-cartelera-teatro-uc-enero-2027_20261223/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "394cac1383",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Syderall | Viaje Sonoro Sideral en Sala Scd Egaña",
@@ -10770,7 +10843,7 @@
    "origen": "datos-estructurados",
    "id": "6df2cc4326",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-23",
    "genero": "rock"
   },
   {
@@ -12477,6 +12550,36 @@
    "actualizado": "2026-12-20"
   },
   {
+   "titulo": "La mala clase",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-20",
+   "fecha_fin": "2027-01-23",
+   "hora": "20:00",
+   "horario": "Miércoles a sábado a las 20:00 horas",
+   "lugar": "Teatro UC",
+   "direccion": "Jorge Washington 26",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Obra que retrata la historia de cuatro escolares y su profesora en la antesala de una licenciatura.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-verano-santiago-cartelera-teatro-uc-enero-2027_20261223/",
+   "fuentes": [
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-verano-santiago-cartelera-teatro-uc-enero-2027_20261223/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "aa2bc108a9",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "The Juliet Letters - Teatro a Mil",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-20",
@@ -12794,6 +12897,40 @@
    "actualizado": "2026-12-17"
   },
   {
+   "titulo": "Mi cuerpo está aquí",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-21",
+   "fecha_fin": "2027-01-23",
+   "hora": "21:00",
+   "horario": "Jueves a sábado a las 21:00 horas",
+   "lugar": "Teatro UC",
+   "direccion": "Jorge Washington 26",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $15.257",
+   "descripcion": "Obra de teatro en cartelera en el Teatro UC en Plaza Ñuñoa.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/5c075149b7b55436bcae4fab2da56081d0747e9a.png?1796228066",
+   "fotos": null,
+   "url": "https://teatro-a-mil.ticketplus.cl/events/mi-cuerpo-esta-aqui-FITAM2027",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://teatro-a-mil.ticketplus.cl/events/mi-cuerpo-esta-aqui-FITAM2027"
+    },
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-verano-santiago-cartelera-teatro-uc-enero-2027_20261223/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "6d378fa65c",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Acreedores",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-21",
@@ -12944,36 +13081,6 @@
    "agregado": "2026-11-12",
    "actualizado": "2026-12-06",
    "genero": "rock"
-  },
-  {
-   "titulo": "Mi cuerpo está aquí",
-   "categoria": "teatro",
-   "fecha_inicio": "2027-01-21",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro UC",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $15.257",
-   "descripcion": "Obra de teatro en cartelera en el Teatro UC en Plaza Ñuñoa.",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/5c075149b7b55436bcae4fab2da56081d0747e9a.png?1796228066",
-   "fotos": null,
-   "url": "https://teatro-a-mil.ticketplus.cl/events/mi-cuerpo-esta-aqui-FITAM2027",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://teatro-a-mil.ticketplus.cl/events/mi-cuerpo-esta-aqui-FITAM2027"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "6d378fa65c",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
   },
   {
    "titulo": "Mi madre nada",
@@ -14630,7 +14737,7 @@
    "origen": "datos-estructurados",
    "id": "c848ad4851",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-23",
    "genero": "clasica"
   },
   {
@@ -14699,6 +14806,40 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Cerebro",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": "2027-01-27",
+   "hora": "20:00",
+   "horario": "Martes y miércoles a las 20:00 horas",
+   "lugar": "Teatro UC, Ñuñoa",
+   "direccion": "Jorge Washington 26",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $8.264",
+   "descripcion": "Obra dramática en la cartelera del Teatro Universidad Católica.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/fd625c9c071252c87d07c83d2409a42ad59bbd48.png?1798005256",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/cerebro-2027-01-26-20-30-00-0300",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus (teatros)",
+     "url": "https://ticketplus.cl/events/cerebro-2027-01-26-20-30-00-0300"
+    },
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-verano-santiago-cartelera-teatro-uc-enero-2027_20261223/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "d418a79bf6",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Cerdo, Una Comedia en Tres Actos con Un Final Feliz",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-26",
@@ -14758,36 +14899,6 @@
    "agregado": "2026-12-21",
    "actualizado": "2026-12-21",
    "genero": "rock"
-  },
-  {
-   "titulo": "Cerebro",
-   "categoria": "teatro",
-   "fecha_inicio": "2027-01-26",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro UC, Ñuñoa",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $8.264",
-   "descripcion": "Obra dramática en la cartelera del Teatro Universidad Católica.",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/fd625c9c071252c87d07c83d2409a42ad59bbd48.png?1798005256",
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/cerebro-2027-01-26-20-30-00-0300",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus (teatros)",
-     "url": "https://ticketplus.cl/events/cerebro-2027-01-26-20-30-00-0300"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "d418a79bf6",
-   "agregado": "2026-12-23",
-   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Como en casa - de Tomás Felds",
@@ -15212,6 +15323,70 @@
    "actualizado": "2026-11-28"
   },
   {
+   "titulo": "Re-producirse",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-29",
+   "fecha_fin": "2027-01-30",
+   "hora": "20:00",
+   "horario": "Viernes y sábado a las 20:00 horas",
+   "lugar": "Teatro UC, Ñuñoa",
+   "direccion": "Jorge Washington 26",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $8.264",
+   "descripcion": "Obra de teatro contemporáneo en el Teatro Universidad Católica.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/f125340afb68152fecd72e5d298047cb80bd8d1b.png?1798006067",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/re-producirse-2027-01-29-20-30-00-0300",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus (teatros)",
+     "url": "https://ticketplus.cl/events/re-producirse-2027-01-29-20-30-00-0300"
+    },
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-verano-santiago-cartelera-teatro-uc-enero-2027_20261223/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "c62421520f",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "Comedia + Stand Up",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-29",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Av. Alameda Libertador Bernardo O'Higgins 2145",
+   "direccion": "2145 Avenida Alameda Libertador Bernardo O'Higgins",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show de Comedia + Stand Up en vivo",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.eventbrite.com/e/comedia-stand-up-tickets-2007688112189",
+   "fuentes": [
+    {
+     "nombre": "Eventbrite",
+     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f28e798aa3",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Felipe Avello en Enjoy Santiago",
    "categoria": "standup",
    "fecha_inicio": "2027-01-29",
@@ -15315,36 +15490,6 @@
    "agregado": "2026-12-17",
    "actualizado": "2026-12-22",
    "genero": "pop"
-  },
-  {
-   "titulo": "Re-producirse",
-   "categoria": "teatro",
-   "fecha_inicio": "2027-01-29",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro UC, Ñuñoa",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $8.264",
-   "descripcion": "Obra de teatro contemporáneo en el Teatro Universidad Católica.",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/f125340afb68152fecd72e5d298047cb80bd8d1b.png?1798006067",
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/re-producirse-2027-01-29-20-30-00-0300",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus (teatros)",
-     "url": "https://ticketplus.cl/events/re-producirse-2027-01-29-20-30-00-0300"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "c62421520f",
-   "agregado": "2026-12-23",
-   "actualizado": "2026-12-23"
   },
   {
    "titulo": "Respira Presenta Kuko y Johannes Schuster",
@@ -16018,6 +16163,37 @@
    "id": "1cce75a227",
    "agregado": "2026-12-22",
    "actualizado": "2026-12-22"
+  },
+  {
+   "titulo": "Olivia On Strings en Plectrum Studio",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-05",
+   "fecha_fin": "2027-02-06",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Plectrum Studio",
+   "direccion": "Padre Orellana 1265, 8360090 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Les presentamos \"Olivia on Strings\", nuestro concierto tributo a la música de Olivia Rodrigo, interpretadas en un formato que combina la increíble",
+   "imagen": "https://cdn.keai.cl/events/23495-28389e7a643d058f1e3b9bfc5df7810d.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/olivia-on-strings-en-plectrum-studio-23495",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/olivia-on-strings-en-plectrum-studio-23495"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2f56de3f83",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23",
+   "genero": "pop"
   },
   {
    "titulo": "Comer, Rezar, We!@r",
@@ -17492,6 +17668,10 @@
     {
      "nombre": "Rock&Pop",
      "url": "https://www.rockandpop.cl/2026/11/manuel-garcia-celebrara-los-80-anos-de-silvio-rodriguez-con-gira-especial-por-chile-confirma-conciertos-en-santiago-y-regiones/"
+    },
+    {
+     "nombre": "Diario y Radio Universidad Chile",
+     "url": "https://radio.uchile.cl/2026/12/23/manuel-garcia-despedira-el-2026-con-un-concierto-sinfonico-en-la-gran-sala-sinfonica-nacional/"
     }
    ],
    "desde_imagen": false,
@@ -17499,7 +17679,7 @@
    "origen": "ia",
    "id": "563fb75a7d",
    "agregado": "2026-11-22",
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-23",
    "genero": "folclor"
   },
   {
