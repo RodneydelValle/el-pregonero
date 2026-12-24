@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-23T23:30-03:00",
+ "actualizado": "2026-12-24T06:47-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-23T18:59-03:00",
+  "fecha": "2026-12-24T06:47-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 36,
-  "nuevos_esta_vez": 2,
+  "eventos_nuevos": 39,
+  "nuevos_esta_vez": 3,
   "nuevos_ids": [
    "66da9aa14f",
    "6655daf697",
@@ -43,7 +43,10 @@
    "5d0d158578",
    "79d2d449b1",
    "c308b9f25b",
-   "8675cc7c66"
+   "8675cc7c66",
+   "5b9998d0b6",
+   "b4c60c25a6",
+   "e3f5163812"
   ],
   "nuevos_desde": {
    "66da9aa14f": "2026-12-23T07:16-03:00",
@@ -81,23 +84,28 @@
    "5d0d158578": "2026-12-23T23:30-03:00",
    "79d2d449b1": "2026-12-23T23:30-03:00",
    "c308b9f25b": "2026-12-23T23:30-03:00",
-   "8675cc7c66": "2026-12-23T23:30-03:00"
+   "8675cc7c66": "2026-12-23T23:30-03:00",
+   "5b9998d0b6": "2026-12-24T06:47-03:00",
+   "b4c60c25a6": "2026-12-24T06:47-03:00",
+   "e3f5163812": "2026-12-24T06:47-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 3,
+  "llamadas_ia": 12,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-23T14:16-03:00",
-  "modo": "rapida",
-  "paginas_revisadas": 0,
-  "busquedas": 0,
-  "fuentes_fijas": 9,
-  "errores": 2,
+  "ultima_completa": "2026-12-24T06:25-03:00",
+  "modo": "completa",
+  "paginas_revisadas": 8,
+  "busquedas": 107,
+  "fuentes_fijas": 8,
+  "errores": 7,
   "noticias_desde": "2026-12-23",
-  "noticias_viejas_descartadas": 0,
-  "generos_ia": 1,
+  "noticias_viejas_descartadas": 355,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
+  "generos_ia": 0,
   "imagenes_encontradas": 0
  },
- "total": 699,
+ "total": 681,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -4105,36 +4113,6 @@
    "actualizado": "2026-12-20"
   },
   {
-   "titulo": "Arpilleras y libros con retazos de ternura e historias de cuidados cotidianos",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-10",
-   "fecha_fin": "2026-12-23",
-   "hora": null,
-   "horario": "09:30 - 18:00",
-   "lugar": "Biblioteca Regional de Antofagasta",
-   "direccion": "Jorge Washington 2623",
-   "comuna": "Antofagasta",
-   "ciudad": "Antofagasta",
-   "region": "Antofagasta",
-   "precio": "Gratis",
-   "descripcion": "Exposición en el Hall de la Biblioteca Regional de Antofagasta.",
-   "imagen": "https://www.bibliotecaregionalantofagasta.gob.cl/sites/www.bibliotecaregionalantofagasta.gob.cl/files/2026-12/WhatsApp%20Image%202026-12-02%20at%2016.19.48.jpeg",
-   "fotos": null,
-   "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2",
-   "fuentes": [
-    {
-     "nombre": "Servicio Nacional del Patrimonio (museos)",
-     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "4c090c4cf7",
-   "agregado": "2026-12-04",
-   "actualizado": "2026-12-20"
-  },
-  {
    "titulo": "Exhibición \"Mistral en Rodig\"",
    "categoria": "museos",
    "fecha_inicio": "2026-12-10",
@@ -4478,41 +4456,6 @@
    "actualizado": "2026-11-30"
   },
   {
-   "titulo": "Bazar Navidad Los Ingleses",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": "2026-12-23",
-   "hora": "16:00",
-   "horario": "16:00 a 22:30",
-   "lugar": "Boulevard Los Ingleses",
-   "direccion": null,
-   "comuna": "Colina",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Feria navideña con emprendedores, opciones de regalos y un concierto de Navidad el 20 de diciembre.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.chicureohoy.cl/panoramas/se-acerca-navidad-revisa-los-panoramas-para-los-proximos-dias-en-la-rm/",
-   "fuentes": [
-    {
-     "nombre": "Chicureo Hoy",
-     "url": "https://www.chicureohoy.cl/panoramas/se-acerca-navidad-revisa-los-panoramas-para-los-proximos-dias-en-la-rm/"
-    },
-    {
-     "nombre": "Chicureo Hoy",
-     "url": "https://www.chicureohoy.cl/panoramas/panoramas-del-fin-de-semana-revisa-las-actividades-para-disfrutar-en-la-region-metropolitana/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "f5de69c757",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-19",
-   "genero": "otros"
-  },
-  {
    "titulo": "Exposición: Desbordar el archivo: Relatos textiles del Exilio",
    "categoria": "museos",
    "fecha_inicio": "2026-12-18",
@@ -4633,70 +4576,6 @@
    "actualizado": "2026-12-17"
   },
   {
-   "titulo": "Mockba, a Moscú…",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-19",
-   "fecha_fin": "2026-12-23",
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Sala Pedro Orthous Club de Teatro",
-   "direccion": null,
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Montaje teatral en temporada en la Sala Pedro Orthous del Club de Teatro.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://telonticket.cl/mep_cat/teatro/",
-   "fuentes": [
-    {
-     "nombre": "TelonTicket (teatro)",
-     "url": "https://telonticket.cl/mep_cat/teatro/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "95bf2aa6f0",
-   "agregado": "2026-12-19",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "titulo": "Feria Nacional de Artesanías (FENART 2026)",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-20",
-   "fecha_fin": "2026-12-23",
-   "hora": null,
-   "horario": "10:00 a 20:00 horas",
-   "lugar": "Centro Cultural La Moneda",
-   "direccion": "Plaza de la Ciudadanía 26",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratuita",
-   "descripcion": "Encuentro que reúne a artesanos de las 16 regiones del país con exposición de obras del Sello Artesanía Indígena 2026 y talleres.",
-   "imagen": "https://media.pauta.cl/2026/12/feria_artesanias_pauta_1200x630-1024x538.jpg",
-   "fotos": null,
-   "url": "https://www.pauta.cl/actualidad/2026/12/18/feria-nacional-de-artesanias-llega-a-santiago-con-entrada-gratuita-fechas-horarios-y-actividades.html",
-   "fuentes": [
-    {
-     "nombre": "Radio Pauta 100.5",
-     "url": "https://www.pauta.cl/actualidad/2026/12/18/feria-nacional-de-artesanias-llega-a-santiago-con-entrada-gratuita-fechas-horarios-y-actividades.html"
-    },
-    {
-     "nombre": "Home - Radio Agricultura",
-     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panorama-gratuito-en-santiago-feria-nacional-de-artesanias-reunira-a-exponentes-de-las-16-regiones-del-pais_20261218/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "84316ca0ab",
-   "agregado": "2026-12-19",
-   "actualizado": "2026-12-19"
-  },
-  {
    "titulo": "Exposición “Las que no se dejaron borrar” - Laura Rojbel",
    "categoria": "museos",
    "fecha_inicio": "2026-12-21",
@@ -4725,479 +4604,6 @@
    "id": "06e9e6bc10",
    "agregado": "2026-12-21",
    "actualizado": "2026-12-21"
-  },
-  {
-   "titulo": "Obra para público familiar",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-22",
-   "fecha_fin": "2026-12-23",
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Parque Cultural de Valparaíso",
-   "direccion": null,
-   "comuna": "Valparaíso",
-   "ciudad": "Valparaíso",
-   "region": "Región de Valparaíso",
-   "precio": null,
-   "descripcion": "Obra de teatro familiar en el Parque Cultural de Valparaíso.",
-   "imagen": "https://telonticket.cl/wp-content/uploads/2026/12/1-22.jpg",
-   "fotos": null,
-   "url": "https://telonticket.cl/mep_cat/teatro/",
-   "fuentes": [
-    {
-     "nombre": "TelonTicket (teatro)",
-     "url": "https://telonticket.cl/mep_cat/teatro/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "9e7a7a44e3",
-   "agregado": "2026-12-21",
-   "actualizado": "2026-12-21"
-  },
-  {
-   "titulo": "Bajo las Luces de Broadway en Sala Master",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-22",
-   "fecha_fin": "2026-12-23",
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Sala Master",
-   "direccion": "Miguel Claro 509, 7500695 Providencia, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "“Bajo las luces de Broadway” nace de una idea de hacer un concierto pensado por y para los amantes del teatro musical, impulsado por la vocal coach Paula Contre",
-   "imagen": "https://cdn.keai.cl/events/21831-1bb62794d8ec75933368d76de358cf27.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/bajo-las-luces-de-broadway-en-sala-master-21831",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/bajo-las-luces-de-broadway-en-sala-master-21831"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "f4210440b7",
-   "agregado": "2026-11-25",
-   "actualizado": "2026-11-25",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Luis Slimming en Patio Bulnes",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-22",
-   "fecha_fin": "2026-12-23",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Patio Bulnes, Linderos",
-   "direccion": "Manuel Bulnes, Buin",
-   "comuna": "Buin",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "CLP 16.500",
-   "descripcion": "Show de stand-up comedy de Luis Slimming en Linderos.",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/0696c77744e057d0ee6adee2d8b120156f9065b9.jpg?1794848093",
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/luis-slimming-linderos-patio-bulnes-22-de-diciembre-22-00-hrs",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/luis-slimming-linderos-patio-bulnes-22-de-diciembre-22-00-hrs"
-    },
-    {
-     "nombre": "ticketplus.cl",
-     "url": "https://ticketplus.cl/taxons/stand-up-y-shows"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/luis-slimming-linderos-patio-bulnes-22-de-diciembre-2100-hrs-21440"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "d971166969",
-   "agregado": "2026-11-16",
-   "actualizado": "2026-12-18"
-  },
-  {
-   "titulo": "Rodrigo Gonzalez y Mauricio Flores - Un abrazo para sol",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-22",
-   "fecha_fin": "2026-12-23",
-   "hora": "22:00",
-   "horario": null,
-   "lugar": "Casa Comedia - Providencia",
-   "direccion": "Constitución 97, Providencia, Santiago Metropolitan Region 7500000, Chile",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Show de humor en vivo con Rodrigo González y Mauricio Flores en Casa Comedia.",
-   "imagen": "https://static.ptocdn.net/event-resources/images/CCM017_calugalistado.webp?v=1796233886",
-   "fotos": null,
-   "url": "https://www.puntoticket.com/evento/un-abrazo-para-sol",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/un-abrazo-para-sol"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/rodrigo-gonzalez-y-mauricio-flores-un-abrazo-para-sol-22276"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "0ceee00ba2",
-   "agregado": "2026-12-03",
-   "actualizado": "2026-12-17"
-  },
-  {
-   "titulo": "Feria Navideña Juguetex",
-   "categoria": "anime",
-   "fecha_inicio": "2026-12-22",
-   "fecha_fin": "2026-12-23",
-   "hora": null,
-   "horario": null,
-   "lugar": "VIVO Outlet Parque Los Toros",
-   "direccion": "Av. Concha y Toro 25",
-   "comuna": "Puente Alto",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Feria navideña de coleccionismo, cultura pop, juguetes clásicos y artículos de anime liderada por Juan Pablo Alfonso.",
-   "imagen": "https://www.lacuarta.com/resizer/v2/NZ24KG4TOVD4RJQV6T4R6BQX4Q.jpg?auth=fe5a0e61d11e4f8a51e50b5e07cd6861d50f8e0af299fb0048611a07fd4b54c1&height=630&width=1200&smart=true",
-   "fotos": null,
-   "url": "https://www.lacuarta.com/glamorama/noticia/de-chico-reality-a-amante-del-coleccionismo-juan-pablo-alfonso-lidera-una-novedosa-feria-navidena-en-puente-alto/",
-   "fuentes": [
-    {
-     "nombre": "La Cuarta",
-     "url": "https://www.lacuarta.com/glamorama/noticia/de-chico-reality-a-amante-del-coleccionismo-juan-pablo-alfonso-lidera-una-novedosa-feria-navidena-en-puente-alto/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "fe30775eb6",
-   "agregado": "2026-12-22",
-   "actualizado": "2026-12-22"
-  },
-  {
-   "titulo": "Cuentacuentos de Navidad en la Biblioteca de Vitacura",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": null,
-   "hora": "17:00",
-   "horario": "17:00 hrs",
-   "lugar": "Biblioteca de Vitacura",
-   "direccion": "Av. San Josemaría Escrivá de Balaguer 6420",
-   "comuna": "Vitacura",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Lectura gratuita del cuento navideño '¡Cucu, Papá Noel!' a cargo del actor y autor Nico Toro.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/",
-   "fuentes": [
-    {
-     "nombre": "The Clinic",
-     "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "f36b572b9f",
-   "agregado": "2026-12-21",
-   "actualizado": "2026-12-21"
-  },
-  {
-   "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 23 DICIEMBRE ★ Club Subterráneo",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": null,
-   "hora": "18:00",
-   "horario": null,
-   "lugar": "Club Gordos Provi",
-   "direccion": "Orrego Luco 40, 7500944 Providencia, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Este MIÉRCOLES 23 DE DICIEMBRE ♫ JIMMY COLL 4TET★ Jazz Club 🎷 JIMMY COLL 4TETJimmy Coll 4TET llega a Club Subterráneo con una propuesta de jazz y swing, lidera",
-   "imagen": "https://cdn.keai.cl/events/21441-5ad207703016f9dba44cbe5303c229d1.png",
-   "fotos": null,
-   "url": "https://keai.cl/evento/jazz-club-miercoles-23-diciembre-club-subterraneo-21441",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/jazz-club-miercoles-23-diciembre-club-subterraneo-21441"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "b53e2bdc14",
-   "agregado": "2026-11-20",
-   "actualizado": "2026-11-20",
-   "genero": "jazz"
-  },
-  {
-   "titulo": "Charla con Ana Tijoux - Festival Pulso Lírico",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Matucana 100",
-   "direccion": "Matucana 100",
-   "comuna": "Estación Central",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Charla íntima de Ana Tijoux sobre su libro de memorias y poesía en Espacio Bunster de Matucana 100.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.elmostrador.cl/cultura/2026/12/21/festival-pulso-lirico-cierra-el-ano-en-matucana-100-con-gran-fiestade-poesia-rap-y-mas/",
-   "fuentes": [
-    {
-     "nombre": "El Mostrador",
-     "url": "https://www.elmostrador.cl/cultura/2026/12/21/festival-pulso-lirico-cierra-el-ano-en-matucana-100-con-gran-fiestade-poesia-rap-y-mas/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "887baff0d0",
-   "agregado": "2026-12-21",
-   "actualizado": "2026-12-21"
-  },
-  {
-   "titulo": "Concierto Navidad UC: El Mesías",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": "23 de diciembre",
-   "lugar": "Teatro Municipal de Las Condes",
-   "direccion": "Av. Apoquindo 3300",
-   "comuna": "Las Condes",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $15.000",
-   "descripcion": "Este 23 de diciembre celebra con nosotros la Navidad y déjate emocionar por El Mesías, la célebre obra de Georg Friedrich Händel, uno de los oratorios más conmovedores y reconocidos de la historia de la música clásica, que será interpretado",
-   "imagen": "https://img.vamoh.cl/events/d08bf9a2-6dc0-47b1-8c01-79e39272359a.webp?v=898cd47d",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/concierto-navidad-uc-el-mesias-56yy1/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/concierto-navidad-uc-el-mesias-56yy1/"
-    },
-    {
-     "nombre": "Teatro Municipal de Las Condes",
-     "url": "https://tmlascondes.cl/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "0a30df09da",
-   "agregado": "2026-11-13",
-   "actualizado": "2026-12-23",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Concierto de Navidad en la Aldea",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Aldea del Encuentro",
-   "direccion": "Av. Alcalde Fernando Castillo Velasco 9750, 7860252 La Reina, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Descubre Concierto de Navidad en la Aldea en Keai. Evento en La Reina el 23/12/2026.",
-   "imagen": "https://cdn.keai.cl/events/22837-d01606f5bfe9873d4130a97bd71d46a8.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/concierto-de-navidad-en-la-aldea-22837",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/concierto-de-navidad-en-la-aldea-22837"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "e5aea3e144",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Noelia y la Navidad Viral en Espacio Diana - 23 de Diciembre",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Espacio Diana",
-   "direccion": "Arturo Prat 435, 8330484 Santiago, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Noelia y la Navidad Viral es una comedia musical familiar que combina la magia de la Navidad con un universo muy presente en la vida de niños, niñ",
-   "imagen": "https://cdn.keai.cl/events/23185-8a19c9512397c631af49f1f93f640d7e.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/noelia-y-la-navidad-viral-en-espacio-diana-23-de-diciembre-23185",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/noelia-y-la-navidad-viral-en-espacio-diana-23-de-diciembre-23185"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "9f43f42813",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18"
-  },
-  {
-   "titulo": "Paola Molina presenta \"Ser Humano\"",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": null,
-   "direccion": null,
-   "comuna": "Estación Central",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Show de stand-up de Paola Molina.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/confesionesdepaolamolina/Dffl7cgmecu_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/top/stand-up",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/top/stand-up"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "7e8c45619d",
-   "agregado": "2026-11-27",
-   "actualizado": "2026-11-27"
-  },
-  {
-   "titulo": "Concierto navideño: Orquesta Municipal Latinoamericana y Coro Sinfónico Usach",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": null,
-   "hora": "19:30",
-   "horario": "19:30 hrs",
-   "lugar": "Parroquia Santa Cruz",
-   "direccion": "Pingüinos 4255",
-   "comuna": "Estación Central",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Concierto navideño gratuito abierto a todo espectador en el sector de Los Nogales.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/",
-   "fuentes": [
-    {
-     "nombre": "The Clinic",
-     "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "e8f4a18aed",
-   "agregado": "2026-12-21",
-   "actualizado": "2026-12-21",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Piazzolla por Sexteto Bandó en Sala Master",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": null,
-   "hora": "19:30",
-   "horario": null,
-   "lugar": "Sala Master",
-   "direccion": "Miguel Claro 509, 7500695 Providencia, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Sexteto Bandó cierra su temporada 2026 con un concierto dedicado íntegramente a la música de Astor Piazzolla, marcando además su deb",
-   "imagen": "https://cdn.keai.cl/events/21751-88981244b74096e02250262bdb238406.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/piazzolla-por-sexteto-bando-en-sala-master-21751",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/piazzolla-por-sexteto-bando-en-sala-master-21751"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "3f2c968da9",
-   "agregado": "2026-11-24",
-   "actualizado": "2026-11-24",
-   "genero": "jazz"
-  },
-  {
-   "titulo": "Concierto Navideño",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Teatro Nescafé de Las Artes",
-   "direccion": null,
-   "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $18.400",
-   "descripcion": "CONCIERTO NAVIDEÑO ¡Una Navidad Inolvidable junto a Sergio Járlaz! 🎄✨ Este 23 de diciembre, prepárate para una noche llena de magia y emoción. Con más de 20 años de trayectoria dedicados a trabajar con niños, Sergio Járlaz llega para estren",
-   "imagen": "https://img.vamoh.cl/events/5500e249-7955-4d6d-94fb-49c8dd819d31.webp?v=0807ed61",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/concierto-navideno-nrg00/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/concierto-navideno-nrg00/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "e8906ad8da",
-   "agregado": "2026-11-14",
-   "actualizado": "2026-11-14",
-   "genero": "clasica"
   },
   {
    "titulo": "Joaquin Fuentes Solo Piano (incider Sessions) en Sidra Santiago",
@@ -5262,37 +4668,6 @@
    "genero": "jazz"
   },
   {
-   "titulo": "Niños Del Cerro - Navidad en RBX",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": null,
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Rock Bar Xperience / RBX",
-   "direccion": null,
-   "comuna": "Ñuñoa",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Concierto de Niños Del Cerro en RBX por Navidad.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/rbxchile/DgXtkiCK7dV_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/musica/navidad",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/musica/navidad"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "5b09984b63",
-   "agregado": "2026-12-07",
-   "actualizado": "2026-12-07",
-   "genero": "indie"
-  },
-  {
    "titulo": "El Valle de los Moomin",
    "categoria": "ilustracion",
    "fecha_inicio": "2026-12-23",
@@ -5330,37 +4705,6 @@
    "actualizado": "2026-12-07"
   },
   {
-   "titulo": "Luum",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Bosque Luz",
-   "direccion": null,
-   "comuna": "Las Condes",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Evento de música electrónica en Bosque Luz.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/fiestaslike/DgVBWriFqDR_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "3158c76f30",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06",
-   "genero": "electronica"
-  },
-  {
    "titulo": "Villancicos y Misa de Navidad",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-24",
@@ -5390,6 +4734,36 @@
    "agregado": "2026-12-07",
    "actualizado": "2026-12-07",
    "genero": "clasica"
+  },
+  {
+   "titulo": "El Bosque",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-24",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": "Mar y mié, 20:00 hrs",
+   "lugar": "Teatro Ictus",
+   "direccion": "Merced 349",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Obra de David Mamet protagonizada por Camila Hirane y Mario Horton en Santiago a Mil, sobre una pareja en una cabaña aislada rodeada de tensiones y secretos.",
+   "imagen": "https://cdn.reportediario.cl/media/contenthub-f17acc83e03634dea544373c150033911cc07d5878f52425247a55dc45915926-1200x750.webp",
+   "fotos": null,
+   "url": "https://reportediario.cl/2026/12/24/camila-hirane-y-mario-horton-protagonizan-el-bosque-en-santiago-a-mil-ch-c9ecacf2d8364808",
+   "fuentes": [
+    {
+     "nombre": "El Reporte Diario",
+     "url": "https://reportediario.cl/2026/12/24/camila-hirane-y-mario-horton-protagonizan-el-bosque-en-santiago-a-mil-ch-c9ecacf2d8364808"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "e3f5163812",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Diciembre - Medieval Party - Factoría Franklin",
@@ -9121,13 +8495,17 @@
    "region": "Región Metropolitana",
    "precio": "Desde $8.000",
    "descripcion": "Obra que reconstruye el caso de Gisèle Pelicot en el marco del festival Teatro a Mil 2027.",
-   "imagen": null,
+   "imagen": "https://media-front.elmostrador.cl/2026/12/pelicot-en-ceina-sin-vin%CC%83eteo-3-700x467.jpg",
    "fotos": null,
    "url": "https://teatroamil.cl",
    "fuentes": [
     {
      "nombre": "Chile es TUYO",
      "url": "https://chileestuyo.cl/siete-obras-para-vivir-teatro-a-mil-2027-en-santiago/"
+    },
+    {
+     "nombre": "El Mostrador",
+     "url": "https://www.elmostrador.cl/cultura/2026/12/23/amparo-noguera-elisa-loncon-y-carolina-toha-seran-parte-del-elenco-de-la-obra-el-juicio-pelicot/"
     }
    ],
    "desde_imagen": false,
@@ -9135,7 +8513,7 @@
    "origen": "ia",
    "id": "0f46c34062",
    "agregado": "2026-11-25",
-   "actualizado": "2026-11-25"
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "La Previa / Concierto Aniversario Orquesta Sinfónica Nacional de Chile",
@@ -9271,6 +8649,37 @@
    "agregado": "2026-12-20",
    "actualizado": "2026-12-20",
    "genero": "bandas_sonoras"
+  },
+  {
+   "titulo": "Gran Concierto por la Hermandad",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-08",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Centro Cultural Estación Mapocho",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Séptima edición del encuentro musical sinfónico que reunirá a cerca de 150 músicos y un coro ciudadano de 160 voces bajo la dirección de Alejandra Urrutia.",
+   "imagen": "https://media.pauta.cl/2026/12/images.jpeg",
+   "fotos": null,
+   "url": "https://www.vibraclasica.org",
+   "fuentes": [
+    {
+     "nombre": "Radio Pauta 100.5",
+     "url": "https://www.pauta.cl/actualidad/2026/12/23/mas-de-300-musicos-y-cantantes-en-estacion-mapocho-como-asistir-gratis-al-gran-concierto-por-la-hermandad.html"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "b4c60c25a6",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "clasica"
   },
   {
    "titulo": "Invasión: Stand Up de Otro Mundo",
@@ -10732,7 +10141,7 @@
    "origen": "datos-estructurados",
    "id": "423ce4f30f",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23",
+   "actualizado": "2026-12-24",
    "genero": "clasica"
   },
   {
@@ -14592,7 +14001,7 @@
    "origen": "datos-estructurados",
    "id": "a3694ca216",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Exhumar",
@@ -15853,7 +15262,7 @@
    "fecha_fin": null,
    "hora": "11:00",
    "horario": "11:00 a 20:00",
-   "lugar": null,
+   "lugar": "Por confirmar",
    "direccion": null,
    "comuna": null,
    "ciudad": "Santiago",
@@ -15874,7 +15283,7 @@
    "origen": "ia",
    "id": "02c5fff8d9",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Silksong: En concierto",
@@ -16071,7 +15480,7 @@
    "origen": "datos-estructurados",
    "id": "62f03a9854",
    "agregado": "2026-12-22",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Hernán Cattaneo",
@@ -17526,6 +16935,36 @@
    "id": "0b66b6efb8",
    "agregado": "2026-11-11",
    "actualizado": "2026-11-20"
+  },
+  {
+   "titulo": "NeoFest 2027: Cierre del Verano",
+   "categoria": "anime",
+   "fecha_inicio": "2027-02-27",
+   "fecha_fin": null,
+   "hora": "11:00",
+   "horario": "11:00 a 20:00",
+   "lugar": "Por confirmar",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Feria de cultura pop, anime, cosplay, gaming y emprendimiento de NeoVerse Chile. Fecha tentativa.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.neoverse.cl/event-list",
+   "fuentes": [
+    {
+     "nombre": "NeoVerse Chile (NeoFest)",
+     "url": "https://www.neoverse.cl/event-list"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "media",
+   "origen": "ia",
+   "id": "5b9998d0b6",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "The Jazz Room: Un Viaje al Corazón de Nueva Orleans",
