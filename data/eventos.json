@@ -1,14 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-23T18:59-03:00",
+ "actualizado": "2026-12-23T23:30-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
   "fecha": "2026-12-23T18:59-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 30,
+  "eventos_nuevos": 36,
   "nuevos_esta_vez": 2,
   "nuevos_ids": [
-   "37435205ac",
    "66da9aa14f",
    "6655daf697",
    "63aba18445",
@@ -37,10 +36,16 @@
    "394cac1383",
    "aa2bc108a9",
    "423ce4f30f",
-   "a3694ca216"
+   "a3694ca216",
+   "9726319edf",
+   "0ee08e2c8a",
+   "4e865622bb",
+   "5d0d158578",
+   "79d2d449b1",
+   "c308b9f25b",
+   "8675cc7c66"
   ],
   "nuevos_desde": {
-   "37435205ac": "2026-12-22T23:29-03:00",
    "66da9aa14f": "2026-12-23T07:16-03:00",
    "6655daf697": "2026-12-23T07:16-03:00",
    "63aba18445": "2026-12-23T07:16-03:00",
@@ -69,7 +74,14 @@
    "394cac1383": "2026-12-23T14:28-03:00",
    "aa2bc108a9": "2026-12-23T14:28-03:00",
    "423ce4f30f": "2026-12-23T18:59-03:00",
-   "a3694ca216": "2026-12-23T18:59-03:00"
+   "a3694ca216": "2026-12-23T18:59-03:00",
+   "9726319edf": "2026-12-23T23:30-03:00",
+   "0ee08e2c8a": "2026-12-23T23:30-03:00",
+   "4e865622bb": "2026-12-23T23:30-03:00",
+   "5d0d158578": "2026-12-23T23:30-03:00",
+   "79d2d449b1": "2026-12-23T23:30-03:00",
+   "c308b9f25b": "2026-12-23T23:30-03:00",
+   "8675cc7c66": "2026-12-23T23:30-03:00"
   },
   "horas_nuevos": 24,
   "llamadas_ia": 3,
@@ -85,7 +97,7 @@
   "generos_ia": 1,
   "imagenes_encontradas": 0
  },
- "total": 692,
+ "total": 699,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -6105,6 +6117,36 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Board Games Night",
+   "categoria": "juegos",
+   "fecha_inicio": "2026-12-26",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": "19:00 a 20:30",
+   "lugar": "Santiago Speaks Café",
+   "direccion": "Estados Unidos 226, Santiago, Región Metropolitana",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Noche de juegos de mesa en el café, para conocer gente y practicar idiomas. Con consumo en el local.",
+   "imagen": "https://img.vamoh.cl/events/0fabbee1-a7dc-4c90-b728-8bc7a4885d00.webp?v=4a58ea26",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/board-games-night-m78zd/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/board-games-night-m78zd/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "manual",
+   "id": "9726319edf",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Carrete para Comediantes: Ensayo de Año Nuevo",
    "categoria": "standup",
    "fecha_inicio": "2026-12-26",
@@ -7492,6 +7534,66 @@
    "agregado": "2026-12-04",
    "actualizado": "2026-12-04",
    "genero": "trap"
+  },
+  {
+   "titulo": "Magic: The Gathering – Draft Reality Fracture",
+   "categoria": "juegos",
+   "fecha_inicio": "2027-01-02",
+   "fecha_fin": null,
+   "hora": "17:00",
+   "horario": null,
+   "lugar": "Área 52",
+   "direccion": "Av. Sta. Isabel 962, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $25.000",
+   "descripcion": "Torneo sealed BO3 con rondas suizas. Check-in a las 16:30.",
+   "imagen": "https://img.vamoh.cl/events/075c7b25-1ac9-4258-8ca9-036dfe65b6e8.webp?v=f71612ef",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/inscripcion-magic-the-gathering-draft-reality-fracture-ll9mw/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/inscripcion-magic-the-gathering-draft-reality-fracture-ll9mw/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "manual",
+   "id": "4e865622bb",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "Torneo Commander Bracket 3 en Área 52 (premios Star Trek)",
+   "categoria": "juegos",
+   "fecha_inicio": "2027-01-02",
+   "fecha_fin": null,
+   "hora": "17:00",
+   "horario": null,
+   "lugar": "Área 52",
+   "direccion": "Av. Sta. Isabel 962, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $12.000",
+   "descripcion": "Torneo de Commander Bracket 3 con premios de la edición Star Trek. BO1, estructura suiza.",
+   "imagen": "https://img.vamoh.cl/events/c109918d-c187-4d9e-8a24-4a6cd41ec8ad.webp?v=b38d28f2",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/inscripcion-magic-the-gathering-torneo-commander-bracket-3-star-trek-gfj2x/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/inscripcion-magic-the-gathering-torneo-commander-bracket-3-star-trek-gfj2x/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "manual",
+   "id": "8675cc7c66",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "La Negra Ester",
@@ -11597,6 +11699,36 @@
    "genero": "pop"
   },
   {
+   "titulo": "Revive Fest: bloque otaku",
+   "categoria": "anime",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": "2027-01-17",
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Camino de los Mayos Parcelas 49 y 50",
+   "direccion": "Camino de Los Mayos Parcelas 49 y Rancagua 50, Machalí, Rancagua, O'Higgins",
+   "comuna": "Machalí",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.000",
+   "descripcion": "Edición VIP con Vocaloid, Otaku Dance hasta las 3:30, stands y meet and greet.",
+   "imagen": "https://img.vamoh.cl/events/8592cd90-84dd-4736-83cf-315fcd92a867.webp?v=0cd3d6b0",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/revive-fest-vip-edicion-especial-bloque-otaku-sqcpj/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/revive-fest-vip-edicion-especial-bloque-otaku-sqcpj/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "manual",
+   "id": "79d2d449b1",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "The Crimson Rise en Mirador Estudio",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-16",
@@ -13922,6 +14054,66 @@
    "actualizado": "2026-12-20"
   },
   {
+   "titulo": "Jornada de juegos de mesa en BiblioGAM",
+   "categoria": "juegos",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": null,
+   "hora": "11:00",
+   "horario": null,
+   "lugar": "Centro Cultural Gabriela Mistral",
+   "direccion": "Av. Alameda Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Jornada de juegos de mesa para jóvenes y personas adultas en la biblioteca del GAM.",
+   "imagen": "https://img.vamoh.cl/events/4afc4ce3-3958-42dc-b803-f990ed6ae76e.webp?v=543c8b5d",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/jornada-de-juegos-de-mesa-hr3gp/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/jornada-de-juegos-de-mesa-hr3gp/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "manual",
+   "id": "5d0d158578",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "Medieval Party & Veladaa: Aquelarre de Verano",
+   "categoria": "medieval",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Palacio Astoreca",
+   "direccion": "Dieciocho 121, Santiago, Región Metropolitana",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Evento medieval de Medieval Party y Veladaa en el Palacio Astoreca.",
+   "imagen": "https://img.vamoh.cl/events/786038e1-3979-4059-aa9e-52eba3c733ab.webp?v=caefb664",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/enero-medieval-party-veladaa-palacio-astoreca-3q9x6/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/enero-medieval-party-veladaa-palacio-astoreca-3q9x6/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "manual",
+   "id": "0ee08e2c8a",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
+  },
+  {
    "titulo": "Prelanzamiento Pokémon: Flowing Fists (Horario PM)",
    "categoria": "juegos",
    "fecha_inicio": "2027-01-23",
@@ -15911,6 +16103,36 @@
    "agregado": "2026-11-22",
    "actualizado": "2026-11-22",
    "genero": "electronica"
+  },
+  {
+   "titulo": "Studio Ghibli Sinfónico en Coquimbo",
+   "categoria": "anime",
+   "fecha_inicio": "2027-01-31",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Auditorio Municipal Coquimbo",
+   "direccion": "Avenida Varela 1112",
+   "comuna": "Coquimbo",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $33.350",
+   "descripcion": "Concierto de The Geek Orchestra con la música de las películas de Hayao Miyazaki.",
+   "imagen": "https://img.vamoh.cl/events/9f59b926-bb4d-4cdf-bad7-d6cf6aa50d19.webp?v=bbe0203b",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/studio-ghibli-sinfonico-coquimbo-9i0ot/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/studio-ghibli-sinfonico-coquimbo-9i0ot/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "manual",
+   "id": "c308b9f25b",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-23"
   },
   {
    "titulo": "The Jury Experience - Muerte por IA",

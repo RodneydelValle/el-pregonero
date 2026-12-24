@@ -1610,11 +1610,18 @@ def fuente_sitemap(f: dict, cfg: dict, patron: re.Pattern, vistos: dict) -> list
     """Agendas grandes (VAMOH!, Keai): de su sitemap se abren solo los eventos aún no vistos
     y se leen sus datos estructurados. No gasta IA."""
     texto, _, _ = descargar(f["url"], max_bytes=20_000_000, timeout=90)
+    if "<sitemapindex" in texto[:2000]:   # el sitio reparte su sitemap en varios: se leen los que calzan con patron_sitemap
+        partes = [html.unescape(u) for u in re.findall(r"<loc>\s*(.*?)\s*</loc>", texto)]
+        partes = [u for u in partes if re.search(f.get("patron_sitemap", ""), u) and dominio(u) == dominio(f["url"])]
+        texto = "\n".join(descargar(u, max_bytes=20_000_000, timeout=90)[0] for u in partes[:10])
     filas = re.findall(r"<loc>\s*(.*?)\s*</loc>(?:\s*<lastmod>\s*(.*?)\s*</lastmod>)?", texto)
+    if not any(f.get("patron_enlace", "/") in loc for loc, _ in filas):
+        aviso_actions(f"{f['nombre']}: el sitemap no trae ningún evento; puede haber cambiado de formato")
     desde = (HOY - dt.timedelta(days=f.get("dias_lastmod", 60))).isoformat()
     excluir = None
     if f.get("excluir"):
         excluir = re.compile(r"\b(" + "|".join(re.escape(sin_tildes(p)) for p in f["excluir"]) + r")\b")
+    primero = set(cfg.get("temas_primero", []))
     pendientes = []
     for loc, lastmod in filas:
         loc = html.unescape(loc)
@@ -1627,12 +1634,12 @@ def fuente_sitemap(f: dict, cfg: dict, patron: re.Pattern, vistos: dict) -> list
             continue
         if excluir and excluir.search(slug):
             continue
-        pendientes.append((lastmod or "", loc))
-    pendientes.sort(reverse=True)  # lo más reciente primero
+        pendientes.append((bool(primero.intersection(categorias_por_palabras(cfg, slug))), lastmod or "", loc))
+    pendientes.sort(reverse=True)  # primero los temas de "temas_primero" y, en cada grupo, lo más reciente
     maximo = int(f.get("max_por_dia", 100))
     log(f"  {len(pendientes)} eventos sin revisar; hoy se abren {min(len(pendientes), maximo)}")
     res = []
-    for _, loc in pendientes[:maximo]:
+    for _, _, loc in pendientes[:maximo]:
         try:
             pagina, _, final = descargar(loc, intentos=1)
         except NoPermitido:
@@ -1648,6 +1655,7 @@ def fuente_sitemap(f: dict, cfg: dict, patron: re.Pattern, vistos: dict) -> list
         except Exception:  # noqa: BLE001  (se reintenta otro día)
             continue
         vistos[loc] = HOY.isoformat()
+        propios = []
         for e in eventos_jsonld(pagina, final):
             cats = categorias_por_palabras(cfg, e.get("_texto") or e["titulo"])
             if not cats or (excluir and excluir.search(sin_tildes(e["titulo"]))):
@@ -1655,7 +1663,10 @@ def fuente_sitemap(f: dict, cfg: dict, patron: re.Pattern, vistos: dict) -> list
             e["categoria"] = cats[0]
             n = normalizar_evento(e, cfg, f["nombre"], final, "datos-estructurados")
             if n:
-                res.append(n)
+                propios.append(n)
+        if len(propios) > 2:   # una página con muchas funciones de lo mismo (un circo, una feria de 3 días) es un solo evento
+            propios = juntar_funciones(propios, {"categorias": [{"id": n["categoria"], "juntar_funciones": True} for n in propios]})
+        res.extend(propios)
         time.sleep(float(f.get("pausa_s", 0.7)))
     return res
 

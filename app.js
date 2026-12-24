@@ -1136,6 +1136,11 @@ function cuandoBusqueda() {
   return `el ${DIAS_LARGOS[f.getDay()]} ${f.getDate()} de ${MESES[f.getMonth()]} a las ${hora}`;
 }
 
+/** «Teatro 19 · Conciertos 10»: cuántos de los nuevos hay de cada tema, en el orden de los botones. */
+function nuevosPorTema(lista) {
+  return ORDEN_CATS.map((c) => [c.nombre, lista.filter((e) => e.categoria === c.id).length])
+    .filter(([, n]) => n).map(([nombre, n]) => `${nombre} ${n}`).join(" · ");
+}
 function pintarNuevos(lista) {
   const n = EVENTOS.filter((e) => NUEVOS.has(e.id) && vigente(e)).length;
   $("#cuenta-nuevos").textContent = n ? String(n) : "";
@@ -1147,14 +1152,14 @@ function pintarNuevos(lista) {
   if (!cuando) {
     $("#banner-texto").innerHTML = "<b>No hay eventos nuevos.</b><span class=\"fino\">Todavía no se ha hecho ninguna búsqueda.</span>";
   } else if (lista.length) {
-    // nuevos_desde: el robot busca cada hora y "Nuevos" junta lo de las últimas 24 horas
+    // nuevos_desde: el robot busca varias veces al día y "Nuevos" junta lo de las últimas 24 horas
     const enQue = ULTIMA.nuevos_desde ? `en las últimas ${ULTIMA.horas_nuevos || 24} horas` : `en la búsqueda de ${esc(cuando)}`;
     $("#banner-texto").innerHTML = `${ico("i-fuego")}<b>${lista.length} evento${lista.length === 1 ? "" : "s"} nuevo${lista.length === 1 ? "" : "s"}</b> ${enQue}.` +
-      `<span class="fino">Ya quedaron en la agenda; aquí están solo ellos, ordenados por fecha.</span>`;
+      `<span class="fino">${esc(nuevosPorTema(lista))}. Ya quedaron en la agenda; aquí están solo ellos, ordenados por fecha.</span>`;
   } else {
     const leidas = ULTIMA.paginas_revisadas ? ` revisó ${ULTIMA.paginas_revisadas} páginas y` : "";
     $("#banner-texto").innerHTML = `<b>No hay eventos nuevos.</b>` +
-      `<span class="fino">La última búsqueda (${esc(cuando)})${leidas} no encontró nada distinto a lo que ya tenías. La página vuelve a buscar cada hora.</span>`;
+      `<span class="fino">La última búsqueda (${esc(cuando)})${leidas} no encontró nada distinto a lo que ya tenías. La página vuelve a buscar varias veces al día.</span>`;
   }
 }
 
@@ -1277,6 +1282,8 @@ function alternarNuevos(activar) {
 }
 $("#btn-nuevos").addEventListener("click", () => alternarNuevos(!estado.soloNuevos));
 $("#btn-salir-nuevos").addEventListener("click", () => alternarNuevos(false));
+// En Restaurantes: lleva a la agenda con solo lo nuevo (un index.html viejo en caché no tiene el botón)
+$("#btn-ir-nuevos")?.addEventListener("click", () => { irA("agenda"); alternarNuevos(true); });
 
 // ---------- restaurantes temáticos ----------
 /** prefijo del id: "r" en Restaurantes (los enlaces compartidos llevan a #r-<id>) y "fr" en Mis favoritos. */

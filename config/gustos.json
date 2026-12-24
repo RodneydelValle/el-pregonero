@@ -22,7 +22,9 @@
   "dias_para_revisar_de_nuevo": 7,
   "max_dias_noticias": 7,
   "horas_entre_completas": 6,
-  "_nota_frecuencia": "El robot corre cada hora. Cada horas_entre_completas hace la búsqueda completa (buscadores, noticias, redes, Chile Cultura y museos); en las demás vueltas hace la rápida: solo ticketeras y agendas, y la IA lee solo lo que apareció desde la vuelta anterior.",
+  "temas_primero": ["medieval", "yokai", "anime", "ilustracion", "juegos"],
+  "_nota_temas_primero": "En las agendas grandes (VAMOH!, Keai) se abren primero los eventos cuya dirección habla de estos temas.",
+  "_nota_frecuencia": "El robot corre varias veces al día (se le pide dos veces por hora, pero GitHub se salta muchas). Cada horas_entre_completas hace la búsqueda completa (buscadores, noticias, redes, Chile Cultura y museos); en las demás vueltas hace la rápida: solo ticketeras y agendas, y la IA lee solo lo que apareció desde la vuelta anterior.",
   "_nota_noticias": "Solo se leen noticias publicadas desde la búsqueda completa anterior; max_dias_noticias es el tope si las búsquedas estuvieron pausadas. Ticketeras, agendas y páginas de eventos se leen siempre.",
   "_nota_categorias": "Temas de la agenda (el orden es el de sus botones). 'peso' (opcional, 1 si no está): los temas que juntan dos (Medieval con fantasía y rol; Museos con arte) leen el doble de páginas con IA en cada búsqueda y les toca dos veces en cada vuelta del reparto. Si cambias un id, anota el viejo en 'temas_renombrados' (el robot pasa solo sus eventos al tema nuevo y la página los muestra ahí mientras tanto) y cambia también BANNERS e ICONO_CAT en app.js y las claves de 'referenciales' en data/lugares.json. 'palabras_secundarias' (opcional) son palabras generales, como «terror» o «Tolkien», que cuentan solo si el texto no calza con las 'palabras' de otro tema: así «Terror Yokai» va en Yokai y un concierto de metal sobre Tolkien va en Conciertos.",
   "_nota_temas_renombrados": "Ids de temas que ya no existen → tema al que pasaron sus eventos (cambio del 8-11-2026). Una lista quiere decir que el tema se repartió: deciden las palabras del evento y, si no calza ninguna, el primero de la lista.",
@@ -612,16 +614,18 @@
       "categoria": "conciertos"
     },
     {
-      "nombre": "Concerts-Metal",
-      "url": "https://es.concerts-metal.com/next_cl_2026.html",
-      "tipo": "pagina",
-      "categoria": "conciertos"
+      "nombre": "Ecopass",
+      "url": "https://www.ecopass.cl/",
+      "tipo": "listado",
+      "patron_enlace": "/events/",
+      "_nota": "Ticketera con fiestas otaku y tocatas chicas que no salen en las grandes."
     },
     {
-      "nombre": "Reino Medieval Chile",
-      "url": "http://www.reinomedieval.cl/",
+      "nombre": "NeoVerse Chile (NeoFest)",
+      "url": "https://www.neoverse.cl/event-list",
       "tipo": "pagina",
-      "categoria": "medieval"
+      "categoria": "anime",
+      "cada_dias": 3
     },
     {
       "nombre": "Legendarium (Sociedad Tolkien Chilena)",
@@ -637,6 +641,7 @@
     {
       "nombre": "VAMOH!",
       "url": "https://vamoh.cl/sitemap.xml",
+      "patron_sitemap": "/eventos-\\d+\\.xml$",
       "tipo": "sitemap",
       "_nota": "Agenda grande de Chile. Del sitemap se abren solo los eventos nuevos cuya dirección tiene una palabra de tus gustos.",
       "patron_enlace": "/events/",

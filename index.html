@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>IMP TRAVEL</title>
-  <meta name="description" content="IMP TRAVEL: agenda de eventos en Chile (ferias medievales, fantasía y rol, yokai, anime, ilustración, conciertos, juegos de mesa, museos y arte), restaurantes temáticos y tus favoritos. Se actualiza sola cada hora.">
+  <meta name="description" content="IMP TRAVEL: agenda de eventos en Chile (ferias medievales, fantasía y rol, yokai, anime, ilustración, conciertos, juegos de mesa, museos y arte), restaurantes temáticos y tus favoritos. Se actualiza sola varias veces al día.">
   <meta name="theme-color" content="#760928">
   <meta name="color-scheme" content="light">
   <meta name="apple-mobile-web-app-title" content="IMP TRAVEL">
@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Fira+Sans+Condensed:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap">
   <!-- ?v= sube cada vez que cambian styles.css o app.js: así nadie queda con una mezcla de la versión vieja y la nueva -->
-  <link rel="stylesheet" href="styles.css?v=19">
+  <link rel="stylesheet" href="styles.css?v=20">
 </head>
 <body>
   <!-- Íconos de la página (se usan con <svg><use href="#i-…"/></svg>) -->
@@ -233,6 +233,7 @@
     <header class="encabezado-seccion">
       <h2 id="t-restaurantes" class="titulo-seccion" tabindex="-1">Restaurantes temáticos</h2>
       <p class="bajada-seccion">Izakayas, tabernas vikingas, bares góticos y refugios geek en Santiago.</p>
+      <p class="nota-seccion aviso-locales">Esta es una lista de locales, no de eventos. <button type="button" class="boton secundario" id="btn-ir-nuevos">Ver eventos nuevos</button></p>
     </header>
     <div class="chips" id="chips-temas" role="group" aria-label="Tipo de restaurante"></div>
     <div id="lista-restaurantes" class="lista-locales"></div>
@@ -346,7 +347,7 @@
   </dialog>
 
   <div id="aviso" class="aviso" role="status" aria-live="polite" hidden></div>
-  <script src="app.js?v=19" defer></script>
+  <script src="app.js?v=20" defer></script>
   <script type="module" src="cuenta.js"></script>
 </body>
 </html>

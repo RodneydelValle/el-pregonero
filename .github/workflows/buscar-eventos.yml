@@ -2,10 +2,11 @@ name: Buscar eventos
 
 on:
   schedule:
-    # Cada hora, al minuto 17 (a la hora en punto GitHub se atrasa más). El script decide qué búsqueda toca:
+    # Dos veces por hora (a la hora en punto GitHub se atrasa más). GitHub se salta muchas: en la práctica corre
+    # unas 4 veces al día con un solo horario, por eso se le pide más seguido. El script decide qué búsqueda toca:
     # la completa cada "horas_entre_completas" (config/gustos.json) y, entre medio, la rápida
     # (solo ticketeras y agendas, que es donde aparecen primero los eventos nuevos).
-    - cron: "17 * * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch:         # botón "Run workflow" para buscar cuando quieras (siempre hace la completa)
     inputs:
       solo_publicar:
