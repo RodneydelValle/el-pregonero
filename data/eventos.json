@@ -1,34 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-24T06:47-03:00",
+ "actualizado": "2026-12-24T14:05-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-24T06:47-03:00",
+  "fecha": "2026-12-24T14:05-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 39,
-  "nuevos_esta_vez": 3,
+  "eventos_nuevos": 38,
+  "nuevos_esta_vez": 20,
   "nuevos_ids": [
-   "66da9aa14f",
-   "6655daf697",
-   "63aba18445",
-   "2daca162bb",
-   "1b031e92e2",
-   "4b046bf334",
-   "281735d908",
-   "a181af40be",
-   "871d9a16ae",
-   "1cb661be86",
-   "5d4fd6a38c",
-   "7a0ec5585d",
-   "13754983d0",
-   "3f40034cf5",
-   "4ae3209fe0",
-   "40ae915f0e",
-   "85191a51f4",
-   "d418a79bf6",
-   "9e9151de41",
-   "c62421520f",
-   "c8f7865dc3",
    "2f56de3f83",
    "8c7c3276f1",
    "f28e798aa3",
@@ -46,30 +25,29 @@
    "8675cc7c66",
    "5b9998d0b6",
    "b4c60c25a6",
-   "e3f5163812"
+   "e3f5163812",
+   "7fe67937fd",
+   "eca838d291",
+   "3eb687b3ce",
+   "e5a11c3a8d",
+   "b175a00e80",
+   "9c46a70194",
+   "cd0585bc00",
+   "d548a1f152",
+   "5cff682c31",
+   "aae478a809",
+   "27b590c191",
+   "f813fd9114",
+   "23418f207b",
+   "de39d88ab1",
+   "bd8e334b7c",
+   "b7e954d12e",
+   "a05c067e50",
+   "f2876f61f1",
+   "7b84e025a1",
+   "f3cfa107c6"
   ],
   "nuevos_desde": {
-   "66da9aa14f": "2026-12-23T07:16-03:00",
-   "6655daf697": "2026-12-23T07:16-03:00",
-   "63aba18445": "2026-12-23T07:16-03:00",
-   "2daca162bb": "2026-12-23T07:16-03:00",
-   "1b031e92e2": "2026-12-23T07:16-03:00",
-   "4b046bf334": "2026-12-23T07:16-03:00",
-   "281735d908": "2026-12-23T07:16-03:00",
-   "a181af40be": "2026-12-23T07:16-03:00",
-   "871d9a16ae": "2026-12-23T07:16-03:00",
-   "1cb661be86": "2026-12-23T07:16-03:00",
-   "5d4fd6a38c": "2026-12-23T07:16-03:00",
-   "7a0ec5585d": "2026-12-23T07:16-03:00",
-   "13754983d0": "2026-12-23T07:16-03:00",
-   "3f40034cf5": "2026-12-23T07:16-03:00",
-   "4ae3209fe0": "2026-12-23T07:16-03:00",
-   "40ae915f0e": "2026-12-23T07:16-03:00",
-   "85191a51f4": "2026-12-23T07:16-03:00",
-   "d418a79bf6": "2026-12-23T07:16-03:00",
-   "9e9151de41": "2026-12-23T07:16-03:00",
-   "c62421520f": "2026-12-23T07:16-03:00",
-   "c8f7865dc3": "2026-12-23T07:16-03:00",
    "2f56de3f83": "2026-12-23T14:28-03:00",
    "8c7c3276f1": "2026-12-23T14:28-03:00",
    "f28e798aa3": "2026-12-23T14:28-03:00",
@@ -87,25 +65,45 @@
    "8675cc7c66": "2026-12-23T23:30-03:00",
    "5b9998d0b6": "2026-12-24T06:47-03:00",
    "b4c60c25a6": "2026-12-24T06:47-03:00",
-   "e3f5163812": "2026-12-24T06:47-03:00"
+   "e3f5163812": "2026-12-24T06:47-03:00",
+   "7fe67937fd": "2026-12-24T14:05-03:00",
+   "eca838d291": "2026-12-24T14:05-03:00",
+   "3eb687b3ce": "2026-12-24T14:05-03:00",
+   "e5a11c3a8d": "2026-12-24T14:05-03:00",
+   "b175a00e80": "2026-12-24T14:05-03:00",
+   "9c46a70194": "2026-12-24T14:05-03:00",
+   "cd0585bc00": "2026-12-24T14:05-03:00",
+   "d548a1f152": "2026-12-24T14:05-03:00",
+   "5cff682c31": "2026-12-24T14:05-03:00",
+   "aae478a809": "2026-12-24T14:05-03:00",
+   "27b590c191": "2026-12-24T14:05-03:00",
+   "f813fd9114": "2026-12-24T14:05-03:00",
+   "23418f207b": "2026-12-24T14:05-03:00",
+   "de39d88ab1": "2026-12-24T14:05-03:00",
+   "bd8e334b7c": "2026-12-24T14:05-03:00",
+   "b7e954d12e": "2026-12-24T14:05-03:00",
+   "a05c067e50": "2026-12-24T14:05-03:00",
+   "f2876f61f1": "2026-12-24T14:05-03:00",
+   "7b84e025a1": "2026-12-24T14:05-03:00",
+   "f3cfa107c6": "2026-12-24T14:05-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 12,
+  "llamadas_ia": 9,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-24T06:25-03:00",
+  "ultima_completa": "2026-12-24T13:52-03:00",
   "modo": "completa",
-  "paginas_revisadas": 8,
+  "paginas_revisadas": 5,
   "busquedas": 107,
-  "fuentes_fijas": 8,
+  "fuentes_fijas": 7,
   "errores": 7,
-  "noticias_desde": "2026-12-23",
-  "noticias_viejas_descartadas": 355,
+  "noticias_desde": "2026-12-24",
+  "noticias_viejas_descartadas": 342,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 0,
+  "generos_ia": 1,
   "imagenes_encontradas": 0
  },
- "total": 681,
+ "total": 701,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -4838,6 +4836,67 @@
    "actualizado": "2026-12-01"
   },
   {
+   "titulo": "La Fabulosa Comedia en Templo Restobar",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-25",
+   "fecha_fin": null,
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Los Pajaritos 1216 - Maipú",
+   "direccion": "Avenida Los Pajaritos 1216, Maipú, Región Metropolitana de Santiago",
+   "comuna": "Maipú",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": null,
+   "imagen": "https://img.vamoh.cl/events/88d048e9-b637-4bda-b263-e9cba448966e.webp?v=923db5d6",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/la-fabulosa-comedia-en-templo-restobar-khhjx/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/la-fabulosa-comedia-en-templo-restobar-khhjx/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "bd8e334b7c",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "titulo": "SUGAR: Marcianeke en Vivo | Especial Navidad (Concierto + Megafiesta)",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-25",
+   "fecha_fin": "2026-12-26",
+   "hora": "23:00",
+   "horario": null,
+   "lugar": "Blanco Social Club",
+   "direccion": "Blanco 889, Valparaíso",
+   "comuna": "Valparaíso",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "🎄💖 SUGAR: MARCIANEKE EN VIVO — ESPECIAL NAVIDAD 💖🎄 ¡Esta Navidad el regalo lo pone Blanco Social Club! Este viernes 25 de diciembre, a partir de las 23:00 hrs, viviremos una noche histórica con formato Concierto + Megafiesta junto a MARCIAN",
+   "imagen": "https://img.vamoh.cl/events/1c7970d0-36fc-4d98-a39e-f777d4a6d142.webp?v=affa7505",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/sugar-marcianeke-en-vivo-especial-navidad-concierto-megafiesta-4xv63/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/sugar-marcianeke-en-vivo-especial-navidad-concierto-megafiesta-4xv63/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "e5a11c3a8d",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "trap"
+  },
+  {
    "titulo": "Metal Forces Total Thrash",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-26",
@@ -5010,6 +5069,10 @@
     {
      "nombre": "TelonTicket (teatro)",
      "url": "https://telonticket.cl/mep_cat/teatro/"
+    },
+    {
+     "nombre": "tvn.cl",
+     "url": "https://www.tvn.cl/hora-25/que-hacer-en-santiago-este-fin-de-semana-3-panoramas-imperdibles-"
     }
    ],
    "desde_imagen": false,
@@ -5017,7 +5080,7 @@
    "origen": "ia",
    "id": "686ac8447f",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Jorge Alís - MALÓN",
@@ -5123,15 +5186,19 @@
    "comuna": "Ñuñoa",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "Desde $6.600",
    "descripcion": "Show de stand-up comedy en el Teatro El Cachafaz.",
-   "imagen": null,
+   "imagen": "https://img.vamoh.cl/events/c0f4f784-2ded-46b6-993d-e7f1e9150cde.webp?v=151ead90",
    "fotos": null,
    "url": "https://www.elcachafaz.cl/",
    "fuentes": [
     {
      "nombre": "El Cachafaz",
      "url": "https://www.elcachafaz.cl/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-noche-de-paz-noche-de-humor-sabado-26-diciembre-20-30hrs-wjzdh/"
     }
    ],
    "desde_imagen": false,
@@ -5139,7 +5206,7 @@
    "origen": "ia",
    "id": "7bf6eee397",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Show de stand up-Noche de paz, noche de humor-Sábado 26 Diciembre 20:30hrs",
@@ -5703,6 +5770,10 @@
     {
      "nombre": "La Máquina Medio",
      "url": "https://lamaquinamedio.com/ana-tijoux-nalen-y-cevlade-protagonizaran-el-cierre-del-festival-pulso-lirico-en-matucana-100/"
+    },
+    {
+     "nombre": "tvn.cl",
+     "url": "https://www.tvn.cl/hora-25/que-hacer-en-santiago-este-fin-de-semana-3-panoramas-imperdibles-"
     }
    ],
    "desde_imagen": true,
@@ -5710,7 +5781,7 @@
    "origen": "ia",
    "id": "bd8b8c16bd",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-21",
+   "actualizado": "2026-12-24",
    "genero": "hiphop"
   },
   {
@@ -7810,6 +7881,67 @@
    "actualizado": "2026-12-01"
   },
   {
+   "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 06 ENERO ★ Club Subterráneo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-06",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Club Gordos Provi",
+   "direccion": "Orrego Luco 40, 7500944 Providencia, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Este MIÉRCOLES 6 DE ENERO ♫ SANTIAGO ROYAL BAND★ Jazz Club 🎷 SANTIAGO ROYAL BANDUna agrupación que combina swing y jazz, con una amplia variedad de instrumento",
+   "imagen": "https://cdn.keai.cl/events/23526-ebbcd4ef7f622777c3a7b17deb37726e.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/jazz-club-miercoles-06-enero-club-subterraneo-23526",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/jazz-club-miercoles-06-enero-club-subterraneo-23526"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f813fd9114",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "jazz"
+  },
+  {
+   "titulo": "Vigías del Abordaje - Colectivo Flauta Dulce | Ciclo de Teatro En Breve Teatro VI versión",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-06",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro Sidarte",
+   "direccion": "Ernesto Pinto Lagarrigue 131, 8420434 Recoleta, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "CICLO DE TEATRO EN BREVE VI versiónTeatro Sidarte | Universidad Finis TerraeUna iniciativa de la Escuela de Teatro de la Universidad Finis Terrae junto a Teatro",
+   "imagen": "https://cdn.keai.cl/events/23527-86f60912f245574c597246bdb0dad05d.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/vigias-del-abordaje-colectivo-flauta-dulce-ciclo-de-teatro-en-breve-teatro-vi-version-23527",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/vigias-del-abordaje-colectivo-flauta-dulce-ciclo-de-teatro-en-breve-teatro-vi-version-23527"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f3cfa107c6",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "El guionista del presidente",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-06",
@@ -8305,12 +8437,12 @@
    "fecha_fin": "2027-01-08",
    "hora": "21:00",
    "horario": null,
-   "lugar": null,
-   "direccion": null,
-   "comuna": null,
+   "lugar": "Casa Museo de la Peluquería Francesa",
+   "direccion": "Libertad 444. Barrio Yungay. Santiago de",
+   "comuna": "Santiago",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $8.000",
    "descripcion": "Descubre Jueves de Jazz con Vicente “Vilgo” Spralja Cuarteto en Keai. Evento en Santiago el 07/01/2027.",
    "imagen": "https://cdn.keai.cl/events/23471-1a6f999d7dccdc33d7d3e2fcc5de7436.jpg",
    "fotos": null,
@@ -8319,6 +8451,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/jueves-de-jazz-con-vicente-vilgo-spralja-cuarteto-23471"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/jueves-de-jazz-con-vicente-vilgo-spralja-cuarteto-de4ak/"
     }
    ],
    "desde_imagen": false,
@@ -8326,7 +8462,7 @@
    "origen": "datos-estructurados",
    "id": "66da9aa14f",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23",
+   "actualizado": "2026-12-24",
    "genero": "jazz"
   },
   {
@@ -8658,7 +8794,7 @@
    "hora": "20:00",
    "horario": null,
    "lugar": "Centro Cultural Estación Mapocho",
-   "direccion": null,
+   "direccion": "Ex Estación Mapocho s/n",
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -8671,6 +8807,10 @@
     {
      "nombre": "Radio Pauta 100.5",
      "url": "https://www.pauta.cl/actualidad/2026/12/23/mas-de-300-musicos-y-cantantes-en-estacion-mapocho-como-asistir-gratis-al-gran-concierto-por-la-hermandad.html"
+    },
+    {
+     "nombre": "tvn.cl",
+     "url": "https://www.tvn.cl/hora-25/musica/gran-concierto-por-la-hermandad-2027-asi-puedes-conseguir-entradas"
     }
    ],
    "desde_imagen": false,
@@ -9050,6 +9190,37 @@
    "actualizado": "2026-12-20"
   },
   {
+   "titulo": "Concierto Los Tres en Osorno",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": "15:00",
+   "horario": null,
+   "lugar": "Gimnasio Maria Gallardo, Villa Olimpica",
+   "direccion": "Osorno",
+   "comuna": "Osorno",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $35.000",
+   "descripcion": "Concierto Los Tres en Osorno Vuelven luego de muchos años a tocar a la ciudad de Osorno y además con la formación original. El Evento abre sus puertas desde las 15:00 hrs. y tendremos un festival de rock contando con El Otro Rito y Pepperla",
+   "imagen": "https://img.vamoh.cl/events/72a6fed6-0d63-4080-911c-03f0a7a06c7b.webp?v=ce21745e",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-los-tres-en-osorno-8zuav/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-los-tres-en-osorno-8zuav/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "3eb687b3ce",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "rock"
+  },
+  {
    "titulo": "Tkm Fest",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-09",
@@ -9174,6 +9345,36 @@
    "agregado": "2026-12-20",
    "actualizado": "2026-12-20",
    "genero": "metal"
+  },
+  {
+   "titulo": "Vacas (muuoh) - Teatro Tangente | Ciclo de Teatro En Breve Teatro VI versión",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro Sidarte",
+   "direccion": "Ernesto Pinto Lagarrigue 131, 8420434 Recoleta, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "CICLO DE TEATRO EN BREVETeatro Sidarte | Universidad Finis TerraeUna iniciativa de la Escuela de Teatro de la Universidad Finis Terrae junto a Teatro Sidarte, q",
+   "imagen": "https://cdn.keai.cl/events/23532-5bb407bc3114555f9f4dc49e989bed3d.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/vacas-muuoh-teatro-tangente-ciclo-de-teatro-en-breve-teatro-vi-version-23532",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/vacas-muuoh-teatro-tangente-ciclo-de-teatro-en-breve-teatro-vi-version-23532"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "7b84e025a1",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Cabron - En Sala Ramblas",
@@ -9560,6 +9761,41 @@
    "actualizado": "2026-12-17"
   },
   {
+   "titulo": "Aniversario Ceina - Concierto Ciudadano",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-10",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Aula Magna - CEINA - Santiago Centro",
+   "direccion": "Arturo Prat 33",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "CELEBRACIÓN 7 AÑOS DE CEINA: CONCIERTO SINFÓNICO CIUDADANO Orquesta CEINA y Coro CEINA Música Fecha y lugar: domingo 10 de enero de 2027, 12:00 h, Aula Magna CEINA Entrada: gratuita Reseña de la actividad: El 10 de enero de 2027 el Centro C",
+   "imagen": "https://img.vamoh.cl/events/f6325f60-5d29-46c4-b60a-6e6c9d7f41db.webp?v=3972905f",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/aniversario-ceina-concierto-ciudadano-yw5t4/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/aniversario-ceina-concierto-ciudadano-yw5t4/"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/aniversario-ceina-concierto-ciudadano-23520"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "eca838d291",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Piknic Electronik - Pase De Temporada 2027",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-10",
@@ -9912,6 +10148,36 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Tranv-IA - TrastornadaTeatro | Ciclo de Teatro En Breve Teatro VI versión",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-12",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro Sidarte",
+   "direccion": "Ernesto Pinto Lagarrigue 131, 8420434 Recoleta, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "CICLO DE TEATRO EN BREVETeatro Sidarte | Universidad Finis TerraeUna iniciativa de la Escuela de Teatro de la Universidad Finis Terrae junto a Teatro Sidarte, q",
+   "imagen": "https://cdn.keai.cl/events/23535-5ba0e35409a69d15bccd308e7ea979b5.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/tranv-ia-trastornadateatro-ciclo-de-teatro-en-breve-teatro-vi-version-23535",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/tranv-ia-trastornadateatro-ciclo-de-teatro-en-breve-teatro-vi-version-23535"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f2876f61f1",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "Fabrizio Copano / San Miguel / Club San Miguel / 12 de Enero / 19:30 Hrs",
    "categoria": "standup",
    "fecha_inicio": "2027-01-12",
@@ -9944,6 +10210,37 @@
    "id": "d3fd703a3a",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 13 ENERO ★ Club Subterráneo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-13",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Club Gordos Provi",
+   "direccion": "Orrego Luco 40, 7500944 Providencia, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Este MIÉRCOLES 13 DE ENERO ♫ VUDU ORGAN QUINTET★ Jazz Club 🎷 VUDU ORGAN QUINTETDesde Chile, Vudu Organ Quintet propone un encuentro de Soul Jazz y Funk, combin",
+   "imagen": "https://cdn.keai.cl/events/23537-4dcc142f3885fbf143e57d8b6f4f3b93.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/jazz-club-miercoles-13-enero-club-subterraneo-23537",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/jazz-club-miercoles-13-enero-club-subterraneo-23537"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "27b590c191",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "jazz"
   },
   {
    "titulo": "La novicia rebelde",
@@ -10183,10 +10480,10 @@
    "horario": null,
    "lugar": "Espacio Incluir",
    "direccion": "Av, Alcalde Jorge Monckeberg 581, 7760247 Ñuñoa, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Ñuñoa",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $8.000",
    "descripcion": "🌙 Media Luna, concierto colectivo 🗓️ Jueves 14 de enero – 🕢 19:30 hrs 📍 Espacio Incluir Una noche, cinco voces y u",
    "imagen": "https://cdn.keai.cl/events/23332-0d3aac235e8dee8c86943c7dc6da8d5b.jpg",
    "fotos": null,
@@ -10195,6 +10492,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/media-luna-concierto-colectivo-en-espacio-incluir-23332"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/media-luna-concierto-colectivo-z7wtd/"
     }
    ],
    "desde_imagen": false,
@@ -10202,7 +10503,7 @@
    "origen": "datos-estructurados",
    "id": "d40bbeff5d",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-21",
+   "actualizado": "2026-12-24",
    "genero": "folclor"
   },
   {
@@ -10624,6 +10925,37 @@
    "id": "2833206a29",
    "agregado": "2026-12-08",
    "actualizado": "2026-12-08"
+  },
+  {
+   "titulo": "Faces Of Metal",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": "2027-01-16",
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Bar Oxido",
+   "direccion": "Purísima 282",
+   "comuna": "Recoleta",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.000",
+   "descripcion": "¡Prepárate para una noche demoledora de puro metal! 🤘🔥 **FACES OF METAL** llega con todo para hacer temblar Santiago este **viernes 15 de enero** en el legendario **Bar XIDO** (Purísima 282, Barrio Bellavista). Una jornada cargada de riffs",
+   "imagen": "https://img.vamoh.cl/events/48bc2f85-8620-4787-84d8-b391e2d38d6b.webp?v=39363625",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/faces-of-metal-7521a/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/faces-of-metal-7521a/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "d548a1f152",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "metal"
   },
   {
    "titulo": "Mi Primer Reggaeton - Fortunatos Bar",
@@ -11805,6 +12137,36 @@
    "genero": "rock"
   },
   {
+   "titulo": "Italia Protagonista en Teatro a Mil: Apulia, Región Invitada de Honor en Platea 2027",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-18",
+   "fecha_fin": "2027-01-24",
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Instituto Italiano de Cultura",
+   "direccion": "Triana 843, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "El Festival Internacional Teatro a Mil (FITAM) 2027, en su 34.ª edición, se celebrará del 2 al 27 de enero de 2027, con un programa en Santiago principalmente del 3 al 24 de enero. Durante la semana de Platea, del 18 al 23 de enero, dedicad",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://vamoh.cl/events/italia-protagonista-en-teatro-a-mil-apulia-region-invitada-de-honor-en-platea-2027-guexm/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/italia-protagonista-en-teatro-a-mil-apulia-region-invitada-de-honor-en-platea-2027-guexm/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "23418f207b",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "Los Entendidos",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-18",
@@ -12122,6 +12484,37 @@
    "id": "a0d8eb6e20",
    "agregado": "2026-11-22",
    "actualizado": "2026-12-20"
+  },
+  {
+   "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 20 ENERO ★ Club Subterráneo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-20",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Club Gordos Provi",
+   "direccion": "Orrego Luco 40, 7500944 Providencia, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Este MIÉRCOLES 20 DE ENERO ♫ SCHMIDT-SWARTZ Y OLIVA QUINTETO★ Jazz Club 🎷 SCHMIDT-SWARTZ Y OLIVA QUINTETOUna propuesta de jazz liderada por el saxofonista Ben",
+   "imagen": "https://cdn.keai.cl/events/23543-b8c349d95241f24823bc6fab86c935df.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/jazz-club-miercoles-20-enero-club-subterraneo-23543",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/jazz-club-miercoles-20-enero-club-subterraneo-23543"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "aae478a809",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "jazz"
   },
   {
    "titulo": "La mala clase",
@@ -14221,6 +14614,40 @@
    "actualizado": "2026-12-20"
   },
   {
+   "titulo": "UNPLUG-Sábado 23 Enero 21:45 hrs",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": "2027-01-31",
+   "hora": null,
+   "horario": "Funciones: 23 y 30 de enero, 21:45 h",
+   "lugar": "Avenida Italia, Ñuñoa",
+   "direccion": "Avenida Italia, Ñuñoa",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show en la Sala Principal.Vive UNPLUG, el nuevo show de Jorge Alís en Santiago que mezcla humor, tango, rock, karaoke y participación del público. Una experienc",
+   "imagen": "https://cdn.keai.cl/events/23547-797ef298c07a0f463eddcad1147a4203.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/unplug-sabado-23-enero-2145-hrs-23547",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/unplug-sabado-23-enero-2145-hrs-23547"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/unplug-sabado-30-enero-2145-hrs-23554"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "a05c067e50",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "Zoids en Insert Coin",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-24",
@@ -14509,13 +14936,13 @@
    "fecha_inicio": "2027-01-26",
    "fecha_fin": "2027-01-27",
    "hora": "21:00",
-   "horario": null,
+   "horario": "Funciones: 26 y 27 de enero, 21:00 h",
    "lugar": "Centro Cultural Teatro del Puente",
    "direccion": "Río Mapocho, entre puentes Pío Nono y Purísima, 8420488 Santiago, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Recoleta",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $4.238",
    "descripcion": "Edad recomendada: +14Duración: 90 minutosCerdo, una comedia en tres actos con un final feliz cuenta la historia del primer centro de estudiantes de izquierda en",
    "imagen": "https://cdn.keai.cl/events/23428-981471a7297279dd1bded276720665fe.jpg",
    "fotos": null,
@@ -14524,6 +14951,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/cerdo-una-comedia-en-tres-actos-con-un-final-feliz-23428"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/cerdo-una-comedia-en-tres-actos-con-un-final-feliz-ks2u7/"
     }
    ],
    "desde_imagen": false,
@@ -14531,7 +14962,7 @@
    "origen": "datos-estructurados",
    "id": "1c970341f4",
    "agregado": "2026-12-22",
-   "actualizado": "2026-12-22"
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Hermanos Ilabaca: Después de la Canción",
@@ -14653,6 +15084,37 @@
    "id": "85191a51f4",
    "agregado": "2026-12-23",
    "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 27 ENERO ★ Club Subterráneo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-27",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Club Gordos Provi",
+   "direccion": "Orrego Luco 40, 7500944 Providencia, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Este MIÉRCOLES 27 DE ENERO ♫ STEFANO ROJAS ORIGEN★ Jazz Club 🎷 STEFANO ROJAS ORIGENProyecto liderado por el bajista y compositor chileno Stefano Rojas, que exp",
+   "imagen": "https://cdn.keai.cl/events/23550-b657ffd1c76c9c58e99dd87ead80c058.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/jazz-club-miercoles-27-enero-club-subterraneo-23550",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/jazz-club-miercoles-27-enero-club-subterraneo-23550"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "5cff682c31",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "jazz"
   },
   {
    "titulo": "Concierto de Cierre Orquesta Festival Portillo 2027",
@@ -14957,6 +15419,40 @@
    "actualizado": "2026-12-23"
   },
   {
+   "titulo": "Comedia + Stand Up",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-29",
+   "fecha_fin": null,
+   "hora": "08:30",
+   "horario": null,
+   "lugar": "Av. Alameda Libertador Bernardo O'Higgins 2145",
+   "direccion": "2145 Avenida Alameda Libertador Bernardo O'Higgins",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Show de Comedia + Stand Up en vivo",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.eventbrite.com/e/comedia-stand-up-tickets-2007688112189",
+   "fuentes": [
+    {
+     "nombre": "Eventbrite",
+     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/comedia-stand-up-3thbg/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f28e798aa3",
+   "agregado": "2026-12-23",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "Historias de Maltrimonios | Comedia CA660",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-29",
@@ -15021,34 +15517,65 @@
    "actualizado": "2026-12-23"
   },
   {
-   "titulo": "Comedia + Stand Up",
+   "titulo": "Chistes del Pi.... Stand Up Comedy para Parejas con MrFeromonas",
    "categoria": "standup",
    "fecha_inicio": "2027-01-29",
-   "fecha_fin": null,
-   "hora": null,
+   "fecha_fin": "2027-01-30",
+   "hora": "21:10",
    "horario": null,
-   "lugar": "Av. Alameda Libertador Bernardo O'Higgins 2145",
-   "direccion": "2145 Avenida Alameda Libertador Bernardo O'Higgins",
-   "comuna": "Santiago",
+   "lugar": "Good Restaurante",
+   "direccion": "José Domingo Cañas 1917",
+   "comuna": "Ñuñoa",
    "ciudad": null,
    "region": null,
-   "precio": null,
-   "descripcion": "Show de Comedia + Stand Up en vivo",
-   "imagen": null,
+   "precio": "Desde $15.000",
+   "descripcion": "Chistes del Pi...- El nuevo show de MrFeromonas en GOOD RESTOBAR - Ñuñoa. ¡Una compilación de chistes e historias de PAREJA para PAREJAS en PAREJA! ( *UNA ENTRADA x PAREJA* mesa para DOS ) Un show especial para reír sin censura. Si pensaste",
+   "imagen": "https://img.vamoh.cl/events/f447afbd-1b8f-4ac1-800c-612435dd6af6.webp?v=448c2f3d",
    "fotos": null,
-   "url": "https://www.eventbrite.com/e/comedia-stand-up-tickets-2007688112189",
+   "url": "https://vamoh.cl/events/chistes-del-pi-stand-up-comedy-para-parejas-con-mrferomonas-nwook/",
    "fuentes": [
     {
-     "nombre": "Eventbrite",
-     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/chistes-del-pi-stand-up-comedy-para-parejas-con-mrferomonas-nwook/"
     }
    ],
    "desde_imagen": false,
    "confianza": "alta",
    "origen": "datos-estructurados",
-   "id": "f28e798aa3",
-   "agregado": "2026-12-23",
-   "actualizado": "2026-12-23"
+   "id": "de39d88ab1",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "titulo": "Luis Lambis y su Cumbia Colombiana – Casino Arturo Prat La Cruz",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-29",
+   "fecha_fin": "2027-01-30",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Casino Arturo Prat",
+   "direccion": "Av. 21 de Mayo 2135, La Cruz, Valparaíso",
+   "comuna": "La Cruz",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $12.000",
+   "descripcion": "Inicio / Conciertos / Luis Lambis y su Cumbia Colombiana – Casino Arturo Prat La Cruz Luis Lambis y su Cumbia Colombiana – Casino Arturo Prat La Cruz ¡Por primera vez en el 12 de La Cruz! Luis Lambis y su Cumbia Colombiana en una noche inol",
+   "imagen": "https://img.vamoh.cl/events/ac78e577-f4ce-4cb1-b47e-7a3811ecb963.webp?v=1a5d442a",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/luis-lambis-y-su-cumbia-colombiana-casino-arturo-prat-la-cruz-bulw7/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/luis-lambis-y-su-cumbia-colombiana-casino-arturo-prat-la-cruz-bulw7/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "9c46a70194",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "cumbia"
   },
   {
    "titulo": "Felipe Avello en Enjoy Santiago",
@@ -15890,6 +16417,36 @@
    "genero": "pop"
   },
   {
+   "titulo": "Varieté de comedia",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-05",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Club de San Miguel",
+   "direccion": "Llano Subercaseaux 3597",
+   "comuna": "San Miguel",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Evento solo para Mayores de 18 Años. Noche de comedia variada. Stand up, magia y clown. Club de San Miguel. 05 de febrero 2027 20:00 horas Artistas: @enfermarce @francisca_mendeztheyer @sonrisaspormontones @cascodelmar",
+   "imagen": "https://img.vamoh.cl/events/d83248f9-37ba-4786-bbca-9ef2ad63b561.webp?v=cd1c8470",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/variete-de-comedia-4x3ec/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/variete-de-comedia-4x3ec/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b7e954d12e",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "Comer, Rezar, We!@r",
    "categoria": "standup",
    "fecha_inicio": "2027-02-05",
@@ -15948,6 +16505,37 @@
    "id": "3a4e530488",
    "agregado": "2026-12-22",
    "actualizado": "2026-12-22"
+  },
+  {
+   "titulo": "METAL FAMILY 🤘",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-06",
+   "fecha_fin": null,
+   "hora": "13:00",
+   "horario": null,
+   "lugar": "Ludum Bar",
+   "direccion": "Condell 456, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $3.000",
+   "descripcion": "🎸🔥 ¡EL ROCK SE APODERA DE LUDUM BAR! 🔥🎸 ¡Prepárate para vivir una jornada llena de música, energía y actitud rockera! 🤘 Goraku No Sekai y Ludum Bar te invitan a METAL FAMILY, un encuentro para disfrutar junto a otros amantes del rock y la c",
+   "imagen": "https://img.vamoh.cl/events/227c82bb-2375-499f-9f46-6bd211bfa560.webp?v=56165093",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/metal-family-w67l9/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/metal-family-w67l9/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b175a00e80",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "metal"
   },
   {
    "titulo": "Kidd Voodoo - Ojitos Verdes Tour",
@@ -16963,6 +17551,36 @@
    "confianza": "media",
    "origen": "ia",
    "id": "5b9998d0b6",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
+   "titulo": "MIKU DIVA LIVE : Concierto vocaloid project diva CHILE",
+   "categoria": "anime",
+   "fecha_inicio": "2027-02-27",
+   "fecha_fin": "2027-02-28",
+   "hora": "15:00",
+   "horario": null,
+   "lugar": "Teatro Parque Cousiño",
+   "direccion": "San Ignacio De Loyola 1249",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $15.000",
+   "descripcion": null,
+   "imagen": "https://img.vamoh.cl/events/00b8d7bc-98ad-4c0e-ac17-b5040ff39ac0.webp?v=9e25709e",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/miku-diva-live-concierto-vocaloid-project-diva-chile-sijqi/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/miku-diva-live-concierto-vocaloid-project-diva-chile-sijqi/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "cd0585bc00",
    "agregado": "2026-12-24",
    "actualizado": "2026-12-24"
   },
@@ -17990,6 +18608,36 @@
    "genero": "metal"
   },
   {
+   "titulo": "Naruto – The Symphonic Experience",
+   "categoria": "anime",
+   "fecha_inicio": "2027-03-13",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Coliseo - Santiago Centro",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Concierto orquestal oficial con la música del anime Naruto sincronizada con escenas de la serie.",
+   "imagen": "https://static.ptocdn.net/images/eventos/cco135_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/naruto-symphonic-coliseo",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/naruto-symphonic-coliseo"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "7fe67937fd",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "Joe Vasconcellos - El Despertar del Sol",
    "categoria": "conciertos",
    "fecha_inicio": "2027-03-14",
@@ -18022,6 +18670,10 @@
     {
      "nombre": "Teatro Municipal de Santiago",
      "url": "https://municipal.cl/"
+    },
+    {
+     "nombre": "El Mostrador",
+     "url": "https://www.elmostrador.cl/cultura/agenda/2026/12/24/joe-vasconcellos-en-teatro-municipal-de-santiago/"
     }
    ],
    "desde_imagen": false,
@@ -18029,7 +18681,7 @@
    "origen": "ia",
    "id": "2d1b8d98d8",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-23",
+   "actualizado": "2026-12-24",
    "genero": "rock"
   },
   {
