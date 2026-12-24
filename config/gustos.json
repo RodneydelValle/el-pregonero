@@ -614,13 +614,6 @@
       "categoria": "conciertos"
     },
     {
-      "nombre": "Ecopass",
-      "url": "https://www.ecopass.cl/",
-      "tipo": "listado",
-      "patron_enlace": "/events/",
-      "_nota": "Ticketera con fiestas otaku y tocatas chicas que no salen en las grandes."
-    },
-    {
       "nombre": "NeoVerse Chile (NeoFest)",
       "url": "https://www.neoverse.cl/event-list",
       "tipo": "pagina",
@@ -649,6 +642,19 @@
       "dias_lastmod": 60,
       "max_por_dia": 80,
       "excluir": [
+        "taller",
+        "talleres",
+        "intensivo",
+        "workshop",
+        "curso",
+        "cursos",
+        "clases",
+        "introducción al",
+        "técnicas de",
+        "sesión de dibujo",
+        "drink and draw",
+        "a 12 años",
+        "años en adelante",
         "niños",
         "niñas",
         "infantil",
