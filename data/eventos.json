@@ -1,21 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-24T14:05-03:00",
+ "actualizado": "2026-12-24T19:01-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-24T14:05-03:00",
+  "fecha": "2026-12-24T19:01-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 38,
-  "nuevos_esta_vez": 20,
+  "eventos_nuevos": 44,
+  "nuevos_esta_vez": 14,
   "nuevos_ids": [
-   "2f56de3f83",
-   "8c7c3276f1",
-   "f28e798aa3",
-   "8f5d5b26c0",
-   "394cac1383",
-   "aa2bc108a9",
-   "423ce4f30f",
-   "a3694ca216",
    "9726319edf",
    "0ee08e2c8a",
    "4e865622bb",
@@ -45,17 +37,23 @@
    "a05c067e50",
    "f2876f61f1",
    "7b84e025a1",
-   "f3cfa107c6"
+   "f3cfa107c6",
+   "b20a4d48f0",
+   "153052c641",
+   "03e746ed22",
+   "b698d11da6",
+   "224015633d",
+   "2b3d357743",
+   "e36f8225ca",
+   "b7e8b5814b",
+   "5c18c3eb87",
+   "3902b9224f",
+   "3d30723106",
+   "62b87f01a8",
+   "9e9b047cc7",
+   "676be83ce7"
   ],
   "nuevos_desde": {
-   "2f56de3f83": "2026-12-23T14:28-03:00",
-   "8c7c3276f1": "2026-12-23T14:28-03:00",
-   "f28e798aa3": "2026-12-23T14:28-03:00",
-   "8f5d5b26c0": "2026-12-23T14:28-03:00",
-   "394cac1383": "2026-12-23T14:28-03:00",
-   "aa2bc108a9": "2026-12-23T14:28-03:00",
-   "423ce4f30f": "2026-12-23T18:59-03:00",
-   "a3694ca216": "2026-12-23T18:59-03:00",
    "9726319edf": "2026-12-23T23:30-03:00",
    "0ee08e2c8a": "2026-12-23T23:30-03:00",
    "4e865622bb": "2026-12-23T23:30-03:00",
@@ -85,25 +83,37 @@
    "a05c067e50": "2026-12-24T14:05-03:00",
    "f2876f61f1": "2026-12-24T14:05-03:00",
    "7b84e025a1": "2026-12-24T14:05-03:00",
-   "f3cfa107c6": "2026-12-24T14:05-03:00"
+   "f3cfa107c6": "2026-12-24T14:05-03:00",
+   "b20a4d48f0": "2026-12-24T19:01-03:00",
+   "153052c641": "2026-12-24T19:01-03:00",
+   "03e746ed22": "2026-12-24T19:01-03:00",
+   "b698d11da6": "2026-12-24T19:01-03:00",
+   "224015633d": "2026-12-24T19:01-03:00",
+   "2b3d357743": "2026-12-24T19:01-03:00",
+   "e36f8225ca": "2026-12-24T19:01-03:00",
+   "b7e8b5814b": "2026-12-24T19:01-03:00",
+   "5c18c3eb87": "2026-12-24T19:01-03:00",
+   "3902b9224f": "2026-12-24T19:01-03:00",
+   "3d30723106": "2026-12-24T19:01-03:00",
+   "62b87f01a8": "2026-12-24T19:01-03:00",
+   "9e9b047cc7": "2026-12-24T19:01-03:00",
+   "676be83ce7": "2026-12-24T19:01-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 9,
+  "llamadas_ia": 3,
   "ia_sin_cupo": false,
   "ultima_completa": "2026-12-24T13:52-03:00",
-  "modo": "completa",
-  "paginas_revisadas": 5,
-  "busquedas": 107,
+  "modo": "rapida",
+  "paginas_revisadas": 0,
+  "busquedas": 0,
   "fuentes_fijas": 7,
-  "errores": 7,
+  "errores": 2,
   "noticias_desde": "2026-12-24",
-  "noticias_viejas_descartadas": 342,
-  "instagram_buscador": 0,
-  "redes_vistas": 0,
-  "generos_ia": 1,
+  "noticias_viejas_descartadas": 0,
+  "generos_ia": 2,
   "imagenes_encontradas": 0
  },
- "total": 701,
+ "total": 715,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -2718,6 +2728,10 @@
     {
      "nombre": "Ticketplus",
      "url": "https://ticketplus.cl/events/show-de-stand-up-sala-de-profes-sabado-19-diciembre-20-30hrs"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-monologos-de-humor-v4o7o/"
     }
    ],
    "desde_imagen": false,
@@ -2725,7 +2739,7 @@
    "origen": "datos-estructurados",
    "id": "d9891a60f6",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "An Idiot's Guide to Wine: Comedia entre copas",
@@ -5209,6 +5223,37 @@
    "actualizado": "2026-12-24"
   },
   {
+   "titulo": "Reggaeton Old School + Franco El Gorila",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-26",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Sushiweb Vicuña Mackenna 835",
+   "direccion": "Calle Benjamín - Vicuña Mackenna 835, Quilpué, Marga Marga, Valparaíso",
+   "comuna": "Quilpué",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "🔥 OLD SCHOOL · FRANCO EL GORILA EN VIVO 🔥 Este 26 de diciembre, SushiWeb Quilpué se transforma en la fiesta Old School más potente del año, con un show en vivo imperdible de Franco El Gorila. 🦍🎤 Prepárate para una noche cargada de reggaetón",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://vamoh.cl/events/reggaeton-old-school-franco-el-gorila-7piiq/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/reggaeton-old-school-franco-el-gorila-7piiq/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "224015633d",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "reggaeton"
+  },
+  {
    "titulo": "Show de stand up-Noche de paz, noche de humor-Sábado 26 Diciembre 20:30hrs",
    "categoria": "standup",
    "fecha_inicio": "2026-12-26",
@@ -5382,10 +5427,10 @@
    "horario": null,
    "lugar": "Club Siete",
    "direccion": "Isidora Goyenechea 3000, piso 4, 7550653 Las Condes, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Las Condes",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $10.000",
    "descripcion": "Descubre 200 - REGGAETÓN CLASSICS - HOTEL W - SÁBADO 26 - THE LAST DANCE en Keai. Evento en Las Condes el 26/12/2026.",
    "imagen": "https://cdn.keai.cl/events/23247-ea7c74b9f85aadb7ece99a1396df8086.jpg",
    "fotos": null,
@@ -5394,6 +5439,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/200-reggaeton-classics-hotel-w-sabado-26-the-last-dance-23247"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/passline-200-reggaeton-classics-hotel-w-sabado-26-the-last-dance-eab5a/"
     }
    ],
    "desde_imagen": false,
@@ -5401,7 +5450,7 @@
    "origen": "datos-estructurados",
    "id": "27b615786f",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-24",
    "genero": "reggaeton"
   },
   {
@@ -5970,6 +6019,37 @@
    "id": "08e8b063ce",
    "agregado": "2026-11-18",
    "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "Cumbia con La Wena Wena + Fiesta con Dj Frans en Trotamundos",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-27",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Trotamundos Valparaíso",
+   "direccion": "Blanco 1253",
+   "comuna": "Valparaíso",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "¡LA WENA WENA + FIESTA DJ FRANS! 🌴🔥 Este sábado 26 de diciembre, Trotamundos Valparaíso se llena de sabor, alegría y energía tropical con La Wena Wena, en una jornada perfecta para despedir el año bailando junto a los amigos. Una noche de m",
+   "imagen": "https://img.vamoh.cl/events/9c68d4a9-6555-406f-a074-e3975ed0b4f1.webp?v=b02fc99e",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/cumbia-con-la-wena-wena-fiesta-con-dj-frans-en-trotamundos-ycyxr/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/cumbia-con-la-wena-wena-fiesta-con-dj-frans-en-trotamundos-ycyxr/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "153052c641",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "cumbia"
   },
   {
    "titulo": "Inti-Illimani Histórico + Eva Ayllón y Cuarteto Austral",
@@ -7294,6 +7374,37 @@
    "actualizado": "2026-12-23"
   },
   {
+   "titulo": "La Cumbia en Club Caribeño",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-02",
+   "fecha_fin": "2027-01-03",
+   "hora": "21:30",
+   "horario": null,
+   "lugar": "Club Caribeño Restobar",
+   "direccion": "Av. Américo Vespucio 1651, Quilicura",
+   "comuna": "Quilicura",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $11.500",
+   "descripcion": "¿Hace cuánto no te mandas un baile de esos que te dejan con la sonrisa de oreja a oreja? 💃 Este sábado en Club Caribeño se viene La Cumbia para prender Quilicura. 'Porque te amo' para cantar a todo pulmón con una piscola en la mano. Es el p",
+   "imagen": "https://img.vamoh.cl/events/e9202040-1034-4b12-9d5e-aeeecc2e4640.webp?v=3b7b72db",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/la-cumbia-en-club-caribeno-fp33e/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/la-cumbia-en-club-caribeno-fp33e/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b7e8b5814b",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "cumbia"
+  },
+  {
    "titulo": "Festival Internacional Teatro a Mil 2027",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-02",
@@ -8594,7 +8705,7 @@
    "hora": "17:30",
    "horario": null,
    "lugar": "Balneario de Tongoy",
-   "direccion": null,
+   "direccion": "Tongoy, Coquimbo",
    "comuna": "Coquimbo",
    "ciudad": "Tongoy",
    "region": "Región de Coquimbo",
@@ -8607,6 +8718,10 @@
     {
      "nombre": "Diario El Día",
      "url": "https://www.diarioeldia.cl/articulo/festival-de-jazz-de-tongoy-2027-fechas-y-artistas-invitados-ch-aaad7469e057b3d0"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/festival-interncionl-de-jazz-de-tongoy-ihwgj/"
     }
    ],
    "desde_imagen": false,
@@ -8614,7 +8729,7 @@
    "origen": "ia",
    "id": "eba5c82c6c",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-21",
+   "actualizado": "2026-12-24",
    "genero": "jazz"
   },
   {
@@ -8764,10 +8879,10 @@
    "horario": null,
    "lugar": "Bar 44",
    "direccion": "Seminario 44, 7500847 Santiago, Providencia, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Providencia",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $10.000",
    "descripcion": "🎵Consonantia trae una nueva versión de su concierto dedicado a Ataque a los Titanes🎵 El Ensamble Consonantia te invita a un concierto instrumental único dedic",
    "imagen": "https://cdn.keai.cl/events/23245-c260fb54819fd9950c7d09c891ca606c.png",
    "fotos": null,
@@ -8776,6 +8891,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/ataque-a-los-titanes-en-concierto-23245"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/ataque-a-los-titanes-en-concierto-uhb8c/"
     }
    ],
    "desde_imagen": false,
@@ -8783,8 +8902,39 @@
    "origen": "datos-estructurados",
    "id": "d5b6ec73ce",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-24",
    "genero": "bandas_sonoras"
+  },
+  {
+   "titulo": "Concierto Gala Kutral: 20 años de Canto y Encanto",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-08",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Educativo de las Artes de Panguipulli",
+   "direccion": "Bernardo O'Higgins 324, Panguipulli",
+   "comuna": "Panguipulli",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $4.545",
+   "descripcion": "El Grupo Kütral, nace el año 2006 como una Agrupación de música folclórica compuesta por mujeres de Panguipulli, región de Los Ríos Chile, en la parte vocal y acompañadas de destacados músicos de la comuna. En sus comienzos se dedicaron a d",
+   "imagen": "https://img.vamoh.cl/events/b841fe0d-ee41-4299-9a19-c38fbfd05bfd.webp?v=e018065f",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-gala-kutral-20-anos-de-canto-y-encanto-ibj67/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-gala-kutral-20-anos-de-canto-y-encanto-ibj67/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b20a4d48f0",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "folclor"
   },
   {
    "titulo": "Gran Concierto por la Hermandad",
@@ -8852,6 +9002,40 @@
    "actualizado": "2026-12-20"
   },
   {
+   "titulo": "El club de las malas decisiones",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-08",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Teatro Cachafaz",
+   "direccion": "Av. Italia 1679, Ñuñoa, Región Metropolitana",
+   "comuna": "Ñuñoa",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.600 CLP",
+   "descripcion": "Show de stand up comedy en el Teatro Cachafaz.",
+   "imagen": "https://img.vamoh.cl/events/1d7d0e60-f0be-4b0a-a475-90fcb8a67458.webp?v=77aea419",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/show-de-stand-up-el-club-de-las-malas-decisiones-viernes-8-enero-20-30hrs",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-el-club-de-las-malas-decisiones-viernes-8-enero-20-30hrs"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-el-club-de-las-malas-decisiones-20-30hrs-qgbfi/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "36f3c16c9f",
+   "agregado": "2026-12-19",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "El beso de Rock Hudson",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-08",
@@ -8880,36 +9064,6 @@
    "id": "c46e7d6f0b",
    "agregado": "2026-11-19",
    "actualizado": "2026-12-07"
-  },
-  {
-   "titulo": "El club de las malas decisiones",
-   "categoria": "standup",
-   "fecha_inicio": "2027-01-08",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro Cachafaz",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $6.600 CLP",
-   "descripcion": "Show de stand up comedy en el Teatro Cachafaz.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/show-de-stand-up-el-club-de-las-malas-decisiones-viernes-8-enero-20-30hrs",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/show-de-stand-up-el-club-de-las-malas-decisiones-viernes-8-enero-20-30hrs"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "36f3c16c9f",
-   "agregado": "2026-12-19",
-   "actualizado": "2026-12-19"
   },
   {
    "titulo": "FaceBrooklyn",
@@ -9547,6 +9701,36 @@
    "actualizado": "2026-12-20"
   },
   {
+   "titulo": "Chistes del Pi… Stand Up para Parejas Mr Feromonas",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": "2027-01-10",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Fuente SanMiguelina",
+   "direccion": "Segunda Transversal 5812, San Miguel, Región Metropolitana",
+   "comuna": "San Miguel",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $15.000",
+   "descripcion": "MrFeromonas presenta “Chistes del Pi…π” , un show de humor sin censura con una compilación de chistes e historias de pareja para disfrutar en pareja. 😂❤️ Prepárate para una noche de risas, situaciones inesperadas y mucha complicidad. El esp",
+   "imagen": "https://img.vamoh.cl/events/5fbd678c-7400-48e7-a10b-28d777ac6bf2.webp?v=91e73eb3",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/chistes-del-pi-stand-up-para-parejas-mr-feromonas-ym3t4/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/chistes-del-pi-stand-up-para-parejas-mr-feromonas-ym3t4/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "3d30723106",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "Homenaje a Black Sabbath en Biker Chop",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-09",
@@ -9576,6 +9760,68 @@
    "agregado": "2026-12-21",
    "actualizado": "2026-12-21",
    "genero": "metal"
+  },
+  {
+   "titulo": "La Primera Rumba del Año: Son Candela Orquesta",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": "2027-01-10",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "La Cantina 340",
+   "direccion": "Sta Rosa 340, Puerto Varas, Los Lagos",
+   "comuna": "Puerto Varas",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $7.000",
+   "descripcion": "Noche de salsa: SON CANDELA ORQUESTA Prepárate para bailar al ritmo de una selección de clásicos de la salsa dura y romántica con el sabor preciso y a medida para que los puedas gozar y cantar a todo pulmón, Son Candela Orquesta promete ser",
+   "imagen": "https://img.vamoh.cl/events/978021a8-1445-4657-8507-49756c24df50.webp?v=e1a9e06e",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/la-primera-rumba-del-ano-son-candela-orquesta-g96r4/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/la-primera-rumba-del-ano-son-candela-orquesta-g96r4/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "03e746ed22",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "cumbia"
+  },
+  {
+   "titulo": "Caile Reggaeton Old School",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": "2027-01-10",
+   "hora": "22:30",
+   "horario": null,
+   "lugar": "Av. El Parrón 01140",
+   "direccion": "Avenida El Parrón 01140, La Cisterna, Región Metropolitana de Santiago",
+   "comuna": "La Cisterna",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "CAILE – REGGAETON OLD SCHOOL 🔥👑 Te gusta la gasolina? No te importaba que fueran mayores que tú? Quieres una noche más? ¡Prepárate para volver a vivir los mejores clásicos del reggaetón! Llega *CAILE* una fiesta dedicada a los grandes éxito",
+   "imagen": "https://img.vamoh.cl/events/c7e5bc20-88b1-48ff-b07d-a510e7827d14.webp?v=87451277",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/caile-reggaeton-old-school-9attk/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/caile-reggaeton-old-school-9attk/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2b3d357743",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "reggaeton"
   },
   {
    "titulo": "Eufóricas Emociones",
@@ -10958,6 +11204,36 @@
    "genero": "metal"
   },
   {
+   "titulo": "Bingo Comedy Show",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "La Bota Cervecera",
+   "direccion": "Isla Teja - Los Avellanos 289, Valdivia, Los Ríos",
+   "comuna": "Valdivia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $3.000",
+   "descripcion": "Llega el Bingo Comedy Show junto a Shespi Shespi y La Mala: humor, improvisación, premios, interacción con el público y el caos perfecto.",
+   "imagen": "https://img.vamoh.cl/events/4049b69c-0873-42cb-bd80-2481854d1627.webp?v=f1288a8a",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/bingo-comedy-show-gn78b/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/bingo-comedy-show-gn78b/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "676be83ce7",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "Mi Primer Reggaeton - Fortunatos Bar",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-15",
@@ -10987,6 +11263,36 @@
    "agregado": "2026-11-16",
    "actualizado": "2026-11-16",
    "genero": "reggaeton"
+  },
+  {
+   "titulo": "Stand Up Comedy \"botota Fox\" Restobar Central",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": "2027-01-16",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Restobar Central",
+   "direccion": "Chacabuco 172, Loc 104B, Casablanca, Valparaíso",
+   "comuna": "Casablanca",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $10.000",
+   "descripcion": "🔥 ¡𝗕𝗢𝗧𝗢𝗧𝗔 𝗙𝗢𝗫 𝗟𝗟𝗘𝗚𝗔 𝗔 𝗥𝗘𝗦𝗧𝗢𝗕𝗔𝗥 𝗖𝗘𝗡𝗧𝗥𝗔𝗟 𝗖𝗢𝗡 𝗨𝗡𝗔 𝗧𝗘𝗥𝗔𝗣𝗜𝗔 𝗦𝗜𝗡 𝗙𝗜𝗟𝗧𝗥𝗢! El próximo viernes 15 de enero, 𝗟𝗮 𝗕𝗼𝘁𝗼𝘁𝗮 llega a Restobar Central con “𝗘𝗻 𝘁𝗲𝗿𝗮𝗽𝗶𝗮 𝘀𝗶𝗻 𝗳𝗶𝗹𝘁𝗿𝗼”, un show cargado de humor ácido, historias deslenguadas y a",
+   "imagen": "https://img.vamoh.cl/events/eefb7125-493f-4d13-bcfc-0d1ae15c2b83.webp?v=ffeb8242",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/stand-up-comedy-botota-fox-restobar-central-ma5wf/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/stand-up-comedy-botota-fox-restobar-central-ma5wf/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "9e9b047cc7",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Festival Noise",
@@ -11791,10 +12097,10 @@
    "horario": null,
    "lugar": "Hidden Cocktail Room",
    "direccion": "Barón Pierre de Coubertin 62, 8330018 Santiago, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Santiago",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $7.000",
    "descripcion": "VILLALOBOS CUARTETO DE JAZZ Jazz en vivo, de cerca. Hidden Cocktail Room abre el año con Villalobos Cuarteto de Jazz, una noche de standards, swing e i",
    "imagen": "https://cdn.keai.cl/events/23351-cef3d2014bb7222d8ddc427b5e246592.jpg",
    "fotos": null,
@@ -11803,6 +12109,14 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/villalobos-cuarteto-de-jazz-en-hidden-cocktail-room-23351"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/villalobos-cuarteto-de-jazz-5x28j/"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/trinojazzduo-en-hidden-cocktail-room-23564"
     }
    ],
    "desde_imagen": false,
@@ -11810,7 +12124,7 @@
    "origen": "datos-estructurados",
    "id": "2c8240894e",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-21",
+   "actualizado": "2026-12-24",
    "genero": "jazz"
   },
   {
@@ -12360,14 +12674,14 @@
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-19",
    "fecha_fin": null,
-   "hora": null,
+   "hora": "20:00",
    "horario": null,
    "lugar": "Teatro Municipal de Las Condes",
    "direccion": "Av. Apoquindo 3300",
    "comuna": "Las Condes",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "Desde $15.000",
    "descripcion": "Concierto dedicado a la obra de Philip Glass a cargo del Dúo Tala.",
    "imagen": "https://tmlascondes.cl/wp-content/uploads/2026/12/WEB_PHILIPGLASS_MEDIANO.jpg",
    "fotos": null,
@@ -12376,6 +12690,10 @@
     {
      "nombre": "Teatro Municipal de Las Condes",
      "url": "https://tmlascondes.cl/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-philip-glass-duo-tala-2nhcz/"
     }
    ],
    "desde_imagen": false,
@@ -12383,7 +12701,7 @@
    "origen": "ia",
    "id": "8afe8fae59",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-23",
+   "actualizado": "2026-12-24",
    "genero": "clasica"
   },
   {
@@ -12515,6 +12833,37 @@
    "agregado": "2026-12-24",
    "actualizado": "2026-12-24",
    "genero": "jazz"
+  },
+  {
+   "titulo": "Latencia: 8frogs + Usted No! + Shesoundvisual + Marco Avilezen Cocina Clandestina",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-20",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Cocina Clandestina",
+   "direccion": "Antonia López de Bello 0108, 7520288 Providencia, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Latencia Entre la señal y la escucha. Ciclo Modular & 001Records presentan la primera sesión de música electrónica & experimental e",
+   "imagen": "https://cdn.keai.cl/events/23563-466fbc69d4a2fff938dc494636c32c4a.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/latencia-8frogs-usted-no-shesoundvisual-marco-avilezen-cocina-clandestina-23563",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/latencia-8frogs-usted-no-shesoundvisual-marco-avilezen-cocina-clandestina-23563"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "3902b9224f",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "electronica"
   },
   {
    "titulo": "La mala clase",
@@ -14043,7 +14392,7 @@
    "fecha_inicio": "2027-01-23",
    "fecha_fin": "2027-04-24",
    "hora": "18:00",
-   "horario": null,
+   "horario": "Funciones: 23 de enero; 24 de abril",
    "lugar": "Club Subterráneo",
    "direccion": "Orrego Luco 46",
    "comuna": "Providencia",
@@ -14070,6 +14419,10 @@
     {
      "nombre": "concerts50.com",
      "url": "https://concerts50.com/es/chile/santiago"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/the-jazz-room-un-viaje-al-corazon-de-cuba-zn22a/"
     }
    ],
    "desde_imagen": false,
@@ -14077,7 +14430,7 @@
    "origen": "ia",
    "id": "4fae3c3cc4",
    "agregado": "2026-11-14",
-   "actualizado": "2026-12-05",
+   "actualizado": "2026-12-24",
    "genero": "jazz"
   },
   {
@@ -14165,6 +14518,37 @@
    "id": "0909c70739",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Tarde de Boleros y Cumbia de Aquellas en Casona Irarrazaval",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Casa Irarrázaval",
+   "direccion": "Irarrázaval 3344 Ñuñoa, 7750000 Santiago, Región Metropolitana, Chile",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "ESTE SABADO 23 DE ENERO VEN A DISFRUTAR DE UNA RICA TARDE DE BOLEROS Y CUMBIAS DE AQUELLAS CON LOS PRECISOS 5 ( TRIBUTO AL BLOQUE DEPRESIVO Y LA CUMBIA ANTIGUA",
+   "imagen": "https://cdn.keai.cl/events/23566-131d41ab94721902b9e16458a5e0a037.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/tarde-de-boleros-y-cumbia-de-aquellas-en-casona-irarrazaval-23566",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/tarde-de-boleros-y-cumbia-de-aquellas-en-casona-irarrazaval-23566"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "5c18c3eb87",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "cumbia"
   },
   {
    "titulo": "El Invencible Verano de Liliana",
@@ -14265,6 +14649,36 @@
    "agregado": "2026-11-15",
    "actualizado": "2026-11-15",
    "genero": "pop"
+  },
+  {
+   "titulo": "Chistes del Pi… Stand Up para Parejas Mr Feromonas",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": "2027-01-24",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "La barra Perucha II Providencia",
+   "direccion": "Manuel Montt 808, Santiago, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $15.000",
+   "descripcion": "MrFeromonas llega a La Barra Perrucha con “Chistes del Pi…π” , un show de humor sin censura que reúne una divertida compilación de chistes e historias de pareja para disfrutar en pareja. 😂❤️ Si pensabas que se trataba de humor complejo e in",
+   "imagen": "https://img.vamoh.cl/events/f8dc7bc6-2b7e-4c3f-ae74-5e50d35c52e6.webp?v=b66c0810",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/chistes-del-pi-stand-up-para-parejas-mr-feromonas-mi1f4/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/chistes-del-pi-stand-up-para-parejas-mr-feromonas-mi1f4/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "62b87f01a8",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Blaze Bayley en La Serena — Aniversario Ruteros del Rock",
@@ -14862,6 +15276,37 @@
    "actualizado": "2026-12-23"
   },
   {
+   "titulo": "Cinefonía en Frutillar · Orquesta Sinfónica Juvenil Óscar Castro",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Concierto gratuito con música de películas a cargo de la orquesta juvenil de Rancagua, dirigida por Marcial Pino. Abre la temporada 59 de Semanas Musicales de Frutillar en el Espacio Tronador, pensado para familias y para quienes estén de p",
+   "imagen": "https://img.vamoh.cl/events/add40cc2-6ee7-4d5f-8039-c0a020d845ab.webp?v=740c0c09",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/cinefonia-en-frutillar-orquesta-sinfonica-juvenil-oscar-castro-nz1eg/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/cinefonia-en-frutillar-orquesta-sinfonica-juvenil-oscar-castro-nz1eg/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "e36f8225ca",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "bandas_sonoras"
+  },
+  {
    "titulo": "Nacho Mena Cuarteto",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-26",
@@ -15124,7 +15569,7 @@
    "hora": "19:30",
    "horario": null,
    "lugar": "Gran Sala Sinfónica Nacional",
-   "direccion": null,
+   "direccion": "Av. Vicuña Mackenna 20, Providencia",
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -15157,6 +15602,10 @@
     {
      "nombre": "El Mostrador",
      "url": "https://www.elmostrador.cl/cultura/2026/12/22/orquesta-de-jovenes-musicos-seleccionados-en-9-paises-da-vida-a-la-sinfonia-pastoral-de-beethoven/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-de-cierre-orquesta-festival-portillo-2027-mzal5/"
     }
    ],
    "desde_imagen": false,
@@ -15164,7 +15613,7 @@
    "origen": "ia",
    "id": "2ad2ea241d",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-22",
+   "actualizado": "2026-12-24",
    "genero": "clasica"
   },
   {
@@ -15537,6 +15986,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/chistes-del-pi-stand-up-comedy-para-parejas-con-mrferomonas-nwook/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/chistes-del-pi-stand-up-para-parejas-mr-feromonas-3bw36/"
     }
    ],
    "desde_imagen": false,
@@ -17345,6 +17798,37 @@
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17",
    "genero": "trap"
+  },
+  {
+   "titulo": "Agrupación Marylin en Concierto - Bar Ruta 78",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-21",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Bar Ruta 78",
+   "direccion": "Independencia 043",
+   "comuna": "Puente Alto",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.000",
+   "descripcion": "☀️🎙️ Agrupación Marylin llega este Verano a Bar Ruta 78 🎙️☀️ 🔥¡Se nos viene una Noche Extraordinaria en Puente Alto!🔥 \"Su florcita\" \"Me enamoré\" Te amo y te amo\" ... y más himnos que marcaron tus mejores carretes. Esa noche se canta a todo",
+   "imagen": "https://img.vamoh.cl/events/4d36db3a-301d-4faa-a2aa-219e3d10c57d.webp?v=241c7115",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/agrupacion-marylin-en-concierto-bar-ruta-78-fxr9z/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/agrupacion-marylin-en-concierto-bar-ruta-78-fxr9z/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b698d11da6",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "cumbia"
   },
   {
    "titulo": "Festival Internacional de la Canción de Viña del Mar 2027",
