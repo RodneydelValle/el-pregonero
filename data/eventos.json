@@ -1,35 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-25T06:45-03:00",
+ "actualizado": "2026-12-25T14:10-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-25T06:45-03:00",
+  "fecha": "2026-12-25T14:10-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 60,
-  "nuevos_esta_vez": 12,
+  "eventos_nuevos": 56,
+  "nuevos_esta_vez": 18,
   "nuevos_ids": [
-   "5b9998d0b6",
-   "b4c60c25a6",
-   "7fe67937fd",
-   "eca838d291",
-   "3eb687b3ce",
-   "e5a11c3a8d",
-   "b175a00e80",
-   "9c46a70194",
-   "cd0585bc00",
-   "d548a1f152",
-   "5cff682c31",
-   "aae478a809",
-   "27b590c191",
-   "f813fd9114",
-   "23418f207b",
-   "de39d88ab1",
-   "bd8e334b7c",
-   "b7e954d12e",
-   "a05c067e50",
-   "f2876f61f1",
-   "7b84e025a1",
-   "f3cfa107c6",
    "b20a4d48f0",
    "153052c641",
    "03e746ed22",
@@ -67,31 +45,27 @@
    "b88756a228",
    "77af68cdf2",
    "cecdce9ebe",
-   "514c331176"
+   "514c331176",
+   "0452ed2ac9",
+   "2f7727ff39",
+   "438c8bf2a5",
+   "c284cdda71",
+   "8c8c439754",
+   "8d969ce9fa",
+   "1b7f60e6ab",
+   "d1b84b74e7",
+   "2e5b1f686e",
+   "9ea691e8c4",
+   "e9e5ebdfb4",
+   "e78dd3749e",
+   "d01da54697",
+   "b1dd80d862",
+   "54e57815c1",
+   "ccf88e7999",
+   "1834815db3",
+   "f80030f5cc"
   ],
   "nuevos_desde": {
-   "5b9998d0b6": "2026-12-24T06:47-03:00",
-   "b4c60c25a6": "2026-12-24T06:47-03:00",
-   "7fe67937fd": "2026-12-24T14:05-03:00",
-   "eca838d291": "2026-12-24T14:05-03:00",
-   "3eb687b3ce": "2026-12-24T14:05-03:00",
-   "e5a11c3a8d": "2026-12-24T14:05-03:00",
-   "b175a00e80": "2026-12-24T14:05-03:00",
-   "9c46a70194": "2026-12-24T14:05-03:00",
-   "cd0585bc00": "2026-12-24T14:05-03:00",
-   "d548a1f152": "2026-12-24T14:05-03:00",
-   "5cff682c31": "2026-12-24T14:05-03:00",
-   "aae478a809": "2026-12-24T14:05-03:00",
-   "27b590c191": "2026-12-24T14:05-03:00",
-   "f813fd9114": "2026-12-24T14:05-03:00",
-   "23418f207b": "2026-12-24T14:05-03:00",
-   "de39d88ab1": "2026-12-24T14:05-03:00",
-   "bd8e334b7c": "2026-12-24T14:05-03:00",
-   "b7e954d12e": "2026-12-24T14:05-03:00",
-   "a05c067e50": "2026-12-24T14:05-03:00",
-   "f2876f61f1": "2026-12-24T14:05-03:00",
-   "7b84e025a1": "2026-12-24T14:05-03:00",
-   "f3cfa107c6": "2026-12-24T14:05-03:00",
    "b20a4d48f0": "2026-12-24T19:01-03:00",
    "153052c641": "2026-12-24T19:01-03:00",
    "03e746ed22": "2026-12-24T19:01-03:00",
@@ -129,25 +103,43 @@
    "b88756a228": "2026-12-25T06:45-03:00",
    "77af68cdf2": "2026-12-25T06:45-03:00",
    "cecdce9ebe": "2026-12-25T06:45-03:00",
-   "514c331176": "2026-12-25T06:45-03:00"
+   "514c331176": "2026-12-25T06:45-03:00",
+   "0452ed2ac9": "2026-12-25T14:10-03:00",
+   "2f7727ff39": "2026-12-25T14:10-03:00",
+   "438c8bf2a5": "2026-12-25T14:10-03:00",
+   "c284cdda71": "2026-12-25T14:10-03:00",
+   "8c8c439754": "2026-12-25T14:10-03:00",
+   "8d969ce9fa": "2026-12-25T14:10-03:00",
+   "1b7f60e6ab": "2026-12-25T14:10-03:00",
+   "d1b84b74e7": "2026-12-25T14:10-03:00",
+   "2e5b1f686e": "2026-12-25T14:10-03:00",
+   "9ea691e8c4": "2026-12-25T14:10-03:00",
+   "e9e5ebdfb4": "2026-12-25T14:10-03:00",
+   "e78dd3749e": "2026-12-25T14:10-03:00",
+   "d01da54697": "2026-12-25T14:10-03:00",
+   "b1dd80d862": "2026-12-25T14:10-03:00",
+   "54e57815c1": "2026-12-25T14:10-03:00",
+   "ccf88e7999": "2026-12-25T14:10-03:00",
+   "1834815db3": "2026-12-25T14:10-03:00",
+   "f80030f5cc": "2026-12-25T14:10-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 13,
+  "llamadas_ia": 10,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-25T06:32-03:00",
+  "ultima_completa": "2026-12-25T13:52-03:00",
   "modo": "completa",
-  "paginas_revisadas": 4,
+  "paginas_revisadas": 6,
   "busquedas": 107,
-  "fuentes_fijas": 10,
-  "errores": 8,
-  "noticias_desde": "2026-12-24",
-  "noticias_viejas_descartadas": 397,
+  "fuentes_fijas": 7,
+  "errores": 7,
+  "noticias_desde": "2026-12-25",
+  "noticias_viejas_descartadas": 373,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 1,
+  "generos_ia": 3,
   "imagenes_encontradas": 0
  },
- "total": 732,
+ "total": 750,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -2620,6 +2612,36 @@
    "actualizado": "2026-11-19"
   },
   {
+   "titulo": "Exposición Temporal \"El Mar como bandera\"",
+   "categoria": "museos",
+   "fecha_inicio": "2026-11-13",
+   "fecha_fin": "2026-12-28",
+   "hora": "10:00",
+   "horario": null,
+   "lugar": "Casa del Pilar de Esquina",
+   "direccion": "Estado 682",
+   "comuna": "Rancagua",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "EL MAR COMO BANDERA: Memorias bioculturales, arte y resistencia colectiva en el maritorio. Experiencias de la Cooperativa Los Piures. El Mar como Bandera propone una aproximación artística y patrimonial al maritorio como una geografía de re",
+   "imagen": "https://img.vamoh.cl/events/a10d91b3-a38a-442a-a6d5-96cade5d8f13.webp?v=0f343ef0",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/exposicion-temporal-el-mar-como-bandera-tlu5m/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/exposicion-temporal-el-mar-como-bandera-tlu5m/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "d01da54697",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
    "titulo": "Show de Stand Up - El Cachafaz",
    "categoria": "standup",
    "fecha_inicio": "2026-11-13",
@@ -3143,10 +3165,10 @@
    "hora": "19:00",
    "horario": null,
    "lugar": "Centro de Extensión Santiago",
-   "direccion": null,
+   "direccion": "Quebec 415",
    "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "“Criaturas del Sol” es una exposición que cruza pintura, dibujo y fotografía entre lo documental y la figuración. La muestra funciona como una recopilación de ensayos visuales organizados en distintas series temáticas. En ellas, el artista",
    "imagen": "https://img.vamoh.cl/events/31cfcd81-c84b-4a07-ad73-4c27d6642c9f.webp?v=98b365ab",
@@ -3156,6 +3178,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/inauguracion-exposicion-criaturas-del-sol-de-javier-coronado-9karw/"
+    },
+    {
+     "nombre": "mediabanco.com",
+     "url": "https://www.mediabanco.com/criaturas-de-sol-nueva-exposicion-inauguro-la-utalca-en-santiago/"
     }
    ],
    "desde_imagen": false,
@@ -3163,7 +3189,7 @@
    "origen": "datos-estructurados",
    "id": "bbbd44b30c",
    "agregado": "2026-11-14",
-   "actualizado": "2026-11-14"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "El Libro del Arte",
@@ -4763,6 +4789,36 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Visita guiada Factor F: «Los + destacados», sábado 26 de diciembre",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-26",
+   "fecha_fin": null,
+   "hora": "12:30",
+   "horario": null,
+   "lugar": "Factoría Franklin",
+   "direccion": "Franklin 741, Santiago, Región Metropolitana",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Visita guiada Factor F: «Los + destacados», sábado 26 de diciembre 📅 Sábado 26 de diciembre · 12:30 hrs Gratuita · Es necesario inscribirse en el formulario Factor F invita a una visita guiada Factor F por «Los + destacados», la exposición",
+   "imagen": "https://img.vamoh.cl/events/e618e959-7d50-459a-a8e5-bbcc182c07f0.webp?v=40701b86",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/visita-guiada-factor-f-por-los-destacados-u1h3i/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/visita-guiada-factor-f-por-los-destacados-u1h3i/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b1dd80d862",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
    "titulo": "Metal Forces Total Thrash",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-26",
@@ -5072,6 +5128,37 @@
    "genero": "metal"
   },
   {
+   "titulo": "Cumbia con moño",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-26",
+   "fecha_fin": "2026-12-27",
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "El Bar Del Jefe",
+   "direccion": "Av. 5 de Abril 412, Maipú, Región Metropolitana",
+   "comuna": "Maipú",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "Evento solo para Mayores de 18 Años. Evento de cumbia villera",
+   "imagen": "https://img.vamoh.cl/events/6c657ef6-d93f-45cb-88ce-71223a2ef63e.webp?v=044d16cb",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/cumbia-con-mono-4y4q3/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/cumbia-con-mono-4y4q3/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "e78dd3749e",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "cumbia"
+  },
+  {
    "titulo": "Noche de paz, noche de humor",
    "categoria": "standup",
    "fecha_inicio": "2026-12-26",
@@ -5366,6 +5453,37 @@
    "agregado": "2026-12-09",
    "actualizado": "2026-12-09",
    "genero": "rock"
+  },
+  {
+   "titulo": "🧪monster Energy & Black Boss Presentan 🔥🎄 Dj Poroto & la Panchi + Dj Cyber Kat Guaracha Vs Reggaetón 🔥",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-26",
+   "fecha_fin": "2026-12-27",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Dreams Temuco",
+   "direccion": "Av. Alemania 0945, Temuco, Araucanía",
+   "comuna": "Temuco",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "🧪MONSTER ENERGY & BLACK BOSS PRESENTAN 🔥🎄 DJ POROTO & LA PANCHI + DJ CYBER KAT GUARACHA VS REGGAETÓN 🔥 ¡Este próximo 26 DE DICIEMBRE llegan a Temuco DJ Poroto (Chico Beats) & La Panchi! Una dupla chilena que mezcla música, humor y personaje",
+   "imagen": "https://img.vamoh.cl/events/c90df61b-2a26-4493-8feb-1580a11f67cb.webp?v=b513acc1",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/monster-energy-black-boss-presentan-dj-poroto-la-panchi-dj-cyber-kat-guaracha-vs-reggaeton-d8kbo/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/monster-energy-black-boss-presentan-dj-poroto-la-panchi-dj-cyber-kat-guaracha-vs-reggaeton-d8kbo/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "d1b84b74e7",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "reggaeton"
   },
   {
    "titulo": "Monólogos de Humor",
@@ -7416,6 +7534,37 @@
    "genero": "cumbia"
   },
   {
+   "titulo": "Reggaeton Olds School",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-02",
+   "fecha_fin": "2027-01-03",
+   "hora": "21:30",
+   "horario": null,
+   "lugar": "El Huevo",
+   "direccion": "Blanco 1386, Valparaíso, Chile",
+   "comuna": "Valparaíso",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "Evento solo para Mayores de 18 Años. 🚨 SÁBADO 02 DE ENERO | EL REGGAETÓN OLD SCHOOL SE TOMA VALPARAÍSO 🔥 LEVEL prepara una noche cargada de clásicos, recuerdos y mucho ritmo urbano. Los grandes éxitos del reggaetón que marcaron generaciones",
+   "imagen": "https://img.vamoh.cl/events/4c139b50-2246-4cf0-be61-28ace4ae061b.webp?v=e50bc222",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/reggaeton-olds-school-hf8gg/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/reggaeton-olds-school-hf8gg/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "e9e5ebdfb4",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "reggaeton"
+  },
+  {
    "titulo": "Festival Internacional Teatro a Mil 2027",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-02",
@@ -7971,6 +8120,36 @@
    "id": "82b5feb074",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Luis Aravena Comedy Restobar",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-05",
+   "fecha_fin": "2027-01-06",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $10.000",
+   "descripcion": "¡Luis Aravena, el enfermero favorito de la comedia, llega al Comedy Restobar para una noche llena de risas! Disfruta de su particular humor, sus divertidas historias y una rutina que promete hacer reír de principio a fin. No te pierdas la o",
+   "imagen": "https://img.vamoh.cl/events/de6a919e-4501-4cff-98b1-e150f0cc3234.webp?v=00a03e57",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/luis-aravena-comedy-restobar-5cldc/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/luis-aravena-comedy-restobar-5cldc/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f80030f5cc",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Wuñelfe: Lucero del amanecer",
@@ -8608,6 +8787,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/vitrina-nacional-comediantes-tstyb/"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/vitrina-nacional-comediantes-23573"
     }
    ],
    "desde_imagen": false,
@@ -9146,6 +9329,37 @@
    "actualizado": "2026-12-24"
   },
   {
+   "titulo": "Fiesta Reggaeton Old School en Casino Enjoy Viña del Mar - Viernes 8 de Enero (old School University)",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-08",
+   "fecha_fin": "2027-01-09",
+   "hora": "23:00",
+   "horario": null,
+   "lugar": "Casino de Viña del Mar",
+   "direccion": "San Martín 199",
+   "comuna": "Viña Del Mar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $7.000",
+   "descripcion": "🔥☀️ ¡COMENZAMOS EL 2027 CON EL PRIMER PERREO DEL AÑO! LLEGA LA FIESTA DE REGGAETÓN OLD SCHOOL MÁS PRENDIDA DE LA V REGIÓN 🔥🌴 ¡El verano se vive bailando y Old School University vuelve con todo! 🎓🎶 Este viernes 8 de enero, nos reencontramos",
+   "imagen": "https://img.vamoh.cl/events/ec9d1f35-aead-4316-862b-b70869f2c328.webp?v=33dabf1e",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/fiesta-reggaeton-old-school-en-casino-enjoy-vina-del-mar-viernes-8-de-enero-old-school-university-v8kg7/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/fiesta-reggaeton-old-school-en-casino-enjoy-vina-del-mar-viernes-8-de-enero-old-school-university-v8kg7/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "54e57815c1",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "reggaeton"
+  },
+  {
    "titulo": "El beso de Rock Hudson",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-08",
@@ -9424,6 +9638,36 @@
    "actualizado": "2026-12-01"
   },
   {
+   "titulo": "Visita guiada exposición “Un desierto, dos idiomas”",
+   "categoria": "museos",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": "11:00",
+   "horario": null,
+   "lugar": "Universidad de los Andes",
+   "direccion": "Monseñor Álvaro del Portillo 12, 455, Las Condes, Región Metropolitana",
+   "comuna": "Las Condes",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "La Dirección de Extensión Cultural de la Universidad de los Andes (Uandes) invita a disfrutar de la exposición “Un desierto, dos idiomas”, en una visita especial guiada por su autora, la fotógrafa Constanza Brunner. Una oportunidad para rev",
+   "imagen": "https://img.vamoh.cl/events/0e31f0c1-d422-4d72-b834-2b6a38c25582.webp?v=67f616b0",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/visita-guiada-exposicion-un-desierto-dos-idiomas-cqitv/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/visita-guiada-exposicion-un-desierto-dos-idiomas-cqitv/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "8c8c439754",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
    "titulo": "Aniversario N° 13 - Enero 2027 - Medieval Party - Factoría Franklin",
    "categoria": "medieval",
    "fecha_inicio": "2027-01-09",
@@ -9555,10 +9799,10 @@
    "horario": null,
    "lugar": "Sala Master",
    "direccion": "Miguel Claro 509, 7500695 Providencia, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Providencia",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $11.000",
    "descripcion": "🎵Ars Nova les trae una nueva fecha de su tributo instrumental a la serie emblema de Nickelodeon, Avatar la Leyenda de Aang🎵 Este concierto instrumental recorr",
    "imagen": "https://cdn.keai.cl/events/23027-8763b5cad11ea4e317fb4c670c0e20a4.png",
    "fotos": null,
@@ -9567,6 +9811,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/avatar-la-leyenda-de-aang-en-concierto-23027"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/avatar-la-leyenda-de-aang-en-concierto-ol3hp/"
     }
    ],
    "desde_imagen": false,
@@ -9574,7 +9822,7 @@
    "origen": "datos-estructurados",
    "id": "025fc491af",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "bandas_sonoras"
   },
   {
@@ -10296,6 +10544,37 @@
    "genero": "rock"
   },
   {
+   "titulo": "A I R a º Ensamble Vocal. Concierto Debut",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-10",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Centro Cultural Gabriela Mistral",
+   "direccion": "Av. Alameda Libertador Bernardo O'Higgins 227, Santiago, Región Metropolitana",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.500",
+   "descripcion": "A I R A º Ensamble Vocal. Concierto debut A I R A º Ensamble Vocal se presenta por primera vez en vivo este sábado 10 de enero a las 18:00 en Citylab, con una propuesta que explora las posibilidades expresivas de la voz colectiva a través d",
+   "imagen": "https://img.vamoh.cl/events/455a97e0-d3ed-464b-839f-75dc6cbc0c31.webp?v=38df74cf",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/a-i-r-a-ensamble-vocal-concierto-debut-xrscv/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/a-i-r-a-ensamble-vocal-concierto-debut-xrscv/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "8d969ce9fa",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
+  },
+  {
    "titulo": "A I R a º Ensamble Vocal. Concierto Debut en Citylab, Gam",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-10",
@@ -10845,6 +11124,36 @@
    "actualizado": "2026-12-23"
   },
   {
+   "titulo": "Seba Caro Stand Up Comedy Show",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-13",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Rincón de Jano",
+   "direccion": "Seminario 595",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.000",
+   "descripcion": "Te quiero invitar a ser parte de mi primer Unipersonal en el Rincón de Jano, hace 2 años que he estado presentándome de manera continuada y escribiendo chistes constantemente para presentarte este show. No quiero venderte humo, va a ser la",
+   "imagen": "https://img.vamoh.cl/events/0f6cb347-bd04-4580-ad0c-da704c599347.webp?v=114c83dd",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/seba-caro-stand-up-comedy-show-ypc77/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/seba-caro-stand-up-comedy-show-ypc77/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "ccf88e7999",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
    "titulo": "sueño de una noche de verano",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-13",
@@ -11158,6 +11467,36 @@
    "agregado": "2026-11-17",
    "actualizado": "2026-11-17",
    "genero": "rock"
+  },
+  {
+   "titulo": "«Ponte Tu» Paloma Elgueta Comedy Restobar",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": "2027-01-15",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $10.000",
+   "descripcion": "¡Una noche especial de comedia te espera junto a Paloma Elgueta! La destacada comediante de la cartelera nacional, conocida como @palomoza, llega al Comedy Restobar con una función imperdible para disfrutar de una noche llena de risas y bue",
+   "imagen": "https://img.vamoh.cl/events/e3501bc6-e5c8-471b-b043-be78f5cd64e9.webp?v=9da57df4",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/ponte-tu-paloma-elgueta-comedy-restobar-pkqcn/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/ponte-tu-paloma-elgueta-comedy-restobar-pkqcn/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "1834815db3",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Buena Vista Social Club «El Legado»",
@@ -14048,6 +14387,37 @@
    "genero": "indie"
   },
   {
+   "titulo": "Encuentro de Socios: Concierto Gran Elenco Vive La Música",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Educativo de las Artes de Panguipulli",
+   "direccion": "Bernardo O'Higgins 324, Panguipulli",
+   "comuna": "Panguipulli",
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": null,
+   "imagen": "https://img.vamoh.cl/events/9aeb71ff-aa32-42e4-99ba-50d6621aa209.webp?v=ac9cc38e",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/passline-encuentro-de-socios-concierto-gran-elenco-vive-la-musica-yspth/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/passline-encuentro-de-socios-concierto-gran-elenco-vive-la-musica-yspth/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2f7727ff39",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "otros"
+  },
+  {
    "titulo": "Alvaro Scaramelli - Concierto Sentido en Sala Scd Egaña",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-22",
@@ -14056,10 +14426,10 @@
    "horario": null,
    "lugar": "Sala SCD Egaña",
    "direccion": "Avenida Larraín 5862 - Mall Plaza Egaña - Local T4038, La Reina, Región Metropolitana",
-   "comuna": null,
+   "comuna": "La Reina",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $15.000",
    "descripcion": "Este 22 de Enero se presentará en Scd Plaza Egaña. Álvaro Scaramelli se presenta en vivo juntos a sus amigos de cinema para repasar una especial selección can",
    "imagen": "https://cdn.keai.cl/events/23094-4bf65e3b45376ef026c118980db66a52.jpg",
    "fotos": null,
@@ -14076,6 +14446,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/matahari-soul-de-verano-en-sala-scd-egana-23362"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/alvaro-scaramelli-concierto-sentido-z2g2e/"
     }
    ],
    "desde_imagen": false,
@@ -14083,7 +14457,7 @@
    "origen": "datos-estructurados",
    "id": "889e6141f6",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-21",
+   "actualizado": "2026-12-25",
    "genero": "pop"
   },
   {
@@ -14864,10 +15238,10 @@
    "horario": null,
    "lugar": "Sala Master",
    "direccion": "Miguel Claro 509, 7500695 Providencia, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Providencia",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $11.000",
    "descripcion": "✨Consonantia sigue con su ciclo de conciertos de animes doblados en Chile con un concierto dedicado a una de las mayores joyas del anime, Están Arestados✨ 🎻 Es",
    "imagen": "https://cdn.keai.cl/events/23030-48ed5c382256ac9add7773b64b2dde8d.jpg",
    "fotos": null,
@@ -14876,6 +15250,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/estan-arrestados-en-concierto-23030"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/estan-arrestados-en-concierto-739e4/"
     }
    ],
    "desde_imagen": false,
@@ -14883,7 +15261,7 @@
    "origen": "datos-estructurados",
    "id": "9430618cd7",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "STUDIO GHIBLI SINFÓNICO - Teatro Municipal de Valparaíso",
@@ -16879,6 +17257,37 @@
    "actualizado": "2026-12-05"
   },
   {
+   "titulo": "Family Nu Metal Fest",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-30",
+   "fecha_fin": "2027-01-31",
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Bar Oxido",
+   "direccion": "Purísima 282",
+   "comuna": "Recoleta",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.000",
+   "descripcion": "🤘🔥 ¡SE VIENE EL FAMILY NU METAL FEST EN BAR ÓXIDO! 🔥🤘 Prepárate para una noche cargada de riffs pesados, nostalgia y puro mosh con los mejores tributos a los gigantes del género: 🎸 Deftones por Feiticeira 🎸 System of a Down por Screamers 🎸",
+   "imagen": "https://img.vamoh.cl/events/f47b5635-0060-42de-9846-14109166007f.webp?v=c7eab1d0",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/family-nu-metal-fest-2w7yc/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/family-nu-metal-fest-2w7yc/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "9ea691e8c4",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "metal"
+  },
+  {
    "titulo": "Bubaseta / Féfé / Leeroy - One Shot Tour",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-30",
@@ -18215,6 +18624,36 @@
    "genero": "metal"
   },
   {
+   "titulo": "After School Live - Ciclo de conciertos",
+   "categoria": "anime",
+   "fecha_inicio": "2027-02-17",
+   "fecha_fin": "2027-02-18",
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Clandestina Bar",
+   "direccion": "Antonia López de Bello 0108, Providencia",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.000",
+   "descripcion": "¡Suena el timbre y empieza la música! Disfruta de un nuevo ciclo de conciertos en vivo donde los sonidos emergentes y el mundo del anime se encuentran. Descubre la propuesta musical de It's a Concept y revive tus canciones favoritas de anim",
+   "imagen": "https://img.vamoh.cl/events/20740dfe-eba5-48ba-a50d-b4c9fbedc73b.webp?v=4fb3fb72",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/after-school-live-ciclo-de-conciertos-bfhxy/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/after-school-live-ciclo-de-conciertos-bfhxy/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "1b7f60e6ab",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
    "titulo": "Comer, Rezar, We!@r",
    "categoria": "standup",
    "fecha_inicio": "2027-02-19",
@@ -18305,6 +18744,37 @@
    "agregado": "2026-11-15",
    "actualizado": "2026-11-15",
    "genero": "jazz"
+  },
+  {
+   "titulo": "The Legend en Concierto - Buin",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-20",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Municipal Centro Cultural de Buin",
+   "direccion": "Carlos Condell 501, Buin, Región Metropolitana",
+   "comuna": "Buin",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $23.000",
+   "descripcion": null,
+   "imagen": "https://img.vamoh.cl/events/c7679c47-96a0-497c-8070-61980bc55e36.webp?v=77a8ac60",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/the-legend-en-concierto-buin-y5qej/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/the-legend-en-concierto-buin-y5qej/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c284cdda71",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "otros"
   },
   {
    "titulo": "Jairo Vera - Genesis 2026",
@@ -18669,6 +19139,37 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Alma Conciertos: Cuerdas y Piano",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-27",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $16.000",
+   "descripcion": "Estacionamiento – Temporada enero y febrero 2027 Ubicación: Avenida Vicente Pérez Rosales, entre las calles Antonio Varas y Manuel Rodríguez. Período de funcionamiento: enero y febrero de 2027. Días de atención: lunes a domingo. Horario: de",
+   "imagen": "https://img.vamoh.cl/events/e47a8a46-9523-425a-9f23-847d594d8290.webp?v=cf1cee85",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/alma-conciertos-cuerdas-y-piano-481so/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/alma-conciertos-cuerdas-y-piano-481so/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "438c8bf2a5",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Sodamanía presenta Soda Stereo y Gustavo Cerati sinfónico",
    "categoria": "conciertos",
    "fecha_inicio": "2027-02-27",
@@ -18698,6 +19199,37 @@
    "agregado": "2026-12-24",
    "actualizado": "2026-12-24",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Respira Presenta: Novah",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-27",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Espacio Riesco - Huechuraba",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Fiesta y concierto de música electrónica techno encabezado por la DJ internacional Novah en Espacio Riesco.",
+   "imagen": "https://static.ptocdn.net/images/eventos/sou076_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/respirapresenta-novah",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/respirapresenta-novah"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "0452ed2ac9",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "electronica"
   },
   {
    "titulo": "Fuerza Regida",
@@ -19696,10 +20228,10 @@
    "categoria": "anime",
    "fecha_inicio": "2027-03-13",
    "fecha_fin": null,
-   "hora": null,
+   "hora": "19:00",
    "horario": null,
    "lugar": "Teatro Coliseo - Santiago Centro",
-   "direccion": null,
+   "direccion": "Nataniel Cox 59, 8330165 Santiago, Región Metropolitana",
    "comuna": null,
    "ciudad": null,
    "region": null,
@@ -19712,6 +20244,10 @@
     {
      "nombre": "PuntoTicket",
      "url": "https://www.puntoticket.com/naruto-symphonic-coliseo"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/naruto-the-symphonic-experience-23574"
     }
    ],
    "desde_imagen": false,
@@ -19719,7 +20255,38 @@
    "origen": "ticketera",
    "id": "7fe67937fd",
    "agregado": "2026-12-24",
-   "actualizado": "2026-12-24"
+   "actualizado": "2026-12-25"
+  },
+  {
+   "titulo": "ZIMMER: Un Homenaje Sinfónico",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-03-13",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Centro Cultural CA660 de la Fundación CorpArtes",
+   "direccion": "Rosario Nte 660, Las Condes, Región Metropolitana",
+   "comuna": "Las Condes",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $29.000",
+   "descripcion": "Luego de su exitoso debut en el Teatro Municipal de Viña del Mar, “Zimmer: un homenaje sinfónico” llega por primera vez al Teatro CA660 en un gran concierto orquestado con más de 50 artistas en escena, los cuales celebrarán la obra de Hans",
+   "imagen": "https://img.vamoh.cl/events/e6d46022-869d-46d8-9df8-4304a7554a73.webp?v=cc40689c",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/zimmer-un-homenaje-sinfonico-kzdpr/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/zimmer-un-homenaje-sinfonico-kzdpr/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2e5b1f686e",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
   },
   {
    "titulo": "Joe Vasconcellos - El Despertar del Sol",
