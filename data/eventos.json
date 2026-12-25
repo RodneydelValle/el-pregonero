@@ -1,16 +1,15 @@
 {
  "version": 1,
- "actualizado": "2026-12-24T23:50-03:00",
+ "actualizado": "2026-12-25T06:45-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-24T23:50-03:00",
+  "fecha": "2026-12-25T06:45-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 49,
+  "eventos_nuevos": 60,
   "nuevos_esta_vez": 12,
   "nuevos_ids": [
    "5b9998d0b6",
    "b4c60c25a6",
-   "e3f5163812",
    "7fe67937fd",
    "eca838d291",
    "3eb687b3ce",
@@ -56,12 +55,23 @@
    "07d608e2a5",
    "5cd441ecce",
    "522c60b4bb",
-   "80eb8e81b1"
+   "80eb8e81b1",
+   "07b7889e43",
+   "754874e09a",
+   "89c699c12c",
+   "09633b6231",
+   "923de1c562",
+   "f32b928e50",
+   "9a03606858",
+   "ae2d1b2a17",
+   "b88756a228",
+   "77af68cdf2",
+   "cecdce9ebe",
+   "514c331176"
   ],
   "nuevos_desde": {
    "5b9998d0b6": "2026-12-24T06:47-03:00",
    "b4c60c25a6": "2026-12-24T06:47-03:00",
-   "e3f5163812": "2026-12-24T06:47-03:00",
    "7fe67937fd": "2026-12-24T14:05-03:00",
    "eca838d291": "2026-12-24T14:05-03:00",
    "3eb687b3ce": "2026-12-24T14:05-03:00",
@@ -107,25 +117,37 @@
    "07d608e2a5": "2026-12-24T23:50-03:00",
    "5cd441ecce": "2026-12-24T23:50-03:00",
    "522c60b4bb": "2026-12-24T23:50-03:00",
-   "80eb8e81b1": "2026-12-24T23:50-03:00"
+   "80eb8e81b1": "2026-12-24T23:50-03:00",
+   "07b7889e43": "2026-12-25T06:45-03:00",
+   "754874e09a": "2026-12-25T06:45-03:00",
+   "89c699c12c": "2026-12-25T06:45-03:00",
+   "09633b6231": "2026-12-25T06:45-03:00",
+   "923de1c562": "2026-12-25T06:45-03:00",
+   "f32b928e50": "2026-12-25T06:45-03:00",
+   "9a03606858": "2026-12-25T06:45-03:00",
+   "ae2d1b2a17": "2026-12-25T06:45-03:00",
+   "b88756a228": "2026-12-25T06:45-03:00",
+   "77af68cdf2": "2026-12-25T06:45-03:00",
+   "cecdce9ebe": "2026-12-25T06:45-03:00",
+   "514c331176": "2026-12-25T06:45-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 9,
+  "llamadas_ia": 13,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-24T23:35-03:00",
+  "ultima_completa": "2026-12-25T06:32-03:00",
   "modo": "completa",
-  "paginas_revisadas": 5,
+  "paginas_revisadas": 4,
   "busquedas": 107,
-  "fuentes_fijas": 7,
-  "errores": 7,
+  "fuentes_fijas": 10,
+  "errores": 8,
   "noticias_desde": "2026-12-24",
-  "noticias_viejas_descartadas": 337,
+  "noticias_viejas_descartadas": 397,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 3,
+  "generos_ia": 1,
   "imagenes_encontradas": 0
  },
- "total": 727,
+ "total": 732,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -1627,7 +1649,7 @@
    "origen": "datos-estructurados",
    "id": "b340c4f4c0",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Del espacio de acá",
@@ -2023,40 +2045,6 @@
    "origen": "ia",
    "id": "111b69f3ce",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-20"
-  },
-  {
-   "titulo": "Sinapsis: una exposición fotográfica sobre los inicios de la neurocirugía en Chile",
-   "categoria": "museos",
-   "fecha_inicio": "2026-11-05",
-   "fecha_fin": "2026-12-24",
-   "hora": null,
-   "horario": "11:00 - 16:00",
-   "lugar": "Museo de Historia Natural de Valparaíso",
-   "direccion": "Condell 1546",
-   "comuna": "Valparaíso",
-   "ciudad": "Valparaíso",
-   "region": "Valparaíso",
-   "precio": "Gratis",
-   "descripcion": "Exposición fotográfica de Domingo Ulloa sobre los inicios de la neurocirugía en Chile.",
-   "imagen": "https://www.mhnv.gob.cl/sites/www.mhnv.gob.cl/files/2026-10/1-03.png",
-   "fotos": null,
-   "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2",
-   "fuentes": [
-    {
-     "nombre": "Servicio Nacional del Patrimonio (museos)",
-     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2"
-    },
-    {
-     "nombre": "Servicio Nacional del Patrimonio (museos)",
-     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=1"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "c4609ac473",
-   "agregado": "2026-11-07",
    "actualizado": "2026-12-20"
   },
   {
@@ -2751,7 +2739,7 @@
    "origen": "datos-estructurados",
    "id": "d9891a60f6",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-24"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "An Idiot's Guide to Wine: Comedia entre copas",
@@ -3409,36 +3397,6 @@
    "genero": "pop"
   },
   {
-   "titulo": "Exposición las ilustraciones del ogro llegan a casa de la cultura",
-   "categoria": "ilustracion",
-   "fecha_inicio": "2026-11-30",
-   "fecha_fin": "2026-12-24",
-   "hora": "08:30",
-   "horario": null,
-   "lugar": "Casa de la Cultura",
-   "direccion": null,
-   "comuna": "Rancagua",
-   "ciudad": null,
-   "region": null,
-   "precio": "Gratis",
-   "descripcion": "📅 Del 30 de noviembre al 24 de diciembre de 2026 🕣 Horario: 08:30 a 18:30 horas. 📍 Lugar: Salón Samuel Román, Casa de la Cultura (Av. Cachapoal 90, Rancagua). 🎟️ Acceso liberado | Todo público ✨ ¡Te invitamos a descubrir esta propuesta artí",
-   "imagen": "https://img.vamoh.cl/events/f305e7ab-4a0a-4f3c-bed2-1667020f01a9.webp?v=286d5201",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/exposicion-las-ilustraciones-del-ogro-llegan-a-casa-de-la-cultura-aaptj/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/exposicion-las-ilustraciones-del-ogro-llegan-a-casa-de-la-cultura-aaptj/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "580874b018",
-   "agregado": "2026-11-14",
-   "actualizado": "2026-11-14"
-  },
-  {
    "titulo": "Feria de Artesanía de Navidad de Granada 2026-2027",
    "categoria": "medieval",
    "fecha_inicio": "2026-12-01",
@@ -3560,7 +3518,7 @@
    "origen": "datos-estructurados",
    "id": "35f9594426",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Vitrina objeto destacado: la muerte de Pedro de Valdivia",
@@ -3748,7 +3706,7 @@
    "origen": "ia",
    "id": "c6e2438819",
    "agregado": "2026-12-02",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Luis Slimming",
@@ -3942,7 +3900,7 @@
    "origen": "ia",
    "id": "e6b6cee1c1",
    "agregado": "2026-12-02",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Del amor que mueve el sol y las otras estrellas",
@@ -4278,7 +4236,7 @@
    "origen": "ticketera",
    "id": "03562fb925",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "The Jazz Room: Tributo a Marvin Gaye – Una noche de soul",
@@ -4510,36 +4468,6 @@
    "actualizado": "2026-12-18"
   },
   {
-   "titulo": "Mercado Navidad Santiago 2026",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-18",
-   "fecha_fin": "2026-12-24",
-   "hora": null,
-   "horario": "10:00 a 18:00 horas",
-   "lugar": "Paseo Bulnes",
-   "direccion": "Paseo Bulnes",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Mercado navideño en el Paseo Bulnes con artesanías y regalos.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-gratis-en-santiago-que-hacer-este-fin-de-semana-del-19-y-20-de-diciembre_20261216/",
-   "fuentes": [
-    {
-     "nombre": "Home - Radio Agricultura",
-     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/panoramas-gratis-en-santiago-que-hacer-este-fin-de-semana-del-19-y-20-de-diciembre_20261216/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "fa1b01f1d1",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
-  },
-  {
    "titulo": "Not Panel en Vivo",
    "categoria": "standup",
    "fecha_inicio": "2026-12-18",
@@ -4630,68 +4558,6 @@
    "actualizado": "2026-12-21"
   },
   {
-   "titulo": "Joaquin Fuentes Solo Piano (incider Sessions) en Sidra Santiago",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": "2026-12-24",
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Sidra Santiago",
-   "direccion": "Madrid 1406, Santiago, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Este 23 de diciembre, InCider Sessions presenta a Joaquín Fuentes, una de las voces más interesantes de la nueva generación del jazz conte",
-   "imagen": "https://cdn.keai.cl/events/22547-fb165eb96c4ae0ee88380a5231a31928.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/joaquin-fuentes-solo-piano-incider-sessions-en-sidra-santiago-22547",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/joaquin-fuentes-solo-piano-incider-sessions-en-sidra-santiago-22547"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "8fd9711256",
-   "agregado": "2026-12-08",
-   "actualizado": "2026-12-08",
-   "genero": "jazz"
-  },
-  {
-   "titulo": "Navijazz en Hidden Cocktail Room",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-23",
-   "fecha_fin": "2026-12-24",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Hidden Cocktail Room",
-   "direccion": "Barón Pierre de Coubertin 62, 8330018 Santiago, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "NAVIJAZZ Una Navidad con sabor a jazz. Hidden Cocktail Room celebra las fiestas con Navijazz, una noche donde los clásicos navideños se encuentr",
-   "imagen": "https://cdn.keai.cl/events/22926-40fe71a664ee0f1ef8e62f70d2da3399.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/navijazz-en-hidden-cocktail-room-22926",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/navijazz-en-hidden-cocktail-room-22926"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "b5e687b056",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
-   "genero": "jazz"
-  },
-  {
    "titulo": "El Valle de los Moomin",
    "categoria": "ilustracion",
    "fecha_inicio": "2026-12-23",
@@ -4727,67 +4593,6 @@
    "id": "0997d6f0b1",
    "agregado": "2026-11-07",
    "actualizado": "2026-12-07"
-  },
-  {
-   "titulo": "Villancicos y Misa de Navidad",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-24",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Atrio del Centro Cívico",
-   "direccion": null,
-   "comuna": "Vitacura",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Villancicos y música navideña en el Atrio del Centro Cívico de Vitacura.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/web/web_1c2fc71e72f45c7c.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/musica/navidad",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/musica/navidad"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "68a808804f",
-   "agregado": "2026-12-07",
-   "actualizado": "2026-12-07",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "El Bosque",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-24",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "horario": "Mar y mié, 20:00 hrs",
-   "lugar": "Teatro Ictus",
-   "direccion": "Merced 349",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Obra de David Mamet protagonizada por Camila Hirane y Mario Horton en Santiago a Mil, sobre una pareja en una cabaña aislada rodeada de tensiones y secretos.",
-   "imagen": "https://cdn.reportediario.cl/media/contenthub-f17acc83e03634dea544373c150033911cc07d5878f52425247a55dc45915926-1200x750.webp",
-   "fotos": null,
-   "url": "https://reportediario.cl/2026/12/24/camila-hirane-y-mario-horton-protagonizan-el-bosque-en-santiago-a-mil-ch-c9ecacf2d8364808",
-   "fuentes": [
-    {
-     "nombre": "El Reporte Diario",
-     "url": "https://reportediario.cl/2026/12/24/camila-hirane-y-mario-horton-protagonizan-el-bosque-en-santiago-a-mil-ch-c9ecacf2d8364808"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "e3f5163812",
-   "agregado": "2026-12-24",
-   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Diciembre - Medieval Party - Factoría Franklin",
@@ -5046,7 +4851,7 @@
    "origen": "ia",
    "id": "13754983d0",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Chinchorro Macabre Fest - Simposio Doom Metal",
@@ -5172,7 +4977,7 @@
    "origen": "ia",
    "id": "686ac8447f",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-24"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Jorge Alís - MALÓN",
@@ -5401,7 +5206,7 @@
    "origen": "ia",
    "id": "42f6d6f9f1",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Metal Christmas Party: Ryf y Enemigo",
@@ -5803,7 +5608,7 @@
    "origen": "ticketera",
    "id": "4d659c8fb7",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "folclor"
   },
   {
@@ -6012,7 +5817,7 @@
    "origen": "datos-estructurados",
    "id": "346fc91872",
    "agregado": "2026-11-20",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Drácula",
@@ -6192,6 +5997,37 @@
    "genero": "indie"
   },
   {
+   "titulo": "Hans Zimmer Sinfonico 2",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-28",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Auditorio Consistorial Municipalidad de Coquimbo",
+   "direccion": "Avenida Varela 1112, Coquimbo",
+   "comuna": "Coquimbo",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "HANS ZIMMER SINFÓNICO: \"Ecos de la gran pantalla\"segunda Función – Martes 29 de Diciembre | 20:00 hrs. Vive una experiencia épica de 1 hora y 15 minutos con la música del compositor cinematográfico más influyente del siglo XXI. Más de 150 a",
+   "imagen": "https://img.vamoh.cl/events/947ddaf4-ca9d-4708-959f-387ea044a2b0.webp?v=adfa42f3",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/hans-zimmer-sinfonico-2-allf9/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/hans-zimmer-sinfonico-2-allf9/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "923de1c562",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
+  },
+  {
    "titulo": "TEATRO CACHAFAZ Ciclo de teatro-Podcast en vivo-La terapia QL del panda-Lunes 28 de Diciembre 19:30 hrs 28 DIC Desde: CLP 3.300 CLP",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-28",
@@ -6296,6 +6132,99 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Orquesta Juvenil de la Pintana",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-29",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Parroquia Santa Teresa De Jesús",
+   "direccion": "Parroquia Santa Teresa De Jesús, Zapallar, Región de Valparaíso",
+   "comuna": "Zapallar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "La Orquesta Juvenil Municipal de la Pintana se presentará el martes 29 de diciembre en la Parroquia de Zapallar a las 19:30 h. ¡No se pierdan esta gran oportunidad de disfrutar música en vivo!",
+   "imagen": "https://img.vamoh.cl/events/2f2f49ee-ca45-4988-b721-780607a8357d.webp?v=255ebdb2",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/orquesta-juvenil-de-la-pintana-bljy0/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/orquesta-juvenil-de-la-pintana-bljy0/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b88756a228",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Hans Zimmer Sinfonico 2",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-29",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Auditorio Consistorial Municipalidad de Coquimbo",
+   "direccion": "Avenida Varela 1112, Coquimbo",
+   "comuna": "Coquimbo",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "HANS ZIMMER SINFÓNICO: \"Ecos de la gran pantalla\"segunda Función – Martes 29 de Diciembre | 20:00 hrs. Vive una experiencia épica de 1 hora y 15 minutos con la música del compositor cinematográfico más influyente del siglo XXI. Más de 150 a",
+   "imagen": "https://img.vamoh.cl/events/947ddaf4-ca9d-4708-959f-387ea044a2b0.webp?v=adfa42f3",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/hans-zimmer-sinfonico-2-allf9/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/hans-zimmer-sinfonico-2-allf9/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f32b928e50",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Concierto \"Un año mas con tu recuerdo\"",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-29",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Cementerio General de Concepción",
+   "direccion": "Rodolfo Briceño 1995, Cementerio Gral. de Concepción, Concepción, Bío Bío",
+   "comuna": "Concepción",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Ven a celebrar fin de año al Cementerio General de Concepción con un concierto sinfónico.",
+   "imagen": "https://img.vamoh.cl/events/b6e34103-c360-4d14-bc89-5c47e573d4d9.webp?v=6de43c69",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-un-ano-mas-con-tu-recuerdo-hvlzz/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-un-ano-mas-con-tu-recuerdo-hvlzz/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "9a03606858",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Luis Slimming en Comadre Lola",
    "categoria": "standup",
    "fecha_inicio": "2026-12-29",
@@ -6342,10 +6271,10 @@
    "horario": null,
    "lugar": "Maestra Vida",
    "direccion": "Pío Nono 380, Barrio Bellavista",
-   "comuna": null,
+   "comuna": "Recoleta",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $7.000",
    "descripcion": "Despedimos el año con todo el sabor de La Cumbia Choriza! Y porque queremos armar una tremenda fiesta, estaremos compartiendo escenario con grandes amig",
    "imagen": "https://cdn.keai.cl/events/22301-50f00001eb4cf605005e29031986d7b4.jpg",
    "fotos": null,
@@ -6354,6 +6283,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/la-cumbia-choriza-amigos-en-maestra-vida-22301"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/la-cumbia-choriza-amigos-swh8z/"
     }
    ],
    "desde_imagen": false,
@@ -6361,7 +6294,7 @@
    "origen": "datos-estructurados",
    "id": "a3956de86c",
    "agregado": "2026-12-04",
-   "actualizado": "2026-12-04",
+   "actualizado": "2026-12-25",
    "genero": "cumbia"
   },
   {
@@ -6483,7 +6416,7 @@
    "origen": "ia",
    "id": "2f383d9bb5",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Razzia",
@@ -6513,7 +6446,7 @@
    "origen": "ia",
    "id": "3f40034cf5",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Perrogato + Magnolia Nojutsu en Bar de René",
@@ -6640,7 +6573,7 @@
    "origen": "datos-estructurados",
    "id": "f25b699d78",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "clasica"
   },
   {
@@ -6722,7 +6655,7 @@
    "origen": "ia",
    "id": "63ab3d3576",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "electronica"
   },
   {
@@ -6919,7 +6852,7 @@
    "origen": "ticketera",
    "id": "e394892aa1",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "cumbia"
   },
   {
@@ -7230,7 +7163,7 @@
    "origen": "ia",
    "id": "92481dd16a",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Empieza con D, 7 letras",
@@ -7290,7 +7223,7 @@
    "origen": "ia",
    "id": "6333cfd1b8",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "CLUE: ¿Quién es el asesino?",
@@ -7324,7 +7257,7 @@
    "origen": "ia",
    "id": "3c827c4d1b",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "CLUE: ¿Quién es el culpable?",
@@ -7449,7 +7382,7 @@
    "origen": "ia",
    "id": "0e280d7aa2",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "La Cumbia en Club Caribeño",
@@ -7595,7 +7528,7 @@
    "origen": "ticketera",
    "id": "30afa8ccdb",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "electronica"
   },
   {
@@ -7698,7 +7631,7 @@
    "origen": "ticketera",
    "id": "f386a6492e",
    "agregado": "2026-11-19",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Casting Lear",
@@ -7728,7 +7661,7 @@
    "origen": "ia",
    "id": "4ae3209fe0",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Inauguracion Festival Antof a Mil 2027: Concierto Gratuito Banda Otra Otra",
@@ -7862,7 +7795,7 @@
    "origen": "ticketera",
    "id": "9361c76f89",
    "agregado": "2026-11-19",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Gabriela",
@@ -7896,7 +7829,7 @@
    "origen": "ticketera",
    "id": "c0e2f6f61a",
    "agregado": "2026-12-01",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Luis Slimming / Happy People / Providencia / 4 de Enero / 19:30 hrs",
@@ -7976,7 +7909,7 @@
    "origen": "ia",
    "id": "b591073983",
    "agregado": "2026-11-25",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Show Fin de Año Bunkerstudio: Pbp + Undercover + Brillo Roto + Reckless + Mecha Corta en Bar de René",
@@ -8193,7 +8126,7 @@
    "origen": "ia",
    "id": "42e688cfec",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Experiencias a través del universo",
@@ -8223,7 +8156,41 @@
    "origen": "ia",
    "id": "47b7b6b407",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
+  },
+  {
+   "titulo": "Una lucha contra",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-06",
+   "fecha_fin": "2027-01-23",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro ICTUS",
+   "direccion": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde: CLP 12.714 CLP",
+   "descripcion": "Obra de teatro en Teatro ICTUS.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/dab6ca6a6f890f2671e6c7bbed7f1abefc7b49ff.png?1796419608",
+   "fotos": null,
+   "url": "https://teatro-a-mil.ticketplus.cl/events/una-lucha-contra-FITAM2027",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://teatro-a-mil.ticketplus.cl/events/una-lucha-contra-FITAM2027"
+    },
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "c0892c5ddb",
+   "agregado": "2026-12-01",
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Chaika",
@@ -8257,7 +8224,7 @@
    "origen": "ia",
    "id": "f20a2709a9",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Luis Slimming / El Bistro / Maipú / 6 de Enero / 21:00 hrs",
@@ -8317,7 +8284,7 @@
    "origen": "ticketera",
    "id": "3f795ab98c",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "indie"
   },
   {
@@ -8349,36 +8316,6 @@
    "id": "32a219df55",
    "agregado": "2026-12-22",
    "actualizado": "2026-12-22"
-  },
-  {
-   "titulo": "Una lucha contra",
-   "categoria": "teatro",
-   "fecha_inicio": "2027-01-06",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro ICTUS",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde: CLP 12.714 CLP",
-   "descripcion": "Obra de teatro en Teatro ICTUS.",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/dab6ca6a6f890f2671e6c7bbed7f1abefc7b49ff.png?1796419608",
-   "fotos": null,
-   "url": "https://teatro-a-mil.ticketplus.cl/events/una-lucha-contra-FITAM2027",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://teatro-a-mil.ticketplus.cl/events/una-lucha-contra-FITAM2027"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "c0892c5ddb",
-   "agregado": "2026-12-01",
-   "actualizado": "2026-12-01"
   },
   {
    "titulo": "Inauguración de la Exposición Colectiva Paisaje Expandido",
@@ -8649,6 +8586,36 @@
    "id": "d76f986fb6",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "Vitrina Nacional Comediantes",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-07",
+   "fecha_fin": "2027-01-08",
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Bar Oxido",
+   "direccion": "Purísima 282",
+   "comuna": "Recoleta",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $4.200",
+   "descripcion": "🎤🎸 ¡La risa también tiene escenario! Este jueves 7 de enero, Bar Óxido y Ritual Producciones presentan una nueva edición de Vitrina Nacional: Humor. Flyer_7_enero_800x800.jpg Prepárate para una noche cargada de stand-up y música en vivo en",
+   "imagen": "https://img.vamoh.cl/events/8b08c8b7-d237-4f82-8e05-8a08032dd87b.webp?v=fbf48a85",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/vitrina-nacional-comediantes-tstyb/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/vitrina-nacional-comediantes-tstyb/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "514c331176",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Exit Lo Barnechea - Teatro a Mil 2027",
@@ -8941,7 +8908,7 @@
    "origen": "ticketera",
    "id": "1c50f00019",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "clasica"
   },
   {
@@ -9549,6 +9516,37 @@
    "genero": "cumbia"
   },
   {
+   "titulo": "Festival internacional - Jazz Aut 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": "17:00",
+   "horario": null,
+   "lugar": "Anfiteatro San Pedro de la Paz",
+   "direccion": "Anfiteatro San Pedro de la Paz",
+   "comuna": "San Pedro de la Paz",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Jazz Aut El Festival Internacional de Jazz y Músicas Creativas - Jazzaut vivirá su segunda edición, cerrando la celebración de los 50 años de Sono. Con el anfiteatro de San Pedro de La Paz como escenario, el evento busca reunir a la familia",
+   "imagen": "https://img.vamoh.cl/events/27a80535-8b4f-4933-b29c-e0db786dfe05.webp?v=4aa57002",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/festival-internacional-jazz-aut-2027-14klo/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/festival-internacional-jazz-aut-2027-14klo/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "ae2d1b2a17",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Avatar la Leyenda de Aang en Concierto",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-09",
@@ -9609,7 +9607,7 @@
    "origen": "ticketera",
    "id": "db439ab52c",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "metal"
   },
   {
@@ -9743,7 +9741,7 @@
    "origen": "ticketera",
    "id": "0231a96ec0",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "indie"
   },
   {
@@ -9872,6 +9870,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/show-de-stand-up-sala-de-profes-20-30hrs-08un0/"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-sala-de-profes-sabado-9-enero-20-30hrs"
     }
    ],
    "desde_imagen": false,
@@ -9879,7 +9881,7 @@
    "origen": "datos-estructurados",
    "id": "3c2cd58c25",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-24"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Chistes del Pi… Stand Up para Parejas Mr Feromonas",
@@ -10782,6 +10784,37 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Verano Sinfónico Gran Elenco Vive La Música",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-13",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Educativo de las Artes de Panguipulli",
+   "direccion": "Bernardo O'Higgins 324, Panguipulli",
+   "comuna": "Panguipulli",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $2.727",
+   "descripcion": "¡Llegó el verano y lo celebramos a lo grande! Más de 50 niños, niñas y jóvenes del Gran Elenco Vive la Música suben al escenario con obras que te van a erizar la piel: Alborada, Bacchanale, la Marcha Eslava y hasta la música de The Empire S",
+   "imagen": "https://img.vamoh.cl/events/262cd685-c4f1-45d0-86a2-0597ee6a966f.webp?v=15cdcb49",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/verano-sinfonico-gran-elenco-vive-la-musica-kmf05/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/verano-sinfonico-gran-elenco-vive-la-musica-kmf05/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "09633b6231",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Nimiedades",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-13",
@@ -10839,7 +10872,7 @@
    "origen": "datos-estructurados",
    "id": "423ce4f30f",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-24",
+   "actualizado": "2026-12-25",
    "genero": "clasica"
   },
   {
@@ -11299,7 +11332,7 @@
    "origen": "ticketera",
    "id": "8598b90364",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "cumbia"
   },
   {
@@ -11644,13 +11677,13 @@
    "hora": null,
    "horario": "Funciones: 15, 22 y 29 de enero",
    "lugar": "Teatro Cachafaz",
-   "direccion": null,
-   "comuna": null,
+   "direccion": "Av. Italia 1679, Ñuñoa, Región Metropolitana",
+   "comuna": "Ñuñoa",
    "ciudad": null,
    "region": null,
    "precio": "Desde $5.500",
    "descripcion": "Show de stand-up comedy en el Teatro Cachafaz. Calza en la categoría stand-up.",
-   "imagen": null,
+   "imagen": "https://img.vamoh.cl/events/b396f08d-f456-4d68-af83-0150650c798d.webp?v=865b759b",
    "fotos": null,
    "url": "https://ticketplus.cl/events/show-de-stand-up-batalla-de-comediantes-viernes-15-enero-22-15-hrs",
    "fuentes": [
@@ -11665,6 +11698,10 @@
     {
      "nombre": "Ticketplus",
      "url": "https://ticketplus.cl/events/show-de-stand-up-batalla-de-comediantes-viernes-29-enero-22-15-hrs"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-batalla-de-comediantes-viernes-15-enero-22-15-hrs-uqg5z/"
     }
    ],
    "desde_imagen": false,
@@ -11672,7 +11709,7 @@
    "origen": "ticketera",
    "id": "f5f7126955",
    "agregado": "2026-11-28",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Festival In Rock",
@@ -12222,7 +12259,7 @@
    "origen": "datos-estructurados",
    "id": "f79503ff01",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-24",
+   "actualizado": "2026-12-25",
    "genero": "clasica"
   },
   {
@@ -12255,6 +12292,68 @@
    "agregado": "2026-12-20",
    "actualizado": "2026-12-20",
    "genero": "folclor"
+  },
+  {
+   "titulo": "Cuturrrufo Latin Jazz en Rocca Yachting Club",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": "2027-01-17",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "La Rocca Yachting Club",
+   "direccion": "La Marina 281, Elqui, Coquimbo",
+   "comuna": "Coquimbo",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $10.000",
+   "descripcion": "Evento solo para Mayores de 18 Años. 🎷 TE INVITAMOS A VIVIR UNA NOCHE INOLVIDABLE 🎷 Este sabado 16 de enero, desde las 21:00 horas, disfruta de una velada inolvidable junto a Cuturrufo Latin Jazz en La Rocca Yachting Club. 📍Av. La Marina #2",
+   "imagen": "https://img.vamoh.cl/events/fe67c653-76cc-4261-b1ed-baddcd17ab91.webp?v=64c2bfd0",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/cuturrrufo-latin-jazz-en-rocca-yachting-club-k3h8i/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/cuturrrufo-latin-jazz-en-rocca-yachting-club-k3h8i/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "89c699c12c",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "jazz"
+  },
+  {
+   "titulo": "Uls Big Band Jazz",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": "2027-01-17",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Teatro Vive Centenario, La Serena",
+   "direccion": "Gregorio Cordovez 391, La Serena, Coquimbo",
+   "comuna": "La Serena",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "El jazz, mucho más que música, es la democracia hecha sonido. Te invitamos a vivir una experiencia donde la libertad de expresión, la escucha activa y el respeto mutuo se encuentran y dialogan. Cristian Monreal & ULS Big Bang Jazz presentan",
+   "imagen": "https://img.vamoh.cl/events/a58c77e5-2bef-402a-912a-2d61429cc70c.webp?v=52e2355d",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/uls-big-band-jazz-7cqi6/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/uls-big-band-jazz-7cqi6/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "754874e09a",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "jazz"
   },
   {
    "titulo": "Ame & Koke + Claudio Cordero en Rockstar Stage",
@@ -12572,6 +12671,48 @@
    "agregado": "2026-12-06",
    "actualizado": "2026-12-06",
    "genero": "indie"
+  },
+  {
+   "titulo": "TEATRO CACHAFAZ Show de stand up-Francisco Retamal-Una hora de chistes-Sábado 16 Enero 20:30hrs 16 ENE Desde: CLP 6.600 CLP",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": "2027-01-30",
+   "hora": null,
+   "horario": "Funciones: 16, 23 y 30 de enero, 20:30 h",
+   "lugar": "El Cachafaz",
+   "direccion": "Av. Italia 1679, Ñuñoa, Región Metropolitana",
+   "comuna": "Ñuñoa",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.600",
+   "descripcion": "Show en Sala Buenos Aires Francisco Retamal: Una hora de chistes | Stand-Up Comedy en Barrio Italia Ven a disfrutar de una noche de humor en vivo en el corazón de Barrio Italia, en el Teatro Cachafaz, espacio dedicado al teatro y las artes",
+   "imagen": "https://img.vamoh.cl/events/13801bc5-7aa7-4935-87f3-253ac8da0842.webp?v=d149af81",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-risao/",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-16-enero-20-30hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-23-enero-20-30hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-30-enero-20-30hrs"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-risao/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "cecdce9ebe",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Tokin a Favor Regional en Radio Escena",
@@ -13815,6 +13956,37 @@
    "genero": "indie"
   },
   {
+   "titulo": "Concierto D- Cámara: Entre Fiebre y Lucidez",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Teatro Universidad de Concepción",
+   "direccion": "Libertador Gral. Bernardo O'Higgins 650, Concepción, Bío Bío",
+   "comuna": "Concepción",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.520",
+   "descripcion": "Programa Miller/Digressing Saariaho / Nymphéa; Jardin secret III Miller / Crevasse Lazo/ Pollo al romero con papas",
+   "imagen": "https://img.vamoh.cl/events/4e846550-8e55-4e7f-b7b1-d49e2bf14f24.webp?v=dd0d6f95",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-d-camara-entre-fiebre-y-lucidez-uu6ax/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-d-camara-entre-fiebre-y-lucidez-uu6ax/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "07b7889e43",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Amantes una vez al año",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-22",
@@ -14002,7 +14174,7 @@
    "origen": "ticketera",
    "id": "ca32d8af96",
    "agregado": "2026-11-15",
-   "actualizado": "2026-11-15"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Becky Armstrong Fancon",
@@ -14132,7 +14304,7 @@
    "origen": "datos-estructurados",
    "id": "b6e5fd5110",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "clasica"
   },
   {
@@ -14163,7 +14335,7 @@
    "origen": "ticketera",
    "id": "98ba1c7d95",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "indie"
   },
   {
@@ -14194,7 +14366,7 @@
    "origen": "ticketera",
    "id": "3ae683cbd5",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "La Persona Deprimida - Festival Solo Zoco",
@@ -14254,7 +14426,7 @@
    "origen": "ticketera",
    "id": "c2003dddaa",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Los Huesos",
@@ -14284,7 +14456,7 @@
    "origen": "ticketera",
    "id": "b06c2481db",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Natalia Valdebenito – Gira Bares en Punta Arenas",
@@ -14344,7 +14516,7 @@
    "origen": "ticketera",
    "id": "fe2066dd21",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "pop"
   },
   {
@@ -14399,6 +14571,10 @@
     {
      "nombre": "GAM (teatro)",
      "url": "https://gam.cl/es/que-hacer-en-gam/teatro/the-killing-of-the-first-person/"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://teatro-a-mil.ticketplus.cl/events/the-killing-of-the-first-person-FITAM2027"
     }
    ],
    "desde_imagen": false,
@@ -14406,7 +14582,7 @@
    "origen": "ticketera",
    "id": "b690e14b09",
    "agregado": "2026-11-22",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Un enemigo del pueblo",
@@ -14436,7 +14612,7 @@
    "origen": "ticketera",
    "id": "0dbde2d592",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Venado Asesino",
@@ -14466,7 +14642,7 @@
    "origen": "ticketera",
    "id": "f0465d98a5",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Día de los Patrimonios en verano 2027",
@@ -14871,7 +15047,7 @@
    "origen": "ticketera",
    "id": "0909c70739",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Tarde de Boleros y Cumbia de Aquellas en Casona Irarrazaval",
@@ -14940,7 +15116,7 @@
    "origen": "ticketera",
    "id": "ce177fad01",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-18"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Patricio Alvarado Solo en Gustav",
@@ -15093,7 +15269,7 @@
    "origen": "ticketera",
    "id": "887bd5a13f",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "clasica"
   },
   {
@@ -15162,7 +15338,7 @@
    "origen": "datos-estructurados",
    "id": "a3694ca216",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-24"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Exhumar",
@@ -15192,7 +15368,7 @@
    "origen": "ticketera",
    "id": "f5a6bd566e",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Freya Skye",
@@ -15379,7 +15555,7 @@
    "origen": "ticketera",
    "id": "47273c166e",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "UNPLUG-Sábado 23 Enero 21:45 hrs",
@@ -15535,7 +15711,7 @@
    "origen": "ticketera",
    "id": "fa520a2e24",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "indie"
   },
   {
@@ -15830,7 +16006,7 @@
    "origen": "ticketera",
    "id": "0bf53844b0",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Festival Santiago Off 2027",
@@ -16822,7 +16998,7 @@
    "origen": "datos-estructurados",
    "id": "62f03a9854",
    "agregado": "2026-12-22",
-   "actualizado": "2026-12-24"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Hernán Cattaneo",
@@ -17289,7 +17465,7 @@
    "origen": "ticketera",
    "id": "50a9e6a62d",
    "agregado": "2026-11-23",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Natalia Valdebenito – Gira Bares en Osorno",
@@ -17696,7 +17872,7 @@
    "origen": "ticketera",
    "id": "8d4306cddc",
    "agregado": "2026-11-23",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Kamijo",
@@ -18066,7 +18242,7 @@
    "origen": "ticketera",
    "id": "600e599a69",
    "agregado": "2026-11-23",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Rich Rose “el Concierto”",
@@ -18797,7 +18973,7 @@
    "origen": "ticketera",
    "id": "c5363ba3a6",
    "agregado": "2026-11-12",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "metal"
   },
   {
@@ -18859,7 +19035,7 @@
    "origen": "ticketera",
    "id": "5cdf46ff3d",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "indie"
   },
   {
@@ -19241,7 +19417,7 @@
    "origen": "ticketera",
    "id": "811308954e",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "metal"
   },
   {
@@ -19655,7 +19831,7 @@
    "origen": "ticketera",
    "id": "68f1d69eff",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "indie"
   },
   {
@@ -19769,7 +19945,7 @@
    "origen": "ticketera",
    "id": "3e8348281a",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "metal"
   },
   {
@@ -19944,7 +20120,7 @@
    "origen": "ticketera",
    "id": "4d3b6f62e7",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "reggaeton"
   },
   {
@@ -20652,7 +20828,7 @@
    "origen": "ticketera",
    "id": "2597176442",
    "agregado": "2026-11-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "jazz"
   },
   {
@@ -20750,7 +20926,7 @@
    "origen": "ticketera",
    "id": "fa8d6e6376",
    "agregado": "2026-12-03",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "indie"
   },
   {
@@ -20986,7 +21162,7 @@
    "origen": "ticketera",
    "id": "727eba8467",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Faith No More, Alice in Chains y Mastodon en Chile",
@@ -21183,7 +21359,7 @@
    "origen": "ticketera",
    "id": "ef79e5fac8",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "rock"
   },
   {
@@ -21230,7 +21406,7 @@
    "origen": "ia",
    "id": "7d819db0a9",
    "agregado": "2026-11-25",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "rock"
   },
   {
@@ -21715,7 +21891,7 @@
    "origen": "ticketera",
    "id": "4dcda2f9ab",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "metal"
   },
   {
@@ -21752,7 +21928,7 @@
    "origen": "ticketera",
    "id": "d0f526c511",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "metal"
   },
   {
@@ -21859,8 +22035,39 @@
    "origen": "ticketera",
    "id": "7df15a74fa",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "metal"
+  },
+  {
+   "titulo": "La Brígida Orquesta en La Serena - Teatro Centenario",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-04-23",
+   "fecha_fin": "2027-04-24",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Teatro Vive Centenario, La Serena",
+   "direccion": "Gregorio Cordovez 391, La Serena, Coquimbo",
+   "comuna": "La Serena",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.000",
+   "descripcion": "**La Brígida Orquesta presenta su nuevo disco en Teatro Centenario** NUEVA FECHA: 23 DE ABRIL El próximo 23 de abril, La Brígida Orquesta llega a Teatro Centenario de La Serena para presentar su nuevo disco. Con once músicos en escena, La B",
+   "imagen": "https://img.vamoh.cl/events/48b1b428-aecf-4340-8bed-276b730846d3.webp?v=de2f81c0",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/la-brigida-orquesta-en-la-serena-teatro-centenario-itbr1/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/la-brigida-orquesta-en-la-serena-teatro-centenario-itbr1/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "77af68cdf2",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
   },
   {
    "titulo": "Gran Gala de Cumbia",
@@ -21929,7 +22136,7 @@
    "origen": "ia",
    "id": "d28416a2e0",
    "agregado": "2026-11-30",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "indie"
   },
   {
@@ -22024,7 +22231,7 @@
    "origen": "ticketera",
    "id": "851cb68b37",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "metal"
   },
   {
@@ -22136,7 +22343,7 @@
    "origen": "ticketera",
    "id": "8485189406",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "indie"
   },
   {
@@ -22210,7 +22417,7 @@
    "origen": "ticketera",
    "id": "768760a2cb",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "clasica"
   },
   {
@@ -22492,7 +22699,7 @@
    "origen": "ticketera",
    "id": "87e36e377a",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "reggaeton"
   },
   {
@@ -22682,7 +22889,7 @@
    "origen": "datos-estructurados",
    "id": "0bbd4f37d4",
    "agregado": "2026-12-04",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "reggaeton"
   },
   {
@@ -22806,7 +23013,7 @@
    "origen": "ticketera",
    "id": "94d243a569",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "reggaeton"
   },
   {
@@ -22994,7 +23201,7 @@
    "origen": "ticketera",
    "id": "531c4a8b4d",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "pop"
   },
   {
@@ -23126,7 +23333,7 @@
    "origen": "ticketera",
    "id": "7675d39998",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "David Garrett - Immortal",
@@ -23203,7 +23410,7 @@
    "origen": "ticketera",
    "id": "c0bec6ebcf",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "metal"
   },
   {
@@ -23269,7 +23476,7 @@
    "origen": "ticketera",
    "id": "8b6992d2ec",
    "agregado": "2026-11-27",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "metal"
   },
   {
@@ -23304,7 +23511,7 @@
    "origen": "ticketera",
    "id": "db1201a0e5",
    "agregado": "2026-12-08",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "rock"
   },
   {
@@ -23725,7 +23932,7 @@
    "origen": "ticketera",
    "id": "d5c71cab88",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-25",
    "genero": "rock"
   },
   {
@@ -23791,7 +23998,7 @@
    "origen": "ticketera",
    "id": "f3897ac8c7",
    "agregado": "2026-12-04",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Rocha School - Pastor Rocha",
@@ -24251,7 +24458,7 @@
    "origen": "ia",
    "id": "3ddfd9d4e4",
    "agregado": "2026-11-18",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "reggaeton"
   },
   {
@@ -24515,7 +24722,7 @@
    "origen": "ticketera",
    "id": "f51ec982d1",
    "agregado": "2026-11-30",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "metal"
   },
   {
