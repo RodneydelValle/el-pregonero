@@ -1,20 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-24T19:01-03:00",
+ "actualizado": "2026-12-24T23:50-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-24T19:01-03:00",
+  "fecha": "2026-12-24T23:50-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 44,
-  "nuevos_esta_vez": 14,
+  "eventos_nuevos": 49,
+  "nuevos_esta_vez": 12,
   "nuevos_ids": [
-   "9726319edf",
-   "0ee08e2c8a",
-   "4e865622bb",
-   "5d0d158578",
-   "79d2d449b1",
-   "c308b9f25b",
-   "8675cc7c66",
    "5b9998d0b6",
    "b4c60c25a6",
    "e3f5163812",
@@ -51,16 +44,21 @@
    "3d30723106",
    "62b87f01a8",
    "9e9b047cc7",
-   "676be83ce7"
+   "676be83ce7",
+   "a7fba3bb0c",
+   "5ca4fe5ed1",
+   "c4f475cc3b",
+   "3f68c0750a",
+   "df60972e62",
+   "1516be30f7",
+   "2f445186a2",
+   "656f8d8c2e",
+   "07d608e2a5",
+   "5cd441ecce",
+   "522c60b4bb",
+   "80eb8e81b1"
   ],
   "nuevos_desde": {
-   "9726319edf": "2026-12-23T23:30-03:00",
-   "0ee08e2c8a": "2026-12-23T23:30-03:00",
-   "4e865622bb": "2026-12-23T23:30-03:00",
-   "5d0d158578": "2026-12-23T23:30-03:00",
-   "79d2d449b1": "2026-12-23T23:30-03:00",
-   "c308b9f25b": "2026-12-23T23:30-03:00",
-   "8675cc7c66": "2026-12-23T23:30-03:00",
    "5b9998d0b6": "2026-12-24T06:47-03:00",
    "b4c60c25a6": "2026-12-24T06:47-03:00",
    "e3f5163812": "2026-12-24T06:47-03:00",
@@ -97,23 +95,37 @@
    "3d30723106": "2026-12-24T19:01-03:00",
    "62b87f01a8": "2026-12-24T19:01-03:00",
    "9e9b047cc7": "2026-12-24T19:01-03:00",
-   "676be83ce7": "2026-12-24T19:01-03:00"
+   "676be83ce7": "2026-12-24T19:01-03:00",
+   "a7fba3bb0c": "2026-12-24T23:50-03:00",
+   "5ca4fe5ed1": "2026-12-24T23:50-03:00",
+   "c4f475cc3b": "2026-12-24T23:50-03:00",
+   "3f68c0750a": "2026-12-24T23:50-03:00",
+   "df60972e62": "2026-12-24T23:50-03:00",
+   "1516be30f7": "2026-12-24T23:50-03:00",
+   "2f445186a2": "2026-12-24T23:50-03:00",
+   "656f8d8c2e": "2026-12-24T23:50-03:00",
+   "07d608e2a5": "2026-12-24T23:50-03:00",
+   "5cd441ecce": "2026-12-24T23:50-03:00",
+   "522c60b4bb": "2026-12-24T23:50-03:00",
+   "80eb8e81b1": "2026-12-24T23:50-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 3,
+  "llamadas_ia": 9,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-24T13:52-03:00",
-  "modo": "rapida",
-  "paginas_revisadas": 0,
-  "busquedas": 0,
+  "ultima_completa": "2026-12-24T23:35-03:00",
+  "modo": "completa",
+  "paginas_revisadas": 5,
+  "busquedas": 107,
   "fuentes_fijas": 7,
-  "errores": 2,
+  "errores": 7,
   "noticias_desde": "2026-12-24",
-  "noticias_viejas_descartadas": 0,
-  "generos_ia": 2,
+  "noticias_viejas_descartadas": 337,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
+  "generos_ia": 3,
   "imagenes_encontradas": 0
  },
- "total": 715,
+ "total": 727,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -4911,6 +4923,41 @@
    "genero": "trap"
   },
   {
+   "titulo": "Rockstar 4th Anniversary",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-25",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Sala Gente",
+   "direccion": "Avenida Apoquindo 4900",
+   "comuna": "Las Condes",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Fiesta de aniversario de Rockstar con más de 10 DJs de música electrónica en vivo.",
+   "imagen": "https://www.radioactiva.cl/wp-content/uploads/2026/12/Rockstar-600x315.webp",
+   "fotos": null,
+   "url": "https://www.radioactiva.cl/2026/12/mas-de-10-djs-y-una-noche-de-musica-electronica-la-fiesta-que-se-tomara-santiago-esta-navidad/",
+   "fuentes": [
+    {
+     "nombre": "RadioActiva 92.5",
+     "url": "https://www.radioactiva.cl/2026/12/mas-de-10-djs-y-una-noche-de-musica-electronica-la-fiesta-que-se-tomara-santiago-esta-navidad/"
+    },
+    {
+     "nombre": "Radio Corazón",
+     "url": "https://www.corazon.cl/2026/12/sin-planes-para-este-25-de-diciembre-la-fiesta-que-promete-encender-la-noche-en-santiago-con-destacados-djs-nacionales/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "522c60b4bb",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "electronica"
+  },
+  {
    "titulo": "Metal Forces Total Thrash",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-26",
@@ -5031,6 +5078,37 @@
    "agregado": "2026-11-07",
    "actualizado": "2026-11-07",
    "genero": "metal"
+  },
+  {
+   "titulo": "Concierto Ensamble de Flautas Tahay y Añañuca",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-26",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Casa de la Cultura",
+   "direccion": "Cachapoal 90, Rancagua",
+   "comuna": "Rancagua",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Concierto de Ensamble de Flautas Tahay y Añañuca en Rancagua Lugar y hora: 19 hrs. en Sala Samuel Román de la Casa de la Cultura de Rancagua. Entrada liberada.",
+   "imagen": "https://img.vamoh.cl/events/3ec39309-f9a9-4986-bfd0-1f6c2e231883.webp?v=19435224",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-ensamble-de-flautas-tahay-y-ananuca-jnu2u/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-ensamble-de-flautas-tahay-y-ananuca-jnu2u/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "3f68c0750a",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "clasica"
   },
   {
    "titulo": "Los Reyes Vagos",
@@ -8053,6 +8131,37 @@
    "actualizado": "2026-12-24"
   },
   {
+   "titulo": "Concierto Banda Instrumental de la III División de Montaña",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-06",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Educativo de las Artes de Panguipulli",
+   "direccion": "Bernardo O'Higgins 324, Panguipulli",
+   "comuna": "Panguipulli",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "La actual Banda Instrumental del Ejercito en la Guarnición militar de Valdivia, tiene sus orígenes en el año 1906, creada como una agrupación musical Militar, para ser parte del Regimiento \"Caupolicán\", por tanto, su historia supéra actualm",
+   "imagen": "https://img.vamoh.cl/events/85d54fb6-9159-413d-81e9-8c55573434ae.webp?v=95192ec9",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-banda-instrumental-de-la-iii-division-de-montana-9pd2f/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-banda-instrumental-de-la-iii-division-de-montana-9pd2f/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "656f8d8c2e",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "clasica"
+  },
+  {
    "titulo": "El guionista del presidente",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-06",
@@ -8270,6 +8379,36 @@
    "id": "c0892c5ddb",
    "agregado": "2026-12-01",
    "actualizado": "2026-12-01"
+  },
+  {
+   "titulo": "Inauguración de la Exposición Colectiva Paisaje Expandido",
+   "categoria": "museos",
+   "fecha_inicio": "2027-01-07",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Casona Cultural de Panguipulli",
+   "direccion": "Ruta 203 1028, Panguipulli, Los Ríos",
+   "comuna": "Panguipulli",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "\"Paisaje expandido\" es la muestra que plantean los talleres de arte y oficios de la Casona Cultural para inaugurar este 2027 con una exposición íntimamente local. A través de distintos lenguajes, cada taller de la Casona Cultural exploró el",
+   "imagen": "https://img.vamoh.cl/events/ade86ba1-284a-43c8-a8e3-1a3ae0244242.webp?v=9c381397",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/inauguracion-de-la-exposicion-colectiva-paisaje-expandido-vatca/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/inauguracion-de-la-exposicion-colectiva-paisaje-expandido-vatca/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2f445186a2",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Azul - Festival Teatro a Mil 2027",
@@ -8980,10 +9119,10 @@
    "horario": null,
    "lugar": "Happy People",
    "direccion": "Rancagua 395, 7501121 Providencia, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Providencia",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $5.000",
    "descripcion": "Descubre Invasión: Stand Up de Otro Mundo en Keai. Evento en Providencia el 08/01/2027.",
    "imagen": "https://cdn.keai.cl/events/23263-9cf574f4f941f6f1fe265eeacb538f52.jpg",
    "fotos": null,
@@ -8992,6 +9131,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/invasion-stand-up-de-otro-mundo-23263"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/invasion-stand-up-de-otro-mundo-j51t5/"
     }
    ],
    "desde_imagen": false,
@@ -8999,7 +9142,7 @@
    "origen": "datos-estructurados",
    "id": "d6e31ae5ec",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "El club de las malas decisiones",
@@ -9501,6 +9644,40 @@
    "genero": "metal"
   },
   {
+   "titulo": "La edad de la razón",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Teatro Cachafaz",
+   "direccion": "Av. Italia 1679, Ñuñoa, Región Metropolitana",
+   "comuna": "Ñuñoa",
+   "ciudad": null,
+   "region": null,
+   "precio": "CLP 6.600",
+   "descripcion": "Show de stand-up comedy en vivo presentado en el Teatro Cachafaz.",
+   "imagen": "https://img.vamoh.cl/events/877b5116-1ac3-43ec-abdb-2ff44536bcc3.webp?v=6a0df8a7",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/show-de-stand-up-la-edad-de-la-razon-sabado-9-enero-19hrs",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-la-edad-de-la-razon-sabado-9-enero-19hrs"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-la-edad-de-la-razon-19hrs-t7tqu/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "3c39461d6b",
+   "agregado": "2026-12-18",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "Vacas (muuoh) - Teatro Tangente | Ciclo de Teatro En Breve Teatro VI versión",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-09",
@@ -9671,10 +9848,10 @@
    "horario": null,
    "lugar": "Avenida Italia, Ñuñoa",
    "direccion": "Avenida Italia, Ñuñoa",
-   "comuna": null,
+   "comuna": "Ñuñoa",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $6.600",
    "descripcion": "Show de Stand up Sala Buenos AiresSALA DE PROFES – REUNIÓN EXTRAORDINARIA: ¡NI EN VACACIONES NOS DEJAN TRANQUILOS ¿Pensaron que por terminar el año escolar se h",
    "imagen": "https://cdn.keai.cl/events/23152-cb9a571e08c9a46ab7d4ff64bc08238a.jpg",
    "fotos": null,
@@ -9691,6 +9868,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/show-de-stand-up-el-club-de-las-malas-decisiones-viernes-8-enero-2030hrs-23310"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-sala-de-profes-20-30hrs-08un0/"
     }
    ],
    "desde_imagen": false,
@@ -9698,7 +9879,7 @@
    "origen": "datos-estructurados",
    "id": "3c2cd58c25",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Chistes del Pi… Stand Up para Parejas Mr Feromonas",
@@ -9914,36 +10095,6 @@
    "agregado": "2026-11-12",
    "actualizado": "2026-12-06",
    "genero": "reggaeton"
-  },
-  {
-   "titulo": "La edad de la razón",
-   "categoria": "standup",
-   "fecha_inicio": "2027-01-09",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro Cachafaz",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "CLP 6.600",
-   "descripcion": "Show de stand-up comedy en vivo presentado en el Teatro Cachafaz.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/show-de-stand-up-la-edad-de-la-razon-sabado-9-enero-19hrs",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/show-de-stand-up-la-edad-de-la-razon-sabado-9-enero-19hrs"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "3c39461d6b",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18"
   },
   {
    "titulo": "Leeroy, Féfé y Bubaseta",
@@ -10367,10 +10518,10 @@
    "horario": null,
    "lugar": "Teatro Zoco - Lo Barnechea",
    "direccion": "Avenida La Dehesa 1500, Lo Barnechea, Santiago Metropolitan Region 7690000, Chile",
-   "comuna": null,
+   "comuna": "Lo Barnechea",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $17.250",
    "descripcion": "Presentación en vivo de jazz a cargo de Leslie Murray Quartet en Lo Barnechea.",
    "imagen": "https://static.ptocdn.net/images/eventos/zoc108_calugalistado.jpg",
    "fotos": null,
@@ -10383,6 +10534,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/leslie-murray-quartet-concierto-de-jazz-23231"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/leslie-murray-quartet-concierto-de-jazz-ydfi1/"
     }
    ],
    "desde_imagen": false,
@@ -10390,7 +10545,7 @@
    "origen": "ticketera",
    "id": "cade80a8e6",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-19",
+   "actualizado": "2026-12-24",
    "genero": "jazz"
   },
   {
@@ -10718,6 +10873,72 @@
    "actualizado": "2026-11-18"
   },
   {
+   "titulo": "Concierto Rock sin límites: Irazoqui Rock Band Academy",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Centro Cultural Carabineros de Chile",
+   "direccion": "1605 Vasconia",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "¡Ven a difrutar del Rock Pop nacional y anglo! Una muestra del talento y dedicación de los estudiantes de Irazoqui Rock Band Academy",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199972768%2F1170662714273%2F1%2Foriginal.20261217-141958?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ba6d1567aa2405e3c5f5bc7306efc370",
+   "fotos": null,
+   "url": "https://www.eventbrite.cl/e/concierto-rock-sin-limites-irazoqui-rock-band-academy-tickets-2006837300388",
+   "fuentes": [
+    {
+     "nombre": "Eventbrite",
+     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-rock-sin-limites-irazoqui-rock-band-academy-pupuq/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "6df2cc4326",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-24",
+   "genero": "rock"
+  },
+  {
+   "titulo": "Orquesta Clásica Universidad de Santiago de Chile | Vam 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Teatro Municipal de Viña del Mar",
+   "direccion": "Pl. Vergara S/N, 2520451 Viña del Mar, Valparaíso, Chile",
+   "comuna": "Viña Del Mar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Orquesta Clásica Universidad de Santiago de Chile Desde 1982, la orquesta de la Universidad de Santiago de Chile interpreta obras de distintas épocas, con un lugar destacado para la música chilena contemporánea. Además de sus conciertos en",
+   "imagen": "https://img.vamoh.cl/events/767c18a3-170a-4491-8a3a-007f858b3e6b.webp?v=dde4d1cf",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/orquesta-clasica-universidad-de-santiago-de-chile-vam-2027-bp0h9/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/orquesta-clasica-universidad-de-santiago-de-chile-vam-2027-bp0h9/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c4f475cc3b",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Media Luna: Concierto Colectivo en Espacio Incluir",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-14",
@@ -10845,6 +11066,36 @@
    "genero": "rock"
   },
   {
+   "titulo": "Esteban Düch — Stand Up Comedy 🎙️",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Centrik Bar & Lounge",
+   "direccion": "Arza 591, Melipilla, Región Metropolitana",
+   "comuna": "Melipilla",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $15.000",
+   "descripcion": "ESTEBAN DÜCH — STAND UP COMEDY 🎙️ ¡Prepárate para una noche llena de humor, risas y mucha irreverencia! 😂🎭 El comediante venezolano Esteban Düch llega por primera vez a Centrik Bar & Lounge con un espectáculo de Stand Up Comedy cargado de o",
+   "imagen": "https://img.vamoh.cl/events/2086efe8-97f0-460c-ac85-9de215854712.webp?v=63105cbd",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/esteban-duch-stand-up-comedy-3dttg/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/esteban-duch-stand-up-comedy-3dttg/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "80eb8e81b1",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "Sodamania Sinfónico: Tributo Soda Stereo en Aula Magna Manuel de Salas",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-14",
@@ -10905,37 +11156,6 @@
    "agregado": "2026-12-19",
    "actualizado": "2026-12-20",
    "genero": "cumbia"
-  },
-  {
-   "titulo": "Concierto Rock sin límites: Irazoqui Rock Band Academy",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-14",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Centro Cultural Carabineros de Chile",
-   "direccion": "1605 Vasconia",
-   "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "¡Ven a difrutar del Rock Pop nacional y anglo! Una muestra del talento y dedicación de los estudiantes de Irazoqui Rock Band Academy",
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199972768%2F1170662714273%2F1%2Foriginal.20261217-141958?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ba6d1567aa2405e3c5f5bc7306efc370",
-   "fotos": null,
-   "url": "https://www.eventbrite.cl/e/concierto-rock-sin-limites-irazoqui-rock-band-academy-tickets-2006837300388",
-   "fuentes": [
-    {
-     "nombre": "Eventbrite",
-     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "6df2cc4326",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-23",
-   "genero": "rock"
   },
   {
    "titulo": "Natalia Valdebenito – Gira Bares en Chillán",
@@ -11081,6 +11301,37 @@
    "agregado": "2026-11-13",
    "actualizado": "2026-12-17",
    "genero": "cumbia"
+  },
+  {
+   "titulo": "Orquesta Sinfónica Nacional de Chile | Vam 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Teatro Municipal de Viña del Mar",
+   "direccion": "Pl. Vergara S/N, 2520451 Viña del Mar, Valparaíso, Chile",
+   "comuna": "Viña Del Mar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Orquesta Sinfónica Nacional de Chile La Orquesta Sinfónica Nacional de Chile, elenco de la Universidad de Chile, ofreció su primer concierto en 1941. A lo largo de su historia ha interpretado repertorio sinfónico de distintas épocas y obras",
+   "imagen": "https://img.vamoh.cl/events/9044c585-e8a0-4c18-b005-2cea628b49c4.webp?v=b02ad9fe",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/orquesta-sinfonica-nacional-de-chile-vam-2027-ncvgi/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/orquesta-sinfonica-nacional-de-chile-vam-2027-ncvgi/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "5ca4fe5ed1",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "clasica"
   },
   {
    "titulo": "Exageraldo «Celebrando 10 Años de Comedia»",
@@ -11723,10 +11974,10 @@
    "horario": null,
    "lugar": "Plaza Victoria",
    "direccion": "Av. Sta. Isabel 052, Providencia, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Providencia",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $6.000",
    "descripcion": "Quiero invitarte a compartir un tarde muy especial en el Bar Plaza Victoria, donde estaremos presentando en vivo las canciones de mi primer disco, Impulsos del",
    "imagen": "https://cdn.keai.cl/events/23164-9942c92c17806845911f842540b83402.jpg",
    "fotos": null,
@@ -11735,6 +11986,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/carolina-toro-concierto-intimo-en-plaza-victoria-23164"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/carolina-toro-concierto-intimo-3aoeh/"
     }
    ],
    "desde_imagen": false,
@@ -11742,7 +11997,7 @@
    "origen": "datos-estructurados",
    "id": "67bbacc895",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-24",
    "genero": "pop"
   },
   {
@@ -11956,6 +12211,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/concierto-especial-lo-clasico-y-lo-guachaca-22738"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-especial-lo-clasico-y-lo-guachaca-09785/"
     }
    ],
    "desde_imagen": false,
@@ -11963,7 +12222,7 @@
    "origen": "datos-estructurados",
    "id": "f79503ff01",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-24",
    "genero": "clasica"
   },
   {
@@ -12643,10 +12902,10 @@
    "horario": null,
    "lugar": "Teatro Zoco - Lo Barnechea",
    "direccion": "Avenida La Dehesa 1500, Lo Barnechea, Santiago Metropolitan Region 7690000, Chile",
-   "comuna": null,
+   "comuna": "Lo Barnechea",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $17.250",
    "descripcion": "Concierto de jazz a cargo del Federico Danemann Trío en el Teatro Zoco de Lo Barnechea.",
    "imagen": "https://static.ptocdn.net/images/eventos/zoc109_calugalistado.jpg",
    "fotos": null,
@@ -12659,6 +12918,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/federico-danemann-trio-concierto-de-jazz-23232"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/federico-danemann-trio-concierto-de-jazz-uefbj/"
     }
    ],
    "desde_imagen": false,
@@ -12666,7 +12929,7 @@
    "origen": "ticketera",
    "id": "928920fca4",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-19",
+   "actualizado": "2026-12-24",
    "genero": "jazz"
   },
   {
@@ -13117,6 +13380,37 @@
    "id": "e5aed8fccc",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Concierto de Fin de Año Académico 2026 Espacio Cadenza",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-21",
+   "fecha_fin": null,
+   "hora": "19:15",
+   "horario": null,
+   "lugar": "Teatro IPA",
+   "direccion": "Condell 1349",
+   "comuna": "Valparaíso",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $9.000",
+   "descripcion": "AGREGA AQUÍ LA DESCRIPCIÓN DEL EVENTO Concierto de Fin de Año Académico 2026 – Espacio Cadenza Espacio Cadenza, espacio de formación y creación musical, invita a su tradicional concierto de cierre de año académico. En esta ocasión, estudian",
+   "imagen": "https://img.vamoh.cl/events/c0346e51-31d0-457e-bf27-e716e58a7700.webp?v=537d55a5",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-de-fin-de-ano-academico-2026-espacio-cadenza-szprg/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-de-fin-de-ano-academico-2026-espacio-cadenza-szprg/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "a7fba3bb0c",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "clasica"
   },
   {
    "titulo": "Colección Ca.Sa Compañía",
@@ -14205,6 +14499,36 @@
    "actualizado": "2026-12-20"
   },
   {
+   "titulo": "Exposición temporal \"La orilla que habitamos: infancia, arte y patrimonio costero\"",
+   "categoria": "museos",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": "2027-02-28",
+   "hora": "10:00",
+   "horario": null,
+   "lugar": "Sala 5 Casa del Castellano | Museo de Sitio Castillo de Niebla",
+   "direccion": "Del Castillo SN",
+   "comuna": "Valdivia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "¿Qué ven niñas y niños cuando miran la orilla? A través de sus dibujos, esta exposición reúne distintas miradas sobre los lugares donde se encuentran la tierra, el río y el mar. La muestra invita a reconocer las orillas como espacios que re",
+   "imagen": "https://img.vamoh.cl/events/cc08346d-e40f-4c21-99c2-76bd36673638.webp?v=52e0287f",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/exposicion-temporal-la-orilla-que-habitamos-infancia-arte-y-patrimonio-costero-hmtfr/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/exposicion-temporal-la-orilla-que-habitamos-infancia-arte-y-patrimonio-costero-hmtfr/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "df60972e62",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
+  },
+  {
    "titulo": "Jornada de juegos de mesa en BiblioGAM",
    "categoria": "juegos",
    "fecha_inicio": "2027-01-23",
@@ -14263,6 +14587,36 @@
    "id": "0ee08e2c8a",
    "agregado": "2026-12-23",
    "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "Día del Patrimonio en Verano - Museo Regional de Aysén",
+   "categoria": "museos",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": null,
+   "hora": "16:00",
+   "horario": null,
+   "lugar": "Museo Regional de Aysén",
+   "direccion": "Camino a Coyhaique Alto - Km. 3, Coyhaique, Aysén",
+   "comuna": "Coyhaique",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Día del Patrimonio en Verano es una invitación a visitar el Museo Regional de Aysén, recorrer sus 2 exposiciones permanentes, la exposiciones temporales que se suman a la programación de verano y participar de la programación especial que d",
+   "imagen": "https://img.vamoh.cl/events/8b02bb34-18fc-44ff-b04c-e0d96f138997.webp?v=9d870de5",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/dia-del-patrimonio-en-verano-museo-regional-de-aysen-vc4nx/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/dia-del-patrimonio-en-verano-museo-regional-de-aysen-vc4nx/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "1516be30f7",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "Prelanzamiento Pokémon: Flowing Fists (Horario PM)",
@@ -15185,6 +15539,41 @@
    "genero": "indie"
   },
   {
+   "titulo": "Concierto Contrastes Sinfónicos - Orquesta Sinfónica Nacional Juvenil FOJI",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-25",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Centro Cultural Carabineros de Chile",
+   "direccion": "1605 Vasconia",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "¡Ven a disfrutar de na velada sinfónica imperdible junto a la Orquesta Sinfónica Nacional Juvenil de FOJI!",
+   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199981374%2F1170662714273%2F1%2Foriginal.20261217-163651?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ecd128b0c3a5cab0ed8e5b18e9558be1",
+   "fotos": null,
+   "url": "https://www.eventbrite.cl/e/concierto-contrastes-sinfonicos-orquesta-sinfonica-nacional-juvenil-foji-tickets-2007083717428",
+   "fuentes": [
+    {
+     "nombre": "Eventbrite",
+     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-contrastes-sinfonicos-orquesta-sinfonica-nacional-juvenil-foji-afwkk/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c848ad4851",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-24",
+   "genero": "clasica"
+  },
+  {
    "titulo": "LA NUEVA OBRA",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-25",
@@ -15213,37 +15602,6 @@
    "id": "40d33ec2be",
    "agregado": "2026-12-22",
    "actualizado": "2026-12-22"
-  },
-  {
-   "titulo": "Concierto Contrastes Sinfónicos - Orquesta Sinfónica Nacional Juvenil FOJI",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-25",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Centro Cultural Carabineros de Chile",
-   "direccion": "1605 Vasconia",
-   "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "¡Ven a disfrutar de na velada sinfónica imperdible junto a la Orquesta Sinfónica Nacional Juvenil de FOJI!",
-   "imagen": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199981374%2F1170662714273%2F1%2Foriginal.20261217-163651?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ecd128b0c3a5cab0ed8e5b18e9558be1",
-   "fotos": null,
-   "url": "https://www.eventbrite.cl/e/concierto-contrastes-sinfonicos-orquesta-sinfonica-nacional-juvenil-foji-tickets-2007083717428",
-   "fuentes": [
-    {
-     "nombre": "Eventbrite",
-     "url": "https://www.eventbrite.cl/d/chile--santiago/all-events/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "c848ad4851",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-23",
-   "genero": "clasica"
   },
   {
    "titulo": "Donde existe la posibilidad de ver y no ver",
@@ -15315,10 +15673,10 @@
    "horario": null,
    "lugar": "Teatro Zoco - Lo Barnechea",
    "direccion": "Avenida La Dehesa 1500, Lo Barnechea, Santiago Metropolitan Region 7690000, Chile",
-   "comuna": null,
+   "comuna": "Lo Barnechea",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $17.250",
    "descripcion": "Concierto de jazz contemporáneo con Nacho Mena Cuarteto en Teatro Zoco.",
    "imagen": "https://static.ptocdn.net/images/eventos/zoc107_calugalistado.jpg",
    "fotos": null,
@@ -15331,6 +15689,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/nacho-mena-cuarteto-concierto-de-jazz-23234"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/nacho-mena-cuarteto-concierto-de-jazz-x7ray/"
     }
    ],
    "desde_imagen": false,
@@ -15338,7 +15700,7 @@
    "origen": "ticketera",
    "id": "5547b4ee5b",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-19",
+   "actualizado": "2026-12-24",
    "genero": "jazz"
   },
   {
@@ -17948,6 +18310,37 @@
    "genero": "rock"
   },
   {
+   "titulo": "CONCIERTO GAMER 2027 - Música de Videojuegos EN VIVO!",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-25",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Lihuen - Concepción",
+   "direccion": "San Martín 601, Concepción, Bío Bío",
+   "comuna": "Concepción",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $14.990",
+   "descripcion": "🎸🔥 14+ AÑOS DE LA MÚSICA DE VIDEOJUEGOS EN VIVO MÁS POTENTE! 🔥🎸 Pokerus Project interpretando en clave Rock y Metal la música de juegos clásicos como modernos en un viaje sonoro por POKÉMON, ZELDA, MARIO, DONKEY KONG, MEGAMAN, UNDERTALE, DE",
+   "imagen": "https://img.vamoh.cl/events/1fa262da-9e50-4b5e-93dd-3eebe2ac39e1.webp?v=c6acf8ff",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-gamer-2027-musica-de-videojuegos-en-vivo-0ovlh/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-gamer-2027-musica-de-videojuegos-en-vivo-0ovlh/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "5cd441ecce",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "bandas_sonoras"
+  },
+  {
    "titulo": "Armageddon Nu Metal Vol II",
    "categoria": "conciertos",
    "fecha_inicio": "2027-02-26",
@@ -18098,6 +18491,37 @@
    "agregado": "2026-11-14",
    "actualizado": "2026-12-04",
    "genero": "jazz"
+  },
+  {
+   "titulo": "Sodamanía presenta Soda Stereo y Gustavo Cerati sinfónico",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-27",
+   "fecha_fin": null,
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Teatro Lihuen - Concepción",
+   "direccion": "San Martín 601, Concepción, Bío Bío",
+   "comuna": "Concepción",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $10.000",
+   "descripcion": "🎷🎸¡SODA STEREO & GUSTAVO CERATI SINFÓNICO! 🎻🎸 Este 27 de febrero a las 22:00h el @teatro_lihuen se viste nuevamente de gala para recibir a SODAMANIA TRIBUTO. Regresa con todos los grandes éxitos de Soda Stereo y Gustavo Cerati interpretado",
+   "imagen": "https://img.vamoh.cl/events/3f32f91c-7843-462a-9b77-21a2c21d2b49.webp?v=494745ca",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/sodamania-presenta-soda-stereo-y-gustavo-cerati-sinfonico-fiff8/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/sodamania-presenta-soda-stereo-y-gustavo-cerati-sinfonico-fiff8/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "07d608e2a5",
+   "agregado": "2026-12-24",
+   "actualizado": "2026-12-24",
+   "genero": "clasica"
   },
   {
    "titulo": "Fuerza Regida",
@@ -20335,13 +20759,13 @@
    "fecha_inicio": "2027-04-06",
    "fecha_fin": "2027-04-14",
    "hora": "19:30",
-   "horario": null,
+   "horario": "Funciones: 6, 7, 13 y 14 de abril, 19:30 h",
    "lugar": "Centro Gabriela Mistral - GAM - Sala N2 (Edificio B, piso 2)",
    "direccion": "Av. Libertador Bernardo O'Higgins 227",
    "comuna": "Santiago",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $13.440",
    "descripcion": "Stand up, improvisación, música en vivo y transformismo se cruzan en un espectáculo donde el humor toma el escenario. Distintos artistas mezclan sus estilos ...",
    "imagen": "https://gam.cl/media/images/Comedy_dia1-58.2e16d0ba.fill-1200x630.jpg",
    "fotos": null,
@@ -20350,6 +20774,10 @@
     {
      "nombre": "GAM (stand-up)",
      "url": "https://gam.cl/es/que-hacer-en-gam/stand-up-comedy/carnaval-de-la-comedia/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/carnaval-de-la-comedia-m8iyy/"
     }
    ],
    "desde_imagen": false,
@@ -20357,7 +20785,7 @@
    "origen": "datos-estructurados",
    "id": "9c9b8906be",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-24"
   },
   {
    "titulo": "KOKOROKO",
