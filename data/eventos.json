@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-25T14:10-03:00",
+ "actualizado": "2026-12-25T18:59-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-25T14:10-03:00",
+  "fecha": "2026-12-25T18:59-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 56,
-  "nuevos_esta_vez": 18,
+  "eventos_nuevos": 66,
+  "nuevos_esta_vez": 10,
   "nuevos_ids": [
    "b20a4d48f0",
    "153052c641",
@@ -63,7 +63,17 @@
    "54e57815c1",
    "ccf88e7999",
    "1834815db3",
-   "f80030f5cc"
+   "f80030f5cc",
+   "f934b8a477",
+   "6977e698b9",
+   "36b3001a2b",
+   "82d9424339",
+   "bbeee33ecd",
+   "9be29a78a0",
+   "77b10c9b95",
+   "b812e9fadc",
+   "65e3264bf7",
+   "b6f661bead"
   ],
   "nuevos_desde": {
    "b20a4d48f0": "2026-12-24T19:01-03:00",
@@ -121,25 +131,33 @@
    "54e57815c1": "2026-12-25T14:10-03:00",
    "ccf88e7999": "2026-12-25T14:10-03:00",
    "1834815db3": "2026-12-25T14:10-03:00",
-   "f80030f5cc": "2026-12-25T14:10-03:00"
+   "f80030f5cc": "2026-12-25T14:10-03:00",
+   "f934b8a477": "2026-12-25T18:59-03:00",
+   "6977e698b9": "2026-12-25T18:59-03:00",
+   "36b3001a2b": "2026-12-25T18:59-03:00",
+   "82d9424339": "2026-12-25T18:59-03:00",
+   "bbeee33ecd": "2026-12-25T18:59-03:00",
+   "9be29a78a0": "2026-12-25T18:59-03:00",
+   "77b10c9b95": "2026-12-25T18:59-03:00",
+   "b812e9fadc": "2026-12-25T18:59-03:00",
+   "65e3264bf7": "2026-12-25T18:59-03:00",
+   "b6f661bead": "2026-12-25T18:59-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 10,
+  "llamadas_ia": 3,
   "ia_sin_cupo": false,
   "ultima_completa": "2026-12-25T13:52-03:00",
-  "modo": "completa",
-  "paginas_revisadas": 6,
-  "busquedas": 107,
+  "modo": "rapida",
+  "paginas_revisadas": 0,
+  "busquedas": 0,
   "fuentes_fijas": 7,
-  "errores": 7,
+  "errores": 2,
   "noticias_desde": "2026-12-25",
-  "noticias_viejas_descartadas": 373,
-  "instagram_buscador": 0,
-  "redes_vistas": 0,
-  "generos_ia": 3,
+  "noticias_viejas_descartadas": 0,
+  "generos_ia": 2,
   "imagenes_encontradas": 0
  },
- "total": 750,
+ "total": 760,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -5002,6 +5020,36 @@
    "actualizado": "2026-12-23"
   },
   {
+   "titulo": "COMEDIA FUERTE 26.12 La Grifería La Reina",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-26",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "La Grifería",
+   "direccion": "Loreley 87, La Reina, Región Metropolitana",
+   "comuna": "La Reina",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $4.000",
+   "descripcion": "La comunidad Malgenio trae un imperdible para el próximo sábado 29 de Diciembre: COMEDIA FUERTE Nuestro show de temática LGTB pero para todo público!!! No te pierdas a Malacabra, Joselivsi y Sebucha Host: El Omi Pocas entradas 👀",
+   "imagen": "https://img.vamoh.cl/events/b3c0c786-f7c6-4e8e-ab0e-4961a80f68cf.webp?v=19a4abc7",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/comedia-fuerte-26-12-la-griferia-la-reina-m082k/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/comedia-fuerte-26-12-la-griferia-la-reina-m082k/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "77b10c9b95",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
    "titulo": "CLUE: ¿Quién es el asesino?",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-26",
@@ -6020,6 +6068,36 @@
    "id": "08e8b063ce",
    "agregado": "2026-11-18",
    "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "La Griferia Comedy Show 27.12",
+   "categoria": "standup",
+   "fecha_inicio": "2026-12-27",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "La Grifería",
+   "direccion": "Loreley 87, La Reina, Región Metropolitana",
+   "comuna": "La Reina",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $3.000",
+   "descripcion": "La Comunidad Malgenio continúa con su ciclo de Standup en La Grifería La Reina, a pasos del metro Fernando Castillo Velasco...ahora también LOS DOMINGOS!! No te pierdas el show del 27 de dic, comedia de calidad. Comediantes: Soy Chel, Marco",
+   "imagen": "https://img.vamoh.cl/events/1968f751-6d7f-4855-8c9d-8c639ca385e2.webp?v=499d552a",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/la-griferia-comedy-show-27-12-93eg0/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/la-griferia-comedy-show-27-12-93eg0/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b6f661bead",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Cumbia con La Wena Wena + Fiesta con Dj Frans en Trotamundos",
@@ -7067,6 +7145,37 @@
    "genero": "pop"
   },
   {
+   "titulo": "2000'S INDIE CLASH",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-01",
+   "fecha_fin": "2027-01-02",
+   "hora": "23:00",
+   "horario": null,
+   "lugar": "Batuta",
+   "direccion": "Jorge Washington 52, Ñuñoa, Región Metropolitana",
+   "comuna": "Ñuñoa",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.000",
+   "descripcion": "Prepárate para vivir una noche cargada de himnos generacionales y toda la energía del indie rock de los 2000 en un espectáculo imperdible que reúne lo mejor de dos gigantes de la escena mundial. El escenario vibrará con la potencia en vivo",
+   "imagen": "https://img.vamoh.cl/events/6289307f-ee30-4c78-9ac8-ed1aa7773dcf.webp?v=c1b75402",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/2000-s-indie-clash-wl4py/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/2000-s-indie-clash-wl4py/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "82d9424339",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "indie"
+  },
+  {
    "titulo": "Classic Open Air Park",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-01",
@@ -7781,6 +7890,37 @@
    "id": "f386a6492e",
    "agregado": "2026-11-19",
    "actualizado": "2026-12-25"
+  },
+  {
+   "titulo": "Beatlemania En Concierto",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-03",
+   "fecha_fin": null,
+   "hora": "18:30",
+   "horario": null,
+   "lugar": "Casino de Viña del Mar",
+   "direccion": "San Martín 199",
+   "comuna": "Viña Del Mar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $22.425",
+   "descripcion": "BEATLEMANIA EN CONCIERTO Fundada en 1989 por Mario Olguín, Beatlemania lo ha ganado todo en ya 36 años de ininterrumpida trayectoria. Dos veces en el Festival de Viña del Mar y ganadores de Gaviota de Plata, todos los grandes escenarios del",
+   "imagen": "https://img.vamoh.cl/events/548bf6e0-131f-4015-a415-382ac72522f6.webp?v=422deb9b",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/beatlemania-en-concierto-a0006/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/beatlemania-en-concierto-a0006/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f934b8a477",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "rock"
   },
   {
    "titulo": "Casting Lear",
@@ -9084,6 +9224,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/la-previa-concierto-aniversario-orquesta-sinfonica-nacional-de-chile-22736"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-aniversario-orquesta-sinfonica-nacional-de-chile-kfjgu/"
     }
    ],
    "desde_imagen": false,
@@ -9327,6 +9471,36 @@
    "id": "36f3c16c9f",
    "agregado": "2026-12-19",
    "actualizado": "2026-12-24"
+  },
+  {
+   "titulo": "Javier Doering Stand Up Comedy",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-08",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Republicano Bar - Sucursal Manuel Montt",
+   "direccion": "Manuel Montt 0160, Rancagua, O'Higgins",
+   "comuna": "Rancagua",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "Evento solo para Mayores de 18 Años. Prepárate para una noche llena de risas! 😂 El finalista del reciente programa Coliseo Javier Doering llega a Republicano Bar con su espectáculo de Stand Up Comedy, en una noche donde el humor será el gra",
+   "imagen": "https://img.vamoh.cl/events/e73c2193-8e89-4a20-80d4-fa12d9d1def1.webp?v=4d3aacb0",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/javier-doering-stand-up-comedy-wd2ev/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/javier-doering-stand-up-comedy-wd2ev/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b812e9fadc",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Fiesta Reggaeton Old School en Casino Enjoy Viña del Mar - Viernes 8 de Enero (old School University)",
@@ -10253,6 +10427,36 @@
    "agregado": "2026-12-24",
    "actualizado": "2026-12-24",
    "genero": "reggaeton"
+  },
+  {
+   "titulo": "Humor con Esteban Düch",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": "2027-01-10",
+   "hora": "23:00",
+   "horario": null,
+   "lugar": "Casino Marina Del Sol Chillan",
+   "direccion": "Variante Nahueltoro 251, lote 27, Chillán, Ñuble",
+   "comuna": "Chillán",
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "¡Las carcajadas del verano llegan a MDS Chillán! Este 9 de enero, desde las 23:00 horas , prepárate para disfrutar de una noche llena de humor, ocurrencias y momentos inolvidables junto a Esteban Düch , uno de los comediantes más populares",
+   "imagen": "https://img.vamoh.cl/events/9da30efc-9168-4d05-85a7-efbd4602dc66.webp?v=00977025",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/humor-con-esteban-duch-geovh/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/humor-con-esteban-duch-geovh/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "9be29a78a0",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Eufóricas Emociones",
@@ -11324,10 +11528,10 @@
    "horario": null,
    "lugar": "Teatro Azares",
    "direccion": "Huérfanos 2146, 8340464 Santiago, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Santiago",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $12.000",
    "descripcion": "Descubre Caliente, Caliente, Eo! Concierto de Coro Queer Chile en Keai. Evento en Santiago el 14/01/2027.",
    "imagen": "https://cdn.keai.cl/events/23299-ab3e5406af8dc2f10e442ed5f0384844.jpg",
    "fotos": null,
@@ -11336,6 +11540,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/caliente-caliente-eo-concierto-de-coro-queer-chile-23299"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/caliente-caliente-eo-concierto-de-coro-queer-chile-w6xzl/"
     }
    ],
    "desde_imagen": false,
@@ -11343,7 +11551,7 @@
    "origen": "datos-estructurados",
    "id": "b3d51ccabe",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-25",
    "genero": "clasica"
   },
   {
@@ -12633,6 +12841,52 @@
    "genero": "folclor"
   },
   {
+   "titulo": "TEATRO CACHAFAZ Show de stand up-Francisco Retamal-Una hora de chistes-Sábado 16 Enero 20:30hrs 16 ENE Desde: CLP 6.600 CLP",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": "2027-01-30",
+   "hora": "20:30",
+   "horario": "Funciones: 16, 23 y 30 de enero, 20:30 h",
+   "lugar": "El Cachafaz",
+   "direccion": "Av. Italia 1679, Ñuñoa, Región Metropolitana",
+   "comuna": "Ñuñoa",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.600",
+   "descripcion": "Show en Sala Buenos Aires Francisco Retamal: Una hora de chistes | Stand-Up Comedy en Barrio Italia Ven a disfrutar de una noche de humor en vivo en el corazón de Barrio Italia, en el Teatro Cachafaz, espacio dedicado al teatro y las artes",
+   "imagen": "https://img.vamoh.cl/events/13801bc5-7aa7-4935-87f3-253ac8da0842.webp?v=d149af81",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-risao/",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-16-enero-20-30hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-23-enero-20-30hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-30-enero-20-30hrs"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-risao/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-30-enero-20-30hrs-wb938/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "cecdce9ebe",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
    "titulo": "Cuturrrufo Latin Jazz en Rocca Yachting Club",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-16",
@@ -13012,48 +13266,6 @@
    "genero": "indie"
   },
   {
-   "titulo": "TEATRO CACHAFAZ Show de stand up-Francisco Retamal-Una hora de chistes-Sábado 16 Enero 20:30hrs 16 ENE Desde: CLP 6.600 CLP",
-   "categoria": "standup",
-   "fecha_inicio": "2027-01-16",
-   "fecha_fin": "2027-01-30",
-   "hora": null,
-   "horario": "Funciones: 16, 23 y 30 de enero, 20:30 h",
-   "lugar": "El Cachafaz",
-   "direccion": "Av. Italia 1679, Ñuñoa, Región Metropolitana",
-   "comuna": "Ñuñoa",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $6.600",
-   "descripcion": "Show en Sala Buenos Aires Francisco Retamal: Una hora de chistes | Stand-Up Comedy en Barrio Italia Ven a disfrutar de una noche de humor en vivo en el corazón de Barrio Italia, en el Teatro Cachafaz, espacio dedicado al teatro y las artes",
-   "imagen": "https://img.vamoh.cl/events/13801bc5-7aa7-4935-87f3-253ac8da0842.webp?v=d149af81",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-risao/",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-16-enero-20-30hrs"
-    },
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-23-enero-20-30hrs"
-    },
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-sabado-30-enero-20-30hrs"
-    },
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/show-de-stand-up-francisco-retamal-una-hora-de-chistes-risao/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "cecdce9ebe",
-   "agregado": "2026-12-25",
-   "actualizado": "2026-12-25"
-  },
-  {
    "titulo": "Tokin a Favor Regional en Radio Escena",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-17",
@@ -13083,6 +13295,37 @@
    "agregado": "2026-12-03",
    "actualizado": "2026-12-03",
    "genero": "rock"
+  },
+  {
+   "titulo": "Los Tres Tenores Chilenos - en Concierto",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-17",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Teatro Municipal Viña del mar",
+   "direccion": "José Francisco Vergara, Viña del Mar",
+   "comuna": "Viña Del Mar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $12.600",
+   "descripcion": "Los Tres Tenores Chilenos – En Concierto Tres grandes voces, una noche inolvidable. Este verano, Los Tres Tenores Chilenos llegan al Teatro Municipal de Viña del Mar para ofrecer un espectáculo que reúne la emoción, la pasión y la majestuos",
+   "imagen": "https://img.vamoh.cl/events/35b0e199-bb60-48aa-9bfe-7dd6f096c4f9.webp?v=c7792a4c",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/los-tres-tenores-chilenos-en-concierto-9gcqc/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/los-tres-tenores-chilenos-en-concierto-9gcqc/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "6977e698b9",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
   },
   {
    "titulo": "Festival Bienvenido Verano 2027",
@@ -15370,6 +15613,36 @@
    "actualizado": "2026-11-06"
   },
   {
+   "titulo": "Show de Stand up-Noche de Trío- Sábado 23 Enero 19hrs",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "El Cachafaz",
+   "direccion": "Av. Italia 1679, Ñuñoa, Región Metropolitana",
+   "comuna": "Ñuñoa",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.600",
+   "descripcion": "Show en Sala Buenos Aires Porque a veces el dúo es aburrido y la escala es excesiva, llega al teatro noche de trío, donde estas tres personalidades únicas se juntan para hacerte vivir momentos llenos de entretención y risas por montones. Ve",
+   "imagen": "https://img.vamoh.cl/events/56fd11c6-0e03-40f7-a7f9-4201c856fbd1.webp?v=90850e5e",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/show-de-stand-up-noche-de-trio-sabado-23-enero-19hrs-nn9dc/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-noche-de-trio-sabado-23-enero-19hrs-nn9dc/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "65e3264bf7",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
    "titulo": "TEATRO CACHAFAZ Show de Stand up-Noche de Trío- Sábado 23 Enero 19hrs 23 ENE Desde: CLP 6.600 CLP",
    "categoria": "standup",
    "fecha_inicio": "2027-01-23",
@@ -17213,6 +17486,37 @@
    "agregado": "2026-11-06",
    "actualizado": "2026-11-15",
    "genero": "bandas_sonoras"
+  },
+  {
+   "titulo": "Skalloween + Orquesta Psicotrópika + Alex Paquette + Planeta Ritmo + Publicidad Engañoza",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-30",
+   "fecha_fin": "2027-01-31",
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Espacio Cinza",
+   "direccion": "Av. Sta. Rosa 1130, Santiago, Región Metropolitana",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "Evento solo para Mayores de 18 Años.",
+   "imagen": "https://img.vamoh.cl/events/06fd0581-266f-467e-ad2a-a1c72844be94.webp?v=beb03685",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/skalloween-orquesta-psicotropika-alex-paquette-planeta-ritmo-publicidad-enganoza-gekwd/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/skalloween-orquesta-psicotropika-alex-paquette-planeta-ritmo-publicidad-enganoza-gekwd/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "bbeee33ecd",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
   },
   {
    "titulo": "Festival Solo Zoco",
@@ -19709,10 +20013,10 @@
    "horario": null,
    "lugar": "Rosario Norte, 660, Las Condes",
    "direccion": "Rosario Norte, 660, Las Condes",
-   "comuna": null,
+   "comuna": "Las Condes",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $33.000",
    "descripcion": "YAMANDU COSTA EN CONCIERTOEL VIRTUOSO GUITARRISTA BRASILEÑO REGRESA A CHILE CON SU NUEVO ESPECTÁCULO “VITÓRIA”SÁBADO 6 DE MARZO | 20:00 HRS.Considerado uno de l",
    "imagen": "https://cdn.keai.cl/events/22743-9f8648fba8457e4921e4fbf0064dfc8b.jpg",
    "fotos": null,
@@ -19721,6 +20025,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/yamandu-costa-en-concierto-vitoria-22743"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/yamandu-costa-en-concierto-vitoria-z2v1k/"
     }
    ],
    "desde_imagen": false,
@@ -19728,7 +20036,7 @@
    "origen": "datos-estructurados",
    "id": "54be5a9f67",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "jazz"
   },
   {
@@ -20936,10 +21244,10 @@
    "horario": null,
    "lugar": "Rosario Norte, 660, Las Condes",
    "direccion": "Rosario Norte, 660, Las Condes",
-   "comuna": null,
+   "comuna": "Las Condes",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $29.000",
    "descripcion": "“Beethoven 200: El legado inmortal”1827 – 2027Orquesta Filarmónica AntenaDirector: Daniel Flores Bennett | Pianista invitada: Anahí TorresVIERNES 26 MARZO | 20:",
    "imagen": "https://cdn.keai.cl/events/22816-139a215300be825c48fe1e5b115d1cd1.jpg",
    "fotos": null,
@@ -20948,6 +21256,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/concierto-beethoven-200-el-legado-inmortal-22816"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-beethoven-200-el-legado-inmortal-vpufz/"
     }
    ],
    "desde_imagen": false,
@@ -20955,7 +21267,7 @@
    "origen": "datos-estructurados",
    "id": "342491ff2e",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "clasica"
   },
   {
@@ -21064,10 +21376,10 @@
    "horario": null,
    "lugar": "Rosario Norte, 660, Las Condes",
    "direccion": "Rosario Norte, 660, Las Condes",
-   "comuna": null,
+   "comuna": "Las Condes",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $29.000",
    "descripcion": "“Réquiem de Mozart”Gala de Semana SantaOrquesta Filarmónica AntenaDirector: Daniel Flores BennettSÁBADO 27 MARZO | 20:00 HRS.En los últimos días de 1791, Wolfga",
    "imagen": "https://cdn.keai.cl/events/22817-c6beeee3acc28e0856ec35cdf6275897.png",
    "fotos": null,
@@ -21076,6 +21388,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/concierto-requiem-de-mozart-22817"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-requiem-de-mozart-8fp07/"
     }
    ],
    "desde_imagen": false,
@@ -21083,7 +21399,7 @@
    "origen": "datos-estructurados",
    "id": "21812f599e",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "clasica"
   },
   {
@@ -23147,6 +23463,37 @@
    "genero": "trap"
   },
   {
+   "titulo": "Juan Gabriel Sinfonico",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-05-09",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Teatro Universidad de Concepción",
+   "direccion": "Libertador Gral. Bernardo O'Higgins 650, Concepción, Bío Bío",
+   "comuna": "Concepción",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $28.750",
+   "descripcion": "Juan Gabriel Sinfónico Llega para rendir homenaje a uno de los artistas más importantes e influyentes de la música latinoamericana. Este espectáculo de gran formato fusiona la fuerza y emoción de los grandes éxitos de Juan Gabriel con la ma",
+   "imagen": "https://img.vamoh.cl/events/dd82e3c4-0a5f-4bac-b7f4-37caa2f425f7.webp?v=87512417",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/juan-gabriel-sinfonico-x2q2z/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/juan-gabriel-sinfonico-x2q2z/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "36b3001a2b",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Dave Matthews Band",
    "categoria": "conciertos",
    "fecha_inicio": "2027-05-13",
@@ -24055,10 +24402,10 @@
    "horario": null,
    "lugar": "Teatro Caupolicán - Santiago Centro",
    "direccion": "San Diego 850, 8330840 Santiago, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Santiago",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $23.000",
    "descripcion": "Concierto homenaje a Gustavo Cerati y los 30 años del último concierto de Soda Stereo.",
    "imagen": "https://static.ptocdn.net/images/eventos/div310_calugalistado.jpg",
    "fotos": null,
@@ -24071,6 +24418,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/homenaje-a-cerati-30-anos-del-ultimo-concierto-de-soda-stereo-22608"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/homenaje-a-cerati-30-anos-del-ultimo-concierto-de-soda-stereo-bpv4t/"
     }
    ],
    "desde_imagen": false,
