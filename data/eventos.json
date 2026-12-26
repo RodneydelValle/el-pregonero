@@ -1,23 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-26T16:53-03:00",
+ "actualizado": "2026-12-26T20:18-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-26T16:53-03:00",
+  "fecha": "2026-12-26T20:18-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 45,
+  "eventos_nuevos": 39,
   "nuevos_esta_vez": 4,
   "nuevos_ids": [
-   "f934b8a477",
-   "6977e698b9",
-   "36b3001a2b",
-   "82d9424339",
-   "bbeee33ecd",
-   "9be29a78a0",
-   "77b10c9b95",
-   "b812e9fadc",
-   "65e3264bf7",
-   "b6f661bead",
    "d682a2d844",
    "94b3bc8998",
    "5622c23911",
@@ -52,19 +42,13 @@
    "c59ee9de2c",
    "0c215f7ed7",
    "3fa7622f56",
-   "bff4b9d8c7"
+   "bff4b9d8c7",
+   "3bbb30cfc5",
+   "053c0d3f7f",
+   "7795c048c8",
+   "f4a3904408"
   ],
   "nuevos_desde": {
-   "f934b8a477": "2026-12-25T18:59-03:00",
-   "6977e698b9": "2026-12-25T18:59-03:00",
-   "36b3001a2b": "2026-12-25T18:59-03:00",
-   "82d9424339": "2026-12-25T18:59-03:00",
-   "bbeee33ecd": "2026-12-25T18:59-03:00",
-   "9be29a78a0": "2026-12-25T18:59-03:00",
-   "77b10c9b95": "2026-12-25T18:59-03:00",
-   "b812e9fadc": "2026-12-25T18:59-03:00",
-   "65e3264bf7": "2026-12-25T18:59-03:00",
-   "b6f661bead": "2026-12-25T18:59-03:00",
    "d682a2d844": "2026-12-25T23:34-03:00",
    "94b3bc8998": "2026-12-25T23:34-03:00",
    "5622c23911": "2026-12-25T23:34-03:00",
@@ -99,23 +83,29 @@
    "c59ee9de2c": "2026-12-26T16:53-03:00",
    "0c215f7ed7": "2026-12-26T16:53-03:00",
    "3fa7622f56": "2026-12-26T16:53-03:00",
-   "bff4b9d8c7": "2026-12-26T16:53-03:00"
+   "bff4b9d8c7": "2026-12-26T16:53-03:00",
+   "3bbb30cfc5": "2026-12-26T20:18-03:00",
+   "053c0d3f7f": "2026-12-26T20:18-03:00",
+   "7795c048c8": "2026-12-26T20:18-03:00",
+   "f4a3904408": "2026-12-26T20:18-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 3,
+  "llamadas_ia": 8,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-26T12:42-03:00",
-  "modo": "rapida",
-  "paginas_revisadas": 0,
-  "busquedas": 0,
-  "fuentes_fijas": 7,
-  "errores": 2,
+  "ultima_completa": "2026-12-26T20:03-03:00",
+  "modo": "completa",
+  "paginas_revisadas": 4,
+  "busquedas": 107,
+  "fuentes_fijas": 10,
+  "errores": 6,
   "noticias_desde": "2026-12-26",
-  "noticias_viejas_descartadas": 0,
-  "generos_ia": 3,
-  "imagenes_encontradas": 0
+  "noticias_viejas_descartadas": 356,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
+  "generos_ia": 2,
+  "imagenes_encontradas": 1
  },
- "total": 792,
+ "total": 796,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -943,7 +933,7 @@
    "origen": "ia",
    "id": "1528fac3d9",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Balmaceda Visual, Premoniciones",
@@ -1439,7 +1429,7 @@
    "origen": "claude",
    "id": "ac7820b39e",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Llevaban un mundo nuevo en el corazón",
@@ -1591,7 +1581,7 @@
    "origen": "claude",
    "id": "526eb4a6d4",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Festival Teatro a Mil Sub-25",
@@ -1753,7 +1743,7 @@
    "origen": "ia",
    "id": "0356593f8f",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Exposición Salvataje",
@@ -1817,7 +1807,7 @@
    "origen": "ia",
    "id": "c4609d9554",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Electrizando la mente. La chispa que iluminó el siglo XVIII",
@@ -1863,7 +1853,7 @@
    "origen": "claude",
    "id": "6e98a34c41",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Odisea del Espacio: 25 años de Matucana 100",
@@ -1983,7 +1973,7 @@
    "origen": "claude",
    "id": "ed05e88989",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "El país en escena: Sergio Vodanovic, 100 años",
@@ -2017,7 +2007,7 @@
    "origen": "ia",
    "id": "111b69f3ce",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "“Exposición Colectiva: Colección Eulogio Rojas Durán”",
@@ -2846,6 +2836,10 @@
     {
      "nombre": "Diario Usach",
      "url": "https://www.diariousach.cl/la-jaula-invisible-museo-nacional-de-bellas-artes-presenta-primera"
+    },
+    {
+     "nombre": "Servicio Nacional del Patrimonio (museos)",
+     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=1"
     }
    ],
    "desde_imagen": false,
@@ -2853,7 +2847,7 @@
    "origen": "ia",
    "id": "bc6524a618",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Exposición El universo de Matta",
@@ -10668,7 +10662,7 @@
    "comuna": "Viña del Mar",
    "ciudad": "Viña del Mar",
    "region": "Región de Valparaíso",
-   "precio": null,
+   "precio": "$32.000",
    "descripcion": "Concierto de Kidd Voodoo en la Quinta Vergara.",
    "imagen": null,
    "fotos": null,
@@ -10677,6 +10671,10 @@
     {
      "nombre": "Cooperativa.cl",
      "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-en-chile-2027/2026-11-09/124529.html"
+    },
+    {
+     "nombre": "https://www.facebook.com/teletrece",
+     "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026"
     }
    ],
    "desde_imagen": false,
@@ -10684,7 +10682,7 @@
    "origen": "ia",
    "id": "b8e3989b5a",
    "agregado": "2026-11-12",
-   "actualizado": "2026-12-06",
+   "actualizado": "2026-12-26",
    "genero": "reggaeton"
   },
   {
@@ -11591,7 +11589,7 @@
    "origen": "datos-estructurados",
    "id": "6df2cc4326",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-24",
+   "actualizado": "2026-12-26",
    "genero": "rock"
   },
   {
@@ -12536,6 +12534,44 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Jorge Alís - Malón",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": "2027-01-30",
+   "hora": null,
+   "horario": "Funciones: 15, 23 y 30 de enero",
+   "lugar": "Teatro Cachafaz",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde CLP 19.800",
+   "descripcion": "Show de stand-up comedy y humor en vivo presentado por Jorge Alís.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/5d439e1860f3e0dd34c936567b5030a0d087b706.png?1798321418",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/jorge-alis-malon-viernes-15-de-enero-20-hrs",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/jorge-alis-malon-viernes-15-de-enero-20-hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/jorge-alis-malon-sabado-23-de-enero-20-hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/jorge-alis-malon-sabado-30-de-enero-20-hrs"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "f4a3904408",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26"
+  },
+  {
    "titulo": "La Fiesta de Cumpleaños",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-15",
@@ -13366,7 +13402,7 @@
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "$40.000 a $75.000",
    "descripcion": "Concierto de Geoff Tate en el Teatro Cariola.",
    "imagen": null,
    "fotos": null,
@@ -13375,6 +13411,10 @@
     {
      "nombre": "Cooperativa.cl",
      "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-en-chile-2027/2026-11-09/124529.html"
+    },
+    {
+     "nombre": "https://www.facebook.com/teletrece",
+     "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026"
     }
    ],
    "desde_imagen": false,
@@ -13382,7 +13422,7 @@
    "origen": "ia",
    "id": "3de461aa3c",
    "agregado": "2026-11-12",
-   "actualizado": "2026-12-06",
+   "actualizado": "2026-12-26",
    "genero": "metal"
   },
   {
@@ -13643,7 +13683,7 @@
    "comuna": "La Florida",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "$99.875 a $345.625",
    "descripcion": "Concierto de Rush en el Estadio Bicentenario La Florida.",
    "imagen": "https://latamenvivo.com/assets/img/photos/rush-card.webp",
    "fotos": null,
@@ -13664,6 +13704,10 @@
     {
      "nombre": "Rock Cultura",
      "url": "https://rockcultura.com/eventos/chile"
+    },
+    {
+     "nombre": "https://www.facebook.com/teletrece",
+     "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026"
     }
    ],
    "desde_imagen": false,
@@ -13671,7 +13715,7 @@
    "origen": "ia",
    "id": "adc9dd6b83",
    "agregado": "2026-11-12",
-   "actualizado": "2026-12-06",
+   "actualizado": "2026-12-26",
    "genero": "rock"
   },
   {
@@ -16700,7 +16744,7 @@
    "origen": "datos-estructurados",
    "id": "c848ad4851",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-24",
+   "actualizado": "2026-12-26",
    "genero": "clasica"
   },
   {
@@ -17290,6 +17334,37 @@
    "id": "3cb7d95ee3",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Candelabro",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-27",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Nescafé de las Artes",
+   "direccion": "Manuel Montt 032",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$18.400 a $48.300",
+   "descripcion": "Concierto en el Teatro Nescafé de las Artes.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026",
+   "fuentes": [
+    {
+     "nombre": "https://www.facebook.com/teletrece",
+     "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "3bbb30cfc5",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "otros"
   },
   {
    "titulo": "Concierto Mediodia Piotr Pawlak - Frutillar",
@@ -23959,7 +24034,7 @@
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "$32.200 a $51.750",
    "descripcion": "La banda argentina de indie rock se presentará en el Teatro Caupolicán repasando sus grandes éxitos y su trayectoria.",
    "imagen": "https://img.lahora.cl/upload/2026/11/17161D524C42456D16160F55534940751F131618534045731010-2000x1125.jpg",
    "fotos": null,
@@ -23976,6 +24051,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/el-mato-a-un-policia-motorizado-22285"
+    },
+    {
+     "nombre": "https://www.facebook.com/teletrece",
+     "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026"
     }
    ],
    "desde_imagen": false,
@@ -23983,7 +24062,7 @@
    "origen": "ia",
    "id": "d28416a2e0",
    "agregado": "2026-11-30",
-   "actualizado": "2026-12-25",
+   "actualizado": "2026-12-26",
    "genero": "indie"
   },
   {
@@ -24047,6 +24126,68 @@
    "agregado": "2026-11-24",
    "actualizado": "2026-12-26",
    "genero": "indie"
+  },
+  {
+   "titulo": "Ismael Serrano",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-04-27",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Universidad de Concepción",
+   "direccion": "O'Higgins 650",
+   "comuna": "Concepción",
+   "ciudad": "Concepción",
+   "region": "Biobío",
+   "precio": "$34.500 a $63.250",
+   "descripcion": "Concierto de Ismael Serrano en Concepción.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026",
+   "fuentes": [
+    {
+     "nombre": "https://www.facebook.com/teletrece",
+     "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "053c0d3f7f",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "folclor"
+  },
+  {
+   "titulo": "KK's Priest, Metal Church y Tailgunner",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-04-28",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Caupolicán",
+   "direccion": "San Diego 850",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$56.350 a $80.500",
+   "descripcion": "Noche de heavy metal con KK's Priest, Metal Church y Tailgunner en el Teatro Caupolicán.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026",
+   "fuentes": [
+    {
+     "nombre": "https://www.facebook.com/teletrece",
+     "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "7795c048c8",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "metal"
   },
   {
    "titulo": "KK’s Priest - Latin American Tour 2027",
@@ -24310,7 +24451,7 @@
    "comuna": "Ñuñoa",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "$51.750 a $161.000",
    "descripcion": "La aclamada cantante chilena Mon Laferte se presenta en el Estadio Nacional en el marco de su gira internacional Femme Fatale Tour.",
    "imagen": "https://www.adnradio.cl/resizer/v2/XEGDGTPPQFA75K7DRPDHT6WVCU.jpg?auth=58b1190fba47b5e649aede2b2fe04f08f33bf57a1f7bc06138fd89d7128289dd&quality=70&width=1200&height=675&focal=497,500",
    "fotos": null,
@@ -24323,6 +24464,10 @@
     {
      "nombre": "FMDOS",
      "url": "https://www.fmdos.cl/noticias/mon-laferte-anuncia-concierto-en-el-estadio-nacional-cuando-sera-y-como-comprar-entradas/"
+    },
+    {
+     "nombre": "https://www.facebook.com/teletrece",
+     "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026"
     }
    ],
    "desde_imagen": false,
@@ -24330,7 +24475,7 @@
    "origen": "ia",
    "id": "ca9fa2a3de",
    "agregado": "2026-11-25",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-26",
    "genero": "pop"
   },
   {
@@ -24373,10 +24518,10 @@
    "horario": null,
    "lugar": "Teatro Teletón",
    "direccion": "Mario Kreutzberger 1531, Santiago, Chile",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$45.000",
    "descripcion": "El quinteto sueco de metal progresivo vuelve a Chile dentro de su gira mundial.",
    "imagen": "https://ctxplorer.com/media/_dup/6e/6e4aa1aa6c0d5adb7686d097318894bf7fbdf846.jpg",
    "fotos": null,
@@ -24385,6 +24530,10 @@
     {
      "nombre": "CTXplorer",
      "url": "https://ctxplorer.com/blog/metal-internacional-santiago-conciertos-2026-2027"
+    },
+    {
+     "nombre": "https://www.facebook.com/teletrece",
+     "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026"
     }
    ],
    "desde_imagen": false,
@@ -24392,7 +24541,7 @@
    "origen": "datos-estructurados",
    "id": "e0cb9d459f",
    "agregado": "2026-11-22",
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-26",
    "genero": "metal"
   },
   {
@@ -26654,7 +26803,7 @@
    "comuna": "Ñuñoa",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "$64.075 a $524.250",
    "descripcion": "El aclamado cantante mexicano Luis Miguel regresa a Chile con su gira Luis Miguel Tour 2027 en el Estadio Nacional.",
    "imagen": "https://assets.radioagricultura.cl/2026/12/Freepik-98-1024x538-1.jpg",
    "fotos": null,
@@ -26671,6 +26820,10 @@
     {
      "nombre": "Publimetro Chile",
      "url": "https://www.publimetro.cl/entretenimiento/2026/12/07/luis-miguel-vuelve-a-chile-anuncian-concierto-en-el-estadio-nacional-y-fecha-de-preventa-de-entradas/"
+    },
+    {
+     "nombre": "https://www.facebook.com/teletrece",
+     "url": "https://www.t13.cl/noticia/espectaculos/la-cartelera-conciertos-chile-2027-cuando-son-cuanto-valen-las-entradas-26-12-2026"
     }
    ],
    "desde_imagen": false,
@@ -26678,7 +26831,7 @@
    "origen": "ia",
    "id": "52ee9042b2",
    "agregado": "2026-12-08",
-   "actualizado": "2026-12-08",
+   "actualizado": "2026-12-26",
    "genero": "pop"
   },
   {
