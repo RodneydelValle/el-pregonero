@@ -1,37 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-25T23:34-03:00",
+ "actualizado": "2026-12-26T12:57-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-25T23:34-03:00",
+  "fecha": "2026-12-26T12:57-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 62,
-  "nuevos_esta_vez": 10,
+  "eventos_nuevos": 59,
+  "nuevos_esta_vez": 21,
   "nuevos_ids": [
-   "a7fba3bb0c",
-   "5ca4fe5ed1",
-   "c4f475cc3b",
-   "3f68c0750a",
-   "df60972e62",
-   "1516be30f7",
-   "2f445186a2",
-   "656f8d8c2e",
-   "07d608e2a5",
-   "5cd441ecce",
-   "522c60b4bb",
-   "80eb8e81b1",
-   "07b7889e43",
-   "754874e09a",
-   "89c699c12c",
-   "09633b6231",
-   "923de1c562",
-   "f32b928e50",
-   "9a03606858",
-   "ae2d1b2a17",
-   "b88756a228",
-   "77af68cdf2",
-   "cecdce9ebe",
-   "514c331176",
    "0452ed2ac9",
    "2f7727ff39",
    "438c8bf2a5",
@@ -69,33 +45,30 @@
    "05a9211a44",
    "649fdb8bb8",
    "56262cb025",
-   "3edd1f05b1"
+   "3edd1f05b1",
+   "921564e265",
+   "32f2c0f944",
+   "cefd4c8ace",
+   "d945b1f1a0",
+   "3dc0746d2f",
+   "acbf528ba1",
+   "34e626dd9b",
+   "89db3f762f",
+   "0aa88373be",
+   "bd3bdd5b6c",
+   "2cc849c484",
+   "51deb7f7d4",
+   "f3f0117080",
+   "dc028a2690",
+   "c6f5ec904e",
+   "debafcc99f",
+   "26cc9d0f49",
+   "9a48319f7e",
+   "622567e295",
+   "4cc327dbc9",
+   "962df12d37"
   ],
   "nuevos_desde": {
-   "a7fba3bb0c": "2026-12-24T23:50-03:00",
-   "5ca4fe5ed1": "2026-12-24T23:50-03:00",
-   "c4f475cc3b": "2026-12-24T23:50-03:00",
-   "3f68c0750a": "2026-12-24T23:50-03:00",
-   "df60972e62": "2026-12-24T23:50-03:00",
-   "1516be30f7": "2026-12-24T23:50-03:00",
-   "2f445186a2": "2026-12-24T23:50-03:00",
-   "656f8d8c2e": "2026-12-24T23:50-03:00",
-   "07d608e2a5": "2026-12-24T23:50-03:00",
-   "5cd441ecce": "2026-12-24T23:50-03:00",
-   "522c60b4bb": "2026-12-24T23:50-03:00",
-   "80eb8e81b1": "2026-12-24T23:50-03:00",
-   "07b7889e43": "2026-12-25T06:45-03:00",
-   "754874e09a": "2026-12-25T06:45-03:00",
-   "89c699c12c": "2026-12-25T06:45-03:00",
-   "09633b6231": "2026-12-25T06:45-03:00",
-   "923de1c562": "2026-12-25T06:45-03:00",
-   "f32b928e50": "2026-12-25T06:45-03:00",
-   "9a03606858": "2026-12-25T06:45-03:00",
-   "ae2d1b2a17": "2026-12-25T06:45-03:00",
-   "b88756a228": "2026-12-25T06:45-03:00",
-   "77af68cdf2": "2026-12-25T06:45-03:00",
-   "cecdce9ebe": "2026-12-25T06:45-03:00",
-   "514c331176": "2026-12-25T06:45-03:00",
    "0452ed2ac9": "2026-12-25T14:10-03:00",
    "2f7727ff39": "2026-12-25T14:10-03:00",
    "438c8bf2a5": "2026-12-25T14:10-03:00",
@@ -133,25 +106,46 @@
    "05a9211a44": "2026-12-25T23:34-03:00",
    "649fdb8bb8": "2026-12-25T23:34-03:00",
    "56262cb025": "2026-12-25T23:34-03:00",
-   "3edd1f05b1": "2026-12-25T23:34-03:00"
+   "3edd1f05b1": "2026-12-25T23:34-03:00",
+   "921564e265": "2026-12-26T12:57-03:00",
+   "32f2c0f944": "2026-12-26T12:57-03:00",
+   "cefd4c8ace": "2026-12-26T12:57-03:00",
+   "d945b1f1a0": "2026-12-26T12:57-03:00",
+   "3dc0746d2f": "2026-12-26T12:57-03:00",
+   "acbf528ba1": "2026-12-26T12:57-03:00",
+   "34e626dd9b": "2026-12-26T12:57-03:00",
+   "89db3f762f": "2026-12-26T12:57-03:00",
+   "0aa88373be": "2026-12-26T12:57-03:00",
+   "bd3bdd5b6c": "2026-12-26T12:57-03:00",
+   "2cc849c484": "2026-12-26T12:57-03:00",
+   "51deb7f7d4": "2026-12-26T12:57-03:00",
+   "f3f0117080": "2026-12-26T12:57-03:00",
+   "dc028a2690": "2026-12-26T12:57-03:00",
+   "c6f5ec904e": "2026-12-26T12:57-03:00",
+   "debafcc99f": "2026-12-26T12:57-03:00",
+   "26cc9d0f49": "2026-12-26T12:57-03:00",
+   "9a48319f7e": "2026-12-26T12:57-03:00",
+   "622567e295": "2026-12-26T12:57-03:00",
+   "4cc327dbc9": "2026-12-26T12:57-03:00",
+   "962df12d37": "2026-12-26T12:57-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 3,
+  "llamadas_ia": 20,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-25T23:21-03:00",
+  "ultima_completa": "2026-12-26T12:42-03:00",
   "modo": "completa",
-  "paginas_revisadas": 0,
+  "paginas_revisadas": 4,
   "busquedas": 107,
-  "fuentes_fijas": 7,
-  "errores": 7,
+  "fuentes_fijas": 18,
+  "errores": 10,
   "noticias_desde": "2026-12-25",
-  "noticias_viejas_descartadas": 397,
+  "noticias_viejas_descartadas": 358,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 1,
-  "imagenes_encontradas": 0
+  "generos_ia": 7,
+  "imagenes_encontradas": 1
  },
- "total": 770,
+ "total": 788,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -1017,7 +1011,7 @@
    "origen": "claude",
    "id": "8828debb68",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "En la Punta de la Lengua - Lizi Sánchez",
@@ -1051,7 +1045,7 @@
    "origen": "ia",
    "id": "62af8b8153",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Estratos. Cartografías del tiempo - Archivo MAC",
@@ -1089,7 +1083,7 @@
    "origen": "ia",
    "id": "965527d5e7",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Exhibición \"Por ambos lados\" en el Museo de Arte Contemporáneo",
@@ -1255,7 +1249,7 @@
    "origen": "ia",
    "id": "e95b482f5e",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Muestra \"Balmaceda Visual, Premoniciones\"",
@@ -1361,7 +1355,7 @@
    "origen": "ia",
    "id": "43741e2b3d",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Sistema Público de Fluidos - Constanza Hermosilla Urra",
@@ -1399,7 +1393,7 @@
    "origen": "ia",
    "id": "3d1bbb4626",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Exposición \"Animalia\"",
@@ -2113,7 +2107,7 @@
    "origen": "claude",
    "id": "f8f38aaee7",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "La oscuridad es la puerta. Amparo Sard",
@@ -2151,7 +2145,7 @@
    "origen": "claude",
    "id": "b3eac2efa6",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Love From Afar. Bruce Weber",
@@ -2197,7 +2191,7 @@
    "origen": "claude",
    "id": "e96e111ea3",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Resonandes. Sonoridades andinas en relieve",
@@ -2231,7 +2225,7 @@
    "origen": "claude",
    "id": "daa19ce599",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Trazos. Lily Garafulic",
@@ -2273,7 +2267,7 @@
    "origen": "claude",
    "id": "fcbb3f5a07",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Valparaíso 1839–2026. Fotografías, tiempos y fragmentos",
@@ -2345,7 +2339,7 @@
    "origen": "ia",
    "id": "a2b349ee42",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Exposición \"Selfie\"",
@@ -2413,7 +2407,7 @@
    "origen": "ia",
    "id": "44eb40acf7",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Muestra \"De Cesante a Mirón\" en MAC Parque Forestal",
@@ -2515,7 +2509,7 @@
    "origen": "ia",
    "id": "a81ce004c8",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-07"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Exposición: Un animador, una orquesta, mil historias",
@@ -2945,7 +2939,7 @@
    "origen": "ia",
    "id": "5334cb4a5f",
    "agregado": "2026-12-07",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Colonia Dignidad: a plena luz, todavía",
@@ -3291,7 +3285,7 @@
    "origen": "ia",
    "id": "1bb003b9c0",
    "agregado": "2026-11-28",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Cantineras, Heroínas en la Guerra del Pacífico",
@@ -3586,7 +3580,7 @@
    "origen": "ia",
    "id": "017ef15506",
    "agregado": "2026-12-10",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Sergio Freire en Happy People",
@@ -3717,36 +3711,6 @@
    "actualizado": "2026-12-03"
   },
   {
-   "titulo": "Toc Toc",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-04",
-   "fecha_fin": "2026-12-25",
-   "hora": "20:00",
-   "horario": "Vie 20:00 hrs",
-   "lugar": "Teatro Las Tablas",
-   "direccion": "Crucero Exeter 0250",
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Exitosa comedia teatral en Teatro Las Tablas.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://telonticket.cl/mep_cat/teatro/",
-   "fuentes": [
-    {
-     "nombre": "TelonTicket (teatro)",
-     "url": "https://telonticket.cl/mep_cat/teatro/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "c6e2438819",
-   "agregado": "2026-12-02",
-   "actualizado": "2026-12-25"
-  },
-  {
    "titulo": "Luis Slimming",
    "categoria": "standup",
    "fecha_inicio": "2026-12-04",
@@ -3814,7 +3778,7 @@
    "origen": "datos-estructurados",
    "id": "b36f8a15e7",
    "agregado": "2026-11-20",
-   "actualizado": "2026-12-18"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Arte botánico y bienestar: exposición reúne creaciones de personas mayores en el Museo",
@@ -3844,7 +3808,7 @@
    "origen": "ia",
    "id": "d0d94fe00e",
    "agregado": "2026-12-10",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Pop Art & Design. Influencia en lo cotidiano",
@@ -3908,7 +3872,7 @@
    "origen": "ia",
    "id": "18dbed87ed",
    "agregado": "2026-12-04",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Tercer ciclo de exposiciones CNAC y concierto de Paula OS",
@@ -4130,7 +4094,7 @@
    "origen": "ia",
    "id": "bf138cab8e",
    "agregado": "2026-12-04",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Compañeros incógnitos: huellas de animales en el Archivo del Escritor",
@@ -4160,7 +4124,7 @@
    "origen": "ia",
    "id": "c9edc1a7cd",
    "agregado": "2026-12-10",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Exhibición \"Mistral en Rodig\"",
@@ -4190,7 +4154,7 @@
    "origen": "ia",
    "id": "9d69765eea",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Exposición \"Mujeres que pintan a mujeres\"",
@@ -4271,6 +4235,36 @@
    "id": "700861991b",
    "agregado": "2026-11-16",
    "actualizado": "2026-11-24"
+  },
+  {
+   "titulo": "Exposición \"Instantes memorables\"",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-11",
+   "fecha_fin": "2027-09-30",
+   "hora": null,
+   "horario": "09:15 - 18:00",
+   "lugar": "Biblioteca Nacional",
+   "direccion": "Libertador Bernardo O'Higgins 651",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Exposición fotográfica de instantes memorables en la Sala América.",
+   "imagen": "https://www.bibliotecanacional.gob.cl/sites/www.bibliotecanacional.gob.cl/files/styles/4x3_grande/public/2026-12/mailing-minutero.png?h=f641dd4a&itok=vhXIsyyn",
+   "fotos": null,
+   "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2",
+   "fuentes": [
+    {
+     "nombre": "Servicio Nacional del Patrimonio (museos)",
+     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "26cc9d0f49",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Pedro Ruminot - En La Diabla Bar",
@@ -4626,6 +4620,36 @@
    "actualizado": "2026-12-21"
   },
   {
+   "titulo": "Summer Guided Tours",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-22",
+   "fecha_fin": "2027-02-27",
+   "hora": null,
+   "horario": "11:00 y 15:00 h",
+   "lugar": "Museo Chileno de Arte Precolombino",
+   "direccion": "Bandera 361",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Recorridos guiados de verano en el Museo Chileno de Arte Precolombino.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://museo.precolombino.cl/exposiciones-cartelera/cartelera/",
+   "fuentes": [
+    {
+     "nombre": "Museo Chileno de Arte Precolombino",
+     "url": "https://museo.precolombino.cl/exposiciones-cartelera/cartelera/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "9a48319f7e",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26"
+  },
+  {
    "titulo": "El Valle de los Moomin",
    "categoria": "ilustracion",
    "fecha_inicio": "2026-12-23",
@@ -4735,36 +4759,6 @@
    "actualizado": "2026-12-01"
   },
   {
-   "titulo": "La Fabulosa Comedia en Templo Restobar",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-25",
-   "fecha_fin": null,
-   "hora": "22:00",
-   "horario": null,
-   "lugar": "Los Pajaritos 1216 - Maipú",
-   "direccion": "Avenida Los Pajaritos 1216, Maipú, Región Metropolitana de Santiago",
-   "comuna": "Maipú",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $5.000",
-   "descripcion": null,
-   "imagen": "https://img.vamoh.cl/events/88d048e9-b637-4bda-b263-e9cba448966e.webp?v=923db5d6",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/la-fabulosa-comedia-en-templo-restobar-khhjx/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/la-fabulosa-comedia-en-templo-restobar-khhjx/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "bd8e334b7c",
-   "agregado": "2026-12-24",
-   "actualizado": "2026-12-24"
-  },
-  {
    "titulo": "SUGAR: Marcianeke en Vivo | Especial Navidad (Concierto + Megafiesta)",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-25",
@@ -4794,41 +4788,6 @@
    "agregado": "2026-12-24",
    "actualizado": "2026-12-24",
    "genero": "trap"
-  },
-  {
-   "titulo": "Rockstar 4th Anniversary",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-25",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Sala Gente",
-   "direccion": "Avenida Apoquindo 4900",
-   "comuna": "Las Condes",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Fiesta de aniversario de Rockstar con más de 10 DJs de música electrónica en vivo.",
-   "imagen": "https://www.radioactiva.cl/wp-content/uploads/2026/12/Rockstar-600x315.webp",
-   "fotos": null,
-   "url": "https://www.radioactiva.cl/2026/12/mas-de-10-djs-y-una-noche-de-musica-electronica-la-fiesta-que-se-tomara-santiago-esta-navidad/",
-   "fuentes": [
-    {
-     "nombre": "RadioActiva 92.5",
-     "url": "https://www.radioactiva.cl/2026/12/mas-de-10-djs-y-una-noche-de-musica-electronica-la-fiesta-que-se-tomara-santiago-esta-navidad/"
-    },
-    {
-     "nombre": "Radio Corazón",
-     "url": "https://www.corazon.cl/2026/12/sin-planes-para-este-25-de-diciembre-la-fiesta-que-promete-encender-la-noche-en-santiago-con-destacados-djs-nacionales/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "522c60b4bb",
-   "agregado": "2026-12-24",
-   "actualizado": "2026-12-24",
-   "genero": "electronica"
   },
   {
    "titulo": "Visita guiada Factor F: «Los + destacados», sábado 26 de diciembre",
@@ -6103,7 +6062,7 @@
    "origen": "ia",
    "id": "08e8b063ce",
    "agregado": "2026-11-18",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "La Griferia Comedy Show 27.12",
@@ -6299,7 +6258,7 @@
    "origen": "ticketera",
    "id": "71fd381eec",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-19"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Eva Ayllón, Inti-Illimani Histórico y Cuarteto Austral",
@@ -6333,7 +6292,7 @@
    "origen": "ia",
    "id": "42bd07ed5e",
    "agregado": "2026-11-16",
-   "actualizado": "2026-12-23",
+   "actualizado": "2026-12-26",
    "genero": "folclor"
   },
   {
@@ -6496,7 +6455,7 @@
    "origen": "ticketera",
    "id": "1b466ad00e",
    "agregado": "2026-11-16",
-   "actualizado": "2026-12-18"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "La Cumbia Choriza + Amigos en Maestra Vida",
@@ -6539,7 +6498,7 @@
    "fecha_inicio": "2026-12-29",
    "fecha_fin": null,
    "hora": null,
-   "horario": null,
+   "horario": "29 de diciembre de 2026",
    "lugar": "Teatro Municipal de Santiago",
    "direccion": "Agustinas 794",
    "comuna": "Santiago",
@@ -6561,7 +6520,7 @@
    "origen": "ia",
    "id": "1473db9487",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 30 DICIEMBRE ★ Club Subterráneo",
@@ -7460,7 +7419,7 @@
    "origen": "ia",
    "id": "bd80a8fe51",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Empieza con D, siete letras",
@@ -7524,7 +7483,7 @@
    "origen": "ia",
    "id": "3c827c4d1b",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-25"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "CLUE: ¿Quién es el culpable?",
@@ -7584,7 +7543,7 @@
    "origen": "ia",
    "id": "f9d184d452",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Insecurity + Evil Madness",
@@ -7680,7 +7639,7 @@
    "origen": "ia",
    "id": "0e280d7aa2",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "La Cumbia en Club Caribeño",
@@ -7888,7 +7847,7 @@
    "origen": "ia",
    "id": "3c5d0c9ffb",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Festival Teatro a Mil 2027 · Santiago",
@@ -7992,6 +7951,36 @@
    "agregado": "2026-12-25",
    "actualizado": "2026-12-25",
    "genero": "rock"
+  },
+  {
+   "titulo": "Soy el único que no me conozco",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-03",
+   "fecha_fin": "2027-01-31",
+   "hora": "19:30",
+   "horario": "3, 10, 17, 24 y 31 de enero de 2027 a las 19:30 hrs",
+   "lugar": "Teatro Mori",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Show de stand-up / comedia en Teatro Mori.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://teatromori.com/cartelera",
+   "fuentes": [
+    {
+     "nombre": "Teatro Mori",
+     "url": "https://teatromori.com/cartelera"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "962df12d37",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Casting Lear",
@@ -8262,6 +8251,10 @@
     {
      "nombre": "TelonTicket (teatro)",
      "url": "https://telonticket.cl/mep_cat/teatro/"
+    },
+    {
+     "nombre": "Matucana 100 (teatro)",
+     "url": "https://www.m100.cl/programacion/teatro/"
     }
    ],
    "desde_imagen": false,
@@ -8269,7 +8262,7 @@
    "origen": "ia",
    "id": "b591073983",
    "agregado": "2026-11-25",
-   "actualizado": "2026-12-25"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Show Fin de Año Bunkerstudio: Pbp + Undercover + Brillo Roto + Reckless + Mecha Corta en Bar de René",
@@ -8516,7 +8509,7 @@
    "origen": "ia",
    "id": "42e688cfec",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Experiencias a través del universo",
@@ -8975,7 +8968,7 @@
    "origen": "ia",
    "id": "d76f986fb6",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Vitrina Nacional Comediantes",
@@ -9104,7 +9097,7 @@
    "origen": "ia",
    "id": "4744337612",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "El Rucio de los Cuchillos",
@@ -9850,7 +9843,7 @@
    "origen": "ia",
    "id": "09897b6a7f",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Veredicto",
@@ -10112,10 +10105,10 @@
    "horario": null,
    "lugar": "Salas Crearock",
    "direccion": "Carmen 973, 8330828 Santiago, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Santiago",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $7.000",
    "descripcion": "Descubre Finnish Power Metal en Crearock en Keai. Evento en Santiago el 09/01/2027.",
    "imagen": "https://cdn.keai.cl/events/23277-6b6ba6392ff85c73a6f9bb7657be9ec4.jpg",
    "fotos": null,
@@ -10124,6 +10117,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/finnish-power-metal-en-crearock-23277"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/finnish-power-metal-en-crearock-5g2sr/"
     }
    ],
    "desde_imagen": false,
@@ -10131,7 +10128,7 @@
    "origen": "datos-estructurados",
    "id": "f6e7c5e92b",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-26",
    "genero": "metal"
   },
   {
@@ -10166,7 +10163,7 @@
    "origen": "ticketera",
    "id": "3c39461d6b",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-24"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Vacas (muuoh) - Teatro Tangente | Ciclo de Teatro En Breve Teatro VI versión",
@@ -10236,6 +10233,36 @@
    "agregado": "2026-12-17",
    "actualizado": "2026-12-25",
    "genero": "indie"
+  },
+  {
+   "titulo": "JEFES DE LA COMEDIA 09.01 La Reina",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "La Grifería",
+   "direccion": "Loreley 87, La Reina, Región Metropolitana",
+   "comuna": "La Reina",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "Vuelven los jefes El primer show temático de la comunidad Malgenio. Por primera vez juntos en La Grifería de La Reina Show imperdible",
+   "imagen": "https://img.vamoh.cl/events/4599ed35-bb5d-4db7-946b-426d7f6a82f1.webp?v=9c4aff0f",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/jefes-de-la-comedia-09-01-la-reina-fk1up/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/jefes-de-la-comedia-09-01-la-reina-fk1up/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "4cc327dbc9",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Pedro Mardones: Lanzamiento Ep Bailan las Sombras",
@@ -10375,6 +10402,37 @@
    "id": "3c2cd58c25",
    "agregado": "2026-12-18",
    "actualizado": "2026-12-25"
+  },
+  {
+   "titulo": "fULL, la música de Fulano",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Teatro Aula Magna, Liceo Manuel de Salas",
+   "direccion": "Irarrázaval 3780",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Concierto de fULL interpretando la música de Fulano, repasando los clásicos del jazz rock nacional y estrenando nueva música.",
+   "imagen": "https://www.rockaxis.com/img/newsList/5990998.jpg",
+   "fotos": null,
+   "url": "https://www.portaltickets.cl",
+   "fuentes": [
+    {
+     "nombre": "Rockaxis",
+     "url": "https://www.rockaxis.com/bound-by-love-7/noticia/53091/full-la-musica-de-fulano-abre-2027-con-concierto-en-santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "622567e295",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "rock"
   },
   {
    "titulo": "Chistes del Pi… Stand Up para Parejas Mr Feromonas",
@@ -10738,6 +10796,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/piknic-electronik-pase-de-temporada-2027-21815"
+    },
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/temporada-piknic-2027"
     }
    ],
    "desde_imagen": false,
@@ -10745,7 +10807,7 @@
    "origen": "datos-estructurados",
    "id": "f35a81abe4",
    "agregado": "2026-11-25",
-   "actualizado": "2026-11-25",
+   "actualizado": "2026-12-26",
    "genero": "electronica"
   },
   {
@@ -10784,7 +10846,7 @@
    "origen": "ia",
    "id": "7fe57c0973",
    "agregado": "2026-11-22",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-26",
    "genero": "electronica"
   },
   {
@@ -11101,7 +11163,7 @@
    "origen": "ticketera",
    "id": "cade80a8e6",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-24",
+   "actualizado": "2026-12-26",
    "genero": "jazz"
   },
   {
@@ -11205,7 +11267,7 @@
    "fecha_inicio": "2027-01-13",
    "fecha_fin": "2027-01-24",
    "hora": "19:00",
-   "horario": null,
+   "horario": "Del 13 al 24 de enero de 2027",
    "lugar": "Teatro Municipal de Santiago",
    "direccion": "Agustinas 794",
    "comuna": "Santiago",
@@ -11239,7 +11301,7 @@
    "origen": "ia",
    "id": "df115faab7",
    "agregado": "2026-11-11",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Los Huesos - Festival Teatro a Mil 2027",
@@ -11456,7 +11518,7 @@
    "origen": "datos-estructurados",
    "id": "423ce4f30f",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-25",
+   "actualizado": "2026-12-26",
    "genero": "clasica"
   },
   {
@@ -11685,6 +11747,37 @@
    "agregado": "2026-12-21",
    "actualizado": "2026-12-21",
    "genero": "rock"
+  },
+  {
+   "titulo": "ABBA \"Sinfónico\" en La Serena",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Teatro Vive Centenario, La Serena",
+   "direccion": "Gregorio Cordovez 391, La Serena, Coquimbo",
+   "comuna": "La Serena",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $15.000",
+   "descripcion": "Un total de 19 canciones, dan vida a este homenaje a Abba, donde la música es el gran protagonista. Con visuales que nos recuerdan la época de los 80. El vestuario, simpatía y talento de las cantantes, convierte a este show, en una gran pue",
+   "imagen": "https://img.vamoh.cl/events/1b09e343-d761-4b64-9290-85f42a50a41a.webp?v=9678d3db",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/abba-sinfonico-en-la-serena-k5pye/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/abba-sinfonico-en-la-serena-k5pye/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "921564e265",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
   },
   {
    "titulo": "Esteban Düch — Stand Up Comedy 🎙️",
@@ -12095,6 +12188,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/faces-of-metal-7521a/"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/faces-of-metal-23585"
     }
    ],
    "desde_imagen": false,
@@ -12102,7 +12199,7 @@
    "origen": "datos-estructurados",
    "id": "d548a1f152",
    "agregado": "2026-12-24",
-   "actualizado": "2026-12-24",
+   "actualizado": "2026-12-26",
    "genero": "metal"
   },
   {
@@ -12466,7 +12563,7 @@
    "origen": "ia",
    "id": "dbfe2bce06",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Las Cosas Extraordinarias - Festival Solo Zoco",
@@ -12943,7 +13040,7 @@
    "origen": "ia",
    "id": "46e85b11f6",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20",
+   "actualizado": "2026-12-26",
    "genero": "folclor"
   },
   {
@@ -13789,7 +13886,7 @@
    "origen": "ticketera",
    "id": "928920fca4",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-24",
+   "actualizado": "2026-12-26",
    "genero": "jazz"
   },
   {
@@ -13824,7 +13921,7 @@
    "origen": "ia",
    "id": "8afe8fae59",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-24",
+   "actualizado": "2026-12-26",
    "genero": "clasica"
   },
   {
@@ -14733,7 +14830,7 @@
    "origen": "ia",
    "id": "08c011818a",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Ax el | «despertar» | Sala Scd Bellavista",
@@ -15331,7 +15428,7 @@
    "origen": "ticketera",
    "id": "77510bfab8",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-26",
    "genero": "rock"
   },
   {
@@ -15456,7 +15553,7 @@
    "origen": "ia",
    "id": "87711c03d6",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Exposición temporal \"La orilla que habitamos: infancia, arte y patrimonio costero\"",
@@ -16156,7 +16253,7 @@
    "origen": "datos-estructurados",
    "id": "a3694ca216",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-25"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Exhumar",
@@ -16725,7 +16822,7 @@
    "origen": "ticketera",
    "id": "5547b4ee5b",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-24",
+   "actualizado": "2026-12-26",
    "genero": "jazz"
   },
   {
@@ -16885,7 +16982,7 @@
    "origen": "ia",
    "id": "a181af40be",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Gaymale",
@@ -16918,6 +17015,37 @@
    "actualizado": "2026-12-23"
   },
   {
+   "titulo": "Concierto de Mediodia Luis Orlandini - Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-27",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/2b522290-96d4-42cc-b0d2-f3c874e90691.webp?v=0a492f40",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-de-mediodia-luis-orlandini-frutillar-cfgeq/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-de-mediodia-luis-orlandini-frutillar-cfgeq/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2cc849c484",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
+  },
+  {
    "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 27 ENERO ★ Club Subterráneo",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-27",
@@ -16947,6 +17075,37 @@
    "agregado": "2026-12-24",
    "actualizado": "2026-12-24",
    "genero": "jazz"
+  },
+  {
+   "titulo": "Concierto Vespertino Banda Sinfonica Fach con Coros Locales - Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-27",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $20.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/3d0675f6-419e-4f79-a583-b7fc799520c0.webp?v=d5ecee94",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-vespertino-banda-sinfonica-fach-con-coros-locales-frutillar-asru9/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-vespertino-banda-sinfonica-fach-con-coros-locales-frutillar-asru9/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "acbf528ba1",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
   },
   {
    "titulo": "Concierto de Cierre Orquesta Festival Portillo 2027",
@@ -17061,7 +17220,7 @@
    "origen": "ia",
    "id": "f286a4e5a4",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Luis Slimming / Club San Miguel / 27 de Enero / 22:00 hrs",
@@ -17092,6 +17251,68 @@
    "id": "3cb7d95ee3",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Concierto Mediodia Piotr Pawlak - Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-28",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/f565090b-0c35-4f34-9445-d870b339ea05.webp?v=c3535bdf",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-mediodia-piotr-pawlak-frutillar-7qxgc/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-mediodia-piotr-pawlak-frutillar-7qxgc/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "89db3f762f",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Concierto Vespertino Banda Sinfonica Fach Homenaje Star Wars - Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-28",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $20.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/71965c7e-138c-40f6-9e8b-5c8e4fa36b49.webp?v=39341ac7",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-vespertino-banda-sinfonica-fach-homenaje-star-wars-frutillar-12rgy/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-vespertino-banda-sinfonica-fach-homenaje-star-wars-frutillar-12rgy/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "3dc0746d2f",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "bandas_sonoras"
   },
   {
    "titulo": "Y Vicente + Cualmarcelo | «dejar Partir» y «calendarios» | Sala Scd Bellavista",
@@ -17289,6 +17510,68 @@
    "actualizado": "2026-12-24"
   },
   {
+   "titulo": "Concierto Colun Mediodia Juan Carlos Higuita y Mac Mcclure - Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-29",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/98e33cd5-57c5-421a-8deb-60399ff31bdc.webp?v=93604638",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-colun-mediodia-juan-carlos-higuita-y-mac-mcclure-frutillar-x7e9b/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-colun-mediodia-juan-carlos-higuita-y-mac-mcclure-frutillar-x7e9b/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "debafcc99f",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Concierto Nestle Orquesta de Camara de La Pucv- Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-29",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $20.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/0f3cf7fa-583c-44f5-a71a-9c90da955e14.webp?v=5786d62f",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-nestle-orquesta-de-camara-de-la-pucv-frutillar-66fko/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-nestle-orquesta-de-camara-de-la-pucv-frutillar-66fko/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "34e626dd9b",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Historias de Maltrimonios | Comedia CA660",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-29",
@@ -17483,7 +17766,7 @@
    "origen": "ticketera",
    "id": "50a1437f96",
    "agregado": "2026-11-16",
-   "actualizado": "2026-12-18"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Festival de Las Condes 2027",
@@ -17687,6 +17970,37 @@
    "actualizado": "2026-12-24"
   },
   {
+   "titulo": "Concierto de Mediodia Cuarteto Artes - Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-30",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/b6616e66-accd-4404-9dde-bfac93d09d2b.webp?v=f2dc1603",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-de-mediodia-cuarteto-artes-frutillar-pca5l/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-de-mediodia-cuarteto-artes-frutillar-pca5l/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c6f5ec904e",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Black Fest del Humor + Fiesta 80s 90s",
    "categoria": "standup",
    "fecha_inicio": "2027-01-30",
@@ -17778,6 +18092,37 @@
    "id": "bbeee33ecd",
    "agregado": "2026-12-25",
    "actualizado": "2026-12-25",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Concierto Hicapps Orquesta y Coro Sinfonico Universidad de Concepcion - Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-30",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $28.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/83080d67-6676-4647-b96c-79f9f7b38bcc.webp?v=63640178",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-hicapps-orquesta-y-coro-sinfonico-universidad-de-concepcion-frutillar-89elu/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-hicapps-orquesta-y-coro-sinfonico-universidad-de-concepcion-frutillar-89elu/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "bd3bdd5b6c",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
    "genero": "clasica"
   },
   {
@@ -17881,7 +18226,7 @@
    "origen": "ticketera",
    "id": "6f7aac78ef",
    "agregado": "2026-11-24",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-26",
    "genero": "hiphop"
   },
   {
@@ -17973,7 +18318,7 @@
    "origen": "datos-estructurados",
    "id": "62f03a9854",
    "agregado": "2026-12-22",
-   "actualizado": "2026-12-25"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Hernán Cattaneo",
@@ -18068,6 +18413,37 @@
    "actualizado": "2026-12-23"
   },
   {
+   "titulo": "Concierto Vespertino Orquesta Filarmonica Lago Llanquihue - Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-31",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $20.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/b90bad48-f8c3-49bb-8bf4-8c917d293f3e.webp?v=b03996fa",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-vespertino-orquesta-filarmonica-lago-llanquihue-frutillar-o1gbw/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-vespertino-orquesta-filarmonica-lago-llanquihue-frutillar-o1gbw/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "d945b1f1a0",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
+  },
+  {
    "titulo": "The Jury Experience - Muerte por IA",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-31",
@@ -18098,6 +18474,68 @@
    "actualizado": "2026-12-03"
   },
   {
+   "titulo": "Concierto Vespertino Orquesta Sinfonica Nacional Juvenil- Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-01",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $17.000",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/8f3a62bf-289d-4517-b847-4be04a855c80.webp?v=8a77ec76",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-vespertino-orquesta-sinfonica-nacional-juvenil-frutillar-usfvr/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-vespertino-orquesta-sinfonica-nacional-juvenil-frutillar-usfvr/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "32f2c0f944",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Concierto de Mediodia Duo Montilla-Lecuona- Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-02",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/0fec23ee-46d5-4104-bbdc-b8c83a3f64c2.webp?v=3d16ec01",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-de-mediodia-duo-montilla-lecuona-frutillar-cwrkn/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-de-mediodia-duo-montilla-lecuona-frutillar-cwrkn/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f3f0117080",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Orquesta Sinfónica Nacional de Chile",
    "categoria": "conciertos",
    "fecha_inicio": "2027-02-02",
@@ -18106,7 +18544,7 @@
    "horario": null,
    "lugar": "Teatro del Lago",
    "direccion": "Av. Philippi 1000, Frutillar, Chile",
-   "comuna": null,
+   "comuna": "Frutillar",
    "ciudad": null,
    "region": null,
    "precio": "Desde $18.500",
@@ -18118,6 +18556,10 @@
     {
      "nombre": "semanasmusicales.cl",
      "url": "https://semanasmusicales.cl/eventos/orquesta-sinfonica-nacional-chile-2027"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-vespertino-orquesta-sinfonica-nacional-de-chile-frutillar-xexqn/"
     }
    ],
    "desde_imagen": false,
@@ -18125,7 +18567,7 @@
    "origen": "datos-estructurados",
    "id": "2c06a67f30",
    "agregado": "2026-11-25",
-   "actualizado": "2026-12-05",
+   "actualizado": "2026-12-26",
    "genero": "clasica"
   },
   {
@@ -18157,6 +18599,68 @@
    "id": "f824138e6d",
    "agregado": "2026-12-02",
    "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Concierto de Mediodia Cuarteto Exeter- Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-03",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/904c2331-7dec-4229-ad1f-84e14972da16.webp?v=113742f1",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-de-mediodia-cuarteto-exeter-frutillar-gopnf/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-de-mediodia-cuarteto-exeter-frutillar-gopnf/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "dc028a2690",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Concierto Vespertino Orquesta Sinfonica de Copiapo- Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-03",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $20.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/1ce886b9-2270-44db-95ea-5b22d2aa5070.webp?v=41e77907",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-vespertino-orquesta-sinfonica-de-copiapo-frutillar-ylseo/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-vespertino-orquesta-sinfonica-de-copiapo-frutillar-ylseo/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "cefd4c8ace",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
   },
   {
    "titulo": "La sexualidad secreta de los hombres – 1er Festival Teatro en Stgo",
@@ -18217,6 +18721,68 @@
    "id": "67661baff7",
    "agregado": "2026-12-22",
    "actualizado": "2026-12-22"
+  },
+  {
+   "titulo": "Concierto de Mediodia Io Yamada - Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-04",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/e86ebf98-8152-4aae-bf32-e68fa6437501.webp?v=2d98d36f",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-de-mediodia-io-yamada-frutillar-cs4td/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-de-mediodia-io-yamada-frutillar-cs4td/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "51deb7f7d4",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Concierto Kaufmann Orquesta y Coro Sinfonico Nacional de Chile- Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-04",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $28.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/77dbd840-26b5-42d7-9727-84b17d3a5771.webp?v=d738e9bf",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-kaufmann-orquesta-y-coro-sinfonico-nacional-de-chile-frutillar-xqm6h/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-kaufmann-orquesta-y-coro-sinfonico-nacional-de-chile-frutillar-xqm6h/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "0aa88373be",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "clasica"
   },
   {
    "titulo": "D'espairsRay",
@@ -19895,7 +20461,7 @@
    "origen": "ticketera",
    "id": "b291488b46",
    "agregado": "2026-11-24",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-26",
    "genero": "indie"
   },
   {
@@ -20616,7 +21182,7 @@
    "origen": "ia",
    "id": "16ea2e2edf",
    "agregado": "2026-11-28",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Lollapalooza Chile 2027",
@@ -20721,7 +21287,7 @@
    "fecha_inicio": "2027-03-12",
    "fecha_fin": "2027-03-13",
    "hora": null,
-   "horario": null,
+   "horario": "12 y 13 de marzo de 2027",
    "lugar": "Teatro Municipal de Santiago",
    "direccion": "Agustinas 792",
    "comuna": "Santiago",
@@ -20743,7 +21309,7 @@
    "origen": "ia",
    "id": "6655daf697",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23",
+   "actualizado": "2026-12-26",
    "genero": "clasica"
   },
   {
@@ -20895,7 +21461,7 @@
    "fecha_inicio": "2027-03-14",
    "fecha_fin": null,
    "hora": "19:00",
-   "horario": null,
+   "horario": "14 de marzo de 2027",
    "lugar": "Teatro Municipal de Santiago",
    "direccion": "Agustinas 794",
    "comuna": "Santiago",
@@ -20933,7 +21499,7 @@
    "origen": "ia",
    "id": "2d1b8d98d8",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-24",
+   "actualizado": "2026-12-26",
    "genero": "rock"
   },
   {
@@ -21125,10 +21691,10 @@
    "horario": null,
    "lugar": "Fundación CorpArtes",
    "direccion": "Rosario Nte 660, Las Condes, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Las Condes",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $33.000",
    "descripcion": "✨ ¡POR PRIMERA VEZ EN CHILE! CÉLINE DION SINFÓNICO ✨El homenaje definitivo a una de las voces más extraordinarias de todos los tiempos.Merlin Comunicaciones tra",
    "imagen": "https://cdn.keai.cl/events/21882-6d297a12a97d532a27f93c1acc99aab0.jpg",
    "fotos": null,
@@ -21137,6 +21703,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/celine-dion-sinfonico-21882"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/celine-dion-sinfonico-soguj/"
     }
    ],
    "desde_imagen": false,
@@ -21144,7 +21714,7 @@
    "origen": "datos-estructurados",
    "id": "092dc686b2",
    "agregado": "2026-11-26",
-   "actualizado": "2026-11-26",
+   "actualizado": "2026-12-26",
    "genero": "clasica"
   },
   {
@@ -21184,7 +21754,7 @@
    "fecha_inicio": "2027-03-19",
    "fecha_fin": "2027-03-20",
    "hora": null,
-   "horario": null,
+   "horario": "Del 19 al 20 de marzo de 2027",
    "lugar": "Sala Arrau, Teatro Municipal de Santiago",
    "direccion": "Agustinas 792",
    "comuna": "Santiago",
@@ -21206,7 +21776,7 @@
    "origen": "ia",
    "id": "63aba18445",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23",
+   "actualizado": "2026-12-26",
    "genero": "clasica"
   },
   {
@@ -21845,7 +22415,7 @@
    "fecha_inicio": "2027-04-01",
    "fecha_fin": "2027-04-13",
    "hora": null,
-   "horario": null,
+   "horario": "Del 1 al 13 de abril de 2027",
    "lugar": "Teatro Municipal de Santiago",
    "direccion": "Agustinas 792",
    "comuna": "Santiago",
@@ -21867,7 +22437,7 @@
    "origen": "ia",
    "id": "871d9a16ae",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "Slash - Featuring Myles Kennedy and The Conspirators",
@@ -21969,7 +22539,7 @@
    "origen": "ticketera",
    "id": "5bee689dbc",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-26",
    "genero": "electronica"
   },
   {
@@ -22137,7 +22707,7 @@
    "origen": "datos-estructurados",
    "id": "9c9b8906be",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-24"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "KOKOROKO",
@@ -22726,7 +23296,7 @@
    "origen": "ticketera",
    "id": "2bfe775c8d",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-26",
    "genero": "indie"
   },
   {
@@ -23374,7 +23944,7 @@
    "origen": "ticketera",
    "id": "e4deb4ca02",
    "agregado": "2026-11-24",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-26",
    "genero": "indie"
   },
   {
@@ -23458,7 +24028,7 @@
    "origen": "ticketera",
    "id": "e56aa785eb",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-19",
+   "actualizado": "2026-12-26",
    "genero": "metal"
   },
   {
@@ -24282,7 +24852,7 @@
    "origen": "ticketera",
    "id": "24eb75f560",
    "agregado": "2026-11-16",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-26",
    "genero": "cumbia"
   },
   {
@@ -24827,7 +25397,7 @@
    "origen": "ticketera",
    "id": "beae25a1cd",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-26",
    "genero": "rock"
   },
   {
@@ -25512,7 +26082,7 @@
    "origen": "datos-estructurados",
    "id": "5df9454575",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "SAFA - Santiago Festival de las Artes",
@@ -25665,7 +26235,7 @@
    "origen": "ticketera",
    "id": "0ab10c1c28",
    "agregado": "2026-12-02",
-   "actualizado": "2026-12-18",
+   "actualizado": "2026-12-26",
    "genero": "otros"
   },
   {
