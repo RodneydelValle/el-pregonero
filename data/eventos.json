@@ -1,31 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-26T12:57-03:00",
+ "actualizado": "2026-12-26T16:53-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-26T12:57-03:00",
+  "fecha": "2026-12-26T16:53-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 59,
-  "nuevos_esta_vez": 21,
+  "eventos_nuevos": 45,
+  "nuevos_esta_vez": 4,
   "nuevos_ids": [
-   "0452ed2ac9",
-   "2f7727ff39",
-   "438c8bf2a5",
-   "c284cdda71",
-   "8c8c439754",
-   "8d969ce9fa",
-   "1b7f60e6ab",
-   "d1b84b74e7",
-   "2e5b1f686e",
-   "9ea691e8c4",
-   "e9e5ebdfb4",
-   "e78dd3749e",
-   "d01da54697",
-   "b1dd80d862",
-   "54e57815c1",
-   "ccf88e7999",
-   "1834815db3",
-   "f80030f5cc",
    "f934b8a477",
    "6977e698b9",
    "36b3001a2b",
@@ -66,27 +48,13 @@
    "9a48319f7e",
    "622567e295",
    "4cc327dbc9",
-   "962df12d37"
+   "962df12d37",
+   "c59ee9de2c",
+   "0c215f7ed7",
+   "3fa7622f56",
+   "bff4b9d8c7"
   ],
   "nuevos_desde": {
-   "0452ed2ac9": "2026-12-25T14:10-03:00",
-   "2f7727ff39": "2026-12-25T14:10-03:00",
-   "438c8bf2a5": "2026-12-25T14:10-03:00",
-   "c284cdda71": "2026-12-25T14:10-03:00",
-   "8c8c439754": "2026-12-25T14:10-03:00",
-   "8d969ce9fa": "2026-12-25T14:10-03:00",
-   "1b7f60e6ab": "2026-12-25T14:10-03:00",
-   "d1b84b74e7": "2026-12-25T14:10-03:00",
-   "2e5b1f686e": "2026-12-25T14:10-03:00",
-   "9ea691e8c4": "2026-12-25T14:10-03:00",
-   "e9e5ebdfb4": "2026-12-25T14:10-03:00",
-   "e78dd3749e": "2026-12-25T14:10-03:00",
-   "d01da54697": "2026-12-25T14:10-03:00",
-   "b1dd80d862": "2026-12-25T14:10-03:00",
-   "54e57815c1": "2026-12-25T14:10-03:00",
-   "ccf88e7999": "2026-12-25T14:10-03:00",
-   "1834815db3": "2026-12-25T14:10-03:00",
-   "f80030f5cc": "2026-12-25T14:10-03:00",
    "f934b8a477": "2026-12-25T18:59-03:00",
    "6977e698b9": "2026-12-25T18:59-03:00",
    "36b3001a2b": "2026-12-25T18:59-03:00",
@@ -127,25 +95,27 @@
    "9a48319f7e": "2026-12-26T12:57-03:00",
    "622567e295": "2026-12-26T12:57-03:00",
    "4cc327dbc9": "2026-12-26T12:57-03:00",
-   "962df12d37": "2026-12-26T12:57-03:00"
+   "962df12d37": "2026-12-26T12:57-03:00",
+   "c59ee9de2c": "2026-12-26T16:53-03:00",
+   "0c215f7ed7": "2026-12-26T16:53-03:00",
+   "3fa7622f56": "2026-12-26T16:53-03:00",
+   "bff4b9d8c7": "2026-12-26T16:53-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 20,
+  "llamadas_ia": 3,
   "ia_sin_cupo": false,
   "ultima_completa": "2026-12-26T12:42-03:00",
-  "modo": "completa",
-  "paginas_revisadas": 4,
-  "busquedas": 107,
-  "fuentes_fijas": 18,
-  "errores": 10,
-  "noticias_desde": "2026-12-25",
-  "noticias_viejas_descartadas": 358,
-  "instagram_buscador": 0,
-  "redes_vistas": 0,
-  "generos_ia": 7,
-  "imagenes_encontradas": 1
+  "modo": "rapida",
+  "paginas_revisadas": 0,
+  "busquedas": 0,
+  "fuentes_fijas": 7,
+  "errores": 2,
+  "noticias_desde": "2026-12-26",
+  "noticias_viejas_descartadas": 0,
+  "generos_ia": 3,
+  "imagenes_encontradas": 0
  },
- "total": 788,
+ "total": 792,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -1014,6 +984,44 @@
    "actualizado": "2026-12-26"
   },
   {
+   "titulo": "Exhibición \"Por ambos lados\" en el Museo de Arte Contemporáneo",
+   "categoria": "museos",
+   "fecha_inicio": "2026-09-26",
+   "fecha_fin": "2027-01-24",
+   "hora": "11:00",
+   "horario": "Todos los días (excepto el lunes)",
+   "lugar": "MAC - Quinta Normal",
+   "direccion": "Av Matucana 464",
+   "comuna": "Quinta Normal",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Exhibición \"Por ambos lados\" en MAC Quinta Normal.",
+   "imagen": "https://artes.uchile.cl/dam/jcr:9f48b7e7-b6cf-47f3-b947-1ecb0a416058/exposicion-por-ambos--lados.jpg",
+   "fotos": null,
+   "url": "https://artes.uchile.cl/agenda/exposiciones/2",
+   "fuentes": [
+    {
+     "nombre": "artes.uchile.cl",
+     "url": "https://artes.uchile.cl/agenda/exposiciones/2"
+    },
+    {
+     "nombre": "artes.uchile.cl",
+     "url": "https://artes.uchile.cl/agenda/exposiciones"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/exhibicion-por-ambos-lados-en-el-museo-de-arte-contemporaneo-mmd9m/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "421b449cb7",
+   "agregado": "2026-11-21",
+   "actualizado": "2026-12-26"
+  },
+  {
    "titulo": "En la Punta de la Lengua - Lizi Sánchez",
    "categoria": "museos",
    "fecha_inicio": "2026-09-26",
@@ -1084,40 +1092,6 @@
    "id": "965527d5e7",
    "agregado": "2026-11-07",
    "actualizado": "2026-12-26"
-  },
-  {
-   "titulo": "Exhibición \"Por ambos lados\" en el Museo de Arte Contemporáneo",
-   "categoria": "museos",
-   "fecha_inicio": "2026-09-26",
-   "fecha_fin": "2027-01-24",
-   "hora": null,
-   "horario": "Todos los días (excepto el lunes)",
-   "lugar": "MAC - Quinta Normal",
-   "direccion": "Av Matucana 464",
-   "comuna": "Quinta Normal",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Exhibición \"Por ambos lados\" en MAC Quinta Normal.",
-   "imagen": "https://artes.uchile.cl/dam/jcr:9f48b7e7-b6cf-47f3-b947-1ecb0a416058/exposicion-por-ambos--lados.jpg",
-   "fotos": null,
-   "url": "https://artes.uchile.cl/agenda/exposiciones/2",
-   "fuentes": [
-    {
-     "nombre": "artes.uchile.cl",
-     "url": "https://artes.uchile.cl/agenda/exposiciones/2"
-    },
-    {
-     "nombre": "artes.uchile.cl",
-     "url": "https://artes.uchile.cl/agenda/exposiciones"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "421b449cb7",
-   "agregado": "2026-11-21",
-   "actualizado": "2026-12-01"
   },
   {
    "titulo": "Exposición \"Estratos. Cartografías del tiempo\"",
@@ -6951,6 +6925,36 @@
    "genero": "cumbia"
   },
   {
+   "titulo": "Año Nuevo 2027 Open Hotel con la Primera Generación del Reggaeton",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-31",
+   "fecha_fin": "2027-01-01",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Open Hotel Quillota",
+   "direccion": "Rafael Ariztía 527, Quillota, Valparaíso",
+   "comuna": "Quillota",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.000",
+   "descripcion": "🔥 ¡QUILLOTA, ESTE AÑO NUEVO LO RECIBIMOS CON LA FIESTA MAS CALIENTE DE LA REGIÓN! 🔥 Este jueves 31 de diciembre, junta a tu gente y ven a recibir el 2027 en Open Hotel Quillota. La cuenta regresiva se grita entre todos, el brindis se hace c",
+   "imagen": "https://img.vamoh.cl/events/ec05e91d-0f0a-45e6-bace-01a38fda344e.webp?v=d51499bd",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/ano-nuevo-2027-open-hotel-con-la-primera-generacion-del-reggaeton-do84k/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/ano-nuevo-2027-open-hotel-con-la-primera-generacion-del-reggaeton-do84k/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "0c215f7ed7",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26"
+  },
+  {
    "titulo": "Reload 2027: Fiesta de Año Nuevo en el Club Hípico",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-31",
@@ -7874,6 +7878,10 @@
     {
      "nombre": "Matucana 100 (teatro)",
      "url": "https://www.m100.cl/programacion/teatro/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/teatro-a-mil-2027-0x9hs/"
     }
    ],
    "desde_imagen": false,
@@ -7881,7 +7889,7 @@
    "origen": "datos-estructurados",
    "id": "caf67bfcd5",
    "agregado": "2026-11-28",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-26"
   },
   {
    "titulo": "La clausura del amor",
@@ -14998,6 +15006,37 @@
    "actualizado": "2026-12-23"
   },
   {
+   "titulo": "The Legend en Concierto - Talcahuano",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": "2027-01-23",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Espacio Marina",
+   "direccion": "Calle B 6607 Brisa del Sol, Talcahuano, Bío Bío",
+   "comuna": "Talcahuano",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $20.700",
+   "descripcion": null,
+   "imagen": "https://img.vamoh.cl/events/9abad0e0-cd2f-42d2-b0a1-8c724edcbdba.webp?v=f9c76020",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/the-legend-en-concierto-talcahuano-r2ko9/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/the-legend-en-concierto-talcahuano-r2ko9/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "3fa7622f56",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "bandas_sonoras"
+  },
+  {
    "titulo": "La Loquilla Paula Stand Up + Tarot en El Club San Miguel 22 de Enero 22:00 Hrs",
    "categoria": "standup",
    "fecha_inicio": "2027-01-22",
@@ -18168,6 +18207,37 @@
    "actualizado": "2026-12-05"
   },
   {
+   "titulo": "The Legend en Concierto - Coquimbo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-30",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Auditorio Consistorial Municipalidad de Coquimbo",
+   "direccion": "Avenida Varela 1112, Coquimbo",
+   "comuna": "Coquimbo",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $20.700",
+   "descripcion": null,
+   "imagen": "https://img.vamoh.cl/events/5a783563-d00c-4eae-b6df-7c0aa1bcfbc7.webp?v=45cd4f6c",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/the-legend-en-concierto-coquimbo-ybx6o/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/the-legend-en-concierto-coquimbo-ybx6o/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "bff4b9d8c7",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "bandas_sonoras"
+  },
+  {
    "titulo": "Family Nu Metal Fest",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-30",
@@ -18472,6 +18542,37 @@
    "id": "4599a3db89",
    "agregado": "2026-11-15",
    "actualizado": "2026-12-03"
+  },
+  {
+   "titulo": "Concierto Cecinas Llanquihue de Mediodia Trio Lircay - Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-01",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/95cd3ae7-f38b-4141-a857-469059cd3ef0.webp?v=1ebe3209",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-cecinas-llanquihue-de-mediodia-trio-lircay-frutillar-x9988/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-cecinas-llanquihue-de-mediodia-trio-lircay-frutillar-x9988/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c59ee9de2c",
+   "agregado": "2026-12-26",
+   "actualizado": "2026-12-26",
+   "genero": "folclor"
   },
   {
    "titulo": "Concierto Vespertino Orquesta Sinfonica Nacional Juvenil- Frutillar",
