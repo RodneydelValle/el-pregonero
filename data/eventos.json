@@ -1,27 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-25T18:59-03:00",
+ "actualizado": "2026-12-25T23:34-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-25T18:59-03:00",
+  "fecha": "2026-12-25T23:34-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 66,
+  "eventos_nuevos": 62,
   "nuevos_esta_vez": 10,
   "nuevos_ids": [
-   "b20a4d48f0",
-   "153052c641",
-   "03e746ed22",
-   "b698d11da6",
-   "224015633d",
-   "2b3d357743",
-   "e36f8225ca",
-   "b7e8b5814b",
-   "5c18c3eb87",
-   "3902b9224f",
-   "3d30723106",
-   "62b87f01a8",
-   "9e9b047cc7",
-   "676be83ce7",
    "a7fba3bb0c",
    "5ca4fe5ed1",
    "c4f475cc3b",
@@ -73,23 +59,19 @@
    "77b10c9b95",
    "b812e9fadc",
    "65e3264bf7",
-   "b6f661bead"
+   "b6f661bead",
+   "d682a2d844",
+   "94b3bc8998",
+   "5622c23911",
+   "c9780242c8",
+   "6287e0c5c4",
+   "d287ce1579",
+   "05a9211a44",
+   "649fdb8bb8",
+   "56262cb025",
+   "3edd1f05b1"
   ],
   "nuevos_desde": {
-   "b20a4d48f0": "2026-12-24T19:01-03:00",
-   "153052c641": "2026-12-24T19:01-03:00",
-   "03e746ed22": "2026-12-24T19:01-03:00",
-   "b698d11da6": "2026-12-24T19:01-03:00",
-   "224015633d": "2026-12-24T19:01-03:00",
-   "2b3d357743": "2026-12-24T19:01-03:00",
-   "e36f8225ca": "2026-12-24T19:01-03:00",
-   "b7e8b5814b": "2026-12-24T19:01-03:00",
-   "5c18c3eb87": "2026-12-24T19:01-03:00",
-   "3902b9224f": "2026-12-24T19:01-03:00",
-   "3d30723106": "2026-12-24T19:01-03:00",
-   "62b87f01a8": "2026-12-24T19:01-03:00",
-   "9e9b047cc7": "2026-12-24T19:01-03:00",
-   "676be83ce7": "2026-12-24T19:01-03:00",
    "a7fba3bb0c": "2026-12-24T23:50-03:00",
    "5ca4fe5ed1": "2026-12-24T23:50-03:00",
    "c4f475cc3b": "2026-12-24T23:50-03:00",
@@ -141,23 +123,35 @@
    "77b10c9b95": "2026-12-25T18:59-03:00",
    "b812e9fadc": "2026-12-25T18:59-03:00",
    "65e3264bf7": "2026-12-25T18:59-03:00",
-   "b6f661bead": "2026-12-25T18:59-03:00"
+   "b6f661bead": "2026-12-25T18:59-03:00",
+   "d682a2d844": "2026-12-25T23:34-03:00",
+   "94b3bc8998": "2026-12-25T23:34-03:00",
+   "5622c23911": "2026-12-25T23:34-03:00",
+   "c9780242c8": "2026-12-25T23:34-03:00",
+   "6287e0c5c4": "2026-12-25T23:34-03:00",
+   "d287ce1579": "2026-12-25T23:34-03:00",
+   "05a9211a44": "2026-12-25T23:34-03:00",
+   "649fdb8bb8": "2026-12-25T23:34-03:00",
+   "56262cb025": "2026-12-25T23:34-03:00",
+   "3edd1f05b1": "2026-12-25T23:34-03:00"
   },
   "horas_nuevos": 24,
   "llamadas_ia": 3,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-25T13:52-03:00",
-  "modo": "rapida",
+  "ultima_completa": "2026-12-25T23:21-03:00",
+  "modo": "completa",
   "paginas_revisadas": 0,
-  "busquedas": 0,
+  "busquedas": 107,
   "fuentes_fijas": 7,
-  "errores": 2,
+  "errores": 7,
   "noticias_desde": "2026-12-25",
-  "noticias_viejas_descartadas": 0,
-  "generos_ia": 2,
+  "noticias_viejas_descartadas": 397,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
+  "generos_ia": 1,
   "imagenes_encontradas": 0
  },
- "total": 760,
+ "total": 770,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -3917,6 +3911,36 @@
    "actualizado": "2026-12-20"
   },
   {
+   "titulo": "Tercer ciclo de exposiciones CNAC y concierto de Paula OS",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-05",
+   "fecha_fin": "2027-03-14",
+   "hora": "10:00",
+   "horario": null,
+   "lugar": "Centro Nacional de Arte Contemporáneo Cerrillos",
+   "direccion": "Centro Nacional de Arte Contemporáneo Cerrillos Avenida Pedro Aguirre Cerda 6100 Cerrillos Región Metropolitana de Santiago.",
+   "comuna": "Cerrillos",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "En el marco de la conmemoración de sus 10 años, el Centro Nacional de Arte Contemporáneo Cerrillos (CNAC) presenta tres exposiciones que exploran los vínculos entre la música, el sonido, la imagen y la tecnología. La inauguración se realiza",
+   "imagen": "https://img.vamoh.cl/events/55664f96-8d99-40a4-a110-add3d2c1cd93.webp?v=9681ceb1",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/tercer-ciclo-de-exposiciones-cnac-y-concierto-de-paula-os-oemy1/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/tercer-ciclo-de-exposiciones-cnac-y-concierto-de-paula-os-oemy1/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "5622c23911",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
    "titulo": "La fantástica vida de los Martinolio",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-05",
@@ -5001,15 +5025,19 @@
    "comuna": "Ñuñoa",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "Desde $6.600",
    "descripcion": "Show de stand-up navideño con tres comediantes en el Teatro El Cachafaz.",
-   "imagen": null,
+   "imagen": "https://img.vamoh.cl/events/94ce0d4c-ec92-45c3-b3e0-b41487eef9b5.webp?v=bf74eaa0",
    "fotos": null,
    "url": "https://www.elcachafaz.cl/",
    "fuentes": [
     {
      "nombre": "El Cachafaz",
      "url": "https://www.elcachafaz.cl/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-los-3-reyes-vagos-sabado-26-diciembre-19hrs-8999o/"
     }
    ],
    "desde_imagen": false,
@@ -5017,7 +5045,7 @@
    "origen": "ia",
    "id": "61279057a9",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-23"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "COMEDIA FUERTE 26.12 La Grifería La Reina",
@@ -5122,10 +5150,10 @@
    "horario": null,
    "lugar": "La Chimba - Cantina Nacional",
    "direccion": "Constitución 241, Local J, 7520291 Providencia, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Providencia",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $4.000",
    "descripcion": "A¡Prepárate para cerrar el año con una experiencia sonora inolvidable! 🎶✨ Este 26 de diciembre, Los Asociados llegan a La Ch",
    "imagen": "https://cdn.keai.cl/events/22194-2f0200960ad23607792e09c6f3749a56.jpg",
    "fotos": null,
@@ -5134,6 +5162,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/los-asociados-concierto-de-fin-de-ano-en-la-chimba-22194"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/los-asociados-concierto-de-fin-de-ano-a8nqt/"
     }
    ],
    "desde_imagen": false,
@@ -5141,7 +5173,7 @@
    "origen": "datos-estructurados",
    "id": "5831ec8a09",
    "agregado": "2026-12-02",
-   "actualizado": "2026-12-02",
+   "actualizado": "2026-12-25",
    "genero": "cumbia"
   },
   {
@@ -5153,10 +5185,10 @@
    "horario": null,
    "lugar": "Sala RBX",
    "direccion": "Av. Vicuña Mackenna 1220, Ñuñoa, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Ñuñoa",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $8.500",
    "descripcion": "Descubre 4 FORMAS DISTINTAS DE HACER DEATH METAL EN RBX en Keai. Evento en Ñuñoa el 26/12/2026.",
    "imagen": "https://cdn.keai.cl/events/22860-d7ff112f4aa43ac3caf26b26e55ada76.jpg",
    "fotos": null,
@@ -5165,6 +5197,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/4-formas-distintas-de-hacer-death-metal-en-rbx-22860"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/4-formas-distintas-de-hacer-death-metal-en-rbx-kqp6v/"
     }
    ],
    "desde_imagen": false,
@@ -5172,7 +5208,7 @@
    "origen": "datos-estructurados",
    "id": "0889d9ca37",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-17",
+   "actualizado": "2026-12-25",
    "genero": "metal"
   },
   {
@@ -6170,10 +6206,10 @@
    "horario": null,
    "lugar": "Centro Cultural Teatro del Puente",
    "direccion": "Río Mapocho, entre puentes Pío Nono y Purísima, 8420488 Santiago, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Recoleta",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $8.476",
    "descripcion": "BEREEste 28 de diciembre, BERE llega al Teatro del Puente con un concierto especial para cerrar el año junto a su público. Será una noche para reencontrarse, ce",
    "imagen": "https://cdn.keai.cl/events/22233-6364632777c0e5bb1d78a08befad81ea.png",
    "fotos": null,
@@ -6182,6 +6218,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/concierto-bere-22233"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-bere-6wfs5/"
     }
    ],
    "desde_imagen": false,
@@ -6189,7 +6229,7 @@
    "origen": "datos-estructurados",
    "id": "e1d1004174",
    "agregado": "2026-12-02",
-   "actualizado": "2026-12-02",
+   "actualizado": "2026-12-25",
    "genero": "indie"
   },
   {
@@ -7576,6 +7616,37 @@
    "agregado": "2026-11-07",
    "actualizado": "2026-11-07",
    "genero": "metal"
+  },
+  {
+   "titulo": "Los Mirlos 50 años de Cumbia Psicodelica Amazonica en Trotamundos",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-02",
+   "fecha_fin": "2027-01-03",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Trotamundos Valparaíso",
+   "direccion": "Blanco 1253",
+   "comuna": "Valparaíso",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $13.000",
+   "descripcion": "🌴 ¡RECIBAMOS EL 2027 CON TODA LA ENERGÍA CÓSMICA AMAZÓNICA! 🌀 Que este nuevo año nos encuentre bailando, vibrando alto y compartiendo buenas energías. Directamente desde la selva peruana, LOS MIRLOS regresan a Trotamundos Valparaíso para ce",
+   "imagen": "https://img.vamoh.cl/events/afaec262-e31f-45d4-af35-aa1180321d56.webp?v=a7c996de",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/los-mirlos-50-anos-de-cumbia-psicodelica-amazonica-en-trotamundos-tbw3b/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/los-mirlos-50-anos-de-cumbia-psicodelica-amazonica-en-trotamundos-tbw3b/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "94b3bc8998",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "cumbia"
   },
   {
    "titulo": "Parecido a la felicidad",
@@ -12217,11 +12288,42 @@
    "genero": "hiphop"
   },
   {
+   "titulo": "Hip Hop Nautas",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": null,
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Pirka Eventos",
+   "direccion": "Sitio 7 Ayllu Poconche, II Región, San Pedro de Atacama",
+   "comuna": "San Pedro de Atacama",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $10.000",
+   "descripcion": "*HIP HOP NAUTAS - San Pedro de Atacama* Una noche donde el desierto se convierte en escenario. Hip Hop, astronomía y cultura local bajo uno de los cielos más limpios del planeta. Por primera vez en San Pedro de Atacama: *PORTAVOZ*, uno de l",
+   "imagen": "https://img.vamoh.cl/events/74b5f79b-c5aa-46e9-b958-b220a725c1dc.webp?v=98921415",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/hip-hop-nautas-n2ebv/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/hip-hop-nautas-n2ebv/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "d682a2d844",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "hiphop"
+  },
+  {
    "titulo": "Batalla de Comediantes",
    "categoria": "standup",
    "fecha_inicio": "2027-01-15",
    "fecha_fin": "2027-01-29",
-   "hora": null,
+   "hora": "22:15",
    "horario": "Funciones: 15, 22 y 29 de enero",
    "lugar": "Teatro Cachafaz",
    "direccion": "Av. Italia 1679, Ñuñoa, Región Metropolitana",
@@ -12249,6 +12351,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/show-de-stand-up-batalla-de-comediantes-viernes-15-enero-22-15-hrs-uqg5z/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-batalla-de-comediantes-viernes-29-enero-22-15-hrs-p5k32/"
     }
    ],
    "desde_imagen": false,
@@ -13077,6 +13183,37 @@
    "agregado": "2026-12-21",
    "actualizado": "2026-12-24",
    "genero": "jazz"
+  },
+  {
+   "titulo": "La Cumbia nos junta Sesión 2 - El Dipy",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": "2027-01-17",
+   "hora": "23:00",
+   "horario": null,
+   "lugar": "Circulo Italiano",
+   "direccion": "Chiloé 1101",
+   "comuna": "Punta Arenas",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $10.000",
+   "descripcion": "La Cumbia Nos Junta vuelve con su Sesión 2 🌴 Después de una Sesión 1 que repletó el Círculo Italiano, volvemos con EL DIPY y su banda en vivo, uno de los nombres más fuertes de la cumbia argentina, por primera vez en Punta Arenas. 🎧 DJ Tuvy",
+   "imagen": "https://img.vamoh.cl/events/1e3e5ca7-56eb-4788-a5d6-f3fa4be2d887.webp?v=e74fcfad",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/la-cumbia-nos-junta-sesion-2-el-dipy-txb8b/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/la-cumbia-nos-junta-sesion-2-el-dipy-txb8b/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "6287e0c5c4",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "cumbia"
   },
   {
    "titulo": "Chiqui Aguayo",
@@ -14762,6 +14899,36 @@
    "id": "281735d908",
    "agregado": "2026-12-23",
    "actualizado": "2026-12-23"
+  },
+  {
+   "titulo": "La Loquilla Paula Stand Up + Tarot en El Club San Miguel 22 de Enero 22:00 Hrs",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": "2027-01-23",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Club de San Miguel",
+   "direccion": "Llano Subercaseaux 3597",
+   "comuna": "San Miguel",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.900",
+   "descripcion": "La tremenda comediante y tarotista Loquilla Paula, llega por primera vez al Club de San Miguel. Furor en redes sociales, no te pierdas este evento que más que un show es una experiencia.",
+   "imagen": "https://img.vamoh.cl/events/123a0730-aebd-4120-8316-1f7edb97db18.webp?v=50768a15",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/la-loquilla-paula-stand-up-tarot-en-el-club-san-miguel-22-de-enero-22-00-hrs-0gqau/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/la-loquilla-paula-stand-up-tarot-en-el-club-san-miguel-22-de-enero-22-00-hrs-0gqau/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "56262cb025",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Arde",
@@ -16492,6 +16659,37 @@
    "genero": "bandas_sonoras"
   },
   {
+   "titulo": "Concierto Orquesta Rancagua - Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/18cfa92d-ade6-496f-a66a-6e0795cdeee9.webp?v=67cbc45a",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-orquesta-rancagua-frutillar-wbs0w/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-orquesta-rancagua-frutillar-wbs0w/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "d287ce1579",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Nacho Mena Cuarteto",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-26",
@@ -17099,10 +17297,10 @@
    "horario": null,
    "lugar": "Rosario Norte, 660, Las Condes",
    "direccion": "Rosario Norte, 660, Las Condes",
-   "comuna": null,
+   "comuna": "Las Condes",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $23.000",
    "descripcion": "Historias de MALtrimoniosCOMEDIA EN CA660Renata Bravo y Christian ZuñigaVIERNES 29 ENERO | 20:00 HRS.¡Historias de MALtrimonios cumple 10 años de éxito!Renata B",
    "imagen": "https://cdn.keai.cl/events/22016-3024372ca3e9a2240469229f8dab87c9.jpg",
    "fotos": null,
@@ -17111,6 +17309,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/historias-de-maltrimonios-comedia-ca660-22016"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/historias-de-maltrimonios-comedia-ca660-wkpwu/"
     }
    ],
    "desde_imagen": false,
@@ -17118,7 +17320,7 @@
    "origen": "datos-estructurados",
    "id": "104546ff80",
    "agregado": "2026-11-28",
-   "actualizado": "2026-11-28"
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Re-producirse",
@@ -17187,6 +17389,36 @@
    "id": "de39d88ab1",
    "agregado": "2026-12-24",
    "actualizado": "2026-12-24"
+  },
+  {
+   "titulo": "Comedia Fuerte Show Lgtb en El Club San Miguel 29 de Enero 22:00 Hrs",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-29",
+   "fecha_fin": "2027-01-30",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Club de San Miguel",
+   "direccion": "Llano Subercaseaux 3597",
+   "comuna": "San Miguel",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.750",
+   "descripcion": "El show más cola del circuito llega por primera vez al Club de San Miguel. Standup homosexual sin filtros. No te pierdas a Mauro Rojas, el Subiabre y Faba Rocha",
+   "imagen": "https://img.vamoh.cl/events/2bee3a77-a06b-43b4-bfc7-ecf0f500a2dc.webp?v=663b1753",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/comedia-fuerte-show-lgtb-en-el-club-san-miguel-29-de-enero-22-00-hrs-pl431/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/comedia-fuerte-show-lgtb-en-el-club-san-miguel-29-de-enero-22-00-hrs-pl431/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "3edd1f05b1",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Luis Lambis y su Cumbia Colombiana – Casino Arturo Prat La Cruz",
@@ -17453,6 +17685,36 @@
    "id": "02c5fff8d9",
    "agregado": "2026-11-13",
    "actualizado": "2026-12-24"
+  },
+  {
+   "titulo": "Black Fest del Humor + Fiesta 80s 90s",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-30",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Parque La Araucana La Florida",
+   "direccion": "Walker Martínez 2295, La Florida, Región Metropolitana",
+   "comuna": "La Florida",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $10.000",
+   "descripcion": "LLEGA EL PRIMER BLACK FEST DEL HUMOR + FIESTA 80S 90S",
+   "imagen": "https://img.vamoh.cl/events/4a1e722d-fc59-4453-a4e5-d5a21938637f.webp?v=c36a125d",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/black-fest-del-humor-fiesta-80s-90s-chnfg/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/black-fest-del-humor-fiesta-80s-90s-chnfg/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "649fdb8bb8",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25"
   },
   {
    "titulo": "Silksong: En concierto",
@@ -17743,6 +18005,37 @@
    "agregado": "2026-11-22",
    "actualizado": "2026-11-22",
    "genero": "electronica"
+  },
+  {
+   "titulo": "Concierto de Mediodia Trio Nayades - Frutillar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-31",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Teatro del Lago",
+   "direccion": "Av. Philippi 1000, Frutillar, Los Lagos",
+   "comuna": "Frutillar",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.500",
+   "descripcion": "Políticas de Compra y Asistencia • Las entradas son transferibles y responsabilidad de quien las utilice. • Acceso al Teatro: 45 minutos antes del concierto. • No se permite ingreso una vez iniciado el espectáculo; solo en pausa. • Cambios",
+   "imagen": "https://img.vamoh.cl/events/84ce9269-4cfa-46cd-9e03-c34001df1345.webp?v=6501b02c",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-de-mediodia-trio-nayades-frutillar-bknpq/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-de-mediodia-trio-nayades-frutillar-bknpq/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c9780242c8",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "clasica"
   },
   {
    "titulo": "Studio Ghibli Sinfónico en Coquimbo",
@@ -24638,10 +24931,10 @@
    "horario": null,
    "lugar": "Teatro Azares",
    "direccion": "Huérfanos 2146, 8340464 Santiago, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Santiago",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $15.000",
    "descripcion": "¡Bienvenidos a NIER REPLICANT EN CONCIERTO! Te invitamos a recorrer este viaje musical que dará vida a la historia anterior a Nier Automata. La Mi",
    "imagen": "https://cdn.keai.cl/events/22113-8a212f3dcbeaae39dbbfb3276c79f4b1.jpg",
    "fotos": null,
@@ -24650,6 +24943,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/nier-replicant-en-concierto-en-teatro-azares-22113"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/nier-replicant-en-concierto-sh4vg/"
     }
    ],
    "desde_imagen": false,
@@ -24657,7 +24954,7 @@
    "origen": "datos-estructurados",
    "id": "d8cbf7f142",
    "agregado": "2026-11-30",
-   "actualizado": "2026-11-30",
+   "actualizado": "2026-12-25",
    "genero": "bandas_sonoras"
   },
   {
@@ -24690,6 +24987,37 @@
    "agregado": "2026-12-04",
    "actualizado": "2026-12-04",
    "genero": "cumbia"
+  },
+  {
+   "titulo": "MAKOTO SHINKAI Homenaje Sinfónico: Your Name, Suzume y más..",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-07-17",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Teatro Teletón",
+   "direccion": "Mario Kreutzberger 1531, Santiago, Región Metropolitana",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $27.000",
+   "descripcion": "✨🌠 𝐄𝐋 𝐔𝐍𝐈𝐕𝐄𝐑𝐒𝐎 𝐃𝐄 𝐌𝐀𝐊𝐎𝐓𝐎 𝐒𝐇𝐈𝐍𝐊𝐀𝐈 𝐄𝐍 𝐂𝐎𝐍𝐂𝐈𝐄𝐑𝐓𝐎 𝐒𝐈𝐍𝐅𝐎́𝐍𝐈𝐂𝐎 🎻✨ The Geek Orchestra te invita a vivir una noche mágica e inolvidable recorriendo la música más emblemática de las películas del aclamado director japonés Makoto Shinkai. Prepárate p",
+   "imagen": "https://img.vamoh.cl/events/3bc343b9-6d2a-4fc3-af60-b0c9b6301c42.webp?v=4e269980",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/makoto-shinkai-homenaje-sinfonico-your-name-suzume-y-mas-q6n89/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/makoto-shinkai-homenaje-sinfonico-your-name-suzume-y-mas-q6n89/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "05a9211a44",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-25",
+   "genero": "bandas_sonoras"
   },
   {
    "titulo": "44 | KOBOSIL ALL NIGHT LONG X Respira",
