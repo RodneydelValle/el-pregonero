@@ -1,17 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-27T18:04-03:00",
+ "actualizado": "2026-12-27T22:27-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-27T18:04-03:00",
+  "fecha": "2026-12-27T22:27-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 21,
+  "eventos_nuevos": 17,
   "nuevos_esta_vez": 0,
   "nuevos_ids": [
-   "3bbb30cfc5",
-   "053c0d3f7f",
-   "7795c048c8",
-   "f4a3904408",
    "47231d51d1",
    "e77c837d29",
    "be620590da",
@@ -31,10 +27,6 @@
    "52aaddcc53"
   ],
   "nuevos_desde": {
-   "3bbb30cfc5": "2026-12-26T20:18-03:00",
-   "053c0d3f7f": "2026-12-26T20:18-03:00",
-   "7795c048c8": "2026-12-26T20:18-03:00",
-   "f4a3904408": "2026-12-26T20:18-03:00",
    "47231d51d1": "2026-12-26T23:36-03:00",
    "e77c837d29": "2026-12-27T06:42-03:00",
    "be620590da": "2026-12-27T06:42-03:00",
@@ -54,16 +46,18 @@
    "52aaddcc53": "2026-12-27T13:48-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 1,
+  "llamadas_ia": 6,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-27T13:39-03:00",
-  "modo": "rapida",
-  "paginas_revisadas": 0,
-  "busquedas": 0,
+  "ultima_completa": "2026-12-27T22:06-03:00",
+  "modo": "completa",
+  "paginas_revisadas": 4,
+  "busquedas": 107,
   "fuentes_fijas": 7,
-  "errores": 2,
+  "errores": 7,
   "noticias_desde": "2026-12-27",
-  "noticias_viejas_descartadas": 0,
+  "noticias_viejas_descartadas": 378,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
   "generos_ia": 0,
   "imagenes_encontradas": 0
  },
@@ -3419,6 +3413,10 @@
     {
      "nombre": "Radio Pauta 100.5",
      "url": "https://www.pauta.cl/actualidad/2026/12/27/mas-alla-de-condorito-exposicion-gratuita-en-el-gam-invita-a-descubrir-la-trayectoria-artistica-de-pepo.html"
+    },
+    {
+     "nombre": "Home - Radio Agricultura",
+     "url": "https://www.radioagricultura.cl/entretencion/exposicion-de-condorito-gam-gratis-pelotillehue_20261227/"
     }
    ],
    "desde_imagen": false,
@@ -12428,13 +12426,17 @@
    "region": "Metropolitana",
    "precio": null,
    "descripcion": "Presentación musical en vivo de La Chimuchina en el marco del Consejo Internacional para las Tradiciones de la Música y la Danza.",
-   "imagen": null,
+   "imagen": "https://img.vamoh.cl/events/04ea28e5-6944-4bf1-8493-b21248a678ba.webp?v=b7813c08",
    "fotos": null,
    "url": "https://museo.precolombino.cl/exposiciones-cartelera/cartelera/",
    "fuentes": [
     {
      "nombre": "Museo Chileno de Arte Precolombino",
      "url": "https://museo.precolombino.cl/exposiciones-cartelera/cartelera/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-la-chimuchina-en-el-consejo-internacional-para-las-tradiciones-de-la-musica-y-la-danza-8gn9p/"
     }
    ],
    "desde_imagen": false,
@@ -12442,7 +12444,7 @@
    "origen": "ia",
    "id": "46e85b11f6",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-26",
+   "actualizado": "2026-12-27",
    "genero": "folclor"
   },
   {
