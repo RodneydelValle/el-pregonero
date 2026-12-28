@@ -1,14 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-27T22:27-03:00",
+ "actualizado": "2026-12-28T05:17-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-27T22:27-03:00",
+  "fecha": "2026-12-28T05:17-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 17,
-  "nuevos_esta_vez": 0,
+  "eventos_nuevos": 20,
+  "nuevos_esta_vez": 4,
   "nuevos_ids": [
-   "47231d51d1",
    "e77c837d29",
    "be620590da",
    "6a55fe3687",
@@ -24,10 +23,13 @@
    "bfffe0d3df",
    "bfbc01fbc9",
    "4982c7fcf7",
-   "52aaddcc53"
+   "52aaddcc53",
+   "2f908df786",
+   "a173d1254a",
+   "9b9e5f4a49",
+   "aa902fdbd3"
   ],
   "nuevos_desde": {
-   "47231d51d1": "2026-12-26T23:36-03:00",
    "e77c837d29": "2026-12-27T06:42-03:00",
    "be620590da": "2026-12-27T06:42-03:00",
    "6a55fe3687": "2026-12-27T06:42-03:00",
@@ -43,25 +45,29 @@
    "bfffe0d3df": "2026-12-27T06:42-03:00",
    "bfbc01fbc9": "2026-12-27T06:42-03:00",
    "4982c7fcf7": "2026-12-27T13:48-03:00",
-   "52aaddcc53": "2026-12-27T13:48-03:00"
+   "52aaddcc53": "2026-12-27T13:48-03:00",
+   "2f908df786": "2026-12-28T05:17-03:00",
+   "a173d1254a": "2026-12-28T05:17-03:00",
+   "9b9e5f4a49": "2026-12-28T05:17-03:00",
+   "aa902fdbd3": "2026-12-28T05:17-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 6,
+  "llamadas_ia": 8,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-27T22:06-03:00",
+  "ultima_completa": "2026-12-28T05:07-03:00",
   "modo": "completa",
-  "paginas_revisadas": 4,
+  "paginas_revisadas": 5,
   "busquedas": 107,
   "fuentes_fijas": 7,
   "errores": 7,
   "noticias_desde": "2026-12-27",
-  "noticias_viejas_descartadas": 378,
+  "noticias_viejas_descartadas": 343,
   "instagram_buscador": 0,
   "redes_vistas": 0,
   "generos_ia": 0,
   "imagenes_encontradas": 0
  },
- "total": 785,
+ "total": 764,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -1786,50 +1792,6 @@
    "actualizado": "2026-11-18"
   },
   {
-   "titulo": "XIII Bienal Internacional de Artes de Valparaíso: fantasías, fantasmas y fulgores II",
-   "categoria": "museos",
-   "fecha_inicio": "2026-10-30",
-   "fecha_fin": "2026-12-27",
-   "hora": "10:00",
-   "horario": "Mar a dom, 10:00–18:00",
-   "lugar": "Museo de Bellas Artes de Valparaíso (Palacio Baburizza), Sala Blanca",
-   "direccion": "Paseo Yugoslavo 176, Cerro Alegre",
-   "comuna": "Valparaíso",
-   "ciudad": "Valparaíso",
-   "region": "Valparaíso",
-   "precio": "Gratis",
-   "descripcion": "La XIII Bienal Internacional de Artes de Valparaíso muestra en el Palacio Baburizza 31 obras de pequeño y mediano formato, elegidas en su concurso, que invitan a pensar el derecho a la ciudad.",
-   "imagen": "https://www.museobaburizza.cl/wp-content/uploads/2026/10/Diseno-sin-titulo-62-1536x1024.png",
-   "fotos": [
-    "https://www.museobaburizza.cl/wp-content/uploads/2026/11/evento-portada-biav-1-1536x1024.jpg"
-   ],
-   "url": "https://www.museobaburizza.cl/actividad/fantasias-fantasmas-y-fulgores-ii/",
-   "fuentes": [
-    {
-     "nombre": "Museo Baburizza (sitio oficial)",
-     "url": "https://www.museobaburizza.cl/actividad/fantasias-fantasmas-y-fulgores-ii/"
-    },
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/xiii-bienal-internacional-de-artes-de-valparaiso-exposicion-temporal-con-obras-ganadoras-60w80/"
-    },
-    {
-     "nombre": "ARTEINFORMADO",
-     "url": "https://www.arteinformado.com/agenda/exposiciones/exposiciones-de-arte-en-chile-cl_1"
-    },
-    {
-     "nombre": "df.cl",
-     "url": "https://www.df.cl/df-mas/capital/estilo-de-vida-ed/bienal-de-valparaiso-artistas-obras-y-actividades-para-descubrir-el-arte"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "claude",
-   "id": "362b1bc210",
-   "agregado": "2026-11-07",
-   "actualizado": "2026-11-20"
-  },
-  {
    "titulo": "Valores de Chile: Personajes de nuestra historia en los billetes nacionales",
    "categoria": "museos",
    "fecha_inicio": "2026-10-30",
@@ -2054,40 +2016,6 @@
    "actualizado": "2026-12-26"
   },
   {
-   "titulo": "Resonandes. Sonoridades andinas en relieve",
-   "categoria": "museos",
-   "fecha_inicio": "2026-11-06",
-   "fecha_fin": "2026-12-27",
-   "hora": null,
-   "horario": "Mar a dom, 10:00–18:00",
-   "lugar": "Museo Chileno de Arte Precolombino",
-   "direccion": "Bandera 361",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "$3.000 (nacional y residente); universitarios $1.000; 1er domingo del mes gratis",
-   "descripcion": "Clemente McKay convierte cantos e instrumentos andinos en relieves de cerámica que se miran, se tocan y se escuchan, con una mesa de arena que crea sonido en tiempo real.",
-   "imagen": "https://museo.precolombino.cl/media/images/Resonandes_cartelera.width-1200.webp",
-   "fotos": null,
-   "url": "https://museo.precolombino.cl/exposiciones-cartelera/cartelera/resonandes-sonoridades-andinas-en-relieve/",
-   "fuentes": [
-    {
-     "nombre": "Museo Chileno de Arte Precolombino (cartelera)",
-     "url": "https://museo.precolombino.cl/exposiciones-cartelera/cartelera/"
-    },
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/top/exposiciones/santiago-centro"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "claude",
-   "id": "daa19ce599",
-   "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
-  },
-  {
    "titulo": "Trazos. Lily Garafulic",
    "categoria": "museos",
    "fecha_inicio": "2026-11-06",
@@ -2128,36 +2056,6 @@
    "id": "fcbb3f5a07",
    "agregado": "2026-11-07",
    "actualizado": "2026-12-26"
-  },
-  {
-   "titulo": "Valparaíso 1839–2026. Fotografías, tiempos y fragmentos",
-   "categoria": "museos",
-   "fecha_inicio": "2026-11-06",
-   "fecha_fin": "2026-12-27",
-   "hora": null,
-   "horario": "Mar a dom, 10:00–18:00",
-   "lugar": "Museo de Bellas Artes de Valparaíso (Palacio Baburizza), Sala Extensión",
-   "direccion": "Paseo Yugoslavo 176, Cerro Alegre",
-   "comuna": "Valparaíso",
-   "ciudad": "Valparaíso",
-   "region": "Valparaíso",
-   "precio": "Gratis",
-   "descripcion": "Casi dos siglos del puerto en fotos, postales, retratos y prensa de la Biblioteca Nacional y los Archivos UDP, en una muestra hecha con Puerto de Ideas. Recién inaugurada.",
-   "imagen": "https://www.museobaburizza.cl/wp-content/uploads/2026/11/evento-portada-valparaisoptoideas-1-1536x1024.jpg",
-   "fotos": null,
-   "url": "https://www.museobaburizza.cl/actividad/valparaiso-1839-2026-fotografias-tiempos-y-fragmentos/",
-   "fuentes": [
-    {
-     "nombre": "Museo Baburizza (sitio oficial)",
-     "url": "https://www.museobaburizza.cl/actividad/valparaiso-1839-2026-fotografias-tiempos-y-fragmentos/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "claude",
-   "id": "25228fa03c",
-   "agregado": "2026-11-07",
-   "actualizado": "2026-11-07"
   },
   {
    "titulo": "Crear:Destruir:Transformar - Rincón de escucha",
@@ -4343,510 +4241,6 @@
    "actualizado": "2026-12-07"
   },
   {
-   "titulo": "Diciembre - Medieval Party - Factoría Franklin",
-   "categoria": "medieval",
-   "fecha_inicio": "2026-12-25",
-   "fecha_fin": "2026-12-27",
-   "hora": "12:00",
-   "horario": null,
-   "lugar": "Factoria Franklin",
-   "direccion": "Franklin, Santiago, Región Metropolitana, Chile",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $5.000",
-   "descripcion": "⚔️🍺 ¡VERSIÓN NAVIDAD - MEDIEVAL PARTY - NAVIDAD Y LA BATALLA CERVECERA E HIDROMIEL MÁS ÉPICA ESTÁ DE VUELTA! 🍯🏰MEDIEVAL PARTY • DICIEMBRE 2026¡Prepárate para vivir una experiencia inolvidable donde la cerveza artesanal, el hidromiel, gastro",
-   "imagen": "https://www.passline.com/imagenes/eventos/diciembre-medieval-party-factoria-franklin-580509-rec.jpg",
-   "fotos": null,
-   "url": "https://www.passline.com/eventos/diciembre-medieval-party-factoria-franklin",
-   "fuentes": [
-    {
-     "nombre": "passline.com",
-     "url": "https://www.passline.com/eventos/diciembre-medieval-party-factoria-franklin"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/diciembre-medieval-party-factoria-franklin-22846"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "5c379b5803",
-   "agregado": "2026-11-20",
-   "actualizado": "2026-12-17"
-  },
-  {
-   "titulo": "Medieval Party - Versión Navidad",
-   "categoria": "medieval",
-   "fecha_inicio": "2026-12-25",
-   "fecha_fin": "2026-12-27",
-   "hora": "12:00",
-   "horario": "12:00 a 20:00 horas",
-   "lugar": "Factoría Franklin",
-   "direccion": "Franklin #741",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Feria temática de fantasía medieval con versión navideña que reúne cervezas artesanales, hidromiel, gastronomía y coctelería de autor.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/calaveras.y.huesitos/DfiPuRExfOe_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panorama/medieval-party-version-navidad-80333e9c",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panorama/medieval-party-version-navidad-80333e9c"
-    },
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/top/ferias"
-    },
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/medieval-party-agosto-2026-factoria-franklin-9nv68/"
-    }
-   ],
-   "desde_imagen": true,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "be8b37d10f",
-   "agregado": "2026-11-12",
-   "actualizado": "2026-12-01"
-  },
-  {
-   "titulo": "Sueño de una noche de verano",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-26",
-   "fecha_fin": "2026-12-27",
-   "hora": "18:00",
-   "horario": null,
-   "lugar": "Aldea del Encuentro",
-   "direccion": "Av. Alcalde Fernando Castillo Velasco 9750",
-   "comuna": "La Reina",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Adaptación teatral del clásico de Shakespeare en el espacio cultural Aldea del Encuentro.",
-   "imagen": "https://telonticket.cl/wp-content/uploads/2026/12/1-30.jpg",
-   "fotos": null,
-   "url": "https://telonticket.cl/mep_cat/teatro/",
-   "fuentes": [
-    {
-     "nombre": "TelonTicket (teatro)",
-     "url": "https://telonticket.cl/mep_cat/teatro/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "13754983d0",
-   "agregado": "2026-12-23",
-   "actualizado": "2026-12-27"
-  },
-  {
-   "titulo": "Chinchorro Macabre Fest - Simposio Doom Metal",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-26",
-   "fecha_fin": "2026-12-27",
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Centro de Eventos Pucarani",
-   "direccion": null,
-   "comuna": "Arica",
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Evento solo para Mayores de 17 Años. CHINCHORRO MACABRE FEST - SIMPOSIO DOOM METAL; es una plataforma cultural territorial, disruptiva del pensamiento liminal, el patrimonio bio arqueológico y las artes extremas. Más que un evento estaciona",
-   "imagen": "https://img.vamoh.cl/events/5c83a5ef-1659-4fd5-addb-036613832d03.webp?v=04cb6f1b",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/chinchorro-macabre-fest-simposio-doom-metal-ick6d/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/chinchorro-macabre-fest-simposio-doom-metal-ick6d/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "625f47d0d4",
-   "agregado": "2026-11-07",
-   "actualizado": "2026-11-07",
-   "genero": "metal"
-  },
-  {
-   "titulo": "Los Asociados Concierto de Fin de Año en la Chimba",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-26",
-   "fecha_fin": "2026-12-27",
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "La Chimba - Cantina Nacional",
-   "direccion": "Constitución 241, Local J, 7520291 Providencia, Región Metropolitana",
-   "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $4.000",
-   "descripcion": "A¡Prepárate para cerrar el año con una experiencia sonora inolvidable! 🎶✨ Este 26 de diciembre, Los Asociados llegan a La Ch",
-   "imagen": "https://cdn.keai.cl/events/22194-2f0200960ad23607792e09c6f3749a56.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/los-asociados-concierto-de-fin-de-ano-en-la-chimba-22194",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/los-asociados-concierto-de-fin-de-ano-en-la-chimba-22194"
-    },
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/los-asociados-concierto-de-fin-de-ano-a8nqt/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "5831ec8a09",
-   "agregado": "2026-12-02",
-   "actualizado": "2026-12-25",
-   "genero": "cumbia"
-  },
-  {
-   "titulo": "4 Formas Distintas de Hacer Death Metal en Rbx",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-26",
-   "fecha_fin": "2026-12-27",
-   "hora": "20:30",
-   "horario": null,
-   "lugar": "Sala RBX",
-   "direccion": "Av. Vicuña Mackenna 1220, Ñuñoa, Región Metropolitana",
-   "comuna": "Ñuñoa",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $8.500",
-   "descripcion": "Descubre 4 FORMAS DISTINTAS DE HACER DEATH METAL EN RBX en Keai. Evento en Ñuñoa el 26/12/2026.",
-   "imagen": "https://cdn.keai.cl/events/22860-d7ff112f4aa43ac3caf26b26e55ada76.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/4-formas-distintas-de-hacer-death-metal-en-rbx-22860",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/4-formas-distintas-de-hacer-death-metal-en-rbx-22860"
-    },
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/4-formas-distintas-de-hacer-death-metal-en-rbx-kqp6v/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "0889d9ca37",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
-   "genero": "metal"
-  },
-  {
-   "titulo": "Cumbia con moño",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-26",
-   "fecha_fin": "2026-12-27",
-   "hora": "20:30",
-   "horario": null,
-   "lugar": "El Bar Del Jefe",
-   "direccion": "Av. 5 de Abril 412, Maipú, Región Metropolitana",
-   "comuna": "Maipú",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $5.000",
-   "descripcion": "Evento solo para Mayores de 18 Años. Evento de cumbia villera",
-   "imagen": "https://img.vamoh.cl/events/6c657ef6-d93f-45cb-88ce-71223a2ef63e.webp?v=044d16cb",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/cumbia-con-mono-4y4q3/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/cumbia-con-mono-4y4q3/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "e78dd3749e",
-   "agregado": "2026-12-25",
-   "actualizado": "2026-12-25",
-   "genero": "cumbia"
-  },
-  {
-   "titulo": "Show de stand up-Noche de paz, noche de humor-Sábado 26 Diciembre 20:30hrs",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-26",
-   "fecha_fin": "2026-12-27",
-   "hora": "20:30",
-   "horario": "Funciones: 18 y 26 de diciembre",
-   "lugar": "Avenida Italia, Ñuñoa",
-   "direccion": "Avenida Italia, Ñuñoa",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Show en Sala Buenos AiresShow de Stand up🗓Sábado 26 de Diciembre🕔 a las 20:20 hrs📍en Teatro El Cachafaz.Avda Italia #1679¡Atención! Para tener en cuenta:- Es",
-   "imagen": "https://cdn.keai.cl/events/22294-285e300d47f765b044f2188f06b37785.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/show-de-stand-up-noche-de-paz-noche-de-humor-sabado-26-diciembre-2030hrs-22294",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/show-de-stand-up-noche-de-paz-noche-de-humor-sabado-26-diciembre-2030hrs-22294"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/show-de-stand-up-los-3-reyes-vagos-sabado-26-diciembre-19hrs-22293"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/show-de-stand-up-monologos-de-humor-viernes-18-diciembre-20-hrs-22885"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/show-de-stand-up-monologos-de-humor-sabado-26-diciembre-2215-hrs-22887"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "569c3374cb",
-   "agregado": "2026-12-03",
-   "actualizado": "2026-12-17"
-  },
-  {
-   "titulo": "Sebastián Arriagada Experience en Grez",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-26",
-   "fecha_fin": "2026-12-27",
-   "hora": "21:30",
-   "horario": null,
-   "lugar": "Bar Grez",
-   "direccion": "Dr. Manuel Barros Borgoño 81, 7500593 Providencia, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "GREZ PRESENTA: Sebastián Arriagada Experience — Blues & Jazz Show ​ Este sábado 26 de diciembre, Grez presenta al destacado guitarri",
-   "imagen": "https://cdn.keai.cl/events/23159-3847160822f90324c0bee17c125337b5.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/sebastian-arriagada-experience-en-grez-23159",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/sebastian-arriagada-experience-en-grez-23159"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "4500b5d4dc",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
-   "genero": "jazz"
-  },
-  {
-   "titulo": "200 - Reggaetón Classics - Hotel W - Sábado 26 - The Last Dance",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-26",
-   "fecha_fin": "2026-12-27",
-   "hora": "22:00",
-   "horario": null,
-   "lugar": "Club Siete",
-   "direccion": "Isidora Goyenechea 3000, piso 4, 7550653 Las Condes, Región Metropolitana",
-   "comuna": "Las Condes",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $10.000",
-   "descripcion": "Descubre 200 - REGGAETÓN CLASSICS - HOTEL W - SÁBADO 26 - THE LAST DANCE en Keai. Evento en Las Condes el 26/12/2026.",
-   "imagen": "https://cdn.keai.cl/events/23247-ea7c74b9f85aadb7ece99a1396df8086.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/200-reggaeton-classics-hotel-w-sabado-26-the-last-dance-23247",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/200-reggaeton-classics-hotel-w-sabado-26-the-last-dance-23247"
-    },
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/passline-200-reggaeton-classics-hotel-w-sabado-26-the-last-dance-eab5a/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "27b615786f",
-   "agregado": "2026-12-20",
-   "actualizado": "2026-12-24",
-   "genero": "reggaeton"
-  },
-  {
-   "titulo": "Tributo a Kiss And Poison en Biker Chop",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-26",
-   "fecha_fin": "2026-12-27",
-   "hora": "22:00",
-   "horario": null,
-   "lugar": "Biker Chop",
-   "direccion": "Carlos Valdovinos 1989",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "**DARK LIGHT & STAND – Tributo a KISS y Poison** Dos gigantes del hard rock se reúnen en una sola jornada para ofrecer una experiencia cargada de",
-   "imagen": "https://cdn.keai.cl/events/22641-63eeb2349e57c2a22c690eae088e54cb.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/tributo-a-kiss-and-poison-en-biker-chop-22641",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/tributo-a-kiss-and-poison-en-biker-chop-22641"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "37255d15d2",
-   "agregado": "2026-12-09",
-   "actualizado": "2026-12-09",
-   "genero": "rock"
-  },
-  {
-   "titulo": "🧪monster Energy & Black Boss Presentan 🔥🎄 Dj Poroto & la Panchi + Dj Cyber Kat Guaracha Vs Reggaetón 🔥",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-26",
-   "fecha_fin": "2026-12-27",
-   "hora": "22:00",
-   "horario": null,
-   "lugar": "Dreams Temuco",
-   "direccion": "Av. Alemania 0945, Temuco, Araucanía",
-   "comuna": "Temuco",
-   "ciudad": null,
-   "region": null,
-   "precio": "Gratis",
-   "descripcion": "🧪MONSTER ENERGY & BLACK BOSS PRESENTAN 🔥🎄 DJ POROTO & LA PANCHI + DJ CYBER KAT GUARACHA VS REGGAETÓN 🔥 ¡Este próximo 26 DE DICIEMBRE llegan a Temuco DJ Poroto (Chico Beats) & La Panchi! Una dupla chilena que mezcla música, humor y personaje",
-   "imagen": "https://img.vamoh.cl/events/c90df61b-2a26-4493-8feb-1580a11f67cb.webp?v=b513acc1",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/monster-energy-black-boss-presentan-dj-poroto-la-panchi-dj-cyber-kat-guaracha-vs-reggaeton-d8kbo/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/monster-energy-black-boss-presentan-dj-poroto-la-panchi-dj-cyber-kat-guaracha-vs-reggaeton-d8kbo/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "d1b84b74e7",
-   "agregado": "2026-12-25",
-   "actualizado": "2026-12-25",
-   "genero": "reggaeton"
-  },
-  {
-   "titulo": "Fiesta Otaku [Adiós 2026]",
-   "categoria": "anime",
-   "fecha_inicio": "2026-12-26",
-   "fecha_fin": "2026-12-27",
-   "hora": "23:00",
-   "horario": null,
-   "lugar": null,
-   "direccion": "Euclides 1204, Santiago, San Miguel, Chile",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $4.000",
-   "descripcion": null,
-   "imagen": "https://ecopass-static-temporal.s3.amazonaws.com/7632db83-07fe-4f23-9df1-885a2c935aff",
-   "fotos": null,
-   "url": "https://www.ecopass.cl/events/fiesta-otaku-[adis-2026]/19760",
-   "fuentes": [
-    {
-     "nombre": "ecopass.cl",
-     "url": "https://www.ecopass.cl/events/fiesta-otaku-[adis-2026]/19760"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "b6bfbb5da8",
-   "agregado": "2026-11-21",
-   "actualizado": "2026-11-21"
-  },
-  {
-   "titulo": "Fiesta Reggaetón Old School",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-26",
-   "fecha_fin": "2026-12-27",
-   "hora": "23:00",
-   "horario": null,
-   "lugar": "Casino Marina",
-   "direccion": null,
-   "comuna": "Talcahuano",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $13.000",
-   "descripcion": "Este 26 de diciembre, desde las 23:00 horas, prepárate para vivir una noche cargada de ritmo, nostalgia y los éxitos que marcaron una generación con Fiesta Reggaetón Old School, una celebración pensada para quienes disfrutan de los grandes",
-   "imagen": "https://img.vamoh.cl/events/10a88ea8-8336-4998-b011-bacedb716f97.webp?v=41f3f8a0",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/fiesta-reggaeton-old-school-pwk74/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/fiesta-reggaeton-old-school-pwk74/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "517b9d6aea",
-   "agregado": "2026-11-14",
-   "actualizado": "2026-11-14",
-   "genero": "reggaeton"
-  },
-  {
-   "titulo": "Fiesta de Cierre Festival Pulso Lírico",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-27",
-   "fecha_fin": null,
-   "hora": "16:00",
-   "horario": null,
-   "lugar": "Matucana 100",
-   "direccion": "Matucana 100",
-   "comuna": "Estación Central",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Cierre de la 4ta edición del Festival Pulso Lírico con feria de libros, poesía, videopoemas y rap en vivo de Nalen y Cevladé.",
-   "imagen": "https://lamaquinamedio.com/wp-content/uploads/2026/12/PORTADA-1-1.jpg",
-   "fotos": null,
-   "url": "https://www.elmostrador.cl/cultura/2026/12/21/festival-pulso-lirico-cierra-el-ano-en-matucana-100-con-gran-fiestade-poesia-rap-y-mas/",
-   "fuentes": [
-    {
-     "nombre": "El Mostrador",
-     "url": "https://www.elmostrador.cl/cultura/2026/12/21/festival-pulso-lirico-cierra-el-ano-en-matucana-100-con-gran-fiestade-poesia-rap-y-mas/"
-    },
-    {
-     "nombre": "La Máquina Medio",
-     "url": "https://lamaquinamedio.com/ana-tijoux-nalen-y-cevlade-protagonizaran-el-cierre-del-festival-pulso-lirico-en-matucana-100/"
-    },
-    {
-     "nombre": "tvn.cl",
-     "url": "https://www.tvn.cl/hora-25/que-hacer-en-santiago-este-fin-de-semana-3-panoramas-imperdibles-"
-    }
-   ],
-   "desde_imagen": true,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "bd8b8c16bd",
-   "agregado": "2026-12-21",
-   "actualizado": "2026-12-24",
-   "genero": "hiphop"
-  },
-  {
    "titulo": "The Jury Experience – Travesía Mortal",
    "categoria": "standup",
    "fecha_inicio": "2026-12-27",
@@ -4883,247 +4277,6 @@
    "id": "159bd6ccca",
    "agregado": "2026-11-12",
    "actualizado": "2026-12-03"
-  },
-  {
-   "titulo": "El fin de Nickla 12",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-27",
-   "fecha_fin": null,
-   "hora": "18:00",
-   "horario": null,
-   "lugar": "Sala Bondie",
-   "direccion": "Sala Bondie",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "El final de Nickla 12 llega a sala Blondie para despedir el 2026 con el ultimo concierto de su carrera.",
-   "imagen": "https://cdn.keai.cl/events/20979-620c70f82d434d3034bd80ef4cbc5436.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/el-fin-de-nickla-12-20979",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/el-fin-de-nickla-12-20979"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "b165d5a513",
-   "agregado": "2026-11-19",
-   "actualizado": "2026-11-19",
-   "genero": "rock"
-  },
-  {
-   "titulo": "Ciclo de teatro-Drácula-Domingo 27 Diciembre 19hrs",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-27",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Avenida Italia, Ñuñoa",
-   "direccion": "Avenida Italia, Ñuñoa",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Show en la Sala Principal.Para despedir el año la Compañía Chiquitolina Artes Escénicas llega al teatro el Cachafaz con esta terrorífica comedia para público de",
-   "imagen": "https://cdn.keai.cl/events/21444-51cc47be29180799b91c00dd065fd58d.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/ciclo-de-teatro-dracula-domingo-27-diciembre-19hrs-21444",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/ciclo-de-teatro-dracula-domingo-27-diciembre-19hrs-21444"
-    },
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/ciclo-de-teatro-dracula-domingo-27-diciembre-19hrs"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "346fc91872",
-   "agregado": "2026-11-20",
-   "actualizado": "2026-12-25"
-  },
-  {
-   "titulo": "Drácula",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-27",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Teatro Cachafaz",
-   "direccion": "Av. Italia #1679",
-   "comuna": "Ñuñoa",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "$8.800",
-   "descripcion": "Obra de teatro basada en el clásico de terror, parte del ciclo de teatro del Teatro Cachafaz.",
-   "imagen": "https://img.vamoh.cl/events/3bb6d62f-3514-4463-b38f-d05d1d8b4dc6.webp?v=0e3766d2",
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/ciclo-de-teatro-dracula-domingo-27-diciembre-19hrs",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/ciclo-de-teatro-dracula-domingo-27-diciembre-19hrs"
-    },
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/ciclo-de-teatro-dracula-domingo-27-diciembre-19hrs-2abe7/"
-    },
-    {
-     "nombre": "El Cachafaz",
-     "url": "https://www.elcachafaz.cl/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "a70cbb63d5",
-   "agregado": "2026-11-12",
-   "actualizado": "2026-12-23"
-  },
-  {
-   "titulo": "Ser humano",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-27",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": null,
-   "lugar": "Matucana 100",
-   "direccion": "Matucana 100",
-   "comuna": "Estación Central",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Show de humor y stand-up en el Centro Cultural Matucana 100.",
-   "imagen": "https://www.m100.cl/wp-content/uploads/2026/10/ser-humano_cabecera-1920x600px.jpg",
-   "fotos": null,
-   "url": "https://telonticket.cl/mep_cat/standup/",
-   "fuentes": [
-    {
-     "nombre": "Telon Ticket",
-     "url": "https://telonticket.cl/mep_cat/standup/"
-    },
-    {
-     "nombre": "Matucana 100 (teatro)",
-     "url": "https://www.m100.cl/programacion/teatro/"
-    },
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/stand-up/santiago-centro?lang=pt"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/ser-humano-21445"
-    },
-    {
-     "nombre": "Veamos.cl",
-     "url": "https://veamos.cl/agenda/standup"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "08e8b063ce",
-   "agregado": "2026-11-18",
-   "actualizado": "2026-12-26"
-  },
-  {
-   "titulo": "La Griferia Comedy Show 27.12",
-   "categoria": "standup",
-   "fecha_inicio": "2026-12-27",
-   "fecha_fin": null,
-   "hora": "20:30",
-   "horario": null,
-   "lugar": "La Grifería",
-   "direccion": "Loreley 87, La Reina, Región Metropolitana",
-   "comuna": "La Reina",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $3.000",
-   "descripcion": "La Comunidad Malgenio continúa con su ciclo de Standup en La Grifería La Reina, a pasos del metro Fernando Castillo Velasco...ahora también LOS DOMINGOS!! No te pierdas el show del 27 de dic, comedia de calidad. Comediantes: Soy Chel, Marco",
-   "imagen": "https://img.vamoh.cl/events/1968f751-6d7f-4855-8c9d-8c639ca385e2.webp?v=499d552a",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/la-griferia-comedy-show-27-12-93eg0/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/la-griferia-comedy-show-27-12-93eg0/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "b6f661bead",
-   "agregado": "2026-12-25",
-   "actualizado": "2026-12-25"
-  },
-  {
-   "titulo": "Cumbia con La Wena Wena + Fiesta con Dj Frans en Trotamundos",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-27",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Trotamundos Valparaíso",
-   "direccion": "Blanco 1253",
-   "comuna": "Valparaíso",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $5.000",
-   "descripcion": "¡LA WENA WENA + FIESTA DJ FRANS! 🌴🔥 Este sábado 26 de diciembre, Trotamundos Valparaíso se llena de sabor, alegría y energía tropical con La Wena Wena, en una jornada perfecta para despedir el año bailando junto a los amigos. Una noche de m",
-   "imagen": "https://img.vamoh.cl/events/9c68d4a9-6555-406f-a074-e3975ed0b4f1.webp?v=b02fc99e",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/cumbia-con-la-wena-wena-fiesta-con-dj-frans-en-trotamundos-ycyxr/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/cumbia-con-la-wena-wena-fiesta-con-dj-frans-en-trotamundos-ycyxr/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "153052c641",
-   "agregado": "2026-12-24",
-   "actualizado": "2026-12-24",
-   "genero": "cumbia"
-  },
-  {
-   "titulo": "Inti-Illimani Histórico + Eva Ayllón y Cuarteto Austral",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-27",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro Municipal de Santiago",
-   "direccion": "Agustinas 794",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Concierto conjunto de Inti-Illimani Histórico, Eva Ayllón y Cuarteto Austral.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html",
-   "fuentes": [
-    {
-     "nombre": "Cooperativa.cl",
-     "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "6020b301a8",
-   "agregado": "2026-12-01",
-   "actualizado": "2026-12-01",
-   "genero": "folclor"
   },
   {
    "titulo": "Concierto de Una Noche de Verano con la Orquesta de Cámara Juvenil en el Teatro Municipal de Los Ángeles",
@@ -5387,6 +4540,37 @@
    "agregado": "2026-12-25",
    "actualizado": "2026-12-25",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Jazz Jam Session: Anfitrión Agustín Moya Trío, 29 de diciembre",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-29",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Bar Grez",
+   "direccion": "Dr. Manuel Barros Borgoño 81",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "La magia de la improvisación se toma el escenario de Grez en una nueva noche de Jazz Jam Session. En esta ocasión, los anfitriones serán Agustín Moya Trío, conformado por Agustín Moya en saxo tenor, Milton Russell en contrabajo y Felix Leca",
+   "imagen": "https://img.vamoh.cl/events/0d15526c-10b6-44de-852a-d1be09177bdc.webp?v=377261aa",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/jazz-jam-session-anfitrion-agustin-moya-trio-fghfm/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/jazz-jam-session-anfitrion-agustin-moya-trio-fghfm/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2f908df786",
+   "agregado": "2026-12-28",
+   "actualizado": "2026-12-28",
+   "genero": "jazz"
   },
   {
    "titulo": "Concierto \"Un año mas con tu recuerdo\"",
@@ -8263,6 +7447,36 @@
    "actualizado": "2026-12-26"
   },
   {
+   "titulo": "CATCH DE IMPRO – Una lucha de impro a muerte",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-07",
+   "fecha_fin": "2027-01-29",
+   "hora": null,
+   "horario": "Funciones: 7, 14, 21 y 28 de enero, 21:30 h",
+   "lugar": "Teatro Lospleimovil",
+   "direccion": "Dardignac 91",
+   "comuna": "Recoleta",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.000",
+   "descripcion": "CATCH DE IMPRO – Una lucha de impro a muerte Este enero, como parte del Festival de Improvisación Teatral La Ola de la Impro, Lospleimovil presenta Catch de Impro. Seis duplas, conformadas por alumnos destacados de la Escuela de Improvisaci",
+   "imagen": "https://img.vamoh.cl/events/d5bd1d4c-f67a-4195-8aff-db35fa7ed4d3.webp?v=0fd02875",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/catch-de-impro-una-lucha-de-impro-a-muerte-ixsek/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/catch-de-impro-una-lucha-de-impro-a-muerte-ixsek/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "aa902fdbd3",
+   "agregado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
    "titulo": "La casa de Bernarda Alba",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-07",
@@ -10780,7 +9994,7 @@
    "origen": "datos-estructurados",
    "id": "423ce4f30f",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-27",
+   "actualizado": "2026-12-28",
    "genero": "clasica"
   },
   {
@@ -12679,6 +11893,36 @@
    "genero": "reggaeton"
   },
   {
+   "titulo": "Estándar Comedy",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": "2027-01-17",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Casa Irarrázaval",
+   "direccion": "Av. Irarrázaval 3344",
+   "comuna": "Ñuñoa",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "OTRO AÑO DE OPORTUNIDADES Y SUEÑOS POR CUMPLIR, O AL MENOS INTENTARLO... Songa, Joaquin y Thomas vuelven con tu show de comedia favorito en tu bar favorito de toda la vida 🔥💪",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://vamoh.cl/events/estandar-comedy-320p0/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/estandar-comedy-320p0/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "9b9e5f4a49",
+   "agregado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
    "titulo": "Fabrizio Copano / Peñaflor / Espacio Kütral / 16 de Enero / 22:00 Hrs",
    "categoria": "standup",
    "fecha_inicio": "2027-01-16",
@@ -14563,6 +13807,37 @@
    "actualizado": "2026-12-25"
   },
   {
+   "titulo": "Orquesta Huambaly en Valparaiso",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": "2027-01-23",
+   "hora": "22:30",
+   "horario": null,
+   "lugar": "Sala Rivoli",
+   "direccion": "Victoria 2474",
+   "comuna": "Valparaíso",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $12.000",
+   "descripcion": "Orquesta Huambaly en Valparaiso Viernes 22 de Enero, desed las 22:30 hrs. 📍 Sala Rívoli 🎟️ Entradas Primer piso $15.000 Segundo piso $12.000 Entrada general mesa compartida Desde 4 entradas se puede reservar mesa +56966680738",
+   "imagen": "https://img.vamoh.cl/events/fd1eb625-a55f-4dff-9e1a-8625893195a2.webp?v=8d51aae8",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/orquesta-huambaly-en-valparaiso-7kgde/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/orquesta-huambaly-en-valparaiso-7kgde/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "a173d1254a",
+   "agregado": "2026-12-28",
+   "actualizado": "2026-12-28",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Arde",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-22",
@@ -15788,7 +15063,7 @@
    "origen": "datos-estructurados",
    "id": "a3694ca216",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-27"
+   "actualizado": "2026-12-28"
   },
   {
    "titulo": "Exhumar",
@@ -17946,7 +17221,7 @@
    "origen": "datos-estructurados",
    "id": "62f03a9854",
    "agregado": "2026-12-22",
-   "actualizado": "2026-12-27"
+   "actualizado": "2026-12-28"
   },
   {
    "titulo": "Hernán Cattaneo",
