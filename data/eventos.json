@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-28T16:14-03:00",
+ "actualizado": "2026-12-28T23:42-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-28T16:14-03:00",
+  "fecha": "2026-12-28T23:42-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 17,
-  "nuevos_esta_vez": 13,
+  "eventos_nuevos": 23,
+  "nuevos_esta_vez": 6,
   "nuevos_ids": [
    "2f908df786",
    "a173d1254a",
@@ -24,7 +24,13 @@
    "7c63c065ae",
    "9276aa65ca",
    "65139af6d2",
-   "17094b5346"
+   "17094b5346",
+   "3910181ccc",
+   "d3719334b5",
+   "996e2596c0",
+   "ba07ba3058",
+   "79c7e8d725",
+   "f2931790a8"
   ],
   "nuevos_desde": {
    "2f908df786": "2026-12-28T05:17-03:00",
@@ -43,25 +49,31 @@
    "7c63c065ae": "2026-12-28T16:14-03:00",
    "9276aa65ca": "2026-12-28T16:14-03:00",
    "65139af6d2": "2026-12-28T16:14-03:00",
-   "17094b5346": "2026-12-28T16:14-03:00"
+   "17094b5346": "2026-12-28T16:14-03:00",
+   "3910181ccc": "2026-12-28T23:42-03:00",
+   "d3719334b5": "2026-12-28T23:42-03:00",
+   "996e2596c0": "2026-12-28T23:42-03:00",
+   "ba07ba3058": "2026-12-28T23:42-03:00",
+   "79c7e8d725": "2026-12-28T23:42-03:00",
+   "f2931790a8": "2026-12-28T23:42-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 11,
+  "llamadas_ia": 8,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-28T16:02-03:00",
+  "ultima_completa": "2026-12-28T23:24-03:00",
   "modo": "completa",
-  "paginas_revisadas": 9,
+  "paginas_revisadas": 4,
   "busquedas": 107,
   "fuentes_fijas": 7,
-  "errores": 8,
+  "errores": 7,
   "noticias_desde": "2026-12-28",
-  "noticias_viejas_descartadas": 370,
+  "noticias_viejas_descartadas": 432,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 7,
-  "imagenes_encontradas": 0
+  "generos_ia": 0,
+  "imagenes_encontradas": 3
  },
- "total": 777,
+ "total": 783,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -6004,6 +6016,36 @@
    "genero": "reggaeton"
   },
   {
+   "titulo": "Feria Hola Chao",
+   "categoria": "ilustracion",
+   "fecha_inicio": "2027-01-02",
+   "fecha_fin": "2027-01-03",
+   "hora": null,
+   "horario": null,
+   "lugar": "Espacio Veta",
+   "direccion": "Santo Domingo 1060",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Encuentro de dibujo, diseño y manufactura independiente con más de 40 expositores y música en vivo.",
+   "imagen": "https://www.lanacion.cl/wp-content/uploads/2026/12/png-47.png",
+   "fotos": null,
+   "url": "https://www.lanacion.cl/que-hacer-en-santiago-descubre-los-panoramas-y-eventos-para-disfrutar-durante-enero-2027/",
+   "fuentes": [
+    {
+     "nombre": "La Nación",
+     "url": "https://www.lanacion.cl/que-hacer-en-santiago-descubre-los-panoramas-y-eventos-para-disfrutar-durante-enero-2027/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "996e2596c0",
+   "agregado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
    "titulo": "Festival Internacional Teatro a Mil 2027",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-02",
@@ -7207,14 +7249,18 @@
     {
      "nombre": "Salir Santiago",
      "url": "https://salirsantiago.com/panoramas/show-de-humor"
+    },
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/espanol-luis-zahera-debuta-en-chile-con-su-monologo-humoristico-chungo/"
     }
    ],
-   "desde_imagen": false,
+   "desde_imagen": true,
    "confianza": "alta",
    "origen": "ia",
    "id": "886189b6ab",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-06"
+   "actualizado": "2026-12-28"
   },
   {
    "titulo": "El cala",
@@ -9124,6 +9170,36 @@
    "actualizado": "2026-12-25"
   },
   {
+   "titulo": "De tres para tres",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Cachafaz",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.800",
+   "descripcion": "Show de stand up comedy en Teatro Cachafaz.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/show-de-stand-up-de-tres-para-tres-sabado-9-enero-20-hrs",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-de-tres-para-tres-sabado-9-enero-20-hrs"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "ba07ba3058",
+   "agregado": "2026-12-28",
+   "actualizado": "2026-12-28"
+  },
+  {
    "titulo": "Eufóricas Emociones",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-09",
@@ -9543,6 +9619,36 @@
    "agregado": "2026-11-25",
    "actualizado": "2026-11-25",
    "genero": "bandas_sonoras"
+  },
+  {
+   "titulo": "Alicia en la selva de cemento",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-10",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Cachafaz",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.800",
+   "descripcion": "Obra de teatro parte del ciclo teatral en Teatro Cachafaz.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/2ab9ecf25ea4a3238013ceed57bc44be62ad37f4.jpeg?1798502227",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/ciclo-de-teatro-alicia-en-la-selva-de-cemento-domingo-10-de-enero-19hrs",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/ciclo-de-teatro-alicia-en-la-selva-de-cemento-domingo-10-de-enero-19hrs"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "79c7e8d725",
+   "agregado": "2026-12-28",
+   "actualizado": "2026-12-28"
   },
   {
    "titulo": "Critical Fear en Chile",
@@ -10540,6 +10646,37 @@
    "agregado": "2026-12-19",
    "actualizado": "2026-12-20",
    "genero": "cumbia"
+  },
+  {
+   "titulo": "Helegardh – Capítulo III: Prólogo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "MiBar",
+   "direccion": "Av. Santa Isabel 0350",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Metropolitana",
+   "precio": null,
+   "descripcion": "La banda chilena de hard rock y heavy metal Helegardh presenta en vivo su concierto «Capítulo III: Prólogo» en MiBar.",
+   "imagen": "https://cuarteldelmetal.com/wp-content/uploads/2026/12/helegardh-anuncia-concierto-capitulo-iii-prologo-santiago-portada.jpg",
+   "fotos": null,
+   "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/",
+   "fuentes": [
+    {
+     "nombre": "Cuartel del Metal",
+     "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "d3719334b5",
+   "agregado": "2026-12-28",
+   "actualizado": "2026-12-28",
+   "genero": "metal"
   },
   {
    "titulo": "Natalia Valdebenito – Gira Bares en Chillán",
@@ -12473,6 +12610,36 @@
    "agregado": "2026-12-22",
    "actualizado": "2026-12-22",
    "genero": "cumbia"
+  },
+  {
+   "titulo": "Piratas en búsqueda del Tesoro",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-17",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Cachafaz",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.800",
+   "descripcion": "Obra teatral parte del ciclo de teatro en Teatro Cachafaz.",
+   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/be1bb69ef3815c37a27972bbbd84a5ca7afd0f11.jpeg?1798502960",
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/ciclo-de-teatro-piratas-en-busqueda-del-tesoro-domingo-17-de-enero-19hrs",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/ciclo-de-teatro-piratas-en-busqueda-del-tesoro-domingo-17-de-enero-19hrs"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "f2931790a8",
+   "agregado": "2026-12-28",
+   "actualizado": "2026-12-28"
   },
   {
    "titulo": "Princesa Alba - Summer Love Tour 2027 (Viña del Mar)",
@@ -18524,6 +18691,37 @@
    "agregado": "2026-12-08",
    "actualizado": "2026-12-08",
    "genero": "reggaeton"
+  },
+  {
+   "titulo": "X Volcano - Mándala Pucón | Musa Experience",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-06",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Musa Experience - Pucón",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Festival y fiesta de música electrónica en Pucón con presentaciones en vivo.",
+   "imagen": "https://static.ptocdn.net/event-resources/images/IAN002_calugalistado.webp?v=1798486708",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/mandala-pucon",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/mandala-pucon"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "3910181ccc",
+   "agregado": "2026-12-28",
+   "actualizado": "2026-12-28",
+   "genero": "electronica"
   },
   {
    "titulo": "AKRIILA - El tour de Lucy en Concepción",
