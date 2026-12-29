@@ -1,26 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T15:13-03:00",
+ "actualizado": "2026-12-29T20:51-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-29T15:13-03:00",
+  "fecha": "2026-12-29T20:51-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 42,
-  "nuevos_esta_vez": 9,
+  "eventos_nuevos": 31,
+  "nuevos_esta_vez": 2,
   "nuevos_ids": [
-   "86cfa386d0",
-   "e56aba1ff2",
-   "1336131364",
-   "65d7dbb657",
-   "05cf68a4e6",
-   "c089681e67",
-   "ffa3d8df06",
-   "86fed48b34",
-   "c99279d147",
-   "7c63c065ae",
-   "9276aa65ca",
-   "65139af6d2",
-   "17094b5346",
    "3910181ccc",
    "d3719334b5",
    "996e2596c0",
@@ -49,22 +36,11 @@
    "7f0b1d70f5",
    "c8a37d15b0",
    "4e48cd36dd",
-   "92c14e6369"
+   "92c14e6369",
+   "fe3332f727",
+   "2d10e60bb5"
   ],
   "nuevos_desde": {
-   "86cfa386d0": "2026-12-28T16:14-03:00",
-   "e56aba1ff2": "2026-12-28T16:14-03:00",
-   "1336131364": "2026-12-28T16:14-03:00",
-   "65d7dbb657": "2026-12-28T16:14-03:00",
-   "05cf68a4e6": "2026-12-28T16:14-03:00",
-   "c089681e67": "2026-12-28T16:14-03:00",
-   "ffa3d8df06": "2026-12-28T16:14-03:00",
-   "86fed48b34": "2026-12-28T16:14-03:00",
-   "c99279d147": "2026-12-28T16:14-03:00",
-   "7c63c065ae": "2026-12-28T16:14-03:00",
-   "9276aa65ca": "2026-12-28T16:14-03:00",
-   "65139af6d2": "2026-12-28T16:14-03:00",
-   "17094b5346": "2026-12-28T16:14-03:00",
    "3910181ccc": "2026-12-28T23:42-03:00",
    "d3719334b5": "2026-12-28T23:42-03:00",
    "996e2596c0": "2026-12-28T23:42-03:00",
@@ -93,25 +69,27 @@
    "7f0b1d70f5": "2026-12-29T15:13-03:00",
    "c8a37d15b0": "2026-12-29T15:13-03:00",
    "4e48cd36dd": "2026-12-29T15:13-03:00",
-   "92c14e6369": "2026-12-29T15:13-03:00"
+   "92c14e6369": "2026-12-29T15:13-03:00",
+   "fe3332f727": "2026-12-29T20:51-03:00",
+   "2d10e60bb5": "2026-12-29T20:51-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 9,
+  "llamadas_ia": 8,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-29T15:02-03:00",
+  "ultima_completa": "2026-12-29T20:40-03:00",
   "modo": "completa",
-  "paginas_revisadas": 4,
+  "paginas_revisadas": 5,
   "busquedas": 107,
   "fuentes_fijas": 7,
   "errores": 7,
   "noticias_desde": "2026-12-29",
-  "noticias_viejas_descartadas": 388,
+  "noticias_viejas_descartadas": 376,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 2,
+  "generos_ia": 0,
   "imagenes_encontradas": 0
  },
- "total": 803,
+ "total": 805,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -6203,6 +6181,10 @@
     {
      "nombre": "El Periodista",
      "url": "https://www.elperiodista.cl/2026/12/teatro-a-mil-anuncia-122-funciones-gratuitas-en-44-comunas-del-pais-para-su-edicion-2027/"
+    },
+    {
+     "nombre": "infobae",
+     "url": "https://www.infobae.com/america/agencias/2026/12/29/festival-teatro-a-mil-trae-a-chile-estrenos-relevantes-en-enero-con-122-obras-de-24-paises/"
     }
    ],
    "desde_imagen": false,
@@ -11154,6 +11136,36 @@
    "id": "b0493151a7",
    "agregado": "2026-11-16",
    "actualizado": "2026-11-16"
+  },
+  {
+   "titulo": "Cierre Escuela de Temporada 2027 con la Población en Casa de la Cultura de Pedro Aguirre Cerda",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": null,
+   "hora": "18:30",
+   "horario": null,
+   "lugar": "Paseo Gronerth 5510",
+   "direccion": "Paseo Gronerth 5510",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Obra de teatro “La Población” Teatro Nacional Chileno Viernes 15 de enero 18:30 horas Casa de la Cultura concejal Eduardo Cancino Cáceres. Paseo Grohnert 5510",
+   "imagen": "https://cdn.keai.cl/events/23755-a5dafa81134f6ae18aa9b3d092bce960.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/cierre-escuela-de-temporada-2027-con-la-poblacion-en-casa-de-la-cultura-de-pedro-aguirre-cerda-23755",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/cierre-escuela-de-temporada-2027-con-la-poblacion-en-casa-de-la-cultura-de-pedro-aguirre-cerda-23755"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2d10e60bb5",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Noche de Cumbión - Con Chico Trujillo",
@@ -19213,6 +19225,36 @@
    "agregado": "2026-11-14",
    "actualizado": "2026-11-14",
    "genero": "clasica"
+  },
+  {
+   "titulo": "El Guionista del Presidente",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-06",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Hotel Gavina - Iquique",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show de comedia y stand-up en vivo de El Guionista del Presidente en Iquique.",
+   "imagen": "https://static.ptocdn.net/images/eventos/npm088_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/el-guionista-del-presidente-hotel-gavina-feb-2027",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/el-guionista-del-presidente-hotel-gavina-feb-2027"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "fe3332f727",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Natalia Valdebenito – Gira Bares en Puerto Montt",
