@@ -1,17 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-28T23:42-03:00",
+ "actualizado": "2026-12-29T07:23-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-28T23:42-03:00",
+  "fecha": "2026-12-29T07:23-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 23,
-  "nuevos_esta_vez": 6,
+  "eventos_nuevos": 33,
+  "nuevos_esta_vez": 14,
   "nuevos_ids": [
-   "2f908df786",
-   "a173d1254a",
-   "9b9e5f4a49",
-   "aa902fdbd3",
    "86cfa386d0",
    "e56aba1ff2",
    "1336131364",
@@ -30,13 +26,23 @@
    "996e2596c0",
    "ba07ba3058",
    "79c7e8d725",
-   "f2931790a8"
+   "f2931790a8",
+   "770af061a7",
+   "12c400a18e",
+   "f13473f3f1",
+   "5f3317df22",
+   "baebadba92",
+   "50de8e0066",
+   "61ef0a04c2",
+   "7689965f85",
+   "09eea606ab",
+   "03f021214b",
+   "bf1c85854b",
+   "ce0fe78a30",
+   "9ce4cb210c",
+   "976b1737f1"
   ],
   "nuevos_desde": {
-   "2f908df786": "2026-12-28T05:17-03:00",
-   "a173d1254a": "2026-12-28T05:17-03:00",
-   "9b9e5f4a49": "2026-12-28T05:17-03:00",
-   "aa902fdbd3": "2026-12-28T05:17-03:00",
    "86cfa386d0": "2026-12-28T16:14-03:00",
    "e56aba1ff2": "2026-12-28T16:14-03:00",
    "1336131364": "2026-12-28T16:14-03:00",
@@ -55,25 +61,39 @@
    "996e2596c0": "2026-12-28T23:42-03:00",
    "ba07ba3058": "2026-12-28T23:42-03:00",
    "79c7e8d725": "2026-12-28T23:42-03:00",
-   "f2931790a8": "2026-12-28T23:42-03:00"
+   "f2931790a8": "2026-12-28T23:42-03:00",
+   "770af061a7": "2026-12-29T07:23-03:00",
+   "12c400a18e": "2026-12-29T07:23-03:00",
+   "f13473f3f1": "2026-12-29T07:23-03:00",
+   "5f3317df22": "2026-12-29T07:23-03:00",
+   "baebadba92": "2026-12-29T07:23-03:00",
+   "50de8e0066": "2026-12-29T07:23-03:00",
+   "61ef0a04c2": "2026-12-29T07:23-03:00",
+   "7689965f85": "2026-12-29T07:23-03:00",
+   "09eea606ab": "2026-12-29T07:23-03:00",
+   "03f021214b": "2026-12-29T07:23-03:00",
+   "bf1c85854b": "2026-12-29T07:23-03:00",
+   "ce0fe78a30": "2026-12-29T07:23-03:00",
+   "9ce4cb210c": "2026-12-29T07:23-03:00",
+   "976b1737f1": "2026-12-29T07:23-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 8,
+  "llamadas_ia": 14,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-28T23:24-03:00",
+  "ultima_completa": "2026-12-29T07:03-03:00",
   "modo": "completa",
-  "paginas_revisadas": 4,
+  "paginas_revisadas": 3,
   "busquedas": 107,
-  "fuentes_fijas": 7,
+  "fuentes_fijas": 23,
   "errores": 7,
   "noticias_desde": "2026-12-28",
-  "noticias_viejas_descartadas": 432,
+  "noticias_viejas_descartadas": 387,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 0,
-  "imagenes_encontradas": 3
+  "generos_ia": 2,
+  "imagenes_encontradas": 1
  },
- "total": 783,
+ "total": 794,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -2382,36 +2402,6 @@
    "actualizado": "2026-11-19"
   },
   {
-   "titulo": "Exposición Temporal \"El Mar como bandera\"",
-   "categoria": "museos",
-   "fecha_inicio": "2026-11-13",
-   "fecha_fin": "2026-12-28",
-   "hora": "10:00",
-   "horario": null,
-   "lugar": "Casa del Pilar de Esquina",
-   "direccion": "Estado 682",
-   "comuna": "Rancagua",
-   "ciudad": null,
-   "region": null,
-   "precio": "Gratis",
-   "descripcion": "EL MAR COMO BANDERA: Memorias bioculturales, arte y resistencia colectiva en el maritorio. Experiencias de la Cooperativa Los Piures. El Mar como Bandera propone una aproximación artística y patrimonial al maritorio como una geografía de re",
-   "imagen": "https://img.vamoh.cl/events/a10d91b3-a38a-442a-a6d5-96cade5d8f13.webp?v=0f343ef0",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/exposicion-temporal-el-mar-como-bandera-tlu5m/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/exposicion-temporal-el-mar-como-bandera-tlu5m/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "d01da54697",
-   "agregado": "2026-12-25",
-   "actualizado": "2026-12-25"
-  },
-  {
    "titulo": "An Idiot's Guide to Wine: Comedia entre copas",
    "categoria": "standup",
    "fecha_inicio": "2026-11-14",
@@ -4285,37 +4275,6 @@
    "actualizado": "2026-12-03"
   },
   {
-   "titulo": "Concierto de Una Noche de Verano con la Orquesta de Cámara Juvenil en el Teatro Municipal de Los Ángeles",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-28",
-   "fecha_fin": null,
-   "hora": "19:30",
-   "horario": null,
-   "lugar": "Teatro Municipal de Los Ángeles",
-   "direccion": "Colo Colo 484, Los Angeles, Los Ángeles, Bío Bío",
-   "comuna": "Los Angeles",
-   "ciudad": null,
-   "region": null,
-   "precio": "Gratis",
-   "descripcion": "¿Te imaginas escuchar los grandes éxitos de Queen, ABBA, Coldplay, Michael Jackson y AC/DC interpretados por una orquesta de cuerdas? La Orquesta de Cámara Juvenil de la Corporación Cultural Municipal de Los Ángeles, bajo la dirección de Di",
-   "imagen": "https://img.vamoh.cl/events/82c4ec32-8349-4325-999c-22c33006f5c4.webp?v=83b7df28",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/concierto-de-una-noche-de-verano-con-la-orquesta-de-camara-juvenil-en-el-teatro-municipal-de-los-angeles-llvtn/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/concierto-de-una-noche-de-verano-con-la-orquesta-de-camara-juvenil-en-el-teatro-municipal-de-los-angeles-llvtn/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "be620590da",
-   "agregado": "2026-12-27",
-   "actualizado": "2026-12-27",
-   "genero": "clasica"
-  },
-  {
    "titulo": "Concierto BERE",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-28",
@@ -4349,37 +4308,6 @@
    "agregado": "2026-12-02",
    "actualizado": "2026-12-25",
    "genero": "indie"
-  },
-  {
-   "titulo": "Hans Zimmer Sinfonico 2",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-28",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Auditorio Consistorial Municipalidad de Coquimbo",
-   "direccion": "Avenida Varela 1112, Coquimbo",
-   "comuna": "Coquimbo",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $5.000",
-   "descripcion": "HANS ZIMMER SINFÓNICO: \"Ecos de la gran pantalla\"segunda Función – Martes 29 de Diciembre | 20:00 hrs. Vive una experiencia épica de 1 hora y 15 minutos con la música del compositor cinematográfico más influyente del siglo XXI. Más de 150 a",
-   "imagen": "https://img.vamoh.cl/events/947ddaf4-ca9d-4708-959f-387ea044a2b0.webp?v=adfa42f3",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/hans-zimmer-sinfonico-2-allf9/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/hans-zimmer-sinfonico-2-allf9/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "923de1c562",
-   "agregado": "2026-12-25",
-   "actualizado": "2026-12-25",
-   "genero": "clasica"
   },
   {
    "titulo": "TEATRO CACHAFAZ Ciclo de teatro-Podcast en vivo-La terapia QL del panda-Lunes 28 de Diciembre 19:30 hrs 28 DIC Desde: CLP 3.300 CLP",
@@ -4484,6 +4412,71 @@
    "agregado": "2026-12-18",
    "actualizado": "2026-12-18",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Gala Colores de España",
+   "categoria": "teatro",
+   "fecha_inicio": "2026-12-29",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": "29 de diciembre de 2026",
+   "lugar": "Teatro Municipal de Santiago",
+   "direccion": "Agustinas 794",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde $5.000",
+   "descripcion": "Gala de la Escuela de Ballet del Municipal de Santiago celebrando el trabajo del año.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://municipal.cl/",
+   "fuentes": [
+    {
+     "nombre": "Teatro Municipal de Santiago",
+     "url": "https://municipal.cl/"
+    },
+    {
+     "nombre": "aquitedateamos.cl",
+     "url": "https://aquitedateamos.cl/con-el-retorno-de-la-novicia-rebelde-la-gala-de-la-escuela-de-ballet-y-la-llegada-de-cascanueces-a-biobio-el-municipal-de-santiago-inicia-su-temporada-de-verano-2027/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "1473db9487",
+   "agregado": "2026-12-17",
+   "actualizado": "2026-12-29"
+  },
+  {
+   "titulo": "Concierto de Fin de Año",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-29",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Parque Juan Pablo II",
+   "direccion": "Puente Alto",
+   "comuna": "Puente Alto",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "La música y el baile serán protagonistas de la despedida del 2026 en Bajos de Mena. Este martes 29 de diciembre, desde las 19:30 horas, el Parque Juan Pablo II se convertirá en escenario del Concierto de Fin de Año, una jornada abierta a to",
+   "imagen": "https://img.vamoh.cl/events/9490feaa-7c17-4412-9936-6c4a619df341.webp?v=616223dd",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-de-fin-de-ano-ah8gm/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-de-fin-de-ano-ah8gm/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "5f3317df22",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29",
+   "genero": "cumbia"
   },
   {
    "titulo": "Orquesta Juvenil de la Pintana",
@@ -4681,36 +4674,6 @@
    "agregado": "2026-12-04",
    "actualizado": "2026-12-25",
    "genero": "cumbia"
-  },
-  {
-   "titulo": "Gala Colores de España",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-29",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": "29 de diciembre de 2026",
-   "lugar": "Teatro Municipal de Santiago",
-   "direccion": "Agustinas 794",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $5.000",
-   "descripcion": "Gala de la Escuela de Ballet del Municipal de Santiago celebrando el trabajo del año.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://municipal.cl/",
-   "fuentes": [
-    {
-     "nombre": "Teatro Municipal de Santiago",
-     "url": "https://municipal.cl/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "1473db9487",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-26"
   },
   {
    "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 30 DICIEMBRE ★ Club Subterráneo",
@@ -5082,7 +5045,7 @@
    "hora": "20:00",
    "horario": "Desde las 20:00 hrs",
    "lugar": "Espacio Riesco Open Air",
-   "direccion": null,
+   "direccion": "Av. El Salto 5000",
    "comuna": "Huechuraba",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
@@ -5102,7 +5065,7 @@
    "origen": "ia",
    "id": "40975b9ec6",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-21",
+   "actualizado": "2026-12-29",
    "genero": "electronica"
   },
   {
@@ -5168,7 +5131,7 @@
    "origen": "ia",
    "id": "f6b59da7c0",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-21",
+   "actualizado": "2026-12-29",
    "genero": "cumbia"
   },
   {
@@ -5233,7 +5196,7 @@
    "origen": "ia",
    "id": "b05909ed4a",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-21",
+   "actualizado": "2026-12-29",
    "genero": "cumbia"
   },
   {
@@ -5391,7 +5354,7 @@
    "origen": "ia",
    "id": "afa38ecbad",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-21",
+   "actualizado": "2026-12-29",
    "genero": "pop"
   },
   {
@@ -5670,7 +5633,7 @@
    "origen": "ia",
    "id": "bd80a8fe51",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-26"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Empieza con D, siete letras",
@@ -5794,7 +5757,7 @@
    "origen": "ia",
    "id": "dfb493916f",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-20"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Divorciados 2.0",
@@ -5824,7 +5787,7 @@
    "origen": "ia",
    "id": "f9d184d452",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-26"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Insecurity + Evil Madness",
@@ -5920,7 +5883,7 @@
    "origen": "ia",
    "id": "0e280d7aa2",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-27"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "La Cumbia en Club Caribeño",
@@ -6307,7 +6270,7 @@
    "horario": "3, 10, 17, 24 y 31 de enero de 2027 a las 19:30 hrs",
    "lugar": "Teatro Mori",
    "direccion": null,
-   "comuna": null,
+   "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
    "precio": null,
@@ -6326,7 +6289,7 @@
    "origen": "ia",
    "id": "962df12d37",
    "agregado": "2026-12-26",
-   "actualizado": "2026-12-26"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Casting Lear",
@@ -6638,7 +6601,7 @@
    "origen": "ia",
    "id": "b591073983",
    "agregado": "2026-11-25",
-   "actualizado": "2026-12-27"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Show Fin de Año Bunkerstudio: Pbp + Undercover + Brillo Roto + Reckless + Mecha Corta en Bar de René",
@@ -6885,7 +6848,7 @@
    "origen": "ia",
    "id": "42e688cfec",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-27"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Experiencias a través del universo",
@@ -7018,6 +6981,36 @@
    "id": "b06defbcb5",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Mister Macho/ Lospleimovil Impro Humor",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-06",
+   "fecha_fin": "2027-01-07",
+   "hora": "21:30",
+   "horario": null,
+   "lugar": "Teatro Lospleimovil",
+   "direccion": "Dardignac 91, 8420490 Recoleta, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Este enero, como parte del Festival de Improvisación Teatral La Ola de la Impro, Lospleimovil presenta ..MISTER MACHO | EDICIÓN VERANO¡Sube la temperatura y com",
+   "imagen": "https://cdn.keai.cl/events/23711-846a44197e3a3008ef08083f9d13e94a.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/mister-macho-lospleimovil-impro-humor-23711",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/mister-macho-lospleimovil-impro-humor-23711"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "ce0fe78a30",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Be Here Now - En Sala Ramblas",
@@ -7420,7 +7413,7 @@
    "origen": "ia",
    "id": "d76f986fb6",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-26"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Vitrina Nacional Comediantes",
@@ -7549,7 +7542,7 @@
    "origen": "ia",
    "id": "4744337612",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-26"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "CATCH DE IMPRO – Una lucha de impro a muerte",
@@ -7580,6 +7573,36 @@
    "id": "aa902fdbd3",
    "agregado": "2026-12-28",
    "actualizado": "2026-12-28"
+  },
+  {
+   "titulo": "El Cascanueces - Ballet de Santiago",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-07",
+   "fecha_fin": "2027-01-08",
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Biobío",
+   "direccion": "Cochrane 272",
+   "comuna": "Concepción",
+   "ciudad": "Concepción",
+   "region": "Región del Biobío",
+   "precio": null,
+   "descripcion": "El Ballet de Santiago presenta El Cascanueces en el Teatro Biobío bajo la dirección musical de Pedro-Pablo Prudencio.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.municipal.cl",
+   "fuentes": [
+    {
+     "nombre": "aquitedateamos.cl",
+     "url": "https://aquitedateamos.cl/con-el-retorno-de-la-novicia-rebelde-la-gala-de-la-escuela-de-ballet-y-la-llegada-de-cascanueces-a-biobio-el-municipal-de-santiago-inicia-su-temporada-de-verano-2027/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "976b1737f1",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "La casa de Bernarda Alba",
@@ -8104,6 +8127,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/show-de-stand-up-monologos-de-humor-viernes-8-enero-2215-hrs-23626"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/show-de-stand-up-de-tres-para-tres-sabado-9-enero-20-hrs-23712"
     }
    ],
    "desde_imagen": false,
@@ -8111,7 +8138,7 @@
    "origen": "datos-estructurados",
    "id": "52aaddcc53",
    "agregado": "2026-12-27",
-   "actualizado": "2026-12-27"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Fiesta Reggaeton Old School en Casino Enjoy Viña del Mar - Viernes 8 de Enero (old School University)",
@@ -8843,6 +8870,36 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Show de Stand up-De tres para tres-Sábado 9 Enero 20 hrs",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "El Cachafaz",
+   "direccion": "Av. Italia 1679, Ñuñoa, Región Metropolitana",
+   "comuna": "Ñuñoa",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.800",
+   "descripcion": "Show en la Sala Principal. 🗓️ Sábado 9 de enero 🕣 20:00 hrs 🎭 El Cachafaz 📍 Av. Italia 1679, Ñuñoa \"De Tres para Tres\" “Una salida de tríada, a menudo se asocian a tres personas que están todas conectadas entre sí en algunos aspectos de la",
+   "imagen": "https://img.vamoh.cl/events/26f90c76-7079-4e5a-a917-d3a99f16177c.webp?v=1e7ed4e5",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/show-de-stand-up-de-tres-para-tres-20-hrs-2kixo/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-de-tres-para-tres-20-hrs-2kixo/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "09eea606ab",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
    "titulo": "The Juliet Letters",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-09",
@@ -9168,6 +9225,37 @@
    "id": "9be29a78a0",
    "agregado": "2026-12-25",
    "actualizado": "2026-12-25"
+  },
+  {
+   "titulo": "Sab. 09 Enero Fecha Internacional - Kevin Corral / Ale Bochett - Edicion Electronica",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": "2027-01-10",
+   "hora": "23:30",
+   "horario": null,
+   "lugar": "Babilonia Bar Restaurante Puerto Varas",
+   "direccion": "Walker Martínez 584, Puerto Varas, Los Lagos",
+   "comuna": "Puerto Varas",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $10.000",
+   "descripcion": "Evento solo para Mayores de 21 Años. SÁBADO 09 DE ENERO | NUEVA FECHA INTERNACIONAL 🇪🇸 Edicion Electrónica. Desde España - DJ INVITADO: KEVIN CORRAL. Warm Up: ALE BOCHETT, desde SCL 🛫 🎟️ EARLY BIRD – $10.000 Cupos limitados. 📍 Babilonia Pue",
+   "imagen": "https://img.vamoh.cl/events/8a8d1de1-d95a-4068-91e0-244c872337a0.webp?v=2d845184",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/fecha-internacional-kevin-corral-ale-bochett-edicion-electronica-2321b/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/fecha-internacional-kevin-corral-ale-bochett-edicion-electronica-2321b/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "770af061a7",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29",
+   "genero": "electronica"
   },
   {
    "titulo": "De tres para tres",
@@ -9621,6 +9709,36 @@
    "genero": "bandas_sonoras"
   },
   {
+   "titulo": "Ciclo de teatro-Alicia en la selva de cemento-Domingo 10 de Enero 19hrs",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-10",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Avenida Italia, Ñuñoa",
+   "direccion": "Avenida Italia, Ñuñoa",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show en Sala principal:🐇🩵 ALICIA EN LA SELVA DE CEMENTOTeatro FamiliarEl próximo Domingo 10 de Enero, les invitamos a vivir esta entretenida aventura para dis",
+   "imagen": "https://cdn.keai.cl/events/23713-1a42b943452f96187cd7f9a0524264a3.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/ciclo-de-teatro-alicia-en-la-selva-de-cemento-domingo-10-de-enero-19hrs-23713",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/ciclo-de-teatro-alicia-en-la-selva-de-cemento-domingo-10-de-enero-19hrs-23713"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "bf1c85854b",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
    "titulo": "Alicia en la selva de cemento",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-10",
@@ -9944,6 +10062,10 @@
     {
      "nombre": "Telon Ticket",
      "url": "https://telonticket.cl/mep_cat/musical/"
+    },
+    {
+     "nombre": "aquitedateamos.cl",
+     "url": "https://aquitedateamos.cl/con-el-retorno-de-la-novicia-rebelde-la-gala-de-la-escuela-de-ballet-y-la-llegada-de-cascanueces-a-biobio-el-municipal-de-santiago-inicia-su-temporada-de-verano-2027/"
     }
    ],
    "desde_imagen": false,
@@ -9951,7 +10073,7 @@
    "origen": "ia",
    "id": "df115faab7",
    "agregado": "2026-11-11",
-   "actualizado": "2026-12-26"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Los Huesos - Festival Teatro a Mil 2027",
@@ -10015,7 +10137,7 @@
    "origen": "ticketera",
    "id": "51b02564aa",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-22",
+   "actualizado": "2026-12-29",
    "genero": "folclor"
   },
   {
@@ -10198,7 +10320,7 @@
    "origen": "datos-estructurados",
    "id": "423ce4f30f",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-28",
+   "actualizado": "2026-12-29",
    "genero": "clasica"
   },
   {
@@ -10493,6 +10615,36 @@
    "agregado": "2026-12-21",
    "actualizado": "2026-12-21",
    "genero": "rock"
+  },
+  {
+   "titulo": "VIVE LA ÓPERA: Orquesta Regional de Tarapacá inicia su Temporada 2027",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": "2027-01-15",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Municipal de Iquique",
+   "direccion": "Peatonal - Thompson 269, Iquique, Tarapacá",
+   "comuna": "Iquique",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "La ORQUESTA REGIONAL DE TARAPACÁ dará inicio a su TEMPORADA 2027 con un espectacular Concierto denominado Vive la Ópera , con cantantes líricos invitados, la soprano francesa Emy Gazeilles y el tenor chileno francés Diego Godoy. Se ha escog",
+   "imagen": "https://img.vamoh.cl/events/48a38b54-38cd-484a-965b-6d4ddf42b698.webp?v=0402ec7d",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/vive-la-opera-orquesta-regional-de-tarapaca-inicia-su-temporada-2027-hp6c9/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/vive-la-opera-orquesta-regional-de-tarapaca-inicia-su-temporada-2027-hp6c9/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "03f021214b",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "ABBA \"Sinfónico\" en La Serena",
@@ -10944,6 +11096,37 @@
    "id": "fc4bed34b2",
    "agregado": "2026-12-02",
    "actualizado": "2026-12-02"
+  },
+  {
+   "titulo": "Orquesta Sinfónica y Coro UdeC en concierto",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Auditorio José Suárez Fanjul, Campus Chillán Universidad de Concepción",
+   "direccion": "Av. Vicente Méndez 595, Chillán, Ñuble",
+   "comuna": "Chillán",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "La Orquesta Sinfónica y el Coro de la Universidad de Concepción dedicarán su concierto al patrimonio histórico y cultural del pueblo mapuche. La presentación gratuita será el viernes 15 de enero de 2027 a las 20:00 en el parque Piscina del",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://vamoh.cl/events/orquesta-sinfonica-y-coro-udec-en-concierto-8wb1c/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/orquesta-sinfonica-y-coro-udec-en-concierto-8wb1c/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "12c400a18e",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29",
+   "genero": "clasica"
   },
   {
    "titulo": "Prohibido Marchitarse en Primavera en Teatro Palermo",
@@ -11733,6 +11916,36 @@
    "genero": "metal"
   },
   {
+   "titulo": "Soundtrack El Musical",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": null,
+   "hora": "17:30",
+   "horario": null,
+   "lugar": "Teatro Roberto Humeres",
+   "direccion": "Sto Domingo 207, San Felipe, Valparaíso, Chile",
+   "comuna": "San Felipe",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $3.000",
+   "descripcion": "🎶 SOUNDTRACK – EL MUSICAL 🎭 ¿Y si pudieras contar tu vida a través de canciones? Te invitamos a vivir SOUNDTRACK, un espectáculo musical que nos lleva por un viaje de recuerdos, emociones, historias y momentos que dejan huella. A través de",
+   "imagen": "https://img.vamoh.cl/events/f578cc0c-a6d2-49b0-a6ee-de9108e0b497.webp?v=d1048a96",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/soundtrack-el-musical-usaev/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/soundtrack-el-musical-usaev/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "7689965f85",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
    "titulo": "Tres Caudales, Concierto Íntimo: Paloma Hildago + Bere + Tinyay en Cocina Clandestina",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-16",
@@ -11741,10 +11954,10 @@
    "horario": null,
    "lugar": "Cocina Clandestina",
    "direccion": "Antonia López de Bello 0108, 7520288 Providencia, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Providencia",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $10.000",
    "descripcion": "Hay voces que nacen en lugares distintos y terminan encontrándose en el mismo cauce. Paloma Hidalgo, Bere y Tinyay son tres cantautoras que unen sus can",
    "imagen": "https://cdn.keai.cl/events/23671-c54cad1aef45c9aad2deebfd9f3e5494.jpg",
    "fotos": null,
@@ -11753,6 +11966,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/tres-caudales-concierto-intimo-paloma-hildago-bere-tinyay-en-cocina-clandestina-23671"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/tres-caudales-concierto-intimo-paloma-hildago-bere-tinyay-8y7d4/"
     }
    ],
    "desde_imagen": false,
@@ -11760,7 +11977,7 @@
    "origen": "datos-estructurados",
    "id": "1336131364",
    "agregado": "2026-12-28",
-   "actualizado": "2026-12-28",
+   "actualizado": "2026-12-29",
    "genero": "indie"
   },
   {
@@ -11959,7 +12176,7 @@
    "origen": "ia",
    "id": "46e85b11f6",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-27",
+   "actualizado": "2026-12-29",
    "genero": "folclor"
   },
   {
@@ -12550,6 +12767,36 @@
    "genero": "rock"
   },
   {
+   "titulo": "Ciclo de teatro-Piratas en búsqueda del Tesoro-Domingo 17 de Enero 19hrs",
+   "categoria": "medieval",
+   "fecha_inicio": "2027-01-17",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Avenida Italia, Ñuñoa",
+   "direccion": "Avenida Italia, Ñuñoa",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show en Sala principal:¡Bienvenidos, damas, caballeros y valientes grumetes de todas las edades!Abran bien los ojos y afinen el oído, porque están a punto de za",
+   "imagen": "https://cdn.keai.cl/events/23715-883b1828a0a331d872bb2b510f66fc81.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/ciclo-de-teatro-piratas-en-busqueda-del-tesoro-domingo-17-de-enero-19hrs-23715",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/ciclo-de-teatro-piratas-en-busqueda-del-tesoro-domingo-17-de-enero-19hrs-23715"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "baebadba92",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
    "titulo": "Los Tres Tenores Chilenos - en Concierto",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-17",
@@ -13007,6 +13254,37 @@
    "agregado": "2026-12-17",
    "actualizado": "2026-12-26",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Eduardo Gatti en concierto",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-19",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Auditorio José Suárez Fanjul, Campus Chillán Universidad de Concepción",
+   "direccion": "Av. Vicente Méndez 595, Chillán, Ñuble",
+   "comuna": "Chillán",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Eduardo Gatti se presentará en el parque Piscina del campus Chillán como parte de la Escuela de Verano UdeC. El concierto comenzará el martes 19 de enero de 2027 a las 20:00 en avenida Vicente Méndez 595. La entrada es gratuita para todo pú",
+   "imagen": "https://img.vamoh.cl/artistas/c3173cda-79ba-4d6a-9e7a-3ab2e003f8ae-perfil-d30bf994.webp",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/eduardo-gatti-en-concierto-cd5m1/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/eduardo-gatti-en-concierto-cd5m1/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f13473f3f1",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29",
+   "genero": "folclor"
   },
   {
    "titulo": "Feos",
@@ -13982,7 +14260,7 @@
    "origen": "ia",
    "id": "08c011818a",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-26"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Ax el | «despertar» | Sala Scd Bellavista",
@@ -15467,7 +15745,7 @@
    "origen": "datos-estructurados",
    "id": "a3694ca216",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-28"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Exhumar",
@@ -16203,6 +16481,36 @@
    "actualizado": "2026-12-26"
   },
   {
+   "titulo": "Festival Santiago Off en Matucana 100",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": "2027-01-30",
+   "hora": null,
+   "horario": null,
+   "lugar": "Centro Cultural Matucana 100",
+   "direccion": "Av. Matucana #100",
+   "comuna": "Estación Central",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "XVI edición de Santiago Off, una de las plataformas de artes escénicas más relevantes de la capital, en Matucana 100.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.m100.cl/programacion/teatro/",
+   "fuentes": [
+    {
+     "nombre": "Matucana 100 (teatro)",
+     "url": "https://www.m100.cl/programacion/teatro/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "9ce4cb210c",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
    "titulo": "Gaymale",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-26",
@@ -16377,7 +16685,7 @@
    "origen": "ia",
    "id": "2ad2ea241d",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-24",
+   "actualizado": "2026-12-29",
    "genero": "clasica"
   },
   {
@@ -16438,7 +16746,7 @@
    "origen": "ia",
    "id": "f286a4e5a4",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-26"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Luis Slimming / Club San Miguel / 27 de Enero / 22:00 hrs",
@@ -17691,7 +17999,7 @@
    "origen": "datos-estructurados",
    "id": "62f03a9854",
    "agregado": "2026-12-22",
-   "actualizado": "2026-12-28"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Hernán Cattaneo",
@@ -18886,6 +19194,36 @@
    "genero": "reggaeton"
   },
   {
+   "titulo": "Obra de Teatro Histeria de Chile | Nacho Navarrete",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-02-12",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Educativo de las Artes de Panguipulli",
+   "direccion": "Bernardo O'Higgins 324, Panguipulli",
+   "comuna": "Panguipulli",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $18.182",
+   "descripcion": "Una comedia educativa que te lleva en un viaje divertido y memorable a través de 300 años de historia chilena, desde la llegada de Colón hasta la independencia con 50 personajes y 1 actor. Ficha artística: Dramaturgia: Nacho Navarrete Direc",
+   "imagen": "https://img.vamoh.cl/events/af298a4b-e71c-4d8e-b8e6-90abef6093d6.webp?v=988bcd09",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/obra-de-teatro-histeria-de-chile-nacho-navarrete-gy97m/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/obra-de-teatro-histeria-de-chile-nacho-navarrete-gy97m/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "61ef0a04c2",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
    "titulo": "Noche De Tocata Con Get Away + Indio Loco",
    "categoria": "conciertos",
    "fecha_inicio": "2027-02-12",
@@ -19315,6 +19653,36 @@
    "id": "1b7f60e6ab",
    "agregado": "2026-12-25",
    "actualizado": "2026-12-25"
+  },
+  {
+   "titulo": "Sergio Freire en Puerto Montt - Stand Up Comedy | Bar Garden 176",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-17",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Bar Garden 176",
+   "direccion": "Antonio Varas 176, Puerto Montt, Los Lagos",
+   "comuna": "Puerto Montt",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $15.000",
+   "descripcion": "Evento solo para Mayores de 18 Años. 😂🔥 ¡ SERGIO FREIRE LLEGA A PUERTO MONTT! 🔥😂 Prepárate para una noche de risas con uno de los comediantes más queridos de Chile en su show de Stand Up Comedy. 📅 Miércoles 17 de febrero 📍 Bar Garden 176, A",
+   "imagen": "https://img.vamoh.cl/events/8b55bc1d-a627-45c1-8d95-55501a6b15ae.webp?v=c1ce8537",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/sergio-freire-en-puerto-montt-stand-up-comedy-bar-garden-176-2eo0e/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/sergio-freire-en-puerto-montt-stand-up-comedy-bar-garden-176-2eo0e/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "50de8e0066",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Comer, Rezar, We!@r",
@@ -20871,7 +21239,7 @@
    "origen": "ia",
    "id": "6655daf697",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-26",
+   "actualizado": "2026-12-29",
    "genero": "clasica"
   },
   {
@@ -21061,7 +21429,7 @@
    "origen": "ia",
    "id": "2d1b8d98d8",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-26",
+   "actualizado": "2026-12-29",
    "genero": "rock"
   },
   {
@@ -21338,7 +21706,7 @@
    "origen": "ia",
    "id": "63aba18445",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-26",
+   "actualizado": "2026-12-29",
    "genero": "clasica"
   },
   {
@@ -21999,7 +22367,7 @@
    "origen": "ia",
    "id": "871d9a16ae",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-26"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Slash - Featuring Myles Kennedy and The Conspirators",
@@ -24086,7 +24454,7 @@
    "origen": "ticketera",
    "id": "8bd7e422d9",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-21",
+   "actualizado": "2026-12-29",
    "genero": "folclor"
   },
   {
