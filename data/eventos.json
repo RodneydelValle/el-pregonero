@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T07:23-03:00",
+ "actualizado": "2026-12-29T15:13-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-29T07:23-03:00",
+  "fecha": "2026-12-29T15:13-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 33,
-  "nuevos_esta_vez": 14,
+  "eventos_nuevos": 42,
+  "nuevos_esta_vez": 9,
   "nuevos_ids": [
    "86cfa386d0",
    "e56aba1ff2",
@@ -40,7 +40,16 @@
    "bf1c85854b",
    "ce0fe78a30",
    "9ce4cb210c",
-   "976b1737f1"
+   "976b1737f1",
+   "75bc10c8a2",
+   "87eaa2fcf9",
+   "a09e015ec7",
+   "1d37dd4383",
+   "2a818024af",
+   "7f0b1d70f5",
+   "c8a37d15b0",
+   "4e48cd36dd",
+   "92c14e6369"
   ],
   "nuevos_desde": {
    "86cfa386d0": "2026-12-28T16:14-03:00",
@@ -75,25 +84,34 @@
    "bf1c85854b": "2026-12-29T07:23-03:00",
    "ce0fe78a30": "2026-12-29T07:23-03:00",
    "9ce4cb210c": "2026-12-29T07:23-03:00",
-   "976b1737f1": "2026-12-29T07:23-03:00"
+   "976b1737f1": "2026-12-29T07:23-03:00",
+   "75bc10c8a2": "2026-12-29T15:13-03:00",
+   "87eaa2fcf9": "2026-12-29T15:13-03:00",
+   "a09e015ec7": "2026-12-29T15:13-03:00",
+   "1d37dd4383": "2026-12-29T15:13-03:00",
+   "2a818024af": "2026-12-29T15:13-03:00",
+   "7f0b1d70f5": "2026-12-29T15:13-03:00",
+   "c8a37d15b0": "2026-12-29T15:13-03:00",
+   "4e48cd36dd": "2026-12-29T15:13-03:00",
+   "92c14e6369": "2026-12-29T15:13-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 14,
+  "llamadas_ia": 9,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-29T07:03-03:00",
+  "ultima_completa": "2026-12-29T15:02-03:00",
   "modo": "completa",
-  "paginas_revisadas": 3,
+  "paginas_revisadas": 4,
   "busquedas": 107,
-  "fuentes_fijas": 23,
+  "fuentes_fijas": 7,
   "errores": 7,
-  "noticias_desde": "2026-12-28",
-  "noticias_viejas_descartadas": 387,
+  "noticias_desde": "2026-12-29",
+  "noticias_viejas_descartadas": 388,
   "instagram_buscador": 0,
   "redes_vistas": 0,
   "generos_ia": 2,
-  "imagenes_encontradas": 1
+  "imagenes_encontradas": 0
  },
- "total": 794,
+ "total": 803,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -4676,6 +4694,37 @@
    "genero": "cumbia"
   },
   {
+   "titulo": "Duna Vaguada en Concierto",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-29",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Bar de René",
+   "direccion": "Santa Isabel 0369",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Duna Vaguada cierra su gira nacional \"A favor del tiempo\" en el Bar de René, acompañados por Las Calles Vacías.",
+   "imagen": "https://www.futuro.cl/wp-content/uploads/2026/12/duna-vaguada-2.webp",
+   "fotos": null,
+   "url": "https://www.futuro.cl/2026/12/desde-la-costa-del-biobio-al-mitico-bar-de-rene-duna-vaguada-cierra-su-gira-nacional-con-un-concierto-en-santiago/",
+   "fuentes": [
+    {
+     "nombre": "Futuro Chile",
+     "url": "https://www.futuro.cl/2026/12/desde-la-costa-del-biobio-al-mitico-bar-de-rene-duna-vaguada-cierra-su-gira-nacional-con-un-concierto-en-santiago/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "7f0b1d70f5",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29",
+   "genero": "rock"
+  },
+  {
    "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 30 DICIEMBRE ★ Club Subterráneo",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-30",
@@ -4857,6 +4906,37 @@
    "agregado": "2026-12-21",
    "actualizado": "2026-12-21",
    "genero": "indie"
+  },
+  {
+   "titulo": "Miguel Angel Caballero y Orquesta",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-30",
+   "fecha_fin": "2026-12-31",
+   "hora": "22:30",
+   "horario": null,
+   "lugar": "Salsoteca Maestra Vida",
+   "direccion": "Pío Nono 380, Recoleta",
+   "comuna": "Recoleta",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.000",
+   "descripcion": "Compra tu entrada 30/12 22:30 PM Preventa: $8000 | Puerta: $10000",
+   "imagen": "https://img.vamoh.cl/events/351247fe-8b0d-4e59-894d-a86e8b1220c3.webp?v=b47f7d9f",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/miguel-angel-caballero-y-orquesta-l0idk/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/miguel-angel-caballero-y-orquesta-l0idk/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "75bc10c8a2",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29",
+   "genero": "clasica"
   },
   {
    "titulo": "Los Martin Revolver",
@@ -5100,6 +5180,37 @@
    "genero": "otros"
   },
   {
+   "titulo": "Año Nuevo en Backroom Santiago",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-31",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": "20:30 a 03:00",
+   "lugar": "Backroom Santiago",
+   "direccion": "Pérez Valenzuela 1470",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "$40.000 - $140.000",
+   "descripcion": "Celebración de Año Nuevo con gastronomía de autor, música en vivo de jazz con Santiago Monroy y Backroom Special Quartet, y fiesta en terraza con DJ.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.latercera.com/finde/noticia/gastronomia-de-autor-musica-en-vivo-fiestas-y-mas-14-panoramas-para-celebrar-ano-nuevo/",
+   "fuentes": [
+    {
+     "nombre": "La Tercera",
+     "url": "https://www.latercera.com/finde/noticia/gastronomia-de-autor-musica-en-vivo-fiestas-y-mas-14-panoramas-para-celebrar-ano-nuevo/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "c8a37d15b0",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Fiesta de Año Nuevo Torre Entel 2027: Ráfaga y Zúmbale Primo",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-31",
@@ -5124,6 +5235,10 @@
     {
      "nombre": "Chile es TUYO",
      "url": "https://chileestuyo.cl/panoramas-ano-nuevo-2027-fiestas-en-santiago/"
+    },
+    {
+     "nombre": "La Tercera",
+     "url": "https://www.latercera.com/finde/noticia/gastronomia-de-autor-musica-en-vivo-fiestas-y-mas-14-panoramas-para-celebrar-ano-nuevo/"
     }
    ],
    "desde_imagen": false,
@@ -5133,6 +5248,37 @@
    "agregado": "2026-12-18",
    "actualizado": "2026-12-29",
    "genero": "cumbia"
+  },
+  {
+   "titulo": "Cena y Concierto de Año Nuevo con Genius of Funk en Carloto",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-31",
+   "fecha_fin": null,
+   "hora": "21:30",
+   "horario": "21:30 a 05:00",
+   "lugar": "Carloto, Restaurante & Social Club",
+   "direccion": null,
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Cena de tres tiempos con maridaje, brindis y show en vivo de Genius of Funk (Bruno Borlone, C-Funk y Boogie) para recibir el Año Nuevo.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.latercera.com/finde/noticia/gastronomia-de-autor-musica-en-vivo-fiestas-y-mas-14-panoramas-para-celebrar-ano-nuevo/",
+   "fuentes": [
+    {
+     "nombre": "La Tercera",
+     "url": "https://www.latercera.com/finde/noticia/gastronomia-de-autor-musica-en-vivo-fiestas-y-mas-14-panoramas-para-celebrar-ano-nuevo/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "4e48cd36dd",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29",
+   "genero": "jazz"
   },
   {
    "titulo": "Año Nuevo 2027 Open Hotel con la Primera Generación del Reggaeton",
@@ -6053,6 +6199,10 @@
     {
      "nombre": "Pajaritos FM",
      "url": "https://pajaritosfm.cl/teatro-a-mil-2027-llegara-a-maipu-y-estacion-central-gratis/"
+    },
+    {
+     "nombre": "El Periodista",
+     "url": "https://www.elperiodista.cl/2026/12/teatro-a-mil-anuncia-122-funciones-gratuitas-en-44-comunas-del-pais-para-su-edicion-2027/"
     }
    ],
    "desde_imagen": false,
@@ -6060,7 +6210,7 @@
    "origen": "ia",
    "id": "812cec76d6",
    "agregado": "2026-11-12",
-   "actualizado": "2026-12-19"
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "La Floripondio + Hesse Kassel",
@@ -6560,6 +6710,36 @@
    "id": "6572fc4b4c",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Exposición colectiva: LÚDICO",
+   "categoria": "museos",
+   "fecha_inicio": "2027-01-05",
+   "fecha_fin": "2027-03-19",
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Centro de Extensión Curicó",
+   "direccion": "Merced 437, Curicó",
+   "comuna": "Curicó",
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Frente a un mundo dominado por la productividad y la prisa, LÚDICO invita a recuperar el juego, la imaginación y la experimentación como motores creativos. La muestra reúne a 33 artistas del vidrio con obras en pequeño formato que exploran",
+   "imagen": "https://img.vamoh.cl/events/e14a38c3-0da6-4719-9385-b502f1763e1d.webp?v=f2424fe8",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/exposicion-colectiva-ludico-6grdq/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/exposicion-colectiva-ludico-6grdq/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "a09e015ec7",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Historia de la violencia – Teatro a Mil 2027",
@@ -9028,6 +9208,10 @@
     {
      "nombre": "Rockaxis",
      "url": "https://www.rockaxis.com/bound-by-love-7/noticia/53091/full-la-musica-de-fulano-abre-2027-con-concierto-en-santiago/"
+    },
+    {
+     "nombre": "Futuro Chile",
+     "url": "https://www.futuro.cl/2026/12/con-tres-de-sus-fundadores-y-una-cancion-inedita-la-musica-de-fulano-volvera-a-sonar-en-santiago-con-un-especial-concierto/"
     }
    ],
    "desde_imagen": false,
@@ -9035,7 +9219,7 @@
    "origen": "ia",
    "id": "622567e295",
    "agregado": "2026-12-26",
-   "actualizado": "2026-12-26",
+   "actualizado": "2026-12-29",
    "genero": "rock"
   },
   {
@@ -9645,6 +9829,37 @@
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17",
    "genero": "clasica"
+  },
+  {
+   "titulo": "El Bloque 8 - Concierto Inicio de Año - Show Familiar",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-10",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Bar Ruta 78",
+   "direccion": "Independencia 043",
+   "comuna": "Puente Alto",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $10.000",
+   "descripcion": "🎸 ¡EL BLOQUE 8 LLEGA A BAR RUTA 78 CON UN SHOW FAMILIAR! 🎸 El Bloque 8 y su #CumbiaUrbana, y sus 11 años de trayectoria llenando los escenarios mas importantes de Chile y llegando de una gira internacional en Peru, aterriza en Puente Alto p",
+   "imagen": "https://img.vamoh.cl/events/0db94639-7a66-4de7-9f24-bb698a5582e2.webp?v=d7104694",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/el-bloque-8-concierto-fin-de-ano-show-familiar-ci286/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/el-bloque-8-concierto-fin-de-ano-show-familiar-ci286/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "1d37dd4383",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29",
+   "genero": "cumbia"
   },
   {
    "titulo": "Fuego en Republica en Radio Escena",
@@ -13182,6 +13397,36 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Inauguración exposición colectiva: “Atentado celeste Diálogos visuales con Vicente Huidobro”",
+   "categoria": "museos",
+   "fecha_inicio": "2027-01-19",
+   "fecha_fin": "2027-04-03",
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Centro de Extensión Santiago",
+   "direccion": "Quebec 415, Providencia",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "El lenguaje de Vicente Huidobro se orientó a la invención de mundos nuevos, a la manera de un pequeño Dios que hace florecer la rosa en el poema; esto hoy es continuado por 20 artistas contemporáneos que reconocen en su versatilidad creativ",
+   "imagen": "https://img.vamoh.cl/events/9fde42ec-9f3d-42e6-8449-7ce83eaf01ef.webp?v=0083bf0a",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/inauguracion-exposicion-colectiva-atentado-celeste-dialogos-visuales-con-vicente-huidobro-w9g5x/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/inauguracion-exposicion-colectiva-atentado-celeste-dialogos-visuales-con-vicente-huidobro-w9g5x/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "87eaa2fcf9",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
    "titulo": "Federico Danemann Trío - Concierto de Jazz",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-19",
@@ -15678,6 +15923,36 @@
    "agregado": "2026-11-15",
    "actualizado": "2026-12-25",
    "genero": "clasica"
+  },
+  {
+   "titulo": "DRAGONES: aventura en el bosque encantado",
+   "categoria": "medieval",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro San Ginés Mallinkrodt 112",
+   "direccion": "Providencia, Barrio Bellavista",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.000",
+   "descripcion": "Érase una vez el rapto de un pequeño dragón por un oscuro y hechicero cazador, con la finalidad de arrebatar sus alas para hacer un poderoso hechizo, y así dominar los cuatro reinos conocidos...\" Cuenta la leyenda que hace muchos, muchos añ",
+   "imagen": "https://www.sangines.cl/wp-content/uploads/2026/12/sesion-640-x-640-1-copia.png",
+   "fotos": null,
+   "url": "https://www.sangines.cl/evento/dragones-aventura-en-el-bosque-encantado/",
+   "fuentes": [
+    {
+     "nombre": "Teatro San Ginés",
+     "url": "https://www.sangines.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2a818024af",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
   },
   {
    "titulo": "Día del Patrimonio en Verano 2027",
@@ -19063,6 +19338,36 @@
    "genero": "trap"
   },
   {
+   "titulo": "«Un Poquito Mas Viejos» Goth 11 de Febrero 19:30 Hrs. Comedy Restobar",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-11",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $13.000",
+   "descripcion": "El GOTH vuelve con «Un poquito mas viejos». Un show de humor donde las historias, anécdotas y observaciones que marcaron su camino cobran vida con la complicidad del público. 🎫🎫 Compra ya tus entradas en ComedyPass.cl 🎫🎫 🎙️ La cita es el 11",
+   "imagen": "https://img.vamoh.cl/events/9d9e52b7-ab73-4d44-aa39-03262efcf281.webp?v=e0f99720",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/un-poquito-mas-viejos-goth-19-30-hrs-comedy-restobar-x9iq3/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/un-poquito-mas-viejos-goth-19-30-hrs-comedy-restobar-x9iq3/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "92c14e6369",
+   "agregado": "2026-12-29",
+   "actualizado": "2026-12-29"
+  },
+  {
    "titulo": "AKRIILA - El tour de Lucy en La Serena",
    "categoria": "conciertos",
    "fecha_inicio": "2027-02-11",
@@ -20283,6 +20588,10 @@
     {
      "nombre": "PuntoTicket",
      "url": "https://www.puntoticket.com/evento/respirapresenta-novah"
+    },
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/respirapresenta-novah"
     }
    ],
    "desde_imagen": false,
@@ -20290,7 +20599,7 @@
    "origen": "ticketera",
    "id": "0452ed2ac9",
    "agregado": "2026-12-25",
-   "actualizado": "2026-12-25",
+   "actualizado": "2026-12-29",
    "genero": "electronica"
   },
   {
