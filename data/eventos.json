@@ -1,21 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T08:34-03:00",
+ "actualizado": "2026-12-30T15:56-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-30T08:34-03:00",
+  "fecha": "2026-12-30T15:56-03:00",
   "origen": "github-actions",
   "eventos_nuevos": 38,
-  "nuevos_esta_vez": 16,
+  "nuevos_esta_vez": 8,
   "nuevos_ids": [
-   "75bc10c8a2",
-   "87eaa2fcf9",
-   "a09e015ec7",
-   "1d37dd4383",
-   "2a818024af",
-   "c8a37d15b0",
-   "4e48cd36dd",
-   "92c14e6369",
    "fe3332f727",
    "2d10e60bb5",
    "7f81fa0c1f",
@@ -45,17 +37,17 @@
    "5b7e283feb",
    "a241bdc6ba",
    "6441912289",
-   "0596d7b81a"
+   "0596d7b81a",
+   "a70781a277",
+   "46c898f1a8",
+   "20f58f15e1",
+   "343688bc4c",
+   "33b1a1ccb1",
+   "6f4dbc510b",
+   "5f67ad6e79",
+   "d0a427b74e"
   ],
   "nuevos_desde": {
-   "75bc10c8a2": "2026-12-29T15:13-03:00",
-   "87eaa2fcf9": "2026-12-29T15:13-03:00",
-   "a09e015ec7": "2026-12-29T15:13-03:00",
-   "1d37dd4383": "2026-12-29T15:13-03:00",
-   "2a818024af": "2026-12-29T15:13-03:00",
-   "c8a37d15b0": "2026-12-29T15:13-03:00",
-   "4e48cd36dd": "2026-12-29T15:13-03:00",
-   "92c14e6369": "2026-12-29T15:13-03:00",
    "fe3332f727": "2026-12-29T20:51-03:00",
    "2d10e60bb5": "2026-12-29T20:51-03:00",
    "7f81fa0c1f": "2026-12-30T00:51-03:00",
@@ -85,25 +77,33 @@
    "5b7e283feb": "2026-12-30T08:34-03:00",
    "a241bdc6ba": "2026-12-30T08:34-03:00",
    "6441912289": "2026-12-30T08:34-03:00",
-   "0596d7b81a": "2026-12-30T08:34-03:00"
+   "0596d7b81a": "2026-12-30T08:34-03:00",
+   "a70781a277": "2026-12-30T15:56-03:00",
+   "46c898f1a8": "2026-12-30T15:56-03:00",
+   "20f58f15e1": "2026-12-30T15:56-03:00",
+   "343688bc4c": "2026-12-30T15:56-03:00",
+   "33b1a1ccb1": "2026-12-30T15:56-03:00",
+   "6f4dbc510b": "2026-12-30T15:56-03:00",
+   "5f67ad6e79": "2026-12-30T15:56-03:00",
+   "d0a427b74e": "2026-12-30T15:56-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 5,
+  "llamadas_ia": 7,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-30T08:20-03:00",
+  "ultima_completa": "2026-12-30T15:43-03:00",
   "modo": "completa",
   "paginas_revisadas": 3,
   "busquedas": 107,
-  "fuentes_fijas": 8,
+  "fuentes_fijas": 7,
   "errores": 8,
-  "noticias_desde": "2026-12-29",
-  "noticias_viejas_descartadas": 389,
+  "noticias_desde": "2026-12-30",
+  "noticias_viejas_descartadas": 382,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 0,
-  "imagenes_encontradas": 0
+  "generos_ia": 3,
+  "imagenes_encontradas": 1
  },
- "total": 821,
+ "total": 829,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -6210,6 +6210,37 @@
    "actualizado": "2026-11-20"
   },
   {
+   "titulo": "Fiesta electrónica con Luciano y Franco Cinelli",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-03",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Palacio Vergara",
+   "direccion": "Subida Errázuriz 563",
+   "comuna": "Viña del Mar",
+   "ciudad": "Viña del Mar",
+   "region": "Región de Valparaíso",
+   "precio": null,
+   "descripcion": "Fiesta de música electrónica con los DJs Luciano y Franco Cinelli en los jardines del histórico Palacio Vergara.",
+   "imagen": "https://los40.cl/resizer/v2/GH4HBBQUKZHNFKW4PPZYF3GUMA.JPG?auth=e186a00e3977cc7199059d4093189c2358435baaaa1270d042ec8c24b7d345ba&quality=70&width=1200&height=675&smart=true",
+   "fotos": null,
+   "url": "https://www.passline.com",
+   "fuentes": [
+    {
+     "nombre": "LOS40",
+     "url": "https://los40.cl/2026/12/30/el-palacio-vergara-vuelve-a-ser-pista-de-baile-asi-sera-la-fiesta-electronica-que-abrira-el-2027-en-vina-del-mar/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "6f4dbc510b",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "electronica"
+  },
+  {
    "titulo": "Pase Festival Santiago a Mil 2027",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-03",
@@ -7573,6 +7604,10 @@
     {
      "nombre": "aquitedateamos.cl",
      "url": "https://aquitedateamos.cl/con-el-retorno-de-la-novicia-rebelde-la-gala-de-la-escuela-de-ballet-y-la-llegada-de-cascanueces-a-biobio-el-municipal-de-santiago-inicia-su-temporada-de-verano-2027/"
+    },
+    {
+     "nombre": "Revista Velvet",
+     "url": "https://revistavelvet.cl/el-municipal-de-santiago-presenta-su-temporada-de-verano-2027-con-ballet-musicales-y-cascanueces/"
     }
    ],
    "desde_imagen": false,
@@ -7580,7 +7615,7 @@
    "origen": "ia",
    "id": "976b1737f1",
    "agregado": "2026-12-29",
-   "actualizado": "2026-12-29"
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "La casa de Bernarda Alba",
@@ -10109,6 +10144,10 @@
     {
      "nombre": "aquitedateamos.cl",
      "url": "https://aquitedateamos.cl/con-el-retorno-de-la-novicia-rebelde-la-gala-de-la-escuela-de-ballet-y-la-llegada-de-cascanueces-a-biobio-el-municipal-de-santiago-inicia-su-temporada-de-verano-2027/"
+    },
+    {
+     "nombre": "Revista Velvet",
+     "url": "https://revistavelvet.cl/el-municipal-de-santiago-presenta-su-temporada-de-verano-2027-con-ballet-musicales-y-cascanueces/"
     }
    ],
    "desde_imagen": false,
@@ -10116,7 +10155,7 @@
    "origen": "ia",
    "id": "df115faab7",
    "agregado": "2026-11-11",
-   "actualizado": "2026-12-29"
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Los Huesos - Festival Teatro a Mil 2027",
@@ -11015,7 +11054,7 @@
    "origen": "ticketera",
    "id": "e063c8815d",
    "agregado": "2026-12-05",
-   "actualizado": "2026-12-05"
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Un carnaval de fracasos",
@@ -11264,6 +11303,37 @@
    "agregado": "2026-12-29",
    "actualizado": "2026-12-29",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Pokemon Rojo y Azul en Bar 44",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": "2027-01-16",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Bar 44",
+   "direccion": "Seminario 44, 7500847 Santiago, Providencia, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "🎵Ars Nova inaugura un ciclo de conciertos de pokémon comenzando con la primera generación, Rojo y Azul🎵 En este primer concierto,",
+   "imagen": "https://cdn.keai.cl/events/23805-6a5fa4970bbc3d206f2c9e34721fec76.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/pokemon-rojo-y-azul-en-bar-44-23805",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/pokemon-rojo-y-azul-en-bar-44-23805"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "343688bc4c",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "bandas_sonoras"
   },
   {
    "titulo": "Prohibido Marchitarse en Primavera en Teatro Palermo",
@@ -11791,6 +11861,14 @@
     {
      "nombre": "Ticketplus",
      "url": "https://ticketplus.cl/events/jorge-alis-malon-sabado-30-de-enero-20-hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/jorge-alis-malon-viernes-22-de-enero-20-hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/jorge-alis-malon-viernes-29-de-enero-20-hrs"
     }
    ],
    "desde_imagen": false,
@@ -11798,7 +11876,7 @@
    "origen": "ticketera",
    "id": "f4a3904408",
    "agregado": "2026-12-26",
-   "actualizado": "2026-12-26"
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "La Fiesta de Cumpleaños",
@@ -12782,6 +12860,36 @@
    "genero": "metal"
   },
   {
+   "titulo": "La Cenicienta - Ballet de Santiago",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Parque Inés de Suárez",
+   "direccion": "Antonio Varas 1510",
+   "comuna": "Providencia",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "El Ballet de Santiago presenta el ballet La Cenicienta en el Festival de Verano Sale el Sol en Providencia.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://revistavelvet.cl/el-municipal-de-santiago-presenta-su-temporada-de-verano-2027-con-ballet-musicales-y-cascanueces/",
+   "fuentes": [
+    {
+     "nombre": "Revista Velvet",
+     "url": "https://revistavelvet.cl/el-municipal-de-santiago-presenta-su-temporada-de-verano-2027-con-ballet-musicales-y-cascanueces/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "d0a427b74e",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "La fantástica vida de los martinolio «la poesía volvió»",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-16",
@@ -12904,6 +13012,36 @@
    "genero": "indie"
   },
   {
+   "titulo": "Sábados Negros",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Teatro Cachafaz",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": "$8.800",
+   "descripcion": "Noche de comedia en vivo con el show de stand-up Sábados Negros en Teatro Cachafaz.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/show-de-stand-up-sabados-negros-sabado-16-enero-22-15-hrs",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-sabados-negros-sabado-16-enero-22-15-hrs"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "5f67ad6e79",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "Tokin a Favor Regional en Radio Escena",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-17",
@@ -12994,6 +13132,37 @@
    "agregado": "2026-12-25",
    "actualizado": "2026-12-25",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Phoenix Right en Espacio Rococó",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-17",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Vasco de Gama 4467",
+   "direccion": "Vasco de Gama 4467",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "🎵Ars Nova les presenta Trilogía Phoenix Wright, un tributo instrumental a la trilogía original de Ace Attorney🎵 En este concierto",
+   "imagen": "https://cdn.keai.cl/events/23825-52928cf38515587d6d6250c1f8714ebc.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/phoenix-right-en-espacio-rococo-23825",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/phoenix-right-en-espacio-rococo-23825"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "20f58f15e1",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "bandas_sonoras"
   },
   {
    "titulo": "Festival Bienvenido Verano 2027",
@@ -13675,6 +13844,37 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Viaje Ritual en Estación Mapocho",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-20",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Plaza de la Cultura S/N (Metro Cal y Canto)",
+   "direccion": "Plaza de la Cultura S/N (Metro Cal y Canto)",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "MUNDOVIVO 2027 PRESENTA VIAJE RITUAL Concierto orquestal inmersivo Miércoles 20 de enero de 2027 Sala de las Artes – Centro Cultural Estaci&oacu",
+   "imagen": "https://cdn.keai.cl/events/23810-3dd4bfeb7243c0c59daf1f17186ebef2.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/viaje-ritual-en-estacion-mapocho-23810",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/viaje-ritual-en-estacion-mapocho-23810"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "33b1a1ccb1",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Latencia: 8frogs + Usted No! + Shesoundvisual + Marco Avilezen Cocina Clandestina",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-20",
@@ -13715,10 +13915,10 @@
    "lugar": "Parque Inés de Suárez",
    "direccion": "Antonio Varas 1510, Providencia, Las Condes, Región Metropolitana",
    "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": "Gratis",
-   "descripcion": null,
+   "descripcion": "La Orquesta Filarmónica de Santiago dirigida por Paolo Bortolameolli se presenta al aire libre en Providencia.",
    "imagen": "https://img.vamoh.cl/artistas/61b99132-f0aa-45f1-a192-2dd852244b52-perfil-3bb52c14.webp",
    "fotos": null,
    "url": "https://vamoh.cl/events/concierto-orquesta-filarmonica-de-santiago-pqoun/",
@@ -13726,6 +13926,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/concierto-orquesta-filarmonica-de-santiago-pqoun/"
+    },
+    {
+     "nombre": "Revista Velvet",
+     "url": "https://revistavelvet.cl/el-municipal-de-santiago-presenta-su-temporada-de-verano-2027-con-ballet-musicales-y-cascanueces/"
     }
    ],
    "desde_imagen": false,
@@ -19666,6 +19870,37 @@
    "genero": "electronica"
   },
   {
+   "titulo": "A Skylit Drive en Chile",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-09",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Sala RBX",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Concierto de la banda estadounidense A Skylit Drive en Sala RBX.",
+   "imagen": "https://cuarteldelmetal.com/wp-content/uploads/2026/11/a-skylit-drive-vuelve-a-chile-9-febrero-2027-sala-rbx-portada.jpg",
+   "fotos": null,
+   "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/",
+   "fuentes": [
+    {
+     "nombre": "Cuartel del Metal",
+     "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "media",
+   "origen": "ia",
+   "id": "46c898f1a8",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "rock"
+  },
+  {
    "titulo": "La Wilo «Trastorná» 10 Febrero 22:00 Hrs. Comedy Restobar Seminario",
    "categoria": "standup",
    "fecha_inicio": "2027-02-10",
@@ -20471,6 +20706,37 @@
    "id": "600e599a69",
    "agregado": "2026-11-23",
    "actualizado": "2026-12-25"
+  },
+  {
+   "titulo": "The Grid: Bad Boombox, Mischluft, Cvnts",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-19",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": "Centro de Eventos Basel - Independencia",
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Fiesta y concierto de música electrónica techno encabezado por Bad Boombox junto a Mischluft y Cvnts en Centro de Eventos Basel.",
+   "imagen": "https://static.ptocdn.net/images/eventos/glo224v2_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/the-grid-santiago",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/the-grid-santiago"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "a70781a277",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "electronica"
   },
   {
    "titulo": "Rich Rose “el Concierto”",
