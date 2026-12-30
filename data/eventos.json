@@ -1,26 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T00:51-03:00",
+ "actualizado": "2026-12-30T08:34-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-30T00:51-03:00",
+  "fecha": "2026-12-30T08:34-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 36,
-  "nuevos_esta_vez": 13,
+  "eventos_nuevos": 38,
+  "nuevos_esta_vez": 16,
   "nuevos_ids": [
-   "770af061a7",
-   "12c400a18e",
-   "f13473f3f1",
-   "baebadba92",
-   "50de8e0066",
-   "61ef0a04c2",
-   "7689965f85",
-   "09eea606ab",
-   "03f021214b",
-   "bf1c85854b",
-   "ce0fe78a30",
-   "9ce4cb210c",
-   "976b1737f1",
    "75bc10c8a2",
    "87eaa2fcf9",
    "a09e015ec7",
@@ -39,26 +26,28 @@
    "8045d308fd",
    "8a33d3d4d2",
    "10cf03a0e8",
-   "bee15a1810",
    "963df1c650",
    "ac0920b8b4",
    "4e87509f78",
-   "6952a367bf"
+   "6952a367bf",
+   "440afed64e",
+   "8d85e370a7",
+   "ae6ad2002c",
+   "6c2d8b6485",
+   "f0b1f13228",
+   "2ac83249b9",
+   "3da36f7ddc",
+   "50ebf649a7",
+   "fcdadb4a04",
+   "739a7b0675",
+   "23e8d1e582",
+   "dd802c7d0d",
+   "5b7e283feb",
+   "a241bdc6ba",
+   "6441912289",
+   "0596d7b81a"
   ],
   "nuevos_desde": {
-   "770af061a7": "2026-12-29T07:23-03:00",
-   "12c400a18e": "2026-12-29T07:23-03:00",
-   "f13473f3f1": "2026-12-29T07:23-03:00",
-   "baebadba92": "2026-12-29T07:23-03:00",
-   "50de8e0066": "2026-12-29T07:23-03:00",
-   "61ef0a04c2": "2026-12-29T07:23-03:00",
-   "7689965f85": "2026-12-29T07:23-03:00",
-   "09eea606ab": "2026-12-29T07:23-03:00",
-   "03f021214b": "2026-12-29T07:23-03:00",
-   "bf1c85854b": "2026-12-29T07:23-03:00",
-   "ce0fe78a30": "2026-12-29T07:23-03:00",
-   "9ce4cb210c": "2026-12-29T07:23-03:00",
-   "976b1737f1": "2026-12-29T07:23-03:00",
    "75bc10c8a2": "2026-12-29T15:13-03:00",
    "87eaa2fcf9": "2026-12-29T15:13-03:00",
    "a09e015ec7": "2026-12-29T15:13-03:00",
@@ -77,27 +66,44 @@
    "8045d308fd": "2026-12-30T00:51-03:00",
    "8a33d3d4d2": "2026-12-30T00:51-03:00",
    "10cf03a0e8": "2026-12-30T00:51-03:00",
-   "bee15a1810": "2026-12-30T00:51-03:00",
    "963df1c650": "2026-12-30T00:51-03:00",
    "ac0920b8b4": "2026-12-30T00:51-03:00",
    "4e87509f78": "2026-12-30T00:51-03:00",
-   "6952a367bf": "2026-12-30T00:51-03:00"
+   "6952a367bf": "2026-12-30T00:51-03:00",
+   "440afed64e": "2026-12-30T08:34-03:00",
+   "8d85e370a7": "2026-12-30T08:34-03:00",
+   "ae6ad2002c": "2026-12-30T08:34-03:00",
+   "6c2d8b6485": "2026-12-30T08:34-03:00",
+   "f0b1f13228": "2026-12-30T08:34-03:00",
+   "2ac83249b9": "2026-12-30T08:34-03:00",
+   "3da36f7ddc": "2026-12-30T08:34-03:00",
+   "50ebf649a7": "2026-12-30T08:34-03:00",
+   "fcdadb4a04": "2026-12-30T08:34-03:00",
+   "739a7b0675": "2026-12-30T08:34-03:00",
+   "23e8d1e582": "2026-12-30T08:34-03:00",
+   "dd802c7d0d": "2026-12-30T08:34-03:00",
+   "5b7e283feb": "2026-12-30T08:34-03:00",
+   "a241bdc6ba": "2026-12-30T08:34-03:00",
+   "6441912289": "2026-12-30T08:34-03:00",
+   "0596d7b81a": "2026-12-30T08:34-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 4,
+  "llamadas_ia": 5,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-29T20:40-03:00",
-  "modo": "rapida",
-  "paginas_revisadas": 0,
-  "busquedas": 0,
-  "fuentes_fijas": 7,
-  "errores": 2,
+  "ultima_completa": "2026-12-30T08:20-03:00",
+  "modo": "completa",
+  "paginas_revisadas": 3,
+  "busquedas": 107,
+  "fuentes_fijas": 8,
+  "errores": 8,
   "noticias_desde": "2026-12-29",
-  "noticias_viejas_descartadas": 0,
-  "generos_ia": 1,
-  "imagenes_encontradas": 1
+  "noticias_viejas_descartadas": 389,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
+  "generos_ia": 0,
+  "imagenes_encontradas": 0
  },
- "total": 806,
+ "total": 821,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -4993,6 +4999,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/reggaeton-party-ultimo-perreo-del-ano-6avum/"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/reggaeton-party-ultimo-perreo-del-ano-23768"
     }
    ],
    "desde_imagen": false,
@@ -6477,6 +6487,36 @@
    "genero": "rock"
   },
   {
+   "titulo": "Exit Pudahuel - Teatro a Mil 2027",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-05",
+   "fecha_fin": "2027-01-06",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Corona Sueca, Pudahuel",
+   "direccion": "Corona Sueca, Pudahuel",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "EXITDe: Cirque Inextremiste | Dirección: Yann EcauvrePaís: FranciaDisciplina: Circo aéreoDuración: 50 minutosRecomendación: Todo públicoIdioma: Sin diálogos• ¡R",
+   "imagen": "https://cdn.keai.cl/events/23790-94467155f855d37c488ae7dc31c94819.png",
+   "fotos": null,
+   "url": "https://keai.cl/evento/exit-pudahuel-teatro-a-mil-2027-23790",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/exit-pudahuel-teatro-a-mil-2027-23790"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "0596d7b81a",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "Luis Slimming / Tquila - Plaza Vespucio La Florida / 5 de Enero / 21:00 hrs",
    "categoria": "standup",
    "fecha_inicio": "2027-01-05",
@@ -6527,6 +6567,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/luis-aravena-comedy-restobar-5cldc/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/luis-aravena-22-00-hrs-comedy-restobar-seminario-ezduo/"
     }
    ],
    "desde_imagen": false,
@@ -6534,7 +6578,7 @@
    "origen": "datos-estructurados",
    "id": "f80030f5cc",
    "agregado": "2026-12-25",
-   "actualizado": "2026-12-25"
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Wuñelfe: Lucero del amanecer",
@@ -6626,6 +6670,36 @@
    "id": "f3cfa107c6",
    "agregado": "2026-12-24",
    "actualizado": "2026-12-24"
+  },
+  {
+   "titulo": "«Por La Chucha» Erwin Padilla y Claudio Merlin 6 de Enero 19:30 Hrs. Comedy Restobar Seminario",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-06",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $12.000",
+   "descripcion": "El ensayo final de Erwin y Claudio en «Por la chucha» en el Comedy Restobar ¡no te lo pierdas! 🎫🎫 Compra ya tus entradas en ComedyPass o en el link de la bio 🎫🎫 🎙️ La cita es el 6 de enero a las 19:30 hrs. 📍 en el Comedy Restobar SEMINARIO",
+   "imagen": "https://img.vamoh.cl/events/e1756792-b31a-457d-9b9a-459a52fc8cad.webp?v=0ad32c57",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/por-la-chucha-erwin-padilla-y-claudio-merlin-19-30-hrs-comedy-restobar-seminario-ukn4y/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/por-la-chucha-erwin-padilla-y-claudio-merlin-19-30-hrs-comedy-restobar-seminario-ukn4y/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "739a7b0675",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Concierto Banda Instrumental de la III División de Montaña",
@@ -8674,6 +8748,36 @@
    "actualizado": "2026-12-24"
   },
   {
+   "titulo": "Altoyoyo 9 de Enero 20:00 Hrs. Comedy Restobar Seminario",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $14.000",
+   "descripcion": "Rodrigo Vásquez @altoyoyo tiene todo preparado para llenar de risas el Comedy ¡asegura ya tus entradas! 🎫🎫 Compra ya tus entradas en ComedyPass.cl o en el link de la bio 🎫🎫 🎙️ La cita es el 9 de enero a las 20:00 hrs. 📍 en el Comedy Restoba",
+   "imagen": "https://img.vamoh.cl/events/e4a9f727-91be-4d71-9f4a-5296ba29fc79.webp?v=af51e589",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/altoyoyo-20-00-hrs-comedy-restobar-seminario-61zkn/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/altoyoyo-20-00-hrs-comedy-restobar-seminario-61zkn/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "6441912289",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "Cabron - En Sala Ramblas",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-09",
@@ -10045,6 +10149,36 @@
    "actualizado": "2026-11-19"
   },
   {
+   "titulo": "Pollo Castillo 13 de Enero 19:30 Hrs. Comedy Restobar Seminario",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-13",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $13.000",
+   "descripcion": "El humor incomparable del Pollo Castillo llega una vez mas al Comedy ¡Asegura tus entradas! 🎫🎫 Compra ya tus entradas en ComedyPass.cl o en el link de la bio 🎫🎫 🎙️ La cita es el 13 de enero a las 19:30 hrs. 📍 en el Comedy Restobar SEMINARIO",
+   "imagen": "https://img.vamoh.cl/events/f75ac1a2-3b66-44e0-ac11-d0692dc8ad03.webp?v=75fdf2da",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/pollo-castillo-19-30-hrs-comedy-restobar-seminario-128f4/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/pollo-castillo-19-30-hrs-comedy-restobar-seminario-128f4/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2ac83249b9",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "Fuente Carrasco",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-13",
@@ -10617,6 +10751,36 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Show de Comedia",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-14",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Cheddars Burger",
+   "direccion": "Calle Ángol 455",
+   "comuna": "Concepción",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "SHOW DE STAND UP COMEDY Monin - Comediante de la ciudad de Los Ángeles llega con un espectáculo cargado de chistes de Salud , Cotidianidad y ordinariez.",
+   "imagen": "https://img.vamoh.cl/events/7a700a26-271f-4b2b-9629-ca2db80d380f.webp?v=a66efdab",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/show-de-comedia-a158h/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-comedia-a158h/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "f0b1f13228",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "Esteban Düch — Stand Up Comedy 🎙️",
    "categoria": "standup",
    "fecha_inicio": "2027-01-14",
@@ -10698,6 +10862,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/ponte-tu-paloma-elgueta-comedy-restobar-pkqcn/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/ponte-tu-paloma-elgueta-22-00-hrs-comedy-restobar-seminario-s0g6s/"
     }
    ],
    "desde_imagen": false,
@@ -10705,7 +10873,7 @@
    "origen": "datos-estructurados",
    "id": "1834815db3",
    "agregado": "2026-12-25",
-   "actualizado": "2026-12-25"
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Buena Vista Social Club «El Legado»",
@@ -11358,6 +11526,37 @@
    "id": "ac3f9b6ca7",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "La Cumbia directo de Argentina",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-15",
+   "fecha_fin": "2027-01-16",
+   "hora": "21:30",
+   "horario": null,
+   "lugar": "Club Caribeño Restobar",
+   "direccion": "Av. Américo Vespucio 1651, Quilicura",
+   "comuna": "Quilicura",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $11.500",
+   "descripcion": "¿Te acuerdas de 'Porque te amo'? 💃 La cumbia llega a Quilicura con todo el sabor para que bailemos de principio a fin. El Club Caribeño nos espera con estacionamiento gratuito y el mejor ambiente para disfrutar esos clásicos que siempre nos",
+   "imagen": "https://img.vamoh.cl/events/a1a1d306-e071-4702-86f3-079361e2dc07.webp?v=9b0f2c73",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/la-cumbia-directo-de-argentina-zo97b/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/la-cumbia-directo-de-argentina-zo97b/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "440afed64e",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "cumbia"
   },
   {
    "titulo": "Chistes del Pi Stand Up Comedy para Parejas con MrFeromonas San Miguel",
@@ -13636,6 +13835,40 @@
    "actualizado": "2026-12-17"
   },
   {
+   "titulo": "Pelao Rodrigo 20 de Enero 22:00 Hrs. Comedy Restobar Seminario",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-20",
+   "fecha_fin": "2027-01-21",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $12.000",
+   "descripcion": "Pelao Rodrigo llega nuevamente al comedy con toda su experiencia y estilo único para ofrecer una noche cargada de humor, ocurrencias y risas aseguradas. 🎤😂 🎫🎫 Compra ya tus entradas en ComedyPass.cl o en el link de la bio 🎫🎫 🎙️ La cita es e",
+   "imagen": "https://img.vamoh.cl/events/d23107a6-6708-48a9-8db4-35b80e042e4c.webp?v=6aa5b2ef",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/pelao-rodrigo-22-00-hrs-comedy-restobar-seminario-ap9od/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/pelao-rodrigo-22-00-hrs-comedy-restobar-seminario-ap9od/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/paola-molina-19-30-hrs-comedy-restobar-seminario-ehydt/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "3da36f7ddc",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "Cabeza de elefante",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-20",
@@ -14609,6 +14842,36 @@
    "agregado": "2026-12-26",
    "actualizado": "2026-12-26",
    "genero": "bandas_sonoras"
+  },
+  {
+   "titulo": "Comedia del Caribe 22/01",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": null,
+   "hora": "21:30",
+   "horario": null,
+   "lugar": "Casa Irarrázaval",
+   "direccion": "Av. Irarrázaval 3344",
+   "comuna": "Ñuñoa",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "¡Vuelve **COMEDIA DEL CARIBE**, el mejor show de comedia venezolana de Santiago de Chile y sus zonas aledañas! Los mejores comediantes emergentes venezolanos se reúnen en un mismo escenario para echar cuentos, contar chistes y reírse de tod",
+   "imagen": "https://img.vamoh.cl/events/1c766feb-d116-4dbf-a831-5dd1eabdb4e4.webp?v=01555775",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/comedia-del-caribe-22-01-iz9b2/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/comedia-del-caribe-22-01-iz9b2/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "8d85e370a7",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "La Loquilla Paula Stand Up + Tarot en El Club San Miguel 22 de Enero 22:00 Hrs",
@@ -15832,6 +16095,36 @@
    "genero": "rock"
   },
   {
+   "titulo": "Show de Stand Up",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": "2027-01-24",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Espacio La Sala",
+   "direccion": "Diag. Paraguay 458, Santiago, Región Metropolitana",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "SHOW DE STAND UP COMEDY Monin - Comediante de la ciudad de Los Ángeles llega con un espectáculo cargado de chistes de Salud , Cotidianidad y ordinariez.",
+   "imagen": "https://img.vamoh.cl/events/c24fe6cd-dda5-4939-b9a9-5a42e0431e89.webp?v=8fd2147c",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/show-de-stand-up-emv78/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-emv78/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "6c2d8b6485",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "Calenda Maia",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-23",
@@ -16490,6 +16783,36 @@
    "agregado": "2026-12-25",
    "actualizado": "2026-12-25",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Ignacio Socias 26 de Enero 19:30 Hrs. Comedy Restobar Seminario",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-26",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $14.000",
+   "descripcion": "Una nueva jornada de risas junto a Ignacio Socias @elsocias que llega al Comedy con su nuevo show🎤😂 ¡Compra ya tus entradas! 🎫🎫 Compra ya tus entradas en ComedyPass.cl o en el link de la bio 🎫🎫 🎙️ La cita es el 26 de enero a las 19:30 hrs.",
+   "imagen": "https://img.vamoh.cl/events/71bf8f71-3888-4835-a7e1-3fa5628cd359.webp?v=c512b343",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/ignacio-socias-19-30-hrs-comedy-restobar-seminario-2t0v1/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/ignacio-socias-19-30-hrs-comedy-restobar-seminario-2t0v1/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "5b7e283feb",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Nacho Mena Cuarteto",
@@ -18093,6 +18416,44 @@
    "genero": "metal"
   },
   {
+   "titulo": "Mauricio Palma 30 de Enero 22:30 Hrs. Comedy Restobar Seminario",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-30",
+   "fecha_fin": "2027-01-31",
+   "hora": "22:30",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $15.000",
+   "descripcion": "Mauricio Palma @mauriciopalmahuntt es uno de los imperdibles de la cartelera nacional ¡No te quedes fuera! 🎫🎫 Compra ya tus entradas en ComedyPass.cl o en el link de la bio 🎫🎫 🎙️ La cita es el 30 de enero e a las 22:30 hrs. 📍 en el Comedy R",
+   "imagen": "https://img.vamoh.cl/events/4f582106-9ce2-4703-8259-0504cb2adf94.webp?v=c94628d2",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/mauricio-palma-22-30-hrs-comedy-restobar-seminario-7og25/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/mauricio-palma-22-30-hrs-comedy-restobar-seminario-7og25/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/don-carter-22-00-hrs-comedy-restobar-seminario-32qfr/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/dalia-gutmann-no-me-calmo-nada-20-00-hrs-comedy-restobar-seminario-rnhvk/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "50ebf649a7",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "Bubaseta / Féfé / Leeroy - One Shot Tour",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-30",
@@ -18813,6 +19174,36 @@
    "actualizado": "2026-12-02"
   },
   {
+   "titulo": "Show de Stand Up",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-04",
+   "fecha_fin": "2027-02-05",
+   "hora": "21:30",
+   "horario": null,
+   "lugar": "Quinta Newka",
+   "direccion": "Caupolicán 161, Los Ángeles, Región del Biobío",
+   "comuna": "Los Angeles",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "SHOW DE STAND UP COMEDY Monin - Comediante de la ciudad de Los Ángeles llega con un espectáculo cargado de chistes de Salud , Cotidianidad y ordinariez.",
+   "imagen": "https://img.vamoh.cl/events/4c1c394f-2544-41e6-a425-498392af69d5.webp?v=5a08154d",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/show-de-stand-up-tpw23/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/show-de-stand-up-tpw23/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "ae6ad2002c",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "Tributo a Frankie Ruiz en Salsoteca Maestra Vida",
    "categoria": "conciertos",
    "fecha_inicio": "2027-02-04",
@@ -19275,6 +19666,36 @@
    "genero": "electronica"
   },
   {
+   "titulo": "La Wilo «Trastorná» 10 Febrero 22:00 Hrs. Comedy Restobar Seminario",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-10",
+   "fecha_fin": "2027-02-11",
+   "hora": "22:00",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $15.000",
+   "descripcion": "LA WILO PRESENTA: TRASTORNÁ ¿Qué tan normal es todo eso que consideramos normal? En su nuevo show de comedia, La Wilo nos invita a sumergirnos en un universo donde las situaciones cotidianas se vuelven absurdas, las historias toman caminos",
+   "imagen": "https://img.vamoh.cl/events/c463d057-8277-45a0-9b45-b55ea0073967.webp?v=9d6ed63b",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/la-wilo-trastorna-22-00-hrs-comedy-restobar-seminario-nhrw7/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/la-wilo-trastorna-22-00-hrs-comedy-restobar-seminario-nhrw7/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "dd802c7d0d",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "AKRIILA - El tour de Lucy en Concepción",
    "categoria": "conciertos",
    "fecha_inicio": "2027-02-10",
@@ -19326,6 +19747,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/un-poquito-mas-viejos-goth-19-30-hrs-comedy-restobar-x9iq3/"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/un-poquito-mas-viejos-goth-19-30-hrs-comedy-restobar-seminario-kmr7p/"
     }
    ],
    "desde_imagen": false,
@@ -19333,7 +19758,7 @@
    "origen": "datos-estructurados",
    "id": "92c14e6369",
    "agregado": "2026-12-29",
-   "actualizado": "2026-12-29"
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "AKRIILA - El tour de Lucy en La Serena",
@@ -19669,6 +20094,36 @@
    "actualizado": "2026-12-07"
   },
   {
+   "titulo": "Seba y Catalin 13 de Febrero 18:00 Hrs. Comedy Restobar Seminario",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-13",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $8.000",
+   "descripcion": "Seba Arancibia y Catalin, la pareja que lleva sus historias y desventuras al escenario, llegan a Comedy Restobar en una jornada de stand up para reírse de la vida en pareja, la convivencia y todas esas situaciones de la vida adulta que nos",
+   "imagen": "https://img.vamoh.cl/events/807045d3-c408-470c-b86e-0ab15438e1b0.webp?v=3b6cd81a",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/seba-y-catalin-18-00-hrs-comedy-restobar-seminario-6b7fc/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/seba-y-catalin-18-00-hrs-comedy-restobar-seminario-6b7fc/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "fcdadb4a04",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "My Hero Academia in Concert",
    "categoria": "anime",
    "fecha_inicio": "2027-02-13",
@@ -19956,6 +20411,36 @@
    "id": "50de8e0066",
    "agregado": "2026-12-29",
    "actualizado": "2026-12-29"
+  },
+  {
+   "titulo": "Angelo Soul «Un Verano Indecente» 18 Febrero 19:30 Hrs. Comedy Restobar Seminario",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-18",
+   "fecha_fin": null,
+   "hora": "19:30",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $12.000",
+   "descripcion": "¡EL VERANO SE DISFRUTA MEJOR CON HUMOR! 😂🍻 Las vacaciones llegaron y Ángelo Soul, El profe sin jefe, viene dispuesto a dejar las salas de clases para tomarse los escenarios con su espectáculo “DOCENTE INDECENTE”. Una rutina de stand-up come",
+   "imagen": "https://img.vamoh.cl/events/f8b63cb0-b3f4-43ec-bb88-e13414ea4de2.webp?v=ee4ec5b4",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/angelo-soul-un-verano-indecente-19-30-hrs-comedy-restobar-seminario-35m9e/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/angelo-soul-un-verano-indecente-19-30-hrs-comedy-restobar-seminario-35m9e/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "a241bdc6ba",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Comer, Rezar, We!@r",
@@ -20426,7 +20911,7 @@
    "region": "Región Metropolitana",
    "precio": null,
    "descripcion": "Feria de cultura pop, anime, cosplay, gaming y emprendimiento de NeoVerse Chile. Fecha tentativa.",
-   "imagen": null,
+   "imagen": "https://www.neoverse.cl/neoverse-nova-2-1200x630.jpg",
    "fotos": null,
    "url": "https://www.neoverse.cl/event-list",
    "fuentes": [
@@ -20440,7 +20925,7 @@
    "origen": "ia",
    "id": "5b9998d0b6",
    "agregado": "2026-12-24",
-   "actualizado": "2026-12-27"
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "MIKU DIVA LIVE : Concierto vocaloid project diva CHILE",
@@ -20535,6 +21020,45 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Respira Presenta: Novah",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-27",
+   "fecha_fin": "2027-02-28",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Espacio Riesco - Huechuraba",
+   "direccion": "Av. El Salto 5000, 8440000 Huechuraba, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Fiesta y concierto de música electrónica techno encabezado por la DJ internacional Novah en Espacio Riesco.",
+   "imagen": "https://static.ptocdn.net/images/eventos/sou076_calugalistado.jpg",
+   "fotos": null,
+   "url": "https://www.puntoticket.com/evento/respirapresenta-novah",
+   "fuentes": [
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/respirapresenta-novah"
+    },
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/respirapresenta-novah"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/respira-presenta-novah-23787"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "0452ed2ac9",
+   "agregado": "2026-12-25",
+   "actualizado": "2026-12-30",
+   "genero": "electronica"
+  },
+  {
    "titulo": "Sodamanía presenta Soda Stereo y Gustavo Cerati sinfónico",
    "categoria": "conciertos",
    "fecha_inicio": "2027-02-27",
@@ -20564,41 +21088,6 @@
    "agregado": "2026-12-24",
    "actualizado": "2026-12-24",
    "genero": "clasica"
-  },
-  {
-   "titulo": "Respira Presenta: Novah",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-02-27",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Espacio Riesco - Huechuraba",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Fiesta y concierto de música electrónica techno encabezado por la DJ internacional Novah en Espacio Riesco.",
-   "imagen": "https://static.ptocdn.net/images/eventos/sou076_calugalistado.jpg",
-   "fotos": null,
-   "url": "https://www.puntoticket.com/evento/respirapresenta-novah",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/respirapresenta-novah"
-    },
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/respirapresenta-novah"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "0452ed2ac9",
-   "agregado": "2026-12-25",
-   "actualizado": "2026-12-29",
-   "genero": "electronica"
   },
   {
    "titulo": "Fuerza Regida",
@@ -22680,7 +23169,7 @@
    "titulo": "Sobredosis de Soda – Sinfónico",
    "categoria": "conciertos",
    "fecha_inicio": "2027-04-02",
-   "fecha_fin": null,
+   "fecha_fin": "2027-04-03",
    "hora": "20:00",
    "horario": null,
    "lugar": "Centro Cultural CA660 de la Fundación CorpArtes",
@@ -22697,6 +23186,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/sobredosis-de-soda-sinfonico-kb1n2/"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/sobredosis-de-soda-sinfonico-23795"
     }
    ],
    "desde_imagen": false,
@@ -22876,37 +23369,6 @@
    "id": "c9eb8aa421",
    "agregado": "2026-11-06",
    "actualizado": "2026-12-01"
-  },
-  {
-   "titulo": "Sobredosis de Soda – Sinfónico",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-04-03",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Centro Cultural CA660 de la Fundación CorpArtes",
-   "direccion": "Rosario Nte 660, Las Condes, Región Metropolitana",
-   "comuna": "Las Condes",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $33.000",
-   "descripcion": "✨ ¡SOBREDOSIS DE SODA SINFÓNICO! ✨ El homenaje que trae de vuelta a Soda Stereo y Gustavo Cerati. Merlin Comunicaciones presenta un espectáculo de nivel internacional que reúne la energía, la magia y el inconfundible sonido de la banda más",
-   "imagen": "https://img.vamoh.cl/events/632a16b6-07b4-426d-ba6c-5543849fada0.webp?v=21ab99aa",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/sobredosis-de-soda-sinfonico-kb1n2/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/sobredosis-de-soda-sinfonico-kb1n2/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "bee15a1810",
-   "agregado": "2026-12-30",
-   "actualizado": "2026-12-30",
-   "genero": "clasica"
   },
   {
    "titulo": "Jungle en Santiago",
@@ -24732,6 +25194,36 @@
    "agregado": "2026-12-04",
    "actualizado": "2026-12-04",
    "genero": "trap"
+  },
+  {
+   "titulo": "Mike Chouhy 8 Mayo 20:00 Hrs. Comedy Restobar Seminario",
+   "categoria": "standup",
+   "fecha_inicio": "2027-05-08",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Comedy Restobar",
+   "direccion": "Seminario 614, Providencia, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $26.000",
+   "descripcion": "Mike Chouhy – Gira de Despedida Ruido de Mate, por ultima vez en Santiago: un monólogo cargado de observaciones cotidianas y momentos de improvisación con el público. Miles de personas ya lo vieron en redes y teatros, Mike, hoy vuelve con u",
+   "imagen": "https://img.vamoh.cl/events/954f18a1-6ce9-4434-ba11-2c15e24bc01a.webp?v=ba2cc2a2",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/mike-chouhy-20-00-hrs-comedy-restobar-seminario-3ath4/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/mike-chouhy-20-00-hrs-comedy-restobar-seminario-3ath4/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "23e8d1e582",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Juan Gabriel Sinfonico",
