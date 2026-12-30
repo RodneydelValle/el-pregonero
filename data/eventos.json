@@ -1,23 +1,16 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T20:51-03:00",
+ "actualizado": "2026-12-30T00:51-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-29T20:51-03:00",
+  "fecha": "2026-12-30T00:51-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 31,
-  "nuevos_esta_vez": 2,
+  "eventos_nuevos": 36,
+  "nuevos_esta_vez": 13,
   "nuevos_ids": [
-   "3910181ccc",
-   "d3719334b5",
-   "996e2596c0",
-   "ba07ba3058",
-   "79c7e8d725",
-   "f2931790a8",
    "770af061a7",
    "12c400a18e",
    "f13473f3f1",
-   "5f3317df22",
    "baebadba92",
    "50de8e0066",
    "61ef0a04c2",
@@ -33,24 +26,29 @@
    "a09e015ec7",
    "1d37dd4383",
    "2a818024af",
-   "7f0b1d70f5",
    "c8a37d15b0",
    "4e48cd36dd",
    "92c14e6369",
    "fe3332f727",
-   "2d10e60bb5"
+   "2d10e60bb5",
+   "7f81fa0c1f",
+   "856cc85194",
+   "e260394ac2",
+   "364ba6c19e",
+   "4a287bf445",
+   "8045d308fd",
+   "8a33d3d4d2",
+   "10cf03a0e8",
+   "bee15a1810",
+   "963df1c650",
+   "ac0920b8b4",
+   "4e87509f78",
+   "6952a367bf"
   ],
   "nuevos_desde": {
-   "3910181ccc": "2026-12-28T23:42-03:00",
-   "d3719334b5": "2026-12-28T23:42-03:00",
-   "996e2596c0": "2026-12-28T23:42-03:00",
-   "ba07ba3058": "2026-12-28T23:42-03:00",
-   "79c7e8d725": "2026-12-28T23:42-03:00",
-   "f2931790a8": "2026-12-28T23:42-03:00",
    "770af061a7": "2026-12-29T07:23-03:00",
    "12c400a18e": "2026-12-29T07:23-03:00",
    "f13473f3f1": "2026-12-29T07:23-03:00",
-   "5f3317df22": "2026-12-29T07:23-03:00",
    "baebadba92": "2026-12-29T07:23-03:00",
    "50de8e0066": "2026-12-29T07:23-03:00",
    "61ef0a04c2": "2026-12-29T07:23-03:00",
@@ -66,30 +64,40 @@
    "a09e015ec7": "2026-12-29T15:13-03:00",
    "1d37dd4383": "2026-12-29T15:13-03:00",
    "2a818024af": "2026-12-29T15:13-03:00",
-   "7f0b1d70f5": "2026-12-29T15:13-03:00",
    "c8a37d15b0": "2026-12-29T15:13-03:00",
    "4e48cd36dd": "2026-12-29T15:13-03:00",
    "92c14e6369": "2026-12-29T15:13-03:00",
    "fe3332f727": "2026-12-29T20:51-03:00",
-   "2d10e60bb5": "2026-12-29T20:51-03:00"
+   "2d10e60bb5": "2026-12-29T20:51-03:00",
+   "7f81fa0c1f": "2026-12-30T00:51-03:00",
+   "856cc85194": "2026-12-30T00:51-03:00",
+   "e260394ac2": "2026-12-30T00:51-03:00",
+   "364ba6c19e": "2026-12-30T00:51-03:00",
+   "4a287bf445": "2026-12-30T00:51-03:00",
+   "8045d308fd": "2026-12-30T00:51-03:00",
+   "8a33d3d4d2": "2026-12-30T00:51-03:00",
+   "10cf03a0e8": "2026-12-30T00:51-03:00",
+   "bee15a1810": "2026-12-30T00:51-03:00",
+   "963df1c650": "2026-12-30T00:51-03:00",
+   "ac0920b8b4": "2026-12-30T00:51-03:00",
+   "4e87509f78": "2026-12-30T00:51-03:00",
+   "6952a367bf": "2026-12-30T00:51-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 8,
+  "llamadas_ia": 4,
   "ia_sin_cupo": false,
   "ultima_completa": "2026-12-29T20:40-03:00",
-  "modo": "completa",
-  "paginas_revisadas": 5,
-  "busquedas": 107,
+  "modo": "rapida",
+  "paginas_revisadas": 0,
+  "busquedas": 0,
   "fuentes_fijas": 7,
-  "errores": 7,
+  "errores": 2,
   "noticias_desde": "2026-12-29",
-  "noticias_viejas_descartadas": 376,
-  "instagram_buscador": 0,
-  "redes_vistas": 0,
-  "generos_ia": 0,
-  "imagenes_encontradas": 0
+  "noticias_viejas_descartadas": 0,
+  "generos_ia": 1,
+  "imagenes_encontradas": 1
  },
- "total": 805,
+ "total": 806,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -3767,36 +3775,6 @@
    "actualizado": "2026-12-26"
   },
   {
-   "titulo": "Exposición \"Mujeres que pintan a mujeres\"",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-10",
-   "fecha_fin": "2026-12-29",
-   "hora": null,
-   "horario": null,
-   "lugar": "Mall Pumay, segundo piso",
-   "direccion": "Avenida 5 de Abril 33",
-   "comuna": "Maipú",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Exposición pictórica parte de la programación cultural de diciembre en Maipú.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://lavozdemaipu.cl/panoramas-maipu-fin-de-semana-12-13-diciembre/",
-   "fuentes": [
-    {
-     "nombre": "La Voz de Maipú",
-     "url": "https://lavozdemaipu.cl/panoramas-maipu-fin-de-semana-12-13-diciembre/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "55467a093f",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
-  },
-  {
    "titulo": "Luis Slimming en Distrito San Ignacio",
    "categoria": "standup",
    "fecha_inicio": "2026-12-10",
@@ -4166,6 +4144,36 @@
    "actualizado": "2026-12-21"
   },
   {
+   "titulo": "Exposición Temporal \"Hilos de Memoria: Fotobordados del habitar en O'Higgins\"",
+   "categoria": "museos",
+   "fecha_inicio": "2026-12-22",
+   "fecha_fin": "2027-02-27",
+   "hora": "10:00",
+   "horario": null,
+   "lugar": "Casa del Pilar de Esquina",
+   "direccion": "Estado 682",
+   "comuna": "Rancagua",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "La exposición aborda el cruce entre memoria, identidad y materialidad, poniendo en diálogo el archivo fotográfico patrimonial regional con prácticas textiles contemporáneas. El fotobordado permite tensionar el carácter documental de la foto",
+   "imagen": "https://img.vamoh.cl/events/9d095de0-e705-488e-a90b-50d30f42b5e3.webp?v=28e94120",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/exposicion-temporal-hilos-de-memoria-fotobordados-del-habitar-en-o-higgins-ycd1y/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/exposicion-temporal-hilos-de-memoria-fotobordados-del-habitar-en-o-higgins-ycd1y/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "963df1c650",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "Summer Guided Tours",
    "categoria": "museos",
    "fecha_inicio": "2026-12-22",
@@ -4271,334 +4279,6 @@
    "actualizado": "2026-12-03"
   },
   {
-   "titulo": "Concierto BERE",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-28",
-   "fecha_fin": "2026-12-29",
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Centro Cultural Teatro del Puente",
-   "direccion": "Río Mapocho, entre puentes Pío Nono y Purísima, 8420488 Santiago, Región Metropolitana",
-   "comuna": "Recoleta",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $8.476",
-   "descripcion": "BEREEste 28 de diciembre, BERE llega al Teatro del Puente con un concierto especial para cerrar el año junto a su público. Será una noche para reencontrarse, ce",
-   "imagen": "https://cdn.keai.cl/events/22233-6364632777c0e5bb1d78a08befad81ea.png",
-   "fotos": null,
-   "url": "https://keai.cl/evento/concierto-bere-22233",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/concierto-bere-22233"
-    },
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/concierto-bere-6wfs5/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "e1d1004174",
-   "agregado": "2026-12-02",
-   "actualizado": "2026-12-25",
-   "genero": "indie"
-  },
-  {
-   "titulo": "TEATRO CACHAFAZ Ciclo de teatro-Podcast en vivo-La terapia QL del panda-Lunes 28 de Diciembre 19:30 hrs 28 DIC Desde: CLP 3.300 CLP",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-28",
-   "fecha_fin": "2026-12-29",
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Avenida Italia, Ñuñoa",
-   "direccion": "Avenida Italia, Ñuñoa",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Show en la Sala Buenos Aires🗓 Lunes 28 de Enero📍Teatro El Cachafaz, Sala Buenos Aires🕔19:30 hrsAquí podrás encontrar el podcast \"La Terapia QL del Panda\", un",
-   "imagen": "https://cdn.keai.cl/events/23239-3034913de74c42ea748651f4aa0adbbc.png",
-   "fotos": null,
-   "url": "https://keai.cl/evento/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-20-hrs-23239",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-19-30-hrs"
-    },
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-20-hrs"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/ciclo-de-teatro-podcast-en-vivo-la-terapia-ql-del-panda-lunes-28-de-diciembre-20-hrs-23239"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "71fd381eec",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-26"
-  },
-  {
-   "titulo": "Eva Ayllón, Inti-Illimani Histórico y Cuarteto Austral",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-28",
-   "fecha_fin": "2026-12-29",
-   "hora": null,
-   "horario": "28 y 29 de diciembre",
-   "lugar": "Teatro Municipal de Las Condes",
-   "direccion": "Av. Apoquindo 3300",
-   "comuna": "Las Condes",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Concierto en vivo que reúne a Eva Ayllón, Inti-Illimani Histórico y Cuarteto Austral.",
-   "imagen": "https://tmlascondes.cl/wp-content/uploads/2026/10/WEB_EVA_2-COLUMNAS.jpg",
-   "fotos": null,
-   "url": "https://tmlascondes.cl/",
-   "fuentes": [
-    {
-     "nombre": "Teatro Municipal de Las Condes",
-     "url": "https://tmlascondes.cl/"
-    },
-    {
-     "nombre": "Cooperativa.cl",
-     "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "42bd07ed5e",
-   "agregado": "2026-11-16",
-   "actualizado": "2026-12-26",
-   "genero": "folclor"
-  },
-  {
-   "titulo": "Atmo||terrorismos, Sinfonía⁺⁺ No. 2 en Plataforma Cultural-universidad de Chile",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-29",
-   "fecha_fin": null,
-   "hora": "18:45",
-   "horario": null,
-   "lugar": "Av. Grecia 3401",
-   "direccion": "Av. Grecia 3401",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Ensamble Aumentado Inc. interpreta un concierto inmersivo basado en la revisión de los balances del último año fiscal de las operaciones en",
-   "imagen": "https://cdn.keai.cl/events/23167-ce7953152a2359b23d8d8bf2a522113d.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/atmoterrorismos-sinfonia-no-2-en-plataforma-cultural-universidad-de-chile-23167",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/atmoterrorismos-sinfonia-no-2-en-plataforma-cultural-universidad-de-chile-23167"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "3119cc23cc",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Gala Colores de España",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-29",
-   "fecha_fin": null,
-   "hora": "19:00",
-   "horario": "29 de diciembre de 2026",
-   "lugar": "Teatro Municipal de Santiago",
-   "direccion": "Agustinas 794",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $5.000",
-   "descripcion": "Gala de la Escuela de Ballet del Municipal de Santiago celebrando el trabajo del año.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://municipal.cl/",
-   "fuentes": [
-    {
-     "nombre": "Teatro Municipal de Santiago",
-     "url": "https://municipal.cl/"
-    },
-    {
-     "nombre": "aquitedateamos.cl",
-     "url": "https://aquitedateamos.cl/con-el-retorno-de-la-novicia-rebelde-la-gala-de-la-escuela-de-ballet-y-la-llegada-de-cascanueces-a-biobio-el-municipal-de-santiago-inicia-su-temporada-de-verano-2027/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "1473db9487",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-29"
-  },
-  {
-   "titulo": "Concierto de Fin de Año",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-29",
-   "fecha_fin": null,
-   "hora": "19:30",
-   "horario": null,
-   "lugar": "Parque Juan Pablo II",
-   "direccion": "Puente Alto",
-   "comuna": "Puente Alto",
-   "ciudad": null,
-   "region": null,
-   "precio": "Gratis",
-   "descripcion": "La música y el baile serán protagonistas de la despedida del 2026 en Bajos de Mena. Este martes 29 de diciembre, desde las 19:30 horas, el Parque Juan Pablo II se convertirá en escenario del Concierto de Fin de Año, una jornada abierta a to",
-   "imagen": "https://img.vamoh.cl/events/9490feaa-7c17-4412-9936-6c4a619df341.webp?v=616223dd",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/concierto-de-fin-de-ano-ah8gm/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/concierto-de-fin-de-ano-ah8gm/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "5f3317df22",
-   "agregado": "2026-12-29",
-   "actualizado": "2026-12-29",
-   "genero": "cumbia"
-  },
-  {
-   "titulo": "Orquesta Juvenil de la Pintana",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-29",
-   "fecha_fin": null,
-   "hora": "19:30",
-   "horario": null,
-   "lugar": "Parroquia Santa Teresa De Jesús",
-   "direccion": "Parroquia Santa Teresa De Jesús, Zapallar, Región de Valparaíso",
-   "comuna": "Zapallar",
-   "ciudad": null,
-   "region": null,
-   "precio": "Gratis",
-   "descripcion": "La Orquesta Juvenil Municipal de la Pintana se presentará el martes 29 de diciembre en la Parroquia de Zapallar a las 19:30 h. ¡No se pierdan esta gran oportunidad de disfrutar música en vivo!",
-   "imagen": "https://img.vamoh.cl/events/2f2f49ee-ca45-4988-b721-780607a8357d.webp?v=255ebdb2",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/orquesta-juvenil-de-la-pintana-bljy0/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/orquesta-juvenil-de-la-pintana-bljy0/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "b88756a228",
-   "agregado": "2026-12-25",
-   "actualizado": "2026-12-25",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Hans Zimmer Sinfonico 2",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-29",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Auditorio Consistorial Municipalidad de Coquimbo",
-   "direccion": "Avenida Varela 1112, Coquimbo",
-   "comuna": "Coquimbo",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $5.000",
-   "descripcion": "HANS ZIMMER SINFÓNICO: \"Ecos de la gran pantalla\"segunda Función – Martes 29 de Diciembre | 20:00 hrs. Vive una experiencia épica de 1 hora y 15 minutos con la música del compositor cinematográfico más influyente del siglo XXI. Más de 150 a",
-   "imagen": "https://img.vamoh.cl/events/947ddaf4-ca9d-4708-959f-387ea044a2b0.webp?v=adfa42f3",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/hans-zimmer-sinfonico-2-allf9/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/hans-zimmer-sinfonico-2-allf9/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "f32b928e50",
-   "agregado": "2026-12-25",
-   "actualizado": "2026-12-25",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Jazz Jam Session: Anfitrión Agustín Moya Trío, 29 de diciembre",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-29",
-   "fecha_fin": null,
-   "hora": "20:30",
-   "horario": null,
-   "lugar": "Bar Grez",
-   "direccion": "Dr. Manuel Barros Borgoño 81",
-   "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "La magia de la improvisación se toma el escenario de Grez en una nueva noche de Jazz Jam Session. En esta ocasión, los anfitriones serán Agustín Moya Trío, conformado por Agustín Moya en saxo tenor, Milton Russell en contrabajo y Felix Leca",
-   "imagen": "https://img.vamoh.cl/events/0d15526c-10b6-44de-852a-d1be09177bdc.webp?v=377261aa",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/jazz-jam-session-anfitrion-agustin-moya-trio-fghfm/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/jazz-jam-session-anfitrion-agustin-moya-trio-fghfm/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "2f908df786",
-   "agregado": "2026-12-28",
-   "actualizado": "2026-12-28",
-   "genero": "jazz"
-  },
-  {
-   "titulo": "Concierto \"Un año mas con tu recuerdo\"",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-29",
-   "fecha_fin": null,
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Cementerio General de Concepción",
-   "direccion": "Rodolfo Briceño 1995, Cementerio Gral. de Concepción, Concepción, Bío Bío",
-   "comuna": "Concepción",
-   "ciudad": null,
-   "region": null,
-   "precio": "Gratis",
-   "descripcion": "Ven a celebrar fin de año al Cementerio General de Concepción con un concierto sinfónico.",
-   "imagen": "https://img.vamoh.cl/events/b6e34103-c360-4d14-bc89-5c47e573d4d9.webp?v=6de43c69",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/concierto-un-ano-mas-con-tu-recuerdo-hvlzz/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/concierto-un-ano-mas-con-tu-recuerdo-hvlzz/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "9a03606858",
-   "agregado": "2026-12-25",
-   "actualizado": "2026-12-25",
-   "genero": "clasica"
-  },
-  {
    "titulo": "Luis Slimming en Comadre Lola",
    "categoria": "standup",
    "fecha_inicio": "2026-12-29",
@@ -4670,37 +4350,6 @@
    "agregado": "2026-12-04",
    "actualizado": "2026-12-25",
    "genero": "cumbia"
-  },
-  {
-   "titulo": "Duna Vaguada en Concierto",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-29",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Bar de René",
-   "direccion": "Santa Isabel 0369",
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Duna Vaguada cierra su gira nacional \"A favor del tiempo\" en el Bar de René, acompañados por Las Calles Vacías.",
-   "imagen": "https://www.futuro.cl/wp-content/uploads/2026/12/duna-vaguada-2.webp",
-   "fotos": null,
-   "url": "https://www.futuro.cl/2026/12/desde-la-costa-del-biobio-al-mitico-bar-de-rene-duna-vaguada-cierra-su-gira-nacional-con-un-concierto-en-santiago/",
-   "fuentes": [
-    {
-     "nombre": "Futuro Chile",
-     "url": "https://www.futuro.cl/2026/12/desde-la-costa-del-biobio-al-mitico-bar-de-rene-duna-vaguada-cierra-su-gira-nacional-con-un-concierto-en-santiago/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "7f0b1d70f5",
-   "agregado": "2026-12-29",
-   "actualizado": "2026-12-29",
-   "genero": "rock"
   },
   {
    "titulo": "JAZZ CLUB 🎵 MIÉRCOLES 30 DICIEMBRE ★ Club Subterráneo",
@@ -5322,6 +4971,37 @@
    "agregado": "2026-12-18",
    "actualizado": "2026-12-29",
    "genero": "cumbia"
+  },
+  {
+   "titulo": "REGGAETON PARTY: ultimo perreo del año",
+   "categoria": "conciertos",
+   "fecha_inicio": "2026-12-31",
+   "fecha_fin": "2027-01-01",
+   "hora": "23:00",
+   "horario": null,
+   "lugar": "Sc Club",
+   "direccion": "Lira 1337, Santiago, Región Metropolitana",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $10.000",
+   "descripcion": "Evento solo para Mayores de 18 Años. EL ÚLTIMO PERREO DEL AÑO PrivateParty presenta Cerramos el 2026 con la última fiesta del año: una noche de reggaetón y perreo para recibir el 2027 en un Secret Spot en pleno Santiago Centro. 📅 Jueves 31",
+   "imagen": "https://img.vamoh.cl/events/5f7957ac-61e9-4f49-8657-09be1eafc8c9.webp?v=00e9bf61",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/reggaeton-party-ultimo-perreo-del-ano-6avum/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/reggaeton-party-ultimo-perreo-del-ano-6avum/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "e260394ac2",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "reggaeton"
   },
   {
    "titulo": "OTAKU DANCE AÑO NUEVO, 31 Diciembre, La Jaula.",
@@ -7143,6 +6823,68 @@
    "id": "b06defbcb5",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Piaf Sinfónico",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-06",
+   "fecha_fin": "2027-01-07",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Cancha Colonia",
+   "direccion": "1431, Carampangue 1405",
+   "comuna": "Quilicura",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Rinde homenaje a la inolvidable Édith Piaf, una de las voces más emblemáticas de la canción francesa. Protagonizado por la destacada cantante chilena Annie Murath, junto a la Orquesta Filodramática de Chile, este espectáculo revive grandes",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://vamoh.cl/events/piaf-sinfonico-7zxl8/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/piaf-sinfonico-7zxl8/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "7f81fa0c1f",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "clasica"
+  },
+  {
+   "titulo": "Primera Fiesta Mi Primer Reggaeton 2027",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-06",
+   "fecha_fin": "2027-01-07",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Café Rock Multiespacio",
+   "direccion": "Buenos Aires 693, Villa Alemana, Valparaíso",
+   "comuna": "Villa Alemana",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $3.000",
+   "descripcion": "Ya Está Todo Listos 💥 Para la primera edición de Mi Primer Reggaeton 2027 Con Fiesta CANDY PERREO, lluvia de Dulces 🍭 + Un Line Up De Lujo 🎧 Dj Chinomix Ft 🎧 Dj Frans 🎤Host Pelao Roldán.",
+   "imagen": "https://img.vamoh.cl/events/6ce8032f-61fd-4d61-a2fd-79f65171d1f5.webp?v=17b7d134",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/primera-fiesta-mi-primer-reggaeton-2027-gwqx2/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/primera-fiesta-mi-primer-reggaeton-2027-gwqx2/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "856cc85194",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "reggaeton"
   },
   {
    "titulo": "Mister Macho/ Lospleimovil Impro Humor",
@@ -10517,7 +10259,7 @@
    "origen": "datos-estructurados",
    "id": "423ce4f30f",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-29",
+   "actualizado": "2026-12-30",
    "genero": "clasica"
   },
   {
@@ -13544,6 +13286,36 @@
    "genero": "folclor"
   },
   {
+   "titulo": "Noche de humor",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-19",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Parque Inés de Suárez",
+   "direccion": "Antonio Varas 1510, Providencia, Las Condes, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": null,
+   "imagen": null,
+   "fotos": null,
+   "url": "https://vamoh.cl/events/noche-de-humor-f6gdg/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/noche-de-humor-f6gdg/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "4e87509f78",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
+  },
+  {
    "titulo": "Feos",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-19",
@@ -13572,6 +13344,36 @@
    "id": "a5d166933f",
    "agregado": "2026-12-17",
    "actualizado": "2026-12-17"
+  },
+  {
+   "titulo": "Festival de Teatro Wiken",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-19",
+   "fecha_fin": "2027-01-24",
+   "hora": null,
+   "horario": "Funciones: 19, 20, 21, 22 y 23 de enero, 21:00 h",
+   "lugar": "Jardines de El Mercurio",
+   "direccion": "Av. Santa María",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $29.900",
+   "descripcion": "Las obras de teatro mas importantes del año se reunen en un unico festival al air libre: Festival de Teatro Wiken Del 19 al 23 de enero, los jardines de El Mercurio reciben a las obras mas convocantes en un evento que combina lo mejor del t",
+   "imagen": "https://img.vamoh.cl/events/06e5f73f-862a-4824-a38a-be34b24a3cab.webp?v=1d25c378",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/festival-de-teatro-wiken-kl9rv/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/festival-de-teatro-wiken-kl9rv/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "ac0920b8b4",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Rush en Santiago — Fifty Something Tour (segunda fecha)",
@@ -13703,6 +13505,37 @@
    "agregado": "2026-12-24",
    "actualizado": "2026-12-24",
    "genero": "electronica"
+  },
+  {
+   "titulo": "Concierto Orquesta Filarmónica de Santiago",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-20",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Parque Inés de Suárez",
+   "direccion": "Antonio Varas 1510, Providencia, Las Condes, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": null,
+   "imagen": "https://img.vamoh.cl/artistas/61b99132-f0aa-45f1-a192-2dd852244b52-perfil-3bb52c14.webp",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-orquesta-filarmonica-de-santiago-pqoun/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-orquesta-filarmonica-de-santiago-pqoun/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "8a33d3d4d2",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "clasica"
   },
   {
    "titulo": "La mala clase",
@@ -14047,6 +13880,37 @@
    "id": "8bbc81ff3a",
    "agregado": "2026-12-06",
    "actualizado": "2026-12-06"
+  },
+  {
+   "titulo": "Concierto Música Chilena",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-21",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Parque Inés de Suárez",
+   "direccion": "Antonio Varas 1510, Providencia, Las Condes, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": null,
+   "imagen": null,
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-musica-chilena-7vbt0/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-musica-chilena-7vbt0/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "8045d308fd",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "folclor"
   },
   {
    "titulo": "Fusion Host Club | «anime Music: Re-mix» en Sala Scd Bellavista",
@@ -14580,6 +14444,37 @@
    "agregado": "2026-12-25",
    "actualizado": "2026-12-25",
    "genero": "otros"
+  },
+  {
+   "titulo": "XXIV Festival Internacional de Jazz",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Parque Inés de Suárez",
+   "direccion": "Antonio Varas 1510, Providencia, Las Condes, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": null,
+   "imagen": null,
+   "fotos": null,
+   "url": "https://vamoh.cl/events/xxiv-festival-internacional-de-jazz-julaw/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/xxiv-festival-internacional-de-jazz-julaw/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "364ba6c19e",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "jazz"
   },
   {
    "titulo": "Alvaro Scaramelli - Concierto Sentido en Sala Scd Egaña",
@@ -15845,6 +15740,37 @@
    "genero": "pop"
   },
   {
+   "titulo": "XXIV Festival Internacional de Jazz",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-23",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Parque Inés de Suárez",
+   "direccion": "Antonio Varas 1510, Providencia, Las Condes, Región Metropolitana",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": null,
+   "imagen": null,
+   "fotos": null,
+   "url": "https://vamoh.cl/events/xxiv-festival-internacional-de-jazz-julaw/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/xxiv-festival-internacional-de-jazz-julaw/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "4a287bf445",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "jazz"
+  },
+  {
    "titulo": "Chistes del Pi… Stand Up para Parejas Mr Feromonas",
    "categoria": "standup",
    "fecha_inicio": "2027-01-23",
@@ -15964,7 +15890,7 @@
    "origen": "datos-estructurados",
    "id": "2a818024af",
    "agregado": "2026-12-29",
-   "actualizado": "2026-12-29"
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Día del Patrimonio en Verano 2027",
@@ -16032,7 +15958,7 @@
    "origen": "datos-estructurados",
    "id": "a3694ca216",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-29"
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Exhumar",
@@ -18286,7 +18212,7 @@
    "origen": "datos-estructurados",
    "id": "62f03a9854",
    "agregado": "2026-12-22",
-   "actualizado": "2026-12-29"
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Hernán Cattaneo",
@@ -20425,6 +20351,36 @@
    "agregado": "2026-11-15",
    "actualizado": "2026-11-15",
    "genero": "metal"
+  },
+  {
+   "titulo": "VEN, TE INVITO A UNA TERAPIA – Stand Up Comedy",
+   "categoria": "standup",
+   "fecha_inicio": "2027-02-26",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Happy People Comedy Bar",
+   "direccion": "Rancagua 395",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $4.000",
+   "descripcion": "VEN, TE INVITO A UNA TERAPIA 🎤😂 ¿Pero por qué chucha nos da tanto miedo equivocarnos? ¿Por qué tenemos que andar cuidando cada palabra, no decir garabatos, no hacer el ridículo y aparentar que somos perfectos? ¡Ya po! ¿Hasta cuándo? En este",
+   "imagen": "https://img.vamoh.cl/events/ee02c2f4-d66c-4658-a0c7-9cc7fa461358.webp?v=5fa12ee4",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/ven-te-invito-a-una-terapia-stand-up-comedy-n5u46/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/ven-te-invito-a-una-terapia-stand-up-comedy-n5u46/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "6952a367bf",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30"
   },
   {
    "titulo": "Campeonato Regional Pokémon de Santiago 2027",
@@ -22721,6 +22677,37 @@
    "actualizado": "2026-12-29"
   },
   {
+   "titulo": "Sobredosis de Soda – Sinfónico",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-04-02",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Centro Cultural CA660 de la Fundación CorpArtes",
+   "direccion": "Rosario Nte 660, Las Condes, Región Metropolitana",
+   "comuna": "Las Condes",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $33.000",
+   "descripcion": "✨ ¡SOBREDOSIS DE SODA SINFÓNICO! ✨ El homenaje que trae de vuelta a Soda Stereo y Gustavo Cerati. Merlin Comunicaciones presenta un espectáculo de nivel internacional que reúne la energía, la magia y el inconfundible sonido de la banda más",
+   "imagen": "https://img.vamoh.cl/events/632a16b6-07b4-426d-ba6c-5543849fada0.webp?v=21ab99aa",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/sobredosis-de-soda-sinfonico-kb1n2/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/sobredosis-de-soda-sinfonico-kb1n2/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "10cf03a0e8",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Slash - Featuring Myles Kennedy and The Conspirators",
    "categoria": "conciertos",
    "fecha_inicio": "2027-04-02",
@@ -22891,6 +22878,37 @@
    "actualizado": "2026-12-01"
   },
   {
+   "titulo": "Sobredosis de Soda – Sinfónico",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-04-03",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Centro Cultural CA660 de la Fundación CorpArtes",
+   "direccion": "Rosario Nte 660, Las Condes, Región Metropolitana",
+   "comuna": "Las Condes",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $33.000",
+   "descripcion": "✨ ¡SOBREDOSIS DE SODA SINFÓNICO! ✨ El homenaje que trae de vuelta a Soda Stereo y Gustavo Cerati. Merlin Comunicaciones presenta un espectáculo de nivel internacional que reúne la energía, la magia y el inconfundible sonido de la banda más",
+   "imagen": "https://img.vamoh.cl/events/632a16b6-07b4-426d-ba6c-5543849fada0.webp?v=21ab99aa",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/sobredosis-de-soda-sinfonico-kb1n2/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/sobredosis-de-soda-sinfonico-kb1n2/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "bee15a1810",
+   "agregado": "2026-12-30",
+   "actualizado": "2026-12-30",
+   "genero": "clasica"
+  },
+  {
    "titulo": "Jungle en Santiago",
    "categoria": "conciertos",
    "fecha_inicio": "2027-04-03",
@@ -23053,7 +23071,7 @@
    "origen": "ticketera",
    "id": "cccc93ee8a",
    "agregado": "2026-12-22",
-   "actualizado": "2026-12-22",
+   "actualizado": "2026-12-30",
    "genero": "trap"
   },
   {
@@ -24576,7 +24594,7 @@
    "origen": "ticketera",
    "id": "b9139a2dc3",
    "agregado": "2026-12-22",
-   "actualizado": "2026-12-22",
+   "actualizado": "2026-12-30",
    "genero": "rock"
   },
   {
