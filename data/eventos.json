@@ -1,15 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T15:56-03:00",
+ "actualizado": "2026-12-30T21:07-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-30T15:56-03:00",
+  "fecha": "2026-12-30T21:07-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 38,
-  "nuevos_esta_vez": 8,
+  "eventos_nuevos": 36,
+  "nuevos_esta_vez": 0,
   "nuevos_ids": [
-   "fe3332f727",
-   "2d10e60bb5",
    "7f81fa0c1f",
    "856cc85194",
    "e260394ac2",
@@ -48,8 +46,6 @@
    "d0a427b74e"
   ],
   "nuevos_desde": {
-   "fe3332f727": "2026-12-29T20:51-03:00",
-   "2d10e60bb5": "2026-12-29T20:51-03:00",
    "7f81fa0c1f": "2026-12-30T00:51-03:00",
    "856cc85194": "2026-12-30T00:51-03:00",
    "e260394ac2": "2026-12-30T00:51-03:00",
@@ -88,20 +84,18 @@
    "d0a427b74e": "2026-12-30T15:56-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 7,
+  "llamadas_ia": 3,
   "ia_sin_cupo": false,
   "ultima_completa": "2026-12-30T15:43-03:00",
-  "modo": "completa",
-  "paginas_revisadas": 3,
-  "busquedas": 107,
+  "modo": "rapida",
+  "paginas_revisadas": 0,
+  "busquedas": 0,
   "fuentes_fijas": 7,
-  "errores": 8,
+  "errores": 2,
   "noticias_desde": "2026-12-30",
-  "noticias_viejas_descartadas": 382,
-  "instagram_buscador": 0,
-  "redes_vistas": 0,
-  "generos_ia": 3,
-  "imagenes_encontradas": 1
+  "noticias_viejas_descartadas": 0,
+  "generos_ia": 0,
+  "imagenes_encontradas": 0
  },
  "total": 829,
  "eventos": [
@@ -5068,6 +5062,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/los-mirlos-23053"
+    },
+    {
+     "nombre": "PuntoTicket",
+     "url": "https://www.puntoticket.com/evento/los-mirlos-teatro-coliseo-dic-2026"
     }
    ],
    "desde_imagen": false,
@@ -5075,7 +5073,7 @@
    "origen": "ticketera",
    "id": "e394892aa1",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2026-12-30",
    "genero": "cumbia"
   },
   {
