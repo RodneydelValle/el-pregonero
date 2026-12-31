@@ -1,21 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-31T12:07-03:00",
+ "actualizado": "2026-12-31T18:34-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-31T12:07-03:00",
+  "fecha": "2026-12-31T18:34-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 37,
-  "nuevos_esta_vez": 7,
+  "eventos_nuevos": 32,
+  "nuevos_esta_vez": 3,
   "nuevos_ids": [
-   "a70781a277",
-   "46c898f1a8",
-   "20f58f15e1",
-   "343688bc4c",
-   "33b1a1ccb1",
-   "6f4dbc510b",
-   "5f67ad6e79",
-   "d0a427b74e",
    "46e015a52c",
    "f08c443f8d",
    "968b18e2df",
@@ -44,17 +36,12 @@
    "cf928e09b4",
    "08716c78ca",
    "f5d6a7b931",
-   "ae9a603a27"
+   "ae9a603a27",
+   "d5fba7554d",
+   "a0d5fb5247",
+   "fba3372cd7"
   ],
   "nuevos_desde": {
-   "a70781a277": "2026-12-30T15:56-03:00",
-   "46c898f1a8": "2026-12-30T15:56-03:00",
-   "20f58f15e1": "2026-12-30T15:56-03:00",
-   "343688bc4c": "2026-12-30T15:56-03:00",
-   "33b1a1ccb1": "2026-12-30T15:56-03:00",
-   "6f4dbc510b": "2026-12-30T15:56-03:00",
-   "5f67ad6e79": "2026-12-30T15:56-03:00",
-   "d0a427b74e": "2026-12-30T15:56-03:00",
    "46e015a52c": "2026-12-31T03:35-03:00",
    "f08c443f8d": "2026-12-31T03:35-03:00",
    "968b18e2df": "2026-12-31T03:35-03:00",
@@ -83,25 +70,28 @@
    "cf928e09b4": "2026-12-31T12:07-03:00",
    "08716c78ca": "2026-12-31T12:07-03:00",
    "f5d6a7b931": "2026-12-31T12:07-03:00",
-   "ae9a603a27": "2026-12-31T12:07-03:00"
+   "ae9a603a27": "2026-12-31T12:07-03:00",
+   "d5fba7554d": "2026-12-31T18:34-03:00",
+   "a0d5fb5247": "2026-12-31T18:34-03:00",
+   "fba3372cd7": "2026-12-31T18:34-03:00"
   },
   "horas_nuevos": 24,
   "llamadas_ia": 7,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-31T11:55-03:00",
+  "ultima_completa": "2026-12-31T18:24-03:00",
   "modo": "completa",
-  "paginas_revisadas": 3,
+  "paginas_revisadas": 5,
   "busquedas": 107,
   "fuentes_fijas": 7,
-  "errores": 8,
+  "errores": 7,
   "noticias_desde": "2026-12-31",
-  "noticias_viejas_descartadas": 377,
+  "noticias_viejas_descartadas": 334,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 2,
-  "imagenes_encontradas": 3
+  "generos_ia": 3,
+  "imagenes_encontradas": 0
  },
- "total": 842,
+ "total": 845,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -7822,6 +7812,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/indie-fest-stgo-nc1rx/"
+    },
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/indie-fest-stgo-en-cocina-clandestina-23847"
     }
    ],
    "desde_imagen": false,
@@ -8597,6 +8591,37 @@
    "agregado": "2026-12-17",
    "actualizado": "2026-12-25",
    "genero": "indie"
+  },
+  {
+   "titulo": "Concierto de Verano 2027: la Salita de Canto y 4 Saxos en Plaza Victoria",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": "2027-01-10",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Plaza Victoria",
+   "direccion": "Av. Sta. Isabel 052, Providencia, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "\"La salita de canto\" y \"4saxos\" presentan su concierto de verano 2027, una velada para compartir, dedicada a la interpretación musical y mostrar el traba",
+   "imagen": "https://cdn.keai.cl/events/23850-c09a67f35fddfd24ff3ce7ffef6ecb74.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/concierto-de-verano-2027-la-salita-de-canto-y-4-saxos-en-plaza-victoria-23850",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/concierto-de-verano-2027-la-salita-de-canto-y-4-saxos-en-plaza-victoria-23850"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "a0d5fb5247",
+   "agregado": "2026-12-31",
+   "actualizado": "2026-12-31",
+   "genero": "jazz"
   },
   {
    "titulo": "JEFES DE LA COMEDIA 09.01 La Reina",
@@ -9593,6 +9618,37 @@
    "agregado": "2026-12-31",
    "actualizado": "2026-12-31",
    "genero": "folclor"
+  },
+  {
+   "titulo": "Milo Jofré: Otro Año en Vivo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-10",
+   "fecha_fin": "2027-01-11",
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Lugar Secreto",
+   "direccion": "Se anunciará al comprar el ticket",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Empezamos el 2027 como más nos gusta: tocando. \"otro año en vivo\" es la primera tocata del año de Milo Jofré, con banda completa y",
+   "imagen": "https://cdn.keai.cl/events/23841-890e38a94753a23012f336356e92560c.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/milo-jofre-otro-ano-en-vivo-23841",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/milo-jofre-otro-ano-en-vivo-23841"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "fba3372cd7",
+   "agregado": "2026-12-31",
+   "actualizado": "2026-12-31",
+   "genero": "indie"
   },
   {
    "titulo": "Alicia en la selva de cemento",
@@ -13523,6 +13579,37 @@
    "id": "f76f14132c",
    "agregado": "2026-11-22",
    "actualizado": "2026-12-20"
+  },
+  {
+   "titulo": "Concierto Inmersivo en Estacion Mapocho",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-19",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Plaza de la Cultura S/N (Metro Cal y Canto)",
+   "direccion": "Plaza de la Cultura S/N (Metro Cal y Canto)",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "MUNDOVIVO 2027 PRESENTA CONCIERTO INMERSIVO DEL MUNDO Un encuentro musical alrededor de la audiencia Martes 19 de enero de 2027 Sala de las Artes – Cen",
+   "imagen": "https://cdn.keai.cl/events/23822-bf2b146e13a99e1127a5f89947034bfe.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/concierto-inmersivo-en-estacion-mapocho-23822",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/concierto-inmersivo-en-estacion-mapocho-23822"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "d5fba7554d",
+   "agregado": "2026-12-31",
+   "actualizado": "2026-12-31",
+   "genero": "folclor"
   },
   {
    "titulo": "Cutuma Cuarteto (arg) en Sala Master",
