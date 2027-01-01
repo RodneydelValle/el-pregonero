@@ -1,20 +1,13 @@
 {
  "version": 1,
- "actualizado": "2027-01-01T07:02-03:00",
+ "actualizado": "2027-01-01T15:27-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2027-01-01T07:02-03:00",
+  "fecha": "2027-01-01T15:27-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 26,
-  "nuevos_esta_vez": 16,
+  "eventos_nuevos": 19,
+  "nuevos_esta_vez": 0,
   "nuevos_ids": [
-   "881f5e6512",
-   "76d12c0784",
-   "e89e3d6a5d",
-   "cf928e09b4",
-   "08716c78ca",
-   "f5d6a7b931",
-   "ae9a603a27",
    "d5fba7554d",
    "a0d5fb5247",
    "fba3372cd7",
@@ -36,13 +29,6 @@
    "1ae72aa122"
   ],
   "nuevos_desde": {
-   "881f5e6512": "2026-12-31T12:07-03:00",
-   "76d12c0784": "2026-12-31T12:07-03:00",
-   "e89e3d6a5d": "2026-12-31T12:07-03:00",
-   "cf928e09b4": "2026-12-31T12:07-03:00",
-   "08716c78ca": "2026-12-31T12:07-03:00",
-   "f5d6a7b931": "2026-12-31T12:07-03:00",
-   "ae9a603a27": "2026-12-31T12:07-03:00",
    "d5fba7554d": "2026-12-31T18:34-03:00",
    "a0d5fb5247": "2026-12-31T18:34-03:00",
    "fba3372cd7": "2026-12-31T18:34-03:00",
@@ -64,20 +50,20 @@
    "1ae72aa122": "2027-01-01T07:02-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 16,
+  "llamadas_ia": 6,
   "ia_sin_cupo": false,
-  "ultima_completa": "2027-01-01T06:47-03:00",
+  "ultima_completa": "2027-01-01T15:13-03:00",
   "modo": "completa",
   "paginas_revisadas": 4,
   "busquedas": 107,
-  "fuentes_fijas": 20,
+  "fuentes_fijas": 7,
   "errores": 7,
-  "noticias_desde": "2026-12-31",
-  "noticias_viejas_descartadas": 363,
+  "noticias_desde": "2027-01-01",
+  "noticias_viejas_descartadas": 320,
   "instagram_buscador": 0,
   "redes_vistas": 0,
-  "generos_ia": 3,
-  "imagenes_encontradas": 1
+  "generos_ia": 0,
+  "imagenes_encontradas": 0
  },
  "total": 845,
  "eventos": [
@@ -4910,6 +4896,10 @@
     {
      "nombre": "infobae",
      "url": "https://www.infobae.com/america/agencias/2026/12/29/festival-teatro-a-mil-trae-a-chile-estrenos-relevantes-en-enero-con-122-obras-de-24-paises/"
+    },
+    {
+     "nombre": "Meteored Chile",
+     "url": "https://www.meteored.cl/noticias/ocio/teatro-a-mil-2027-arranca-el-3-de-enero-con-122-funciones-gratis-en-44-comunas-y-un-circo-con-globo-aerostatico.html"
     }
    ],
    "desde_imagen": false,
@@ -4917,7 +4907,7 @@
    "origen": "ia",
    "id": "812cec76d6",
    "agregado": "2026-11-12",
-   "actualizado": "2026-12-29"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Jazz en el Mercado",
