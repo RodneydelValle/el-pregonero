@@ -1,16 +1,13 @@
 {
  "version": 1,
- "actualizado": "2027-01-01T15:27-03:00",
+ "actualizado": "2027-01-01T20:49-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2027-01-01T15:27-03:00",
+  "fecha": "2027-01-01T20:49-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 19,
-  "nuevos_esta_vez": 0,
+  "eventos_nuevos": 18,
+  "nuevos_esta_vez": 2,
   "nuevos_ids": [
-   "d5fba7554d",
-   "a0d5fb5247",
-   "fba3372cd7",
    "96a4724795",
    "b0beb7fcd7",
    "2f014ce7cd",
@@ -26,12 +23,11 @@
    "b313722e85",
    "71e32a04e8",
    "53fac68feb",
-   "1ae72aa122"
+   "1ae72aa122",
+   "2369b0b669",
+   "a5a1682bc8"
   ],
   "nuevos_desde": {
-   "d5fba7554d": "2026-12-31T18:34-03:00",
-   "a0d5fb5247": "2026-12-31T18:34-03:00",
-   "fba3372cd7": "2026-12-31T18:34-03:00",
    "96a4724795": "2027-01-01T07:02-03:00",
    "b0beb7fcd7": "2027-01-01T07:02-03:00",
    "2f014ce7cd": "2027-01-01T07:02-03:00",
@@ -47,25 +43,25 @@
    "b313722e85": "2027-01-01T07:02-03:00",
    "71e32a04e8": "2027-01-01T07:02-03:00",
    "53fac68feb": "2027-01-01T07:02-03:00",
-   "1ae72aa122": "2027-01-01T07:02-03:00"
+   "1ae72aa122": "2027-01-01T07:02-03:00",
+   "2369b0b669": "2027-01-01T20:49-03:00",
+   "a5a1682bc8": "2027-01-01T20:49-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 6,
+  "llamadas_ia": 3,
   "ia_sin_cupo": false,
   "ultima_completa": "2027-01-01T15:13-03:00",
-  "modo": "completa",
-  "paginas_revisadas": 4,
-  "busquedas": 107,
+  "modo": "rapida",
+  "paginas_revisadas": 0,
+  "busquedas": 0,
   "fuentes_fijas": 7,
-  "errores": 7,
+  "errores": 2,
   "noticias_desde": "2027-01-01",
-  "noticias_viejas_descartadas": 320,
-  "instagram_buscador": 0,
-  "redes_vistas": 0,
-  "generos_ia": 0,
-  "imagenes_encontradas": 0
+  "noticias_viejas_descartadas": 0,
+  "generos_ia": 1,
+  "imagenes_encontradas": 1
  },
- "total": 845,
+ "total": 847,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -4253,6 +4249,37 @@
    "agregado": "2026-12-04",
    "actualizado": "2026-12-04",
    "genero": "trap"
+  },
+  {
+   "titulo": "Üga Büga’s New Year’s Riffin’ Eve (18 & Up)",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-01",
+   "fecha_fin": null,
+   "hora": null,
+   "horario": null,
+   "lugar": null,
+   "direccion": null,
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Show de rock/metal para celebrar Año Nuevo.",
+   "imagen": "https://cuarteldelmetal.com/wp-content/uploads/2026/12/uga-bugas-new-years-riffin-eve-18-up-a5448a.png",
+   "fotos": null,
+   "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/",
+   "fuentes": [
+    {
+     "nombre": "Cuartel del Metal",
+     "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "baja",
+   "origen": "ia",
+   "id": "2369b0b669",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01",
+   "genero": "metal"
   },
   {
    "titulo": "Magic: The Gathering – Draft Reality Fracture",
@@ -28192,6 +28219,37 @@
    "agregado": "2026-11-30",
    "actualizado": "2026-12-25",
    "genero": "metal"
+  },
+  {
+   "titulo": "Festival de música Fluvial",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-12-08",
+   "fecha_fin": "2027-12-11",
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Teatro Regional Cervantes",
+   "direccion": "Chacabuco 210, Valdivia, Los Ríos",
+   "comuna": "Valdivia",
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Festival y encuentro internacional de la industria musical. Presenta conciertos de artistas chilenos e invitados internacionales, junto con conferencias, redes de trabajo y actividades familiares. Sedes de la edición 2026; por confirmar par",
+   "imagen": "https://img.vamoh.cl/events/98968ae7-73c6-4f15-9cf2-1aa539cfeffb.webp?v=83979085",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/festival-de-musica-fluvial-qoxgp/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/festival-de-musica-fluvial-qoxgp/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "a5a1682bc8",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01",
+   "genero": "indie"
   },
   {
    "titulo": "Luis Miguel en Chile 2027",
