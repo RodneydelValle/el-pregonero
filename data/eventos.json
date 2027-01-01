@@ -1,35 +1,13 @@
 {
  "version": 1,
- "actualizado": "2026-12-31T23:13-03:00",
+ "actualizado": "2027-01-01T07:02-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2026-12-31T23:13-03:00",
+  "fecha": "2027-01-01T07:02-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 32,
-  "nuevos_esta_vez": 0,
+  "eventos_nuevos": 26,
+  "nuevos_esta_vez": 16,
   "nuevos_ids": [
-   "46e015a52c",
-   "f08c443f8d",
-   "968b18e2df",
-   "a6b45e20b9",
-   "b7d33cdc6b",
-   "4967497c0d",
-   "da5d780118",
-   "f371b7ffb0",
-   "e93c367200",
-   "49e95a84b4",
-   "bc7da01e9f",
-   "7ede4dc26a",
-   "5944ec718d",
-   "787b9d9d64",
-   "7faa826156",
-   "e311cec393",
-   "672636cb1e",
-   "679b928ea1",
-   "5e8db9e01e",
-   "3553aa3130",
-   "a05a65b0f8",
-   "2920800c1d",
    "881f5e6512",
    "76d12c0784",
    "e89e3d6a5d",
@@ -39,31 +17,25 @@
    "ae9a603a27",
    "d5fba7554d",
    "a0d5fb5247",
-   "fba3372cd7"
+   "fba3372cd7",
+   "96a4724795",
+   "b0beb7fcd7",
+   "2f014ce7cd",
+   "ebf9befdfc",
+   "d4375ea72e",
+   "477241e20b",
+   "64302e8076",
+   "c3604aaf35",
+   "22e534d09c",
+   "9ff7964475",
+   "8f842afc52",
+   "067200d6c1",
+   "b313722e85",
+   "71e32a04e8",
+   "53fac68feb",
+   "1ae72aa122"
   ],
   "nuevos_desde": {
-   "46e015a52c": "2026-12-31T03:35-03:00",
-   "f08c443f8d": "2026-12-31T03:35-03:00",
-   "968b18e2df": "2026-12-31T03:35-03:00",
-   "a6b45e20b9": "2026-12-31T03:35-03:00",
-   "b7d33cdc6b": "2026-12-31T03:35-03:00",
-   "4967497c0d": "2026-12-31T03:35-03:00",
-   "da5d780118": "2026-12-31T03:35-03:00",
-   "f371b7ffb0": "2026-12-31T03:35-03:00",
-   "e93c367200": "2026-12-31T03:35-03:00",
-   "49e95a84b4": "2026-12-31T03:35-03:00",
-   "bc7da01e9f": "2026-12-31T03:35-03:00",
-   "7ede4dc26a": "2026-12-31T03:35-03:00",
-   "5944ec718d": "2026-12-31T03:35-03:00",
-   "787b9d9d64": "2026-12-31T03:35-03:00",
-   "7faa826156": "2026-12-31T03:35-03:00",
-   "e311cec393": "2026-12-31T03:35-03:00",
-   "672636cb1e": "2026-12-31T03:35-03:00",
-   "679b928ea1": "2026-12-31T03:35-03:00",
-   "5e8db9e01e": "2026-12-31T03:35-03:00",
-   "3553aa3130": "2026-12-31T03:35-03:00",
-   "a05a65b0f8": "2026-12-31T03:35-03:00",
-   "2920800c1d": "2026-12-31T03:35-03:00",
    "881f5e6512": "2026-12-31T12:07-03:00",
    "76d12c0784": "2026-12-31T12:07-03:00",
    "e89e3d6a5d": "2026-12-31T12:07-03:00",
@@ -73,21 +45,39 @@
    "ae9a603a27": "2026-12-31T12:07-03:00",
    "d5fba7554d": "2026-12-31T18:34-03:00",
    "a0d5fb5247": "2026-12-31T18:34-03:00",
-   "fba3372cd7": "2026-12-31T18:34-03:00"
+   "fba3372cd7": "2026-12-31T18:34-03:00",
+   "96a4724795": "2027-01-01T07:02-03:00",
+   "b0beb7fcd7": "2027-01-01T07:02-03:00",
+   "2f014ce7cd": "2027-01-01T07:02-03:00",
+   "ebf9befdfc": "2027-01-01T07:02-03:00",
+   "d4375ea72e": "2027-01-01T07:02-03:00",
+   "477241e20b": "2027-01-01T07:02-03:00",
+   "64302e8076": "2027-01-01T07:02-03:00",
+   "c3604aaf35": "2027-01-01T07:02-03:00",
+   "22e534d09c": "2027-01-01T07:02-03:00",
+   "9ff7964475": "2027-01-01T07:02-03:00",
+   "8f842afc52": "2027-01-01T07:02-03:00",
+   "067200d6c1": "2027-01-01T07:02-03:00",
+   "b313722e85": "2027-01-01T07:02-03:00",
+   "71e32a04e8": "2027-01-01T07:02-03:00",
+   "53fac68feb": "2027-01-01T07:02-03:00",
+   "1ae72aa122": "2027-01-01T07:02-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 1,
+  "llamadas_ia": 16,
   "ia_sin_cupo": false,
-  "ultima_completa": "2026-12-31T18:24-03:00",
-  "modo": "rapida",
-  "paginas_revisadas": 0,
-  "busquedas": 0,
-  "fuentes_fijas": 7,
-  "errores": 2,
+  "ultima_completa": "2027-01-01T06:47-03:00",
+  "modo": "completa",
+  "paginas_revisadas": 4,
+  "busquedas": 107,
+  "fuentes_fijas": 20,
+  "errores": 7,
   "noticias_desde": "2026-12-31",
-  "noticias_viejas_descartadas": 0,
-  "generos_ia": 0,
-  "imagenes_encontradas": 0
+  "noticias_viejas_descartadas": 363,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
+  "generos_ia": 3,
+  "imagenes_encontradas": 1
  },
  "total": 845,
  "eventos": [
@@ -312,64 +302,6 @@
    "confianza": "alta",
    "origen": "ia",
    "id": "50b4603a83",
-   "agregado": "2026-11-07",
-   "actualizado": "2026-12-27"
-  },
-  {
-   "titulo": "Vertebrados: anatomía, evolución, extinción",
-   "categoria": "museos",
-   "fecha_inicio": "2025-12-16",
-   "fecha_fin": "2026-12-31",
-   "hora": null,
-   "horario": "Mar a sáb 10:00–17:30; dom y festivos 11:00–17:30",
-   "lugar": "Museo Nacional de Historia Natural",
-   "direccion": "Parque Quinta Normal s/n",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Muestra de zoología sobre anatomía, evolución y extinción de los vertebrados, con la nueva base del gran esqueleto de ballena del Salón Central del museo.",
-   "imagen": "https://www.mnhn.gob.cl/sites/www.mnhn.gob.cl/files/styles/4x3_mediano/public/2025-12/rrss%20expo%20vertebrados%202025_cartelera%20MNHN%201440%20x%201080%20px.png?h=5ec731b2&itok=VeV6-E3m",
-   "fotos": null,
-   "url": "https://www.mnhn.gob.cl/cartelera/vertebrados-anatomia-evolucion-extincion",
-   "fuentes": [
-    {
-     "nombre": "Museo Nacional de Historia Natural (cartelera)",
-     "url": "https://www.mnhn.gob.cl/cartelera"
-    },
-    {
-     "nombre": "Chile Cultura",
-     "url": "https://chilecultura.gob.cl/events/38714/"
-    },
-    {
-     "nombre": "Servicio Nacional del Patrimonio (museos)",
-     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion"
-    },
-    {
-     "nombre": "museoschile.gob.cl",
-     "url": "https://www.museoschile.gob.cl/cartelera/red-nacional"
-    },
-    {
-     "nombre": "patrimoniocultural.gob.cl",
-     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional"
-    },
-    {
-     "nombre": "mhn.gob.cl",
-     "url": "https://www.mhn.gob.cl/cartelera/red-nacional"
-    },
-    {
-     "nombre": "circuitosantiago.cl",
-     "url": "https://www.circuitosantiago.cl/categoria/exposiciones/"
-    },
-    {
-     "nombre": "mnba.gob.cl",
-     "url": "https://www.mnba.gob.cl/cartelera/red-nacional"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "claude",
-   "id": "6dfafa8970",
    "agregado": "2026-11-07",
    "actualizado": "2026-12-27"
   },
@@ -865,7 +797,7 @@
    "origen": "claude",
    "id": "8828debb68",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Exhibición \"Por ambos lados\" en el Museo de Arte Contemporáneo",
@@ -937,7 +869,7 @@
    "origen": "ia",
    "id": "62af8b8153",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Estratos. Cartografías del tiempo - Archivo MAC",
@@ -975,7 +907,7 @@
    "origen": "ia",
    "id": "965527d5e7",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Exposición \"Estratos. Cartografías del tiempo\"",
@@ -1107,7 +1039,7 @@
    "origen": "ia",
    "id": "e95b482f5e",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Muestra \"Balmaceda Visual, Premoniciones\"",
@@ -1213,7 +1145,7 @@
    "origen": "ia",
    "id": "43741e2b3d",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Sistema Público de Fluidos - Constanza Hermosilla Urra",
@@ -1251,7 +1183,7 @@
    "origen": "ia",
    "id": "3d1bbb4626",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Exposición \"Animalia\"",
@@ -1368,42 +1300,6 @@
    "actualizado": "2026-12-02"
   },
   {
-   "titulo": "Alien: El Origen, by H.R. Giger",
-   "categoria": "museos",
-   "fecha_inicio": "2026-10-07",
-   "fecha_fin": "2026-12-31",
-   "hora": null,
-   "horario": "Horario de funcionamiento del Metro",
-   "lugar": "Suizspacio, Estación Ñuñoa (Líneas 3 y 6)",
-   "direccion": "Av. Irarrázaval con Pedro de Valdivia",
-   "comuna": "Ñuñoa",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratuito (pagando el pasaje del Metro)",
-   "descripcion": "Primera exposición museográfica autorizada del universo de H.R. Giger y Alien en Sudamérica, explorando su icónica obra de cine y ciencia ficción.",
-   "imagen": "https://www.metro.cl/images/fotoCompartir.jpg",
-   "fotos": [
-    "https://media-front.elmostrador.cl/2026/10/Afiche-Exhibicion-2026-scaled.jpg"
-   ],
-   "url": "https://www.metro.cl/noticias/alien-llega-al-metro-de-santiago-muestra-sobre-el-universo-de-hr-giger-debuta-en-sudamerica-con-acceso-gratuito",
-   "fuentes": [
-    {
-     "nombre": "El Mostrador y Radio Agricultura (citando a Metro de Santiago)",
-     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/alien-llega-gratis-al-metro-de-santiago-donde-y-hasta-cuando-visitar-la-muestra-de-h-r-giger_20261015/"
-    },
-    {
-     "nombre": "Metro de Santiago",
-     "url": "https://www.metro.cl/noticias/alien-llega-al-metro-de-santiago-muestra-sobre-el-universo-de-hr-giger-debuta-en-sudamerica-con-acceso-gratuito"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "claude",
-   "id": "aff6ce01a9",
-   "agregado": "2026-11-07",
-   "actualizado": "2026-11-23"
-  },
-  {
    "titulo": "Enrique Ramírez. Te creo paisaje",
    "categoria": "museos",
    "fecha_inicio": "2026-10-08",
@@ -1475,7 +1371,7 @@
    "origen": "claude",
    "id": "526eb4a6d4",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Festival Teatro a Mil Sub-25",
@@ -1610,36 +1506,6 @@
    "actualizado": "2026-11-13"
   },
   {
-   "titulo": "Exhibición bibliográfica: Premios Nobel en la colección privada de Gabriela Mistral",
-   "categoria": "museos",
-   "fecha_inicio": "2026-10-13",
-   "fecha_fin": "2026-12-31",
-   "hora": null,
-   "horario": "10:00–17:00",
-   "lugar": "Museo Gabriela Mistral de Vicuña",
-   "direccion": "Gabriela Mistral 759",
-   "comuna": "Vicuña",
-   "ciudad": "Vicuña",
-   "region": "Región de Coquimbo",
-   "precio": "Gratis",
-   "descripcion": "Muestra bibliográfica y patrimonial de libros de Premios Nobel conservados por Gabriela Mistral.",
-   "imagen": "https://www.mgmistral.gob.cl/sites/www.mgmistral.gob.cl/files/2026-10/WhatsApp%20Image%202026-10-20%20at%2015.13.38.jpeg",
-   "fotos": null,
-   "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=1",
-   "fuentes": [
-    {
-     "nombre": "Servicio Nacional del Patrimonio (museos)",
-     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=1"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "0356593f8f",
-   "agregado": "2026-11-10",
-   "actualizado": "2026-12-26"
-  },
-  {
    "titulo": "Habitar en equilibrio: Aves y territorios, el arte de construir la vida",
    "categoria": "museos",
    "fecha_inicio": "2026-10-22",
@@ -1671,7 +1537,7 @@
    "origen": "ia",
    "id": "c4609d9554",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Electrizando la mente. La chispa que iluminó el siglo XVIII",
@@ -1717,7 +1583,7 @@
    "origen": "claude",
    "id": "6e98a34c41",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Odisea del Espacio: 25 años de Matucana 100",
@@ -1793,7 +1659,7 @@
    "origen": "claude",
    "id": "ed05e88989",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "El país en escena: Sergio Vodanovic, 100 años",
@@ -1827,7 +1693,7 @@
    "origen": "ia",
    "id": "111b69f3ce",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "“Exposición Colectiva: Colección Eulogio Rojas Durán”",
@@ -1891,7 +1757,7 @@
    "origen": "claude",
    "id": "f8f38aaee7",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "La oscuridad es la puerta. Amparo Sard",
@@ -1929,7 +1795,7 @@
    "origen": "claude",
    "id": "b3eac2efa6",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Love From Afar. Bruce Weber",
@@ -1975,7 +1841,7 @@
    "origen": "claude",
    "id": "e96e111ea3",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Trazos. Lily Garafulic",
@@ -2017,7 +1883,7 @@
    "origen": "claude",
    "id": "fcbb3f5a07",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Crear:Destruir:Transformar - Rincón de escucha",
@@ -2059,7 +1925,7 @@
    "origen": "ia",
    "id": "a2b349ee42",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Exposición \"Selfie\"",
@@ -2127,7 +1993,7 @@
    "origen": "ia",
    "id": "44eb40acf7",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Muestra \"De Cesante a Mirón\" en MAC Parque Forestal",
@@ -2229,7 +2095,7 @@
    "origen": "ia",
    "id": "a81ce004c8",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Exposición: Un animador, una orquesta, mil historias",
@@ -2451,7 +2317,7 @@
    "origen": "ia",
    "id": "bc6524a618",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Exposición El universo de Matta",
@@ -2504,6 +2370,10 @@
     {
      "nombre": "Servicio Nacional del Patrimonio (museos)",
      "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2"
+    },
+    {
+     "nombre": "Servicio Nacional del Patrimonio (museos)",
+     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=1"
     }
    ],
    "desde_imagen": false,
@@ -2511,7 +2381,7 @@
    "origen": "ia",
    "id": "5334cb4a5f",
    "agregado": "2026-12-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Colonia Dignidad: a plena luz, todavía",
@@ -2541,36 +2411,6 @@
    "origen": "ia",
    "id": "4bcc9290b7",
    "agregado": "2026-11-27",
-   "actualizado": "2026-12-05"
-  },
-  {
-   "titulo": "Vertebrados II Parte en el Museo de Historia Natural",
-   "categoria": "museos",
-   "fecha_inicio": "2026-11-20",
-   "fecha_fin": "2026-12-31",
-   "hora": null,
-   "horario": null,
-   "lugar": "Museo Nacional de Historia Natural",
-   "direccion": null,
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Muestra de vertebrados en el Museo Nacional de Historia Natural.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://quehacerchile.cl/exposiciones/",
-   "fuentes": [
-    {
-     "nombre": "QuéHacer Chile",
-     "url": "https://quehacerchile.cl/exposiciones/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "8b84fa44af",
-   "agregado": "2026-11-26",
    "actualizado": "2026-12-05"
   },
   {
@@ -2640,36 +2480,6 @@
    "id": "58bd029f33",
    "agregado": "2026-11-08",
    "actualizado": "2026-12-02"
-  },
-  {
-   "titulo": "¿Y si la fruta nunca fue el verdadero pecado?",
-   "categoria": "museos",
-   "fecha_inicio": "2026-11-25",
-   "fecha_fin": "2026-12-31",
-   "hora": "10:30",
-   "horario": "Mar a dom, 10:30–19:00",
-   "lugar": "Museo Ralli",
-   "direccion": null,
-   "comuna": "Vitacura",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Nueva exposición temporal en el Museo Ralli que invita a reflexionar sobre la iconografía y el simbolismo de la fruta.",
-   "imagen": "https://www.ed.cl/wp-content/uploads/2026/11/zamora.jpg",
-   "fotos": null,
-   "url": "https://www.ed.cl/event/la-artesania-y-el-arte-superlativo-de-japon-llegan-a-providencia/",
-   "fuentes": [
-    {
-     "nombre": "ED.cl",
-     "url": "https://www.ed.cl/event/la-artesania-y-el-arte-superlativo-de-japon-llegan-a-providencia/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "a09728f5b0",
-   "agregado": "2026-11-18",
-   "actualizado": "2026-11-18"
   },
   {
    "titulo": "Burchard: trayectoria fundamental",
@@ -2800,36 +2610,6 @@
    "actualizado": "2026-12-04"
   },
   {
-   "titulo": "Exposiciones \"Sinapsis Musical\" y \"Cerámica: un espacio de creación en estado de encierro\"",
-   "categoria": "museos",
-   "fecha_inicio": "2026-11-26",
-   "fecha_fin": "2026-12-31",
-   "hora": null,
-   "horario": "Lun a vie, 09:00–18:00",
-   "lugar": "Galería de Arte del Campus Central, Universidad Autónoma",
-   "direccion": null,
-   "comuna": "Talca",
-   "ciudad": "Talca",
-   "region": "Región del Maule",
-   "precio": "Gratuito",
-   "descripcion": "Doble exposición de pintura abstracta de Luis Arteaga y obras en cerámica de la Penitenciaría de Curicó.",
-   "imagen": "https://www.uautonoma.cl/content/uploads/2026/11/IMG_8635.jpg",
-   "fotos": null,
-   "url": "https://www.uautonoma.cl/noticias/oleo-y-ceramica-visten-vitrinas/",
-   "fuentes": [
-    {
-     "nombre": "Universidad Autónoma de Chile",
-     "url": "https://www.uautonoma.cl/noticias/oleo-y-ceramica-visten-vitrinas/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "d716514b9e",
-   "agregado": "2026-11-26",
-   "actualizado": "2026-11-26"
-  },
-  {
    "titulo": "TESTIGO: una instalación interactiva de fotografía, memoria e inteligencia artificial",
    "categoria": "museos",
    "fecha_inicio": "2026-11-26",
@@ -2850,6 +2630,10 @@
     {
      "nombre": "Servicio Nacional del Patrimonio (museos)",
      "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2"
+    },
+    {
+     "nombre": "Servicio Nacional del Patrimonio (museos)",
+     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=1"
     }
    ],
    "desde_imagen": false,
@@ -2857,7 +2641,7 @@
    "origen": "ia",
    "id": "1bb003b9c0",
    "agregado": "2026-11-28",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Cantineras, Heroínas en la Guerra del Pacífico",
@@ -3035,66 +2819,6 @@
    "actualizado": "2026-12-07"
   },
   {
-   "titulo": "Dopamine Land",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": "2026-12-31",
-   "hora": null,
-   "horario": null,
-   "lugar": "Cenco Costanera Mall Shopping",
-   "direccion": null,
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Experiencia multisensorial con nueve salas de luz, color, juego y tecnología.",
-   "imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/369ea67e-fb64-11ef-a174-9a49750039da.jpg",
-   "fotos": null,
-   "url": "https://www.suitip.cl/panoramas/guia/este-fin-de-semana",
-   "fuentes": [
-    {
-     "nombre": "Suitip",
-     "url": "https://www.suitip.cl/panoramas/guia/este-fin-de-semana"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "88c06e7889",
-   "agregado": "2026-12-01",
-   "actualizado": "2026-12-01"
-  },
-  {
-   "titulo": "Exposición Monos 70' 80' 90'",
-   "categoria": "ilustracion",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": "2026-12-31",
-   "hora": null,
-   "horario": null,
-   "lugar": "Instituto Nacional de Ocupacionales (INO)",
-   "direccion": null,
-   "comuna": "Santiago",
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Exposición colectiva de ilustración que reúne trabajos inspirados en personajes y estéticas de las décadas de los 70, 80 y 90.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/jeansilstudio/DfSQyN-lByb_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panorama/exposicion-monos-70-80-90-1296dedd",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panorama/exposicion-monos-70-80-90-1296dedd"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "33bf313ff0",
-   "agregado": "2026-11-10",
-   "actualizado": "2026-11-10"
-  },
-  {
    "titulo": "Regala Festival 2027",
    "categoria": "teatro",
    "fecha_inicio": "2026-12-01",
@@ -3145,6 +2869,10 @@
     {
      "nombre": "Servicio Nacional del Patrimonio (museos)",
      "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2"
+    },
+    {
+     "nombre": "Servicio Nacional del Patrimonio (museos)",
+     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=1"
     }
    ],
    "desde_imagen": false,
@@ -3152,7 +2880,7 @@
    "origen": "ia",
    "id": "017ef15506",
    "agregado": "2026-12-10",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Sergio Freire en Happy People",
@@ -3311,6 +3039,10 @@
     {
      "nombre": "Servicio Nacional del Patrimonio (museos)",
      "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2"
+    },
+    {
+     "nombre": "Servicio Nacional del Patrimonio (museos)",
+     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=1"
     }
    ],
    "desde_imagen": false,
@@ -3318,7 +3050,7 @@
    "origen": "ia",
    "id": "d0d94fe00e",
    "agregado": "2026-12-10",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Pop Art & Design. Influencia en lo cotidiano",
@@ -3382,7 +3114,7 @@
    "origen": "ia",
    "id": "18dbed87ed",
    "agregado": "2026-12-04",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Tercer ciclo de exposiciones CNAC y concierto de Paula OS",
@@ -3547,36 +3279,6 @@
    "actualizado": "2026-12-03"
   },
   {
-   "titulo": "Colores del Norte",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-09",
-   "fecha_fin": "2026-12-31",
-   "hora": null,
-   "horario": "09:30 - 18:00",
-   "lugar": "Biblioteca Regional de Antofagasta",
-   "direccion": "Jorge Washington 2623",
-   "comuna": "Antofagasta",
-   "ciudad": "Antofagasta",
-   "region": "Antofagasta",
-   "precio": "Gratis",
-   "descripcion": "Exposición en la Sala Mesanina de la Biblioteca Regional de Antofagasta.",
-   "imagen": "https://www.bibliotecaregionalantofagasta.gob.cl/sites/www.bibliotecaregionalantofagasta.gob.cl/files/2026-12/Fotograf%C3%ADa%20obra%20exposici%C3%B3n.png",
-   "fotos": null,
-   "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2",
-   "fuentes": [
-    {
-     "nombre": "Servicio Nacional del Patrimonio (museos)",
-     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "bf138cab8e",
-   "agregado": "2026-12-04",
-   "actualizado": "2026-12-26"
-  },
-  {
    "titulo": "Compañeros incógnitos: huellas de animales en el Archivo del Escritor",
    "categoria": "museos",
    "fecha_inicio": "2026-12-09",
@@ -3604,7 +3306,7 @@
    "origen": "ia",
    "id": "c9edc1a7cd",
    "agregado": "2026-12-10",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Exhibición \"Mistral en Rodig\"",
@@ -3634,7 +3336,7 @@
    "origen": "ia",
    "id": "9d69765eea",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Exposición \"Instantes memorables\"",
@@ -3664,7 +3366,7 @@
    "origen": "ia",
    "id": "26cc9d0f49",
    "agregado": "2026-12-26",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Pedro Ruminot - En La Diabla Bar",
@@ -4057,99 +3759,6 @@
    "actualizado": "2026-12-03"
   },
   {
-   "titulo": "JAZZ UCH",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-30",
-   "fecha_fin": "2026-12-31",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Thelonious",
-   "direccion": "Bombero Núñez 336, Recoleta, Región Metropolitana",
-   "comuna": "Recoleta",
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": null,
-   "imagen": null,
-   "fotos": null,
-   "url": "https://vamoh.cl/events/jazz-uch-uobtl/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/jazz-uch-uobtl/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "5f6e8cd9af",
-   "agregado": "2026-12-27",
-   "actualizado": "2026-12-27",
-   "genero": "jazz"
-  },
-  {
-   "titulo": "Perrogato + Magnolia Nojutsu en Bar de René",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-30",
-   "fecha_fin": "2026-12-31",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Av. Santa Isabel 0369",
-   "direccion": "Av. Santa Isabel 0369",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Bar de René presenta a PERROGATO + MAGNOLIA NOJUTSU en vivo! Dos bandas iconicas de la escena indie nacional se unen para tocar por primera vez juntas y",
-   "imagen": "https://cdn.keai.cl/events/23361-192b2e724171ca5941663af844751b26.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/perrogato-magnolia-nojutsu-en-bar-de-rene-23361",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/perrogato-magnolia-nojutsu-en-bar-de-rene-23361"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "c7c195b36a",
-   "agregado": "2026-12-21",
-   "actualizado": "2026-12-21",
-   "genero": "indie"
-  },
-  {
-   "titulo": "Miguel Angel Caballero y Orquesta",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-30",
-   "fecha_fin": "2026-12-31",
-   "hora": "22:30",
-   "horario": null,
-   "lugar": "Salsoteca Maestra Vida",
-   "direccion": "Pío Nono 380, Recoleta",
-   "comuna": "Recoleta",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $8.000",
-   "descripcion": "Compra tu entrada 30/12 22:30 PM Preventa: $8000 | Puerta: $10000",
-   "imagen": "https://img.vamoh.cl/events/351247fe-8b0d-4e59-894d-a86e8b1220c3.webp?v=b47f7d9f",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/miguel-angel-caballero-y-orquesta-l0idk/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/miguel-angel-caballero-y-orquesta-l0idk/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "75bc10c8a2",
-   "agregado": "2026-12-29",
-   "actualizado": "2026-12-29",
-   "genero": "clasica"
-  },
-  {
    "titulo": "Anyma Presents Æden",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-31",
@@ -4232,68 +3841,6 @@
    "genero": "electronica"
   },
   {
-   "titulo": "Disco Night Fever 2027",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": null,
-   "hora": "20:00",
-   "horario": "Jueves 31 dic, de 20:00 a 04:00",
-   "lugar": "Hotel Sheraton Santiago",
-   "direccion": null,
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "$399.000 por persona",
-   "descripcion": "Fiesta de año nuevo con temática setentera, bandas en vivo como Los Joseph Band y The Classic Band, cena buffet y barra.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.ex-ante.cl/cultura/panoramas-diciembre-2026-santiago/",
-   "fuentes": [
-    {
-     "nombre": "Ex-ante",
-     "url": "https://www.ex-ante.cl/cultura/panoramas-diciembre-2026-santiago/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "06942f7533",
-   "agregado": "2026-11-27",
-   "actualizado": "2026-11-27",
-   "genero": "otros"
-  },
-  {
-   "titulo": "Año Nuevo en Backroom Santiago",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": null,
-   "hora": "20:30",
-   "horario": "20:30 a 03:00",
-   "lugar": "Backroom Santiago",
-   "direccion": "Pérez Valenzuela 1470",
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "$40.000 - $140.000",
-   "descripcion": "Celebración de Año Nuevo con gastronomía de autor, música en vivo de jazz con Santiago Monroy y Backroom Special Quartet, y fiesta en terraza con DJ.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.latercera.com/finde/noticia/gastronomia-de-autor-musica-en-vivo-fiestas-y-mas-14-panoramas-para-celebrar-ano-nuevo/",
-   "fuentes": [
-    {
-     "nombre": "La Tercera",
-     "url": "https://www.latercera.com/finde/noticia/gastronomia-de-autor-musica-en-vivo-fiestas-y-mas-14-panoramas-para-celebrar-ano-nuevo/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "c8a37d15b0",
-   "agregado": "2026-12-29",
-   "actualizado": "2026-12-29",
-   "genero": "jazz"
-  },
-  {
    "titulo": "Fiesta de Año Nuevo Torre Entel 2027: Ráfaga y Zúmbale Primo",
    "categoria": "conciertos",
    "fecha_inicio": "2026-12-31",
@@ -4331,37 +3878,6 @@
    "agregado": "2026-12-18",
    "actualizado": "2026-12-29",
    "genero": "cumbia"
-  },
-  {
-   "titulo": "Cena y Concierto de Año Nuevo con Genius of Funk en Carloto",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": null,
-   "hora": "21:30",
-   "horario": "21:30 a 05:00",
-   "lugar": "Carloto, Restaurante & Social Club",
-   "direccion": null,
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Cena de tres tiempos con maridaje, brindis y show en vivo de Genius of Funk (Bruno Borlone, C-Funk y Boogie) para recibir el Año Nuevo.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.latercera.com/finde/noticia/gastronomia-de-autor-musica-en-vivo-fiestas-y-mas-14-panoramas-para-celebrar-ano-nuevo/",
-   "fuentes": [
-    {
-     "nombre": "La Tercera",
-     "url": "https://www.latercera.com/finde/noticia/gastronomia-de-autor-musica-en-vivo-fiestas-y-mas-14-panoramas-para-celebrar-ano-nuevo/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "4e48cd36dd",
-   "agregado": "2026-12-29",
-   "actualizado": "2026-12-29",
-   "genero": "jazz"
   },
   {
    "titulo": "Año Nuevo 2027 Open Hotel con la Primera Generación del Reggaeton",
@@ -4566,37 +4082,6 @@
    "agregado": "2026-11-27",
    "actualizado": "2026-12-05",
    "genero": "trap"
-  },
-  {
-   "titulo": "The Project Año Nuevo 2027",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Centro Parque",
-   "direccion": null,
-   "comuna": "Las Condes",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Fiesta de música electrónica para recibir el Año Nuevo 2027 en Centro Parque.",
-   "imagen": "https://pskbrtbqneztksbzwaab.supabase.co/storage/v1/object/public/panoramas-media/radar/thumbs/theprojectcl/DfTCNX2xxik_0.jpg",
-   "fotos": null,
-   "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes",
-   "fuentes": [
-    {
-     "nombre": "Salir Santiago",
-     "url": "https://salirsantiago.com/panoramas/fiesta-electronica/las-condes"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "fbc9733cb9",
-   "agregado": "2026-12-06",
-   "actualizado": "2026-12-06",
-   "genero": "electronica"
   },
   {
    "titulo": "Adrenalina: Fiesta de Año Nuevo",
@@ -4935,7 +4420,7 @@
    "origen": "ia",
    "id": "bd80a8fe51",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-29"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Empieza con D, siete letras",
@@ -5059,7 +4544,38 @@
    "origen": "ia",
    "id": "dfb493916f",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-29"
+   "actualizado": "2027-01-01"
+  },
+  {
+   "titulo": "02/01 - Sabado de Conciertos - Primera Cueca del 2027 con Los Piolitas",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-02",
+   "fecha_fin": "2027-01-03",
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "El huaso Enrique",
+   "direccion": "Maipú 462",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "🇨🇱 IMPORTANTE 🇨🇱 Una vez comprada la entrada debe escribir VIA WHATSAPP de forma OBLIGATORIA al +56920701885 para reservar su mesa, indicando : - Fecha y horario del evento - Nombre de la persona que reserva - Cantidad de personas en la mes",
+   "imagen": "https://img.vamoh.cl/events/b31b95f0-07ae-4954-94fa-8c89d75e23e8.webp?v=56cf811b",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/02-01-sabado-de-conciertos-primera-cueca-del-2027-con-los-piolitas-rwq4b/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/02-01-sabado-de-conciertos-primera-cueca-del-2027-con-los-piolitas-rwq4b/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "9ff7964475",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01",
+   "genero": "folclor"
   },
   {
    "titulo": "Divorciados 2.0",
@@ -5089,7 +4605,7 @@
    "origen": "ia",
    "id": "f9d184d452",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-29"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Insecurity + Evil Madness",
@@ -5185,7 +4701,7 @@
    "origen": "ia",
    "id": "0e280d7aa2",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "La Cumbia en Club Caribeño",
@@ -5404,6 +4920,67 @@
    "actualizado": "2026-12-29"
   },
   {
+   "titulo": "Jazz en el Mercado",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-02",
+   "fecha_fin": "2027-01-31",
+   "hora": null,
+   "horario": "Funciones: 2, 3, 9, 10, 16, 17, 23, 24, 30 y 31 de enero, 17:00 h",
+   "lugar": "Mercado Urbano Tobalaba (MUT)",
+   "direccion": "Av. Apoquindo 2730",
+   "comuna": "Las Condes",
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Acompañamos tu visita a MUT con jazz en vivo, todos los sábados y domingos, a las 17:00.",
+   "imagen": "https://img.vamoh.cl/events/37a9ded4-96bb-495b-9e03-c938407ee12d.webp?v=3afcd067",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/jazz-en-el-mercado-hvhlp/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/jazz-en-el-mercado-hvhlp/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "477241e20b",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01",
+   "genero": "jazz"
+  },
+  {
+   "titulo": "Juegos de Mesa: Desde los 13 años",
+   "categoria": "juegos",
+   "fecha_inicio": "2027-01-02",
+   "fecha_fin": "2027-01-23",
+   "hora": null,
+   "horario": "Funciones: 2, 9, 16 y 23 de enero, 11:00 h",
+   "lugar": "Casa de la Cultura Lo Espejo",
+   "direccion": "Av. Central Cardenal Raúl Silva Henríquez 7140",
+   "comuna": "Lo Espejo",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "Juegos de Mesa: Desde los 13 años Fecha: sábado Horario: 11:00 a 12: 00 horas Lugar de realización: Departamento de Cultura.",
+   "imagen": "https://img.vamoh.cl/events/ddde81bb-4554-4940-a6cb-e95e44d12ff8.webp?v=635b5bee",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/juegos-de-mesa-desde-los-13-anos-bfl0g/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/juegos-de-mesa-desde-los-13-anos-bfl0g/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "d4375ea72e",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
+  {
    "titulo": "La Floripondio + Hesse Kassel",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-02",
@@ -5466,6 +5043,36 @@
    "genero": "electronica"
   },
   {
+   "titulo": "Entrada liberada en Museo Chileno de Arte Precolombino",
+   "categoria": "museos",
+   "fecha_inicio": "2027-01-03",
+   "fecha_fin": null,
+   "hora": "10:00",
+   "horario": "10:00–18:00 hrs",
+   "lugar": "Museo Chileno de Arte Precolombino",
+   "direccion": "Bandera 361",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
+   "descripcion": "Jornada especial con entrada liberada para público nacional y residente.",
+   "imagen": "https://media.tvmas.tv/2026/12/Parquemet-panoramas-01-de-enero-2027-1024x576.jpg",
+   "fotos": null,
+   "url": "https://www.tvmas.tv/noticias/que-hacer-el-primer-dia-de-2027-panoramas-gratuitos-para-disfrutar-en-santiago-y-sus-alrededores_20270101/",
+   "fuentes": [
+    {
+     "nombre": "TV Más",
+     "url": "https://www.tvmas.tv/noticias/que-hacer-el-primer-dia-de-2027-panoramas-gratuitos-para-disfrutar-en-santiago-y-sus-alrededores_20270101/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "b313722e85",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
+  {
    "titulo": "Primer domingo gratis para público nacional y residente",
    "categoria": "museos",
    "fecha_inicio": "2027-01-03",
@@ -5493,7 +5100,7 @@
    "origen": "ia",
    "id": "3c5d0c9ffb",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Festival Teatro a Mil 2027 · Santiago",
@@ -5630,7 +5237,7 @@
    "origen": "ia",
    "id": "962df12d37",
    "agregado": "2026-12-26",
-   "actualizado": "2026-12-29"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Casting Lear",
@@ -5692,6 +5299,36 @@
    "agregado": "2026-11-14",
    "actualizado": "2026-11-14",
    "genero": "otros"
+  },
+  {
+   "titulo": "Aprende a jugar Dungeons & Dragons: Heroes of Borderlands 15:00",
+   "categoria": "medieval",
+   "fecha_inicio": "2027-01-03",
+   "fecha_fin": "2027-05-02",
+   "hora": null,
+   "horario": "18 funciones, del 3 de enero al 2 de mayo, 15:00 h",
+   "lugar": "PiedraBruja",
+   "direccion": "Avenida Providencia 1100, Providencia, Región Metropolitana de Santiago",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.000",
+   "descripcion": "Mesa de Rol: D&D Starter Set – Heroes of the Borderlands 🔰 Ideal para principiantes y curiosos del rol ¿Nunca has jugado Dungeons & Dragons? ¿Quieres aprender de manera guiada, con todo listo para comenzar? En el Hellfire Club , vivirás tu",
+   "imagen": "https://img.vamoh.cl/events/48ae9833-0976-485c-a1a4-e996080aefbc.webp?v=59dc3e00",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/aprende-a-jugar-dungeons-dragons-heroes-of-borderlands-15-00-pk4mj/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/aprende-a-jugar-dungeons-dragons-heroes-of-borderlands-15-00-pk4mj/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2f014ce7cd",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "FIXION Fest, Fantastic & Horror Film Festival From Chile",
@@ -6379,7 +6016,7 @@
    "origen": "ia",
    "id": "42e688cfec",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Experiencias a través del universo",
@@ -7096,7 +6733,7 @@
    "origen": "ia",
    "id": "d76f986fb6",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-29"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Vitrina Nacional Comediantes",
@@ -7198,6 +6835,37 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Milonga Jueves de Tango",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-07",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "Teatro Cachafaz",
+   "direccion": "Av. Italia #1679",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Música en vivo y milonga temática en Teatro Cachafaz.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elcachafaz.cl/",
+   "fuentes": [
+    {
+     "nombre": "El Cachafaz",
+     "url": "https://www.elcachafaz.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "067200d6c1",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01",
+   "genero": "folclor"
+  },
+  {
    "titulo": "Amiga, date cuenta",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-07",
@@ -7225,7 +6893,7 @@
    "origen": "ia",
    "id": "4744337612",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-29"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "CATCH DE IMPRO – Una lucha de impro a muerte",
@@ -7726,6 +7394,36 @@
    "actualizado": "2026-12-31"
   },
   {
+   "titulo": "Quinn Burly House - Varieté",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-08",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Cachafaz - Sala Principal",
+   "direccion": "Av. Italia #1679",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": null,
+   "descripcion": "Gala de burlesque a cargo de las alumnas de Quinn Burly House, bajo la dirección de Karli Quinn.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elcachafaz.cl/",
+   "fuentes": [
+    {
+     "nombre": "El Cachafaz",
+     "url": "https://www.elcachafaz.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "1ae72aa122",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
+  {
    "titulo": "El club de las malas decisiones",
    "categoria": "standup",
    "fecha_inicio": "2027-01-08",
@@ -7735,8 +7433,8 @@
    "lugar": "Teatro Cachafaz",
    "direccion": "Av. Italia 1679, Ñuñoa, Región Metropolitana",
    "comuna": "Ñuñoa",
-   "ciudad": null,
-   "region": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": "Desde $6.600 CLP",
    "descripcion": "Show de stand up comedy en el Teatro Cachafaz.",
    "imagen": "https://img.vamoh.cl/events/1d7d0e60-f0be-4b0a-a475-90fcb8a67458.webp?v=77aea419",
@@ -7750,6 +7448,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/show-de-stand-up-el-club-de-las-malas-decisiones-20-30hrs-qgbfi/"
+    },
+    {
+     "nombre": "El Cachafaz",
+     "url": "https://www.elcachafaz.cl/"
     }
    ],
    "desde_imagen": false,
@@ -7757,7 +7459,7 @@
    "origen": "ticketera",
    "id": "36f3c16c9f",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-27"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Javier Doering Stand Up Comedy",
@@ -7834,8 +7536,8 @@
    "lugar": "Teatro Cachafaz",
    "direccion": "Av. Italia 1679, Ñuñoa, Región Metropolitana",
    "comuna": "Ñuñoa",
-   "ciudad": null,
-   "region": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": "$8.800",
    "descripcion": "Noche de monólogos de humor y stand-up en el Teatro Cachafaz.",
    "imagen": "https://img.vamoh.cl/events/916ef559-51d4-4746-b041-885a229c2cef.webp?v=36b9ae75",
@@ -7849,6 +7551,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/show-de-stand-up-monologos-de-humor-22-15-hrs-t2tsp/"
+    },
+    {
+     "nombre": "El Cachafaz",
+     "url": "https://www.elcachafaz.cl/"
     }
    ],
    "desde_imagen": false,
@@ -7856,7 +7562,7 @@
    "origen": "ticketera",
    "id": "0c372f44a4",
    "agregado": "2026-12-27",
-   "actualizado": "2026-12-27"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Show de stand up-Monólogos de humor-Viernes 8 Enero 22:15 hrs",
@@ -8138,6 +7844,36 @@
    "genero": "metal"
   },
   {
+   "titulo": "Teatro a Mil en El Jardín",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-08",
+   "fecha_fin": "2027-01-10",
+   "hora": null,
+   "horario": "Funciones: 8 y 10 de enero, 19:30 h",
+   "lugar": "Mercado Urbano Tobalaba (MUT)",
+   "direccion": "Av. Apoquindo 2730",
+   "comuna": "Las Condes",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "VIERNES 8 – 19.30 GOTA (España): Un joven mira al cielo en búsqueda de la lluvia, pero esta ha dejado de caer. Allí nace Gota, un espectáculo dedicado a reflexionar sobre la relevancia de proteger el recurso natural del agua, donde tanto la",
+   "imagen": "https://img.vamoh.cl/events/82ad9c68-1951-4096-be63-e4c306c7155d.webp?v=906ec1c8",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/teatro-a-mil-en-el-jardin-rjx33/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/teatro-a-mil-en-el-jardin-rjx33/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "71e32a04e8",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
+  {
    "titulo": "Teatro a Mil: La Omisión de la Familia Coleman",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-08",
@@ -8169,7 +7905,7 @@
    "origen": "ia",
    "id": "09897b6a7f",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Veredicto",
@@ -8467,8 +8203,8 @@
    "lugar": "Teatro Cachafaz",
    "direccion": "Av. Italia 1679, Ñuñoa, Región Metropolitana",
    "comuna": "Ñuñoa",
-   "ciudad": null,
-   "region": null,
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
    "precio": "CLP 6.600",
    "descripcion": "Show de stand-up comedy en vivo presentado en el Teatro Cachafaz.",
    "imagen": "https://img.vamoh.cl/events/877b5116-1ac3-43ec-abdb-2ff44536bcc3.webp?v=6a0df8a7",
@@ -8482,6 +8218,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/show-de-stand-up-la-edad-de-la-razon-19hrs-t7tqu/"
+    },
+    {
+     "nombre": "El Cachafaz",
+     "url": "https://www.elcachafaz.cl/"
     }
    ],
    "desde_imagen": false,
@@ -8489,7 +8229,7 @@
    "origen": "ticketera",
    "id": "3c39461d6b",
    "agregado": "2026-12-18",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Vacas (muuoh) - Teatro Tangente | Ciclo de Teatro En Breve Teatro VI versión",
@@ -8599,10 +8339,10 @@
    "horario": null,
    "lugar": "Plaza Victoria",
    "direccion": "Av. Sta. Isabel 052, Providencia, Región Metropolitana",
-   "comuna": null,
+   "comuna": "Providencia",
    "ciudad": null,
    "region": null,
-   "precio": null,
+   "precio": "Desde $7.000",
    "descripcion": "\"La salita de canto\" y \"4saxos\" presentan su concierto de verano 2027, una velada para compartir, dedicada a la interpretación musical y mostrar el traba",
    "imagen": "https://cdn.keai.cl/events/23850-c09a67f35fddfd24ff3ce7ffef6ecb74.jpg",
    "fotos": null,
@@ -8611,6 +8351,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/concierto-de-verano-2027-la-salita-de-canto-y-4-saxos-en-plaza-victoria-23850"
+    },
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-de-verano-2027-la-salita-de-canto-y-4-saxos-ujmzx/"
     }
    ],
    "desde_imagen": false,
@@ -8618,7 +8362,7 @@
    "origen": "datos-estructurados",
    "id": "a0d5fb5247",
    "agregado": "2026-12-31",
-   "actualizado": "2026-12-31",
+   "actualizado": "2027-01-01",
    "genero": "jazz"
   },
   {
@@ -8773,6 +8517,40 @@
    "agregado": "2026-12-21",
    "actualizado": "2026-12-21",
    "genero": "folclor"
+  },
+  {
+   "titulo": "Sala de profes",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-09",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "Teatro Cachafaz",
+   "direccion": "Av. Italia #1679",
+   "comuna": "Ñuñoa",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Desde CLP 6.600",
+   "descripcion": "Show de comedia stand up en vivo presentado en el Teatro Cachafaz.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://ticketplus.cl/events/show-de-stand-up-sala-de-profes-sabado-9-enero-20-30hrs",
+   "fuentes": [
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-sala-de-profes-sabado-9-enero-20-30hrs"
+    },
+    {
+     "nombre": "El Cachafaz",
+     "url": "https://www.elcachafaz.cl/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ticketera",
+   "id": "4b0a6842c4",
+   "agregado": "2026-12-17",
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Show de stand up-Sala de profes-Sábado 9 Enero 20:30hrs",
@@ -9230,36 +9008,6 @@
    "agregado": "2026-12-06",
    "actualizado": "2026-12-06",
    "genero": "hiphop"
-  },
-  {
-   "titulo": "Sala de profes",
-   "categoria": "standup",
-   "fecha_inicio": "2027-01-09",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Teatro Cachafaz",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde CLP 6.600",
-   "descripcion": "Show de comedia stand up en vivo presentado en el Teatro Cachafaz.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/show-de-stand-up-sala-de-profes-sabado-9-enero-20-30hrs",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/show-de-stand-up-sala-de-profes-sabado-9-enero-20-30hrs"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "4b0a6842c4",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
   },
   {
    "titulo": "Aniversario Ceina - Concierto Ciudadano",
@@ -10002,6 +9750,37 @@
    "genero": "jazz"
   },
   {
+   "titulo": "Rumbo a los 110 años de Violeta: Concierto íntimo de Javiera Parra",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-13",
+   "fecha_fin": null,
+   "hora": "18:00",
+   "horario": null,
+   "lugar": "Duoc UC: Sede Puerto Montt",
+   "direccion": "Duoc UC: Sede Puerto Montt, Egaña 651, Puerto Montt, Los Lagos",
+   "comuna": "Puerto Montt",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "​Duoc UC A Puertas Abiertas en su Sede Puerto Montt te invita a disfrutar de un concierto íntimo junto a Javiera Parra , quien compartirá una selección de sus canciones en un formato cercano y acústico que permitirá conocer más de su trayec",
+   "imagen": "https://img.vamoh.cl/events/a36a4146-45d2-4670-8c18-5c994d00012c.webp?v=74e76203",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/rumbo-a-los-110-anos-de-violeta-concierto-intimo-de-javiera-parra-ukhyz/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/rumbo-a-los-110-anos-de-violeta-concierto-intimo-de-javiera-parra-ukhyz/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "64302e8076",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01",
+   "genero": "folclor"
+  },
+  {
    "titulo": "La novicia rebelde",
    "categoria": "teatro",
    "fecha_inicio": "2027-01-13",
@@ -10049,7 +9828,7 @@
    "origen": "ia",
    "id": "df115faab7",
    "agregado": "2026-11-11",
-   "actualizado": "2026-12-30"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Los Huesos - Festival Teatro a Mil 2027",
@@ -10420,7 +10199,7 @@
    "origen": "datos-estructurados",
    "id": "423ce4f30f",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-31",
+   "actualizado": "2027-01-01",
    "genero": "clasica"
   },
   {
@@ -11133,7 +10912,7 @@
    "origen": "datos-estructurados",
    "id": "a05a65b0f8",
    "agregado": "2026-12-31",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Cierre Escuela de Temporada 2027 con la Población en Casa de la Cultura de Pedro Aguirre Cerda",
@@ -11967,7 +11746,7 @@
    "origen": "ia",
    "id": "dbfe2bce06",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Las Cosas Extraordinarias - Festival Solo Zoco",
@@ -12475,7 +12254,7 @@
    "origen": "ia",
    "id": "46e85b11f6",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-29",
+   "actualizado": "2027-01-01",
    "genero": "folclor"
   },
   {
@@ -13579,6 +13358,37 @@
    "actualizado": "2026-12-20"
   },
   {
+   "titulo": "Concierto Inmersivo",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-19",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Centro Cultural Estación Mapocho",
+   "direccion": "Plaza de la Cultura s/n, Santiago, Región Metropolitana",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "MUNDOVIVO 2027 PRESENTA CONCIERTO INMERSIVO DEL MUNDO Un encuentro musical alrededor de la audiencia Martes 19 de enero de 2027 Sala de las Artes – Centro Cultural Estación Mapocho, Santiago. ¡Prepárate para vivir las músicas del mundo desd",
+   "imagen": "https://img.vamoh.cl/events/96f3e464-256b-44fd-bac1-80606b8ecdd6.webp?v=041839e9",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/concierto-inmersivo-kdwjr/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/concierto-inmersivo-kdwjr/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "22e534d09c",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01",
+   "genero": "otros"
+  },
+  {
    "titulo": "Concierto Inmersivo en Estacion Mapocho",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-19",
@@ -13741,7 +13551,7 @@
    "origen": "ia",
    "id": "8afe8fae59",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-26",
+   "actualizado": "2027-01-01",
    "genero": "clasica"
   },
   {
@@ -14893,6 +14703,36 @@
    "genero": "pop"
   },
   {
+   "titulo": "Fiesta del Ekeko en el Portal del Museo",
+   "categoria": "museos",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": "2027-01-23",
+   "hora": "10:00",
+   "horario": "10:00 a 18:00",
+   "lugar": "Museo Chileno de Arte Precolombino",
+   "direccion": "Bandera 361",
+   "comuna": "Santiago",
+   "ciudad": "Santiago",
+   "region": "Metropolitana",
+   "precio": null,
+   "descripcion": "Celebración tradicional andina en honor al Ekeko en el portal del Museo Precolombino.",
+   "imagen": "https://museo.precolombino.cl/media/images/fiesta_del_ekeko.width-1200.webp",
+   "fotos": null,
+   "url": "https://museo.precolombino.cl/exposiciones-cartelera/cartelera/",
+   "fuentes": [
+    {
+     "nombre": "Museo Chileno de Arte Precolombino",
+     "url": "https://museo.precolombino.cl/exposiciones-cartelera/cartelera/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "8f842afc52",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
+  {
    "titulo": "SAFO + SERAFINOS + GASPAR GASPAR ★ VIERNES 22 ENERO ★ Club Subterráneo",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-22",
@@ -14982,7 +14822,7 @@
    "origen": "ia",
    "id": "08c011818a",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-29"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Ax el | «despertar» | Sala Scd Bellavista",
@@ -15123,6 +14963,36 @@
    "agregado": "2026-12-17",
    "actualizado": "2026-12-25",
    "genero": "pop"
+  },
+  {
+   "titulo": "Amanda del Villar ¡Me dio Ataque! Stand up",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": null,
+   "hora": "21:00",
+   "horario": null,
+   "lugar": "La brújula Castro",
+   "direccion": "Plaza de Armas de Castro, Castro, Los Lagos",
+   "comuna": "Castro",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $15.500",
+   "descripcion": "Stand up de Amanda del Villar: ¡Me dio Ataque!",
+   "imagen": "https://img.vamoh.cl/events/2efd4cda-7cd7-42f8-baa9-a72baab7e4ad.webp?v=c3e2939a",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/amanda-del-villar-me-dio-ataque-stand-up-3fp53/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/amanda-del-villar-me-dio-ataque-stand-up-3fp53/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "53fac68feb",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Bodoque - Peñalolén - Sambolio - 21:00",
@@ -15832,7 +15702,7 @@
    "origen": "ia",
    "id": "87711c03d6",
    "agregado": "2026-12-20",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Exposición temporal \"La orilla que habitamos: infancia, arte y patrimonio costero\"",
@@ -16524,7 +16394,7 @@
    "origen": "datos-estructurados",
    "id": "2a818024af",
    "agregado": "2026-12-29",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Día del Patrimonio en Verano 2027",
@@ -16592,7 +16462,7 @@
    "origen": "datos-estructurados",
    "id": "a3694ca216",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Exhumar",
@@ -17623,7 +17493,7 @@
    "origen": "ia",
    "id": "f286a4e5a4",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-29"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Luis Slimming / Club San Miguel / 27 de Enero / 22:00 hrs",
@@ -17912,6 +17782,37 @@
    "id": "9e9151de41",
    "agregado": "2026-12-23",
    "actualizado": "2026-12-31"
+  },
+  {
+   "titulo": "Tocata Profondos Sbr La Romería Beer",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-01-29",
+   "fecha_fin": null,
+   "hora": "08:00",
+   "horario": null,
+   "lugar": "Romeria beer",
+   "direccion": "Longitudinal Sur 115, Chillán, Ñuble",
+   "comuna": "Chillán",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $3.000",
+   "descripcion": "La escena apoya a Se Buscan Rinocerontes para recaudar fondos para su próximo EP💿, acompaña por última vez Mioclonía, los grandes de Aguafria y debuta Hipatia. Hora de Apertura de Puertas: 7:30 Hora aprox. de inicio del show: 8:00 Hora apro",
+   "imagen": "https://img.vamoh.cl/events/8ee4115c-9b03-4b21-b841-1552a710eb05.webp?v=38c6693b",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/tocata-profondos-sbr-la-romeria-beer-yjjtu/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/tocata-profondos-sbr-la-romeria-beer-yjjtu/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "c3604aaf35",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01",
+   "genero": "indie"
   },
   {
    "titulo": "Comedia + Stand Up",
@@ -18948,7 +18849,7 @@
    "origen": "datos-estructurados",
    "id": "62f03a9854",
    "agregado": "2026-12-22",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Hernán Cattaneo",
@@ -19884,6 +19785,36 @@
    "id": "3a4e530488",
    "agregado": "2026-12-22",
    "actualizado": "2026-12-22"
+  },
+  {
+   "titulo": "Febrero - Medieval Party & Veladaa - Palacio Astoreca",
+   "categoria": "medieval",
+   "fecha_inicio": "2027-02-06",
+   "fecha_fin": null,
+   "hora": "12:00",
+   "horario": null,
+   "lugar": "Palacio Astoreca",
+   "direccion": "Dieciocho 121, Santiago, Región Metropolitana",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Gratis",
+   "descripcion": "⚔️🍺 ¡MEDIEVAL PARTY & VELADAA PRESENTAN: EL REINO DE LOS ENAMORADOS - ELFOS, AMOR & MAGIA! 🏰🍯@medievalpartyoficial @vel_adaa 🛡️ La fuerza de Medieval Party y la elegancia de Veladaa se unen para dar vida a una experiencia donde la historia,",
+   "imagen": "https://img.vamoh.cl/events/53528bfd-233a-40c0-99f7-fe9a7ed0d959.webp?v=239248e8",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/febrero-medieval-party-veladaa-palacio-astoreca-8cipo/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/febrero-medieval-party-veladaa-palacio-astoreca-8cipo/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "b0beb7fcd7",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "METAL FAMILY 🤘",
@@ -21935,6 +21866,36 @@
    "genero": "rock"
   },
   {
+   "titulo": "Pintura Acuarela e Ilustracion Basico",
+   "categoria": "ilustracion",
+   "fecha_inicio": "2027-03-03",
+   "fecha_fin": "2027-06-11",
+   "hora": null,
+   "horario": "30 funciones, del 3 de marzo al 11 de junio",
+   "lugar": "Junta de Vecinos Ucam",
+   "direccion": "HERNANDO DE MAGALLANES 487",
+   "comuna": "Las Condes",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "Taller de pintura en acuarela e ilustración enseña a dominar la transparencia del agua y el pigmento para crear tanto obras pictóricas como piezas ilustradas (botánica, personajes, escenas o apuntes visuales) Inscripciones del 15 de diciemb",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://vamoh.cl/events/pintura-acuarela-e-ilustracion-basico-evnyu/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/pintura-acuarela-e-ilustracion-basico-evnyu/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "96a4724795",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
+  {
    "titulo": "Cavalera Chaos A.D.",
    "categoria": "conciertos",
    "fecha_inicio": "2027-03-04",
@@ -22543,7 +22504,7 @@
    "origen": "ia",
    "id": "16ea2e2edf",
    "agregado": "2026-11-28",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Lollapalooza Chile 2027",
@@ -22701,7 +22662,7 @@
    "origen": "ia",
    "id": "6655daf697",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-29",
+   "actualizado": "2027-01-01",
    "genero": "clasica"
   },
   {
@@ -22814,7 +22775,7 @@
    "origen": "ticketera",
    "id": "7fe67937fd",
    "agregado": "2026-12-24",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "ZIMMER: Un Homenaje Sinfónico",
@@ -22891,7 +22852,7 @@
    "origen": "ia",
    "id": "2d1b8d98d8",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-29",
+   "actualizado": "2027-01-01",
    "genero": "rock"
   },
   {
@@ -23168,7 +23129,7 @@
    "origen": "ia",
    "id": "63aba18445",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-29",
+   "actualizado": "2027-01-01",
    "genero": "clasica"
   },
   {
@@ -23833,7 +23794,7 @@
    "origen": "ia",
    "id": "871d9a16ae",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-29"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Sobredosis de Soda – Sinfónico",
@@ -24680,7 +24641,7 @@
    "origen": "ia",
    "id": "2daca162bb",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23",
+   "actualizado": "2027-01-01",
    "genero": "clasica"
   },
   {
@@ -25931,6 +25892,36 @@
    "genero": "clasica"
   },
   {
+   "titulo": "Aprende a jugar Dungeons & Dragons: Heroes of Borderlands 15:00",
+   "categoria": "medieval",
+   "fecha_inicio": "2027-05-09",
+   "fecha_fin": "2027-07-25",
+   "hora": null,
+   "horario": "12 funciones, del 9 de mayo al 25 de julio, 15:00 h",
+   "lugar": "PiedraBruja",
+   "direccion": "Avenida Providencia 1100, Providencia, Región Metropolitana de Santiago",
+   "comuna": "Providencia",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $6.000",
+   "descripcion": "Mesa de Rol: D&D Starter Set – Heroes of the Borderlands 🔰 Ideal para principiantes y curiosos del rol ¿Nunca has jugado Dungeons & Dragons? ¿Quieres aprender de manera guiada, con todo listo para comenzar? En el Hellfire Club , vivirás tu",
+   "imagen": "https://img.vamoh.cl/events/48ae9833-0976-485c-a1a4-e996080aefbc.webp?v=59dc3e00",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/aprende-a-jugar-dungeons-dragons-heroes-of-borderlands-15-00-pk4mj/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/aprende-a-jugar-dungeons-dragons-heroes-of-borderlands-15-00-pk4mj/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "ebf9befdfc",
+   "agregado": "2027-01-01",
+   "actualizado": "2027-01-01"
+  },
+  {
    "titulo": "Dave Matthews Band",
    "categoria": "conciertos",
    "fecha_inicio": "2027-05-13",
@@ -26522,7 +26513,7 @@
    "origen": "ia",
    "id": "1cb661be86",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Tove Lo - Club Fauna Presenta:",
@@ -27253,7 +27244,7 @@
    "origen": "ia",
    "id": "5d4fd6a38c",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Hilary Duff",
@@ -27384,7 +27375,7 @@
    "origen": "ia",
    "id": "1b031e92e2",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23",
+   "actualizado": "2027-01-01",
    "genero": "clasica"
   },
   {
@@ -27657,7 +27648,7 @@
    "origen": "ia",
    "id": "7a0ec5585d",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23"
+   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Don Omar en Chile 2027",
@@ -27871,7 +27862,7 @@
    "origen": "ia",
    "id": "4b046bf334",
    "agregado": "2026-12-23",
-   "actualizado": "2026-12-23",
+   "actualizado": "2027-01-01",
    "genero": "clasica"
   },
   {
