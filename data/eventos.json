@@ -1,69 +1,45 @@
 {
  "version": 1,
- "actualizado": "2027-01-02T00:56-03:00",
+ "actualizado": "2027-01-02T08:02-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2027-01-02T00:56-03:00",
+  "fecha": "2027-01-02T08:02-03:00",
   "origen": "github-actions",
-  "eventos_nuevos": 18,
-  "nuevos_esta_vez": 1,
+  "eventos_nuevos": 6,
+  "nuevos_esta_vez": 4,
   "nuevos_ids": [
-   "96a4724795",
-   "b0beb7fcd7",
-   "2f014ce7cd",
-   "ebf9befdfc",
-   "d4375ea72e",
-   "477241e20b",
-   "64302e8076",
-   "c3604aaf35",
-   "22e534d09c",
-   "9ff7964475",
-   "8f842afc52",
-   "067200d6c1",
-   "b313722e85",
-   "71e32a04e8",
-   "53fac68feb",
-   "1ae72aa122",
    "a5a1682bc8",
-   "12e0408026"
+   "12e0408026",
+   "2ec49d07c7",
+   "2626dd95c5",
+   "e9d304328c",
+   "8b75145c6f"
   ],
   "nuevos_desde": {
-   "96a4724795": "2027-01-01T07:02-03:00",
-   "b0beb7fcd7": "2027-01-01T07:02-03:00",
-   "2f014ce7cd": "2027-01-01T07:02-03:00",
-   "ebf9befdfc": "2027-01-01T07:02-03:00",
-   "d4375ea72e": "2027-01-01T07:02-03:00",
-   "477241e20b": "2027-01-01T07:02-03:00",
-   "64302e8076": "2027-01-01T07:02-03:00",
-   "c3604aaf35": "2027-01-01T07:02-03:00",
-   "22e534d09c": "2027-01-01T07:02-03:00",
-   "9ff7964475": "2027-01-01T07:02-03:00",
-   "8f842afc52": "2027-01-01T07:02-03:00",
-   "067200d6c1": "2027-01-01T07:02-03:00",
-   "b313722e85": "2027-01-01T07:02-03:00",
-   "71e32a04e8": "2027-01-01T07:02-03:00",
-   "53fac68feb": "2027-01-01T07:02-03:00",
-   "1ae72aa122": "2027-01-01T07:02-03:00",
    "a5a1682bc8": "2027-01-01T20:49-03:00",
-   "12e0408026": "2027-01-02T00:56-03:00"
+   "12e0408026": "2027-01-02T00:56-03:00",
+   "2ec49d07c7": "2027-01-02T08:02-03:00",
+   "2626dd95c5": "2027-01-02T08:02-03:00",
+   "e9d304328c": "2027-01-02T08:02-03:00",
+   "8b75145c6f": "2027-01-02T08:02-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 13,
+  "llamadas_ia": 4,
   "ia_sin_cupo": false,
-  "ultima_completa": "2027-01-02T00:42-03:00",
+  "ultima_completa": "2027-01-02T07:52-03:00",
   "modo": "completa",
-  "paginas_revisadas": 5,
+  "paginas_revisadas": 2,
   "busquedas": 107,
-  "fuentes_fijas": 12,
+  "fuentes_fijas": 7,
   "errores": 7,
-  "noticias_desde": "2027-01-01",
-  "noticias_viejas_descartadas": 364,
+  "noticias_desde": "2027-01-02",
+  "noticias_viejas_descartadas": 333,
   "instagram_buscador": 0,
   "redes_vistas": 0,
   "generos_ia": 0,
   "imagenes_encontradas": 0
  },
- "total": 831,
+ "total": 835,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -11799,6 +11775,36 @@
    "actualizado": "2026-12-31"
   },
   {
+   "titulo": "Cata de Comedia",
+   "categoria": "standup",
+   "fecha_inicio": "2027-01-16",
+   "fecha_fin": null,
+   "hora": "20:30",
+   "horario": null,
+   "lugar": "La Grifería",
+   "direccion": "San Ignacio de Loyola 30, Santiago, Región Metropolitana",
+   "comuna": "Santiago",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "Nace un nuevo circuito de comedia en el cual los comediantes se convertirán en unos chistommeliers, probando un poco de sus chistes junto a un público bello que les dará su aprobación o rechazo. Así los comediantes podrán saber si sus chist",
+   "imagen": "https://img.vamoh.cl/events/71b5d7a6-b523-4a6a-af90-85472b3ed4f5.webp?v=2a652dbb",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/cata-de-comedia-30-01-mukhj/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/cata-de-comedia-30-01-mukhj/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "e9d304328c",
+   "agregado": "2027-01-02",
+   "actualizado": "2027-01-02"
+  },
+  {
    "titulo": "TEATRO CACHAFAZ Show de stand up-Francisco Retamal-Una hora de chistes-Sábado 16 Enero 20:30hrs 16 ENE Desde: CLP 6.600 CLP",
    "categoria": "standup",
    "fecha_inicio": "2027-01-16",
@@ -14271,6 +14277,36 @@
    "genero": "indie"
   },
   {
+   "titulo": "Las criaturas / Festival de Cine Francés en Centro Arte Alameda",
+   "categoria": "medieval",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": null,
+   "hora": "18:45",
+   "horario": null,
+   "lugar": "Centro Arte Alameda",
+   "direccion": "Arturo Prat 33, 8330109 Santiago, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre Las criaturas / Festival de Cine Francés en Centro Arte Alameda en Keai. Evento en Santiago el 22/01/2027.",
+   "imagen": "https://cdn.keai.cl/events/23874-e151f3d4def6b1f875fa7e1499707d27.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/las-criaturas-festival-de-cine-frances-en-centro-arte-alameda-23874",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/las-criaturas-festival-de-cine-frances-en-centro-arte-alameda-23874"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2626dd95c5",
+   "agregado": "2027-01-02",
+   "actualizado": "2027-01-02"
+  },
+  {
    "titulo": "Concierto D- Cámara: Entre Fiebre y Lucidez",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-22",
@@ -14300,6 +14336,36 @@
    "agregado": "2026-12-25",
    "actualizado": "2026-12-25",
    "genero": "clasica"
+  },
+  {
+   "titulo": "Todavía y otra vez - Teatro a mil 2027",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-22",
+   "fecha_fin": null,
+   "hora": "19:00",
+   "horario": null,
+   "lugar": "Aldea del Encuentro",
+   "direccion": "Av. Alcalde Fernando Castillo Velasco 9750, 7860252 La Reina, Región Metropolitana",
+   "comuna": null,
+   "ciudad": null,
+   "region": null,
+   "precio": null,
+   "descripcion": "Descubre Todavía y otra vez - Teatro a mil 2027 en Keai. Evento en La Reina el 22/01/2027.",
+   "imagen": "https://cdn.keai.cl/events/23875-dbd483009f378c25447d7a56a3c25f37.jpg",
+   "fotos": null,
+   "url": "https://keai.cl/evento/todavia-y-otra-vez-teatro-a-mil-2027-23875",
+   "fuentes": [
+    {
+     "nombre": "Keai",
+     "url": "https://keai.cl/evento/todavia-y-otra-vez-teatro-a-mil-2027-23875"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "8b75145c6f",
+   "agregado": "2027-01-02",
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Amantes una vez al año",
@@ -19357,6 +19423,37 @@
    "agregado": "2026-12-24",
    "actualizado": "2026-12-24",
    "genero": "metal"
+  },
+  {
+   "titulo": "Segundo Festival de Blues y Jazz del Elqui en Berrgarden Guayacan Diaguitas",
+   "categoria": "conciertos",
+   "fecha_inicio": "2027-02-06",
+   "fecha_fin": null,
+   "hora": "18:30",
+   "horario": null,
+   "lugar": "Cervecera Guayacán",
+   "direccion": "Calle Principal 33, Diaguitas, Vicuña, Coquimbo",
+   "comuna": "Vicuña",
+   "ciudad": null,
+   "region": null,
+   "precio": "Desde $5.000",
+   "descripcion": "Segundo festival de blues y jazz del Elqui. Este verano la música se vive en el valle del Elqui, 3 bandas de la región de Coquimbo se reúnen para entregar un espectáculo único. Beergarden abre sus puertas con toda la fuerza de su Cerveza pa",
+   "imagen": "https://img.vamoh.cl/events/492acb15-8b3c-4687-9073-b0b9863feb9f.webp?v=6797f27a",
+   "fotos": null,
+   "url": "https://vamoh.cl/events/segundo-festival-de-blues-y-jazz-del-elqui-en-berrgarden-guayacan-diaguitas-6jzdu/",
+   "fuentes": [
+    {
+     "nombre": "VAMOH!",
+     "url": "https://vamoh.cl/events/segundo-festival-de-blues-y-jazz-del-elqui-en-berrgarden-guayacan-diaguitas-6jzdu/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "datos-estructurados",
+   "id": "2ec49d07c7",
+   "agregado": "2027-01-02",
+   "actualizado": "2027-01-02",
+   "genero": "jazz"
   },
   {
    "titulo": "El Omi Presenta Su Unipersonal Nose en El Club San Miguel 06 de Febrero 20:00 Hrs",
