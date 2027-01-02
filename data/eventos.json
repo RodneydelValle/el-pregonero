@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizado": "2027-01-01T20:49-03:00",
+ "actualizado": "2027-01-02T00:56-03:00",
  "zona_horaria": "America/Santiago",
  "ultima_busqueda": {
-  "fecha": "2027-01-01T20:49-03:00",
+  "fecha": "2027-01-02T00:56-03:00",
   "origen": "github-actions",
   "eventos_nuevos": 18,
-  "nuevos_esta_vez": 2,
+  "nuevos_esta_vez": 1,
   "nuevos_ids": [
    "96a4724795",
    "b0beb7fcd7",
@@ -24,8 +24,8 @@
    "71e32a04e8",
    "53fac68feb",
    "1ae72aa122",
-   "2369b0b669",
-   "a5a1682bc8"
+   "a5a1682bc8",
+   "12e0408026"
   ],
   "nuevos_desde": {
    "96a4724795": "2027-01-01T07:02-03:00",
@@ -44,24 +44,26 @@
    "71e32a04e8": "2027-01-01T07:02-03:00",
    "53fac68feb": "2027-01-01T07:02-03:00",
    "1ae72aa122": "2027-01-01T07:02-03:00",
-   "2369b0b669": "2027-01-01T20:49-03:00",
-   "a5a1682bc8": "2027-01-01T20:49-03:00"
+   "a5a1682bc8": "2027-01-01T20:49-03:00",
+   "12e0408026": "2027-01-02T00:56-03:00"
   },
   "horas_nuevos": 24,
-  "llamadas_ia": 3,
+  "llamadas_ia": 13,
   "ia_sin_cupo": false,
-  "ultima_completa": "2027-01-01T15:13-03:00",
-  "modo": "rapida",
-  "paginas_revisadas": 0,
-  "busquedas": 0,
-  "fuentes_fijas": 7,
-  "errores": 2,
+  "ultima_completa": "2027-01-02T00:42-03:00",
+  "modo": "completa",
+  "paginas_revisadas": 5,
+  "busquedas": 107,
+  "fuentes_fijas": 12,
+  "errores": 7,
   "noticias_desde": "2027-01-01",
-  "noticias_viejas_descartadas": 0,
-  "generos_ia": 1,
-  "imagenes_encontradas": 1
+  "noticias_viejas_descartadas": 364,
+  "instagram_buscador": 0,
+  "redes_vistas": 0,
+  "generos_ia": 0,
+  "imagenes_encontradas": 0
  },
- "total": 847,
+ "total": 831,
  "eventos": [
   {
    "titulo": "Mariposas y Polillas, Colores en Movimiento",
@@ -111,7 +113,7 @@
    "origen": "ia",
    "id": "b240f6e84d",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-27"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Roberto Matta. Abrir la mirada",
@@ -161,7 +163,7 @@
    "origen": "ia",
    "id": "b91cbc5d41",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-27"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "145 años: Historias de una Colección",
@@ -231,7 +233,7 @@
    "origen": "ia",
    "id": "a2b9db3fc8",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-27"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Vitrina Colecciones arqueológicas y su estudio en el MNHN",
@@ -285,7 +287,7 @@
    "origen": "ia",
    "id": "50b4603a83",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-27"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Kume Mongen",
@@ -503,7 +505,7 @@
    "origen": "ia",
    "id": "4f3ed2eb73",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-27"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Una instalación para mirar el día y la noche con ojos de infancia llega al Centro Cultural La Moneda",
@@ -643,7 +645,7 @@
    "origen": "claude",
    "id": "0bdfd1df65",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-27"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "XIII Bienal Internacional de Artes de Valparaiso - BIAV 2026",
@@ -741,7 +743,7 @@
    "origen": "claude",
    "id": "c32f483a1c",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-27"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Balmaceda Visual, Premoniciones",
@@ -1230,6 +1232,10 @@
     {
      "nombre": "Salir Santiago",
      "url": "https://salirsantiago.com/top/exposiciones/santiago-centro"
+    },
+    {
+     "nombre": "Servicio Nacional del Patrimonio (museos)",
+     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion"
     }
    ],
    "desde_imagen": false,
@@ -1237,7 +1243,7 @@
    "origen": "claude",
    "id": "ac7820b39e",
    "agregado": "2026-11-07",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Llevaban un mundo nuevo en el corazón",
@@ -1383,7 +1389,7 @@
    "origen": "datos-estructurados",
    "id": "b340c4f4c0",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Del espacio de acá",
@@ -2801,36 +2807,6 @@
    "actualizado": "2026-12-07"
   },
   {
-   "titulo": "Regala Festival 2027",
-   "categoria": "teatro",
-   "fecha_inicio": "2026-12-01",
-   "fecha_fin": "2027-01-01",
-   "hora": null,
-   "horario": null,
-   "lugar": "FUNDACION TEATRO A MIL",
-   "direccion": "Marchant Pereira, 201",
-   "comuna": "Providencia",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $21.190",
-   "descripcion": "REGALA FESTIVAL 2027, Marchant Pereira 201, Providencia, Chile, 01/12/2026",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/43be0603d094582d3211bcebdf7748dfd4ba4b14.png?1796142600",
-   "fotos": null,
-   "url": "https://teatro-a-mil.ticketplus.cl/events/regala-festival-2027",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://teatro-a-mil.ticketplus.cl/events/regala-festival-2027"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "35f9594426",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-25"
-  },
-  {
    "titulo": "Vitrina objeto destacado: la muerte de Pedro de Valdivia",
    "categoria": "museos",
    "fecha_inicio": "2026-12-01",
@@ -3067,36 +3043,6 @@
    "id": "8b8ca94458",
    "agregado": "2026-12-04",
    "actualizado": "2026-12-04"
-  },
-  {
-   "titulo": "Taller 99. Memorias inscritas",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-04",
-   "fecha_fin": "2027-01-01",
-   "hora": null,
-   "horario": "10:00 - 17:30",
-   "lugar": "Museo Nacional de Bellas Artes",
-   "direccion": "José Miguel de la Barra 650",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Exposición de artes visuales en el CEDOC MNBA.",
-   "imagen": "https://www.mnba.gob.cl/sites/www.mnba.gob.cl/files/2026-12/taller99_web.jpg",
-   "fotos": null,
-   "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2",
-   "fuentes": [
-    {
-     "nombre": "Servicio Nacional del Patrimonio (museos)",
-     "url": "https://www.patrimoniocultural.gob.cl/cartelera/red-nacional?region=RM&tipo_evento=exposicion&page=2"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "18dbed87ed",
-   "agregado": "2026-12-04",
-   "actualizado": "2027-01-01"
   },
   {
    "titulo": "Tercer ciclo de exposiciones CNAC y concierto de Paula OS",
@@ -3382,7 +3328,7 @@
    "origen": "ticketera",
    "id": "03562fb925",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "The Jazz Room: Tributo a Marvin Gaye – Una noche de soul",
@@ -3741,362 +3687,6 @@
    "actualizado": "2026-12-03"
   },
   {
-   "titulo": "Anyma Presents Æden",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": "2027-01-01",
-   "hora": "20:00",
-   "horario": null,
-   "lugar": "Espacio Riesco",
-   "direccion": "Av. El Salto 5000",
-   "comuna": "Huechuraba",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Gran fiesta de Año Nuevo con Anyma y su show Æden.",
-   "imagen": "https://static.ptocdn.net/images/eventos/xim001_calugalistado.jpg",
-   "fotos": null,
-   "url": "https://raveme.cl/eventos/ciudad/santiago",
-   "fuentes": [
-    {
-     "nombre": "raveme.cl",
-     "url": "https://raveme.cl/eventos/ciudad/santiago"
-    },
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/anyma-2026"
-    },
-    {
-     "nombre": "puntoticket.com",
-     "url": "https://www.puntoticket.com/musica"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/anyma-21180"
-    },
-    {
-     "nombre": "raveme.cl",
-     "url": "https://raveme.cl/eventos"
-    },
-    {
-     "nombre": "Chile Festivales",
-     "url": "https://chilefestivales.cl/calendario/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "63ab3d3576",
-   "agregado": "2026-11-13",
-   "actualizado": "2026-12-25",
-   "genero": "electronica"
-  },
-  {
-   "titulo": "Anyma: ÆDEN – New Year’s Eve Experience",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": "2027-01-01",
-   "hora": "20:00",
-   "horario": "Desde las 20:00 hrs",
-   "lugar": "Espacio Riesco Open Air",
-   "direccion": "Av. El Salto 5000",
-   "comuna": "Huechuraba",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $81.550",
-   "descripcion": "Experiencia de música electrónica de gran formato para recibir el Año Nuevo 2027 con Matteo Milleri y otros DJs.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.puntoticket.com",
-   "fuentes": [
-    {
-     "nombre": "Chile es TUYO",
-     "url": "https://chileestuyo.cl/panoramas-ano-nuevo-2027-fiestas-en-santiago/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "40975b9ec6",
-   "agregado": "2026-12-21",
-   "actualizado": "2026-12-29",
-   "genero": "electronica"
-  },
-  {
-   "titulo": "Fiesta de Año Nuevo Torre Entel 2027: Ráfaga y Zúmbale Primo",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": "2027-01-01",
-   "hora": "21:00",
-   "horario": null,
-   "lugar": "Torre Entel",
-   "direccion": "Alameda con Amunátegui",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Gratis",
-   "descripcion": "Gran celebración de Año Nuevo en la Torre Entel con música en vivo de Ráfaga, Zúmbale Primo, Amigo de Artistas y DJ Pablito Pesadilla.",
-   "imagen": "https://static.theclinic.cl/media/og-watermarked/20261217-1835598-diseno-sin-titulo-26-46.jpg",
-   "fotos": null,
-   "url": "https://www.theclinic.cl/2026/12/17/rafaga-zumbale-primo-y-mas-asi-sera-la-fiesta-de-ano-nuevo-en-la-torre-entel/",
-   "fuentes": [
-    {
-     "nombre": "The Clinic",
-     "url": "https://www.theclinic.cl/2026/12/17/rafaga-zumbale-primo-y-mas-asi-sera-la-fiesta-de-ano-nuevo-en-la-torre-entel/"
-    },
-    {
-     "nombre": "Chile es TUYO",
-     "url": "https://chileestuyo.cl/panoramas-ano-nuevo-2027-fiestas-en-santiago/"
-    },
-    {
-     "nombre": "La Tercera",
-     "url": "https://www.latercera.com/finde/noticia/gastronomia-de-autor-musica-en-vivo-fiestas-y-mas-14-panoramas-para-celebrar-ano-nuevo/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "f6b59da7c0",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-29",
-   "genero": "cumbia"
-  },
-  {
-   "titulo": "Año Nuevo 2027 Open Hotel con la Primera Generación del Reggaeton",
-   "categoria": "museos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": "2027-01-01",
-   "hora": "22:00",
-   "horario": null,
-   "lugar": "Open Hotel Quillota",
-   "direccion": "Rafael Ariztía 527, Quillota, Valparaíso",
-   "comuna": "Quillota",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $6.000",
-   "descripcion": "🔥 ¡QUILLOTA, ESTE AÑO NUEVO LO RECIBIMOS CON LA FIESTA MAS CALIENTE DE LA REGIÓN! 🔥 Este jueves 31 de diciembre, junta a tu gente y ven a recibir el 2027 en Open Hotel Quillota. La cuenta regresiva se grita entre todos, el brindis se hace c",
-   "imagen": "https://img.vamoh.cl/events/ec05e91d-0f0a-45e6-bace-01a38fda344e.webp?v=d51499bd",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/ano-nuevo-2027-open-hotel-con-la-primera-generacion-del-reggaeton-do84k/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/ano-nuevo-2027-open-hotel-con-la-primera-generacion-del-reggaeton-do84k/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "0c215f7ed7",
-   "agregado": "2026-12-26",
-   "actualizado": "2026-12-26"
-  },
-  {
-   "titulo": "Reload 2027: Fiesta de Año Nuevo en el Club Hípico",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": "2027-01-01",
-   "hora": "22:30",
-   "horario": "22:30 a 07:30 hrs",
-   "lugar": "Club Hípico de Santiago",
-   "direccion": "Avenida Blanco Encalada 2540",
-   "comuna": "Santiago",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $25.000",
-   "descripcion": "Clásica fiesta de Año Nuevo con tres ambientes musicales y música en vivo de La Combo Tortuga, DJs y más para despedir el 2026.",
-   "imagen": "https://img.editor80.com/2K_gHDjmqKVFmTuSxGWm3bbNWU_u8hkqs4X8UY9N5Qg/rs:fill:1200:630:1/g:fp:0.5:0.5/f:jpg/aHR0cHM6Ly9tZWRpYS5lZGl0b3I4MC5jb20vdGVuYW50cy9lbi1jYW5jaGEvYXJjL1pVRVE0WjI3MkJIUlJHQVNHMlRSN0xLN1g0LnBuZw",
-   "fotos": null,
-   "url": "https://www.encancha.cl/enlahora/panoramas/2026/12/11/reload-2027-artistas-y-precios-del-evento-en-el-club-hipico-328735.html",
-   "fuentes": [
-    {
-     "nombre": "En Cancha",
-     "url": "https://www.encancha.cl/enlahora/panoramas/2026/12/11/reload-2027-artistas-y-precios-del-evento-en-el-club-hipico-328735.html"
-    },
-    {
-     "nombre": "Chile es TUYO",
-     "url": "https://chileestuyo.cl/panoramas-ano-nuevo-2027-fiestas-en-santiago/"
-    },
-    {
-     "nombre": "Home - Radio Agricultura",
-     "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/fiesta-reload-2027-revisa-los-horarios-artistas-y-entradas-para-celebrar-ano-nuevo-en-el-club-hipico_20261230/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "b05909ed4a",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-31",
-   "genero": "cumbia"
-  },
-  {
-   "titulo": "REGGAETON PARTY: ultimo perreo del año",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": "2027-01-01",
-   "hora": "23:00",
-   "horario": null,
-   "lugar": "Sc Club",
-   "direccion": "Lira 1337, Santiago, Región Metropolitana",
-   "comuna": "Santiago",
-   "ciudad": null,
-   "region": null,
-   "precio": "Desde $10.000",
-   "descripcion": "Evento solo para Mayores de 18 Años. EL ÚLTIMO PERREO DEL AÑO PrivateParty presenta Cerramos el 2026 con la última fiesta del año: una noche de reggaetón y perreo para recibir el 2027 en un Secret Spot en pleno Santiago Centro. 📅 Jueves 31",
-   "imagen": "https://img.vamoh.cl/events/5f7957ac-61e9-4f49-8657-09be1eafc8c9.webp?v=00e9bf61",
-   "fotos": null,
-   "url": "https://vamoh.cl/events/reggaeton-party-ultimo-perreo-del-ano-6avum/",
-   "fuentes": [
-    {
-     "nombre": "VAMOH!",
-     "url": "https://vamoh.cl/events/reggaeton-party-ultimo-perreo-del-ano-6avum/"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/reggaeton-party-ultimo-perreo-del-ano-23768"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "e260394ac2",
-   "agregado": "2026-12-30",
-   "actualizado": "2026-12-30",
-   "genero": "reggaeton"
-  },
-  {
-   "titulo": "OTAKU DANCE AÑO NUEVO, 31 Diciembre, La Jaula.",
-   "categoria": "anime",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": "2027-01-01",
-   "hora": "23:30",
-   "horario": null,
-   "lugar": "LA JAULA",
-   "direccion": "Antonia López de Bello 49, 8420000 Recoleta, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Descubre OTAKU DANCE AÑO NUEVO, 31 Diciembre, La Jaula. en Keai. Evento en Recoleta el 31/12/2026.",
-   "imagen": "https://cdn.keai.cl/events/22905-009ffff59406c5785b837c32bd1e4752.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/otaku-dance-ano-nuevo-31-diciembre-la-jaula-22905",
-   "fuentes": [
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/otaku-dance-ano-nuevo-31-diciembre-la-jaula-22905"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "datos-estructurados",
-   "id": "9afcd15da9",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-17"
-  },
-  {
-   "titulo": "Los Mirlos",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": "2027-01-01",
-   "hora": "23:59",
-   "horario": null,
-   "lugar": "Teatro Coliseo",
-   "direccion": "Nataniel Cox 59, 8330165 Santiago, Región Metropolitana",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Entradas para Los Mirlos en Teatro Coliseo, Santiago. 31 de diciembre 2026. La legendaria agrupación de cumbia amazónica llega para celebrar junto a su grupo in",
-   "imagen": "https://cdn.keai.cl/events/23053-44fce8849a1817b8a514048b7a0b1947.jpg",
-   "fotos": null,
-   "url": "https://keai.cl/evento/los-mirlos-23053",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/los-mirlos-ano-nuevo"
-    },
-    {
-     "nombre": "Keai",
-     "url": "https://keai.cl/evento/los-mirlos-23053"
-    },
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/los-mirlos-teatro-coliseo-dic-2026"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "e394892aa1",
-   "agregado": "2026-12-17",
-   "actualizado": "2026-12-30",
-   "genero": "cumbia"
-  },
-  {
-   "titulo": "Año Nuevo 2027: Kidd Voodoo + La Combo Tortuga",
-   "categoria": "conciertos",
-   "fecha_inicio": "2026-12-31",
-   "fecha_fin": "2027-01-01",
-   "hora": null,
-   "horario": null,
-   "lugar": "Parque Ciudad Empresarial",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Fiesta y concierto de Año Nuevo con shows en vivo de Kidd Voodoo y La Combo Tortuga en Ciudad Empresarial.",
-   "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/37adf79ea51876e68d9bab7d12ad7bacff231a93.png?1794894079",
-   "fotos": null,
-   "url": "https://ticketplus.cl/events/KiddVoodoo2027",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://ticketplus.cl/events/KiddVoodoo2027"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "d775fd441b",
-   "agregado": "2026-11-27",
-   "actualizado": "2026-12-05",
-   "genero": "trap"
-  },
-  {
-   "titulo": "Adrenalina: Fiesta de Año Nuevo",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-01",
-   "fecha_fin": null,
-   "hora": "00:45",
-   "horario": "Desde las 00:45 hrs",
-   "lugar": "Matucana 100",
-   "direccion": "Avenida Matucana 100",
-   "comuna": "Estación Central",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": "Desde $22.000",
-   "descripcion": "Fiesta organizada por Blondie para recibir el 2027 con clásicos de los 90, pop, eurobeat y dance en dos pistas.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://www.passline.com",
-   "fuentes": [
-    {
-     "nombre": "Chile es TUYO",
-     "url": "https://chileestuyo.cl/panoramas-ano-nuevo-2027-fiestas-en-santiago/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ia",
-   "id": "afa38ecbad",
-   "agregado": "2026-12-21",
-   "actualizado": "2026-12-29",
-   "genero": "pop"
-  },
-  {
    "titulo": "2000'S INDIE CLASH",
    "categoria": "conciertos",
    "fecha_inicio": "2027-01-01",
@@ -4126,160 +3716,6 @@
    "agregado": "2026-12-25",
    "actualizado": "2026-12-25",
    "genero": "indie"
-  },
-  {
-   "titulo": "Classic Open Air Park",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-01",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Club Naval de Campo las Salinas - Viña Del Mar",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Concierto al aire libre con música clásica y sinfónica en Viña del Mar.",
-   "imagen": "https://static.ptocdn.net/images/eventos/wic113_calugalistado.jpg",
-   "fotos": null,
-   "url": "https://www.puntoticket.com/evento/classic-open-air-2027",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/evento/classic-open-air-2027"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "ac250509e3",
-   "agregado": "2026-11-29",
-   "actualizado": "2026-12-07",
-   "genero": "clasica"
-  },
-  {
-   "titulo": "Festival Internacional Santiago a Mil",
-   "categoria": "teatro",
-   "fecha_inicio": "2027-01-01",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": null,
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": "CLP 21.190",
-   "descripcion": "Edición del reconocido festival de artes escénicas y teatro Santiago a Mil.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://teatro-a-mil.ticketplus.cl/events/regala-festival-2027",
-   "fuentes": [
-    {
-     "nombre": "Ticketplus",
-     "url": "https://teatro-a-mil.ticketplus.cl/events/regala-festival-2027"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "media",
-   "origen": "ticketera",
-   "id": "bfc9ec4ad4",
-   "agregado": "2026-12-03",
-   "actualizado": "2026-12-03"
-  },
-  {
-   "titulo": "Festival de Jazz de Providencia 2027",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-01",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Providencia",
-   "direccion": null,
-   "comuna": "Providencia",
-   "ciudad": "Santiago",
-   "region": "Región Metropolitana",
-   "precio": null,
-   "descripcion": "Tradicional festival de jazz al aire libre en la comuna de Providencia durante enero.",
-   "imagen": null,
-   "fotos": null,
-   "url": "https://disfrutasantiago.cl/sernatur-rm-y-hub-de-providencia-dan-inicio-oficial-a-la-temporada-de-verano-en-la-region-metropolitana/",
-   "fuentes": [
-    {
-     "nombre": "Disfruta Santiago",
-     "url": "https://disfrutasantiago.cl/sernatur-rm-y-hub-de-providencia-dan-inicio-oficial-a-la-temporada-de-verano-en-la-region-metropolitana/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "media",
-   "origen": "ia",
-   "id": "ba8d348803",
-   "agregado": "2026-12-18",
-   "actualizado": "2026-12-18",
-   "genero": "jazz"
-  },
-  {
-   "titulo": "Pablo Chill-e en San Felipe - Reset 2027",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-01",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": "Hacienda de Quilpué - San Felipe",
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Concierto de trap y música urbana en vivo de Pablo Chill-e para celebrar el año nuevo.",
-   "imagen": "https://static.ptocdn.net/event-resources/images/IVE017_calugalistado.webp?v=1793285087",
-   "fotos": null,
-   "url": "https://www.puntoticket.com/reset-2027-pablo-chille-en-san-felipe",
-   "fuentes": [
-    {
-     "nombre": "PuntoTicket",
-     "url": "https://www.puntoticket.com/reset-2027-pablo-chille-en-san-felipe"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "alta",
-   "origen": "ticketera",
-   "id": "9b2385b86e",
-   "agregado": "2026-12-04",
-   "actualizado": "2026-12-04",
-   "genero": "trap"
-  },
-  {
-   "titulo": "Üga Büga’s New Year’s Riffin’ Eve (18 & Up)",
-   "categoria": "conciertos",
-   "fecha_inicio": "2027-01-01",
-   "fecha_fin": null,
-   "hora": null,
-   "horario": null,
-   "lugar": null,
-   "direccion": null,
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
-   "descripcion": "Show de rock/metal para celebrar Año Nuevo.",
-   "imagen": "https://cuarteldelmetal.com/wp-content/uploads/2026/12/uga-bugas-new-years-riffin-eve-18-up-a5448a.png",
-   "fotos": null,
-   "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/",
-   "fuentes": [
-    {
-     "nombre": "Cuartel del Metal",
-     "url": "https://cuarteldelmetal.com/conciertos-chile/2026/05/conciertos-metal-en-chile/"
-    }
-   ],
-   "desde_imagen": false,
-   "confianza": "baja",
-   "origen": "ia",
-   "id": "2369b0b669",
-   "agregado": "2027-01-01",
-   "actualizado": "2027-01-01",
-   "genero": "metal"
   },
   {
    "titulo": "Magic: The Gathering – Draft Reality Fracture",
@@ -4369,7 +3805,7 @@
    "origen": "ia",
    "id": "679b928ea1",
    "agregado": "2026-12-31",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "La Negra Ester",
@@ -4403,7 +3839,7 @@
    "origen": "ia",
    "id": "92481dd16a",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Empieza con D, 7 letras",
@@ -4463,7 +3899,7 @@
    "origen": "ia",
    "id": "6333cfd1b8",
    "agregado": "2026-12-19",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Stand Up en Casa Irarrázaval",
@@ -4527,7 +3963,7 @@
    "origen": "ia",
    "id": "3c827c4d1b",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "CLUE: ¿Quién es el culpable?",
@@ -4611,6 +4047,10 @@
     {
      "nombre": "Teatro Mori",
      "url": "https://teatromori.com/cartelera"
+    },
+    {
+     "nombre": "TelonTicket (teatro)",
+     "url": "https://telonticket.cl/mep_cat/teatro/"
     }
    ],
    "desde_imagen": false,
@@ -4618,7 +4058,7 @@
    "origen": "ia",
    "id": "f9d184d452",
    "agregado": "2026-12-17",
-   "actualizado": "2027-01-01"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Insecurity + Evil Madness",
@@ -4714,7 +4154,7 @@
    "origen": "ia",
    "id": "0e280d7aa2",
    "agregado": "2026-12-17",
-   "actualizado": "2027-01-01"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "La Cumbia en Club Caribeño",
@@ -5056,7 +4496,7 @@
    "origen": "ticketera",
    "id": "30afa8ccdb",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "electronica"
   },
   {
@@ -5131,7 +4571,7 @@
    "comuna": "Santiago",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "Gratis",
    "descripcion": "La 34.ª edición del festival de artes escénicas reúne teatro, danza y otras disciplinas de compañías chilenas e internacionales. En Santiago participa una red de salas que incluye GAM, Matucana 100 y Teatro Nescafé de las Artes.",
    "imagen": "https://2hmeot5qnhx91ehd.public.blob.vercel-storage.com/catalogo/panoramas/teatro-a-mil-santiago-2027.jpg",
    "fotos": null,
@@ -5148,6 +4588,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/teatro-a-mil-2027-0x9hs/"
+    },
+    {
+     "nombre": "El Mostrador",
+     "url": "https://www.elmostrador.cl/revista-jengibre/panoramas/2027/01/01/teatro-a-mil-2027-programacion-obras-destacadas-y-espectaculos-gratuitos-en-chile/"
     }
    ],
    "desde_imagen": false,
@@ -5155,7 +4599,7 @@
    "origen": "datos-estructurados",
    "id": "caf67bfcd5",
    "agregado": "2026-11-28",
-   "actualizado": "2026-12-26"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "La clausura del amor",
@@ -5193,7 +4637,7 @@
    "origen": "ticketera",
    "id": "f386a6492e",
    "agregado": "2026-11-19",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Beatlemania En Concierto",
@@ -5479,7 +4923,7 @@
    "origen": "ticketera",
    "id": "9361c76f89",
    "agregado": "2026-11-19",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "31ª edición del Festival de Teatro al Aire Libre de Rancagua",
@@ -5543,7 +4987,7 @@
    "origen": "ticketera",
    "id": "c0e2f6f61a",
    "agregado": "2026-12-01",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Luis Slimming / Happy People / Providencia / 4 de Enero / 19:30 hrs",
@@ -5688,7 +5132,7 @@
    "origen": "ia",
    "id": "b591073983",
    "agregado": "2026-11-25",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Show Fin de Año Bunkerstudio: Pbp + Undercover + Brillo Roto + Reckless + Mecha Corta en Bar de René",
@@ -5757,13 +5201,13 @@
    "fecha_inicio": "2027-01-05",
    "fecha_fin": "2027-01-06",
    "hora": "21:00",
-   "horario": null,
+   "horario": "5, 7, 13, 16, 19 y 21 de enero a las 21:00",
    "lugar": "Corona Sueca, Pudahuel",
    "direccion": "Corona Sueca, Pudahuel",
-   "comuna": null,
-   "ciudad": null,
-   "region": null,
-   "precio": null,
+   "comuna": "Pudahuel",
+   "ciudad": "Santiago",
+   "region": "Región Metropolitana",
+   "precio": "Gratis",
    "descripcion": "EXITDe: Cirque Inextremiste | Dirección: Yann EcauvrePaís: FranciaDisciplina: Circo aéreoDuración: 50 minutosRecomendación: Todo públicoIdioma: Sin diálogos• ¡R",
    "imagen": "https://cdn.keai.cl/events/23790-94467155f855d37c488ae7dc31c94819.png",
    "fotos": null,
@@ -5772,6 +5216,10 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/exit-pudahuel-teatro-a-mil-2027-23790"
+    },
+    {
+     "nombre": "El Mostrador",
+     "url": "https://www.elmostrador.cl/revista-jengibre/panoramas/2027/01/01/teatro-a-mil-2027-programacion-obras-destacadas-y-espectaculos-gratuitos-en-chile/"
     }
    ],
    "desde_imagen": false,
@@ -5779,7 +5227,7 @@
    "origen": "datos-estructurados",
    "id": "0596d7b81a",
    "agregado": "2026-12-30",
-   "actualizado": "2026-12-30"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Luis Slimming / Tquila - Plaza Vespucio La Florida / 5 de Enero / 21:00 hrs",
@@ -5938,7 +5386,7 @@
    "origen": "datos-estructurados",
    "id": "f3cfa107c6",
    "agregado": "2026-12-24",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "«Por La Chucha» Erwin Padilla y Claudio Merlin 6 de Enero 19:30 Hrs. Comedy Restobar Seminario",
@@ -6033,7 +5481,7 @@
    "origen": "ia",
    "id": "42e688cfec",
    "agregado": "2026-12-17",
-   "actualizado": "2027-01-01"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Experiencias a través del universo",
@@ -6063,7 +5511,37 @@
    "origen": "ia",
    "id": "47b7b6b407",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
+  },
+  {
+   "titulo": "TE AMO - Teatro a Mil 2027",
+   "categoria": "teatro",
+   "fecha_inicio": "2027-01-06",
+   "fecha_fin": null,
+   "hora": "20:00",
+   "horario": null,
+   "lugar": "Teatro Municipal de Viña del Mar",
+   "direccion": null,
+   "comuna": "Viña del Mar",
+   "ciudad": "Viña del Mar",
+   "region": "Región de Valparaíso",
+   "precio": "Gratis",
+   "descripcion": "Estreno mundial de la compañía Circa inspirado en Mon Laferte en el marco de Teatro a Mil.",
+   "imagen": null,
+   "fotos": null,
+   "url": "https://www.elmostrador.cl/revista-jengibre/panoramas/2027/01/01/teatro-a-mil-2027-programacion-obras-destacadas-y-espectaculos-gratuitos-en-chile/",
+   "fuentes": [
+    {
+     "nombre": "El Mostrador",
+     "url": "https://www.elmostrador.cl/revista-jengibre/panoramas/2027/01/01/teatro-a-mil-2027-programacion-obras-destacadas-y-espectaculos-gratuitos-en-chile/"
+    }
+   ],
+   "desde_imagen": false,
+   "confianza": "alta",
+   "origen": "ia",
+   "id": "12e0408026",
+   "agregado": "2027-01-02",
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Una lucha contra",
@@ -6097,7 +5575,7 @@
    "origen": "ticketera",
    "id": "c0892c5ddb",
    "agregado": "2026-12-01",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Chaika",
@@ -6135,7 +5613,7 @@
    "origen": "ia",
    "id": "f20a2709a9",
    "agregado": "2026-12-21",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Luis Slimming / El Bistro / Maipú / 6 de Enero / 21:00 hrs",
@@ -6287,7 +5765,7 @@
    "origen": "ticketera",
    "id": "3f795ab98c",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "indie"
   },
   {
@@ -6424,7 +5902,7 @@
    "origen": "ia",
    "id": "dbe5a8c3a1",
    "agregado": "2026-11-19",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "El Duende Azul de Sinaí",
@@ -6488,7 +5966,7 @@
    "origen": "ticketera",
    "id": "170680230d",
    "agregado": "2026-11-19",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "\"no Es Histeria, Es Comedia\"",
@@ -6628,7 +6106,7 @@
    "origen": "ticketera",
    "id": "8a5e52dd2f",
    "agregado": "2026-12-01",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "GUAYI",
@@ -7177,7 +6655,7 @@
    "origen": "ticketera",
    "id": "1c50f00019",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "clasica"
   },
   {
@@ -8172,7 +7650,7 @@
    "origen": "ticketera",
    "id": "db439ab52c",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "metal"
   },
   {
@@ -8344,7 +7822,7 @@
    "origen": "ticketera",
    "id": "0231a96ec0",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "indie"
   },
   {
@@ -8567,7 +8045,7 @@
    "origen": "ticketera",
    "id": "4b0a6842c4",
    "agregado": "2026-12-17",
-   "actualizado": "2027-01-01"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Show de stand up-Sala de profes-Sábado 9 Enero 20:30hrs",
@@ -10216,7 +9694,7 @@
    "origen": "datos-estructurados",
    "id": "423ce4f30f",
    "agregado": "2026-12-23",
-   "actualizado": "2027-01-01",
+   "actualizado": "2027-01-02",
    "genero": "clasica"
   },
   {
@@ -10929,7 +10407,7 @@
    "origen": "datos-estructurados",
    "id": "a05a65b0f8",
    "agregado": "2026-12-31",
-   "actualizado": "2027-01-01"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Cierre Escuela de Temporada 2027 con la Población en Casa de la Cultura de Pedro Aguirre Cerda",
@@ -10993,7 +10471,7 @@
    "origen": "ticketera",
    "id": "8598b90364",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "cumbia"
   },
   {
@@ -11316,6 +10794,18 @@
     {
      "nombre": "Keai",
      "url": "https://keai.cl/evento/show-de-stand-up-sabados-negros-sabado-16-enero-2215-hrs-23837"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-batalla-de-comediantes-viernes-15-enero-22-15-hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-batalla-de-comediantes-viernes-22-enero-22-15-hrs"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-batalla-de-comediantes-viernes-29-enero-22-15-hrs"
     }
    ],
    "desde_imagen": false,
@@ -11323,7 +10813,7 @@
    "origen": "datos-estructurados",
    "id": "51f7182271",
    "agregado": "2026-11-29",
-   "actualizado": "2026-12-31"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Bingo Comedy Show",
@@ -12236,7 +11726,7 @@
    "origen": "datos-estructurados",
    "id": "f79503ff01",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "clasica"
   },
   {
@@ -12352,7 +11842,7 @@
    "origen": "ticketera",
    "id": "cecdce9ebe",
    "agregado": "2026-12-25",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Cuturrrufo Latin Jazz en Rocca Yachting Club",
@@ -15351,7 +14841,7 @@
    "origen": "datos-estructurados",
    "id": "b6e5fd5110",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "clasica"
   },
   {
@@ -15689,7 +15179,7 @@
    "origen": "ticketera",
    "id": "f0465d98a5",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Día de los Patrimonios en verano 2027",
@@ -16025,7 +15515,7 @@
    "comuna": "Las Condes",
    "ciudad": "Santiago",
    "region": "Región Metropolitana",
-   "precio": null,
+   "precio": "Desde $21.190",
    "descripcion": "Obra de títeres de 31 Minutos inspirada en Don Quijote, que rescata la fantasía, la literatura y el humor clásico.",
    "imagen": "https://ticketing-uploads-1.ticketplus.global/images/thumbs/975946c44c32cc2bd3c398863e9c30eba123267e.png?1791380689&format=baseline-jpeg&q=65",
    "url": "https://teatro-a-mil.ticketplus.cl/events/31-minutos-don-quijote-FITAM2027",
@@ -16040,7 +15530,7 @@
    "origen": "ia",
    "id": "26b4265cd9",
    "agregado": "2026-11-06",
-   "actualizado": "2026-11-06"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Show de Stand up-Noche de Trío- Sábado 23 Enero 19hrs",
@@ -16063,6 +15553,10 @@
     {
      "nombre": "VAMOH!",
      "url": "https://vamoh.cl/events/show-de-stand-up-noche-de-trio-sabado-23-enero-19hrs-nn9dc/"
+    },
+    {
+     "nombre": "Ticketplus",
+     "url": "https://ticketplus.cl/events/show-de-stand-up-noche-de-trio-sabado-23-enero-19hrs"
     }
    ],
    "desde_imagen": false,
@@ -16070,7 +15564,7 @@
    "origen": "datos-estructurados",
    "id": "65e3264bf7",
    "agregado": "2026-12-25",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "TEATRO CACHAFAZ Show de Stand up-Noche de Trío- Sábado 23 Enero 19hrs 23 ENE Desde: CLP 6.600 CLP",
@@ -16197,7 +15691,7 @@
    "origen": "ticketera",
    "id": "ce177fad01",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Patricio Alvarado Solo en Gustav",
@@ -16380,7 +15874,7 @@
    "origen": "ticketera",
    "id": "887bd5a13f",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "clasica"
   },
   {
@@ -16411,7 +15905,7 @@
    "origen": "datos-estructurados",
    "id": "2a818024af",
    "agregado": "2026-12-29",
-   "actualizado": "2027-01-01"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Día del Patrimonio en Verano 2027",
@@ -16479,7 +15973,7 @@
    "origen": "datos-estructurados",
    "id": "a3694ca216",
    "agregado": "2026-12-23",
-   "actualizado": "2027-01-01"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Exhumar",
@@ -16509,7 +16003,7 @@
    "origen": "ticketera",
    "id": "f5a6bd566e",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Freya Skye",
@@ -16696,7 +16190,7 @@
    "origen": "ticketera",
    "id": "47273c166e",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "UNPLUG-Sábado 23 Enero 21:45 hrs",
@@ -16791,7 +16285,7 @@
    "origen": "ticketera",
    "id": "e1d5e91454",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-17",
+   "actualizado": "2027-01-02",
    "genero": "clasica"
   },
   {
@@ -16822,7 +16316,7 @@
    "origen": "ticketera",
    "id": "383ec8468a",
    "agregado": "2026-11-15",
-   "actualizado": "2026-11-15"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "María y los Templos + Javiera Electra",
@@ -16852,7 +16346,7 @@
    "origen": "ticketera",
    "id": "fa520a2e24",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "indie"
   },
   {
@@ -17212,7 +16706,7 @@
    "origen": "ticketera",
    "id": "0bf53844b0",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Festival Santiago Off 2027",
@@ -18866,7 +18360,7 @@
    "origen": "datos-estructurados",
    "id": "62f03a9854",
    "agregado": "2026-12-22",
-   "actualizado": "2027-01-01"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Hernán Cattaneo",
@@ -19771,7 +19265,7 @@
    "origen": "ticketera",
    "id": "50a9e6a62d",
    "agregado": "2026-11-23",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Natalia Valdebenito – Gira Bares en Osorno",
@@ -20489,7 +19983,7 @@
    "origen": "ticketera",
    "id": "8d4306cddc",
    "agregado": "2026-11-23",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Kamijo",
@@ -21010,7 +20504,7 @@
    "origen": "ticketera",
    "id": "600e599a69",
    "agregado": "2026-11-23",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "The Grid: Bad Boombox, Mischluft, Cvnts",
@@ -21972,7 +21466,7 @@
    "origen": "ticketera",
    "id": "c5363ba3a6",
    "agregado": "2026-11-12",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "metal"
   },
   {
@@ -22038,7 +21532,7 @@
    "origen": "ticketera",
    "id": "5cdf46ff3d",
    "agregado": "2026-11-13",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "indie"
   },
   {
@@ -22455,7 +21949,7 @@
    "origen": "ticketera",
    "id": "811308954e",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "metal"
   },
   {
@@ -22935,7 +22429,7 @@
    "origen": "ticketera",
    "id": "68f1d69eff",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "indie"
   },
   {
@@ -23049,7 +22543,7 @@
    "origen": "ticketera",
    "id": "3e8348281a",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "metal"
   },
   {
@@ -23228,7 +22722,7 @@
    "origen": "ticketera",
    "id": "4d3b6f62e7",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "reggaeton"
   },
   {
@@ -23983,7 +23477,7 @@
    "origen": "ticketera",
    "id": "2597176442",
    "agregado": "2026-11-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "jazz"
   },
   {
@@ -24081,7 +23575,7 @@
    "origen": "ticketera",
    "id": "fa8d6e6376",
    "agregado": "2026-12-03",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "indie"
   },
   {
@@ -24317,7 +23811,7 @@
    "origen": "ticketera",
    "id": "727eba8467",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Faith No More, Alice in Chains y Mastodon en Chile",
@@ -24514,7 +24008,7 @@
    "origen": "ticketera",
    "id": "ef79e5fac8",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "rock"
   },
   {
@@ -24561,7 +24055,7 @@
    "origen": "ia",
    "id": "7d819db0a9",
    "agregado": "2026-11-25",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "rock"
   },
   {
@@ -25081,7 +24575,7 @@
    "origen": "ticketera",
    "id": "4dcda2f9ab",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "metal"
   },
   {
@@ -25118,7 +24612,7 @@
    "origen": "ticketera",
    "id": "d0f526c511",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "metal"
   },
   {
@@ -25225,7 +24719,7 @@
    "origen": "ticketera",
    "id": "7df15a74fa",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "metal"
   },
   {
@@ -25330,7 +24824,7 @@
    "origen": "ia",
    "id": "d28416a2e0",
    "agregado": "2026-11-30",
-   "actualizado": "2026-12-26",
+   "actualizado": "2027-01-02",
    "genero": "indie"
   },
   {
@@ -25487,7 +24981,7 @@
    "origen": "ticketera",
    "id": "851cb68b37",
    "agregado": "2026-11-06",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "metal"
   },
   {
@@ -25599,7 +25093,7 @@
    "origen": "ticketera",
    "id": "8485189406",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "indie"
   },
   {
@@ -25673,7 +25167,7 @@
    "origen": "ticketera",
    "id": "768760a2cb",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "clasica"
   },
   {
@@ -26058,7 +25552,7 @@
    "origen": "ticketera",
    "id": "87e36e377a",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "reggaeton"
   },
   {
@@ -26248,7 +25742,7 @@
    "origen": "datos-estructurados",
    "id": "0bbd4f37d4",
    "agregado": "2026-12-04",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "reggaeton"
   },
   {
@@ -26372,7 +25866,7 @@
    "origen": "ticketera",
    "id": "94d243a569",
    "agregado": "2026-11-15",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "reggaeton"
   },
   {
@@ -26560,7 +26054,7 @@
    "origen": "ticketera",
    "id": "531c4a8b4d",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "pop"
   },
   {
@@ -26692,7 +26186,7 @@
    "origen": "ticketera",
    "id": "7675d39998",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Patricio Alvarado y los Rubíes Robados en Estudio Oculto",
@@ -26800,7 +26294,7 @@
    "origen": "ticketera",
    "id": "c0bec6ebcf",
    "agregado": "2026-11-10",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "metal"
   },
   {
@@ -26866,7 +26360,7 @@
    "origen": "ticketera",
    "id": "8b6992d2ec",
    "agregado": "2026-11-27",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "metal"
   },
   {
@@ -26905,7 +26399,7 @@
    "origen": "ticketera",
    "id": "db1201a0e5",
    "agregado": "2026-12-08",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "rock"
   },
   {
@@ -27361,7 +26855,7 @@
    "origen": "ticketera",
    "id": "d5c71cab88",
    "agregado": "2026-12-17",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "rock"
   },
   {
@@ -27458,7 +26952,7 @@
    "origen": "ticketera",
    "id": "f3897ac8c7",
    "agregado": "2026-12-04",
-   "actualizado": "2026-12-25"
+   "actualizado": "2027-01-02"
   },
   {
    "titulo": "Rocha School - Pastor Rocha",
@@ -27949,7 +27443,7 @@
    "origen": "ia",
    "id": "3ddfd9d4e4",
    "agregado": "2026-11-18",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "reggaeton"
   },
   {
@@ -28217,7 +27711,7 @@
    "origen": "ticketera",
    "id": "f51ec982d1",
    "agregado": "2026-11-30",
-   "actualizado": "2026-12-25",
+   "actualizado": "2027-01-02",
    "genero": "metal"
   },
   {
